@@ -1,0 +1,2801 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "skladnia",
+  "title": "Składnia",
+  "description": "Części zdania, związki wyrazów, zdania złożone i wielokrotnie złożone, imiesłowowy równoważnik zdania, przekształcenia, mowa zależna oraz przecinek w zdaniu złożonym – zadania wzorowane na arkuszach CKE.",
+  "area": "jezykowe",
+  "order": 3,
+  "subtopics": [
+    {
+      "id": "czesci-zdania",
+      "title": "Części zdania"
+    },
+    {
+      "id": "rodzaje-podmiotu-i-orzeczenia",
+      "title": "Podmiot i orzeczenie – rodzaje"
+    },
+    {
+      "id": "zwiazki-wyrazow",
+      "title": "Związki wyrazów w zdaniu"
+    },
+    {
+      "id": "wypowiedzenie-zdanie-rownowaznik",
+      "title": "Zdanie i równoważnik zdania"
+    },
+    {
+      "id": "zdania-zlozone-wspolrzednie",
+      "title": "Zdania złożone współrzędnie"
+    },
+    {
+      "id": "zdania-zlozone-podrzednie",
+      "title": "Zdania złożone podrzędnie"
+    },
+    {
+      "id": "zdania-wielokrotnie-zlozone",
+      "title": "Zdania wielokrotnie złożone"
+    },
+    {
+      "id": "imieslowowy-rownowaznik",
+      "title": "Imiesłowowy równoważnik zdania"
+    },
+    {
+      "id": "przeksztalcenia",
+      "title": "Przekształcanie wypowiedzeń"
+    },
+    {
+      "id": "mowa-zalezna-i-niezalezna",
+      "title": "Mowa zależna i niezależna"
+    },
+    {
+      "id": "wyrazy-poza-zdaniem-i-szyk",
+      "title": "Wyrazy poza zdaniem, szyk"
+    }
+  ],
+  "theory": [
+    {
+      "id": "skladnia-t01",
+      "subtopic": "czesci-zdania",
+      "title": "Części zdania – jak je rozpoznać",
+      "body": "Każdą część zdania rozpoznajesz po **pytaniu**, które zadajesz od wyrazu nadrzędnego, czyli od wyrazu określanego.\n\n| Część zdania | Co określa | Pytania |\n|---|---|---|\n| podmiot | – (nazywa wykonawcę czynności) | kto? co? |\n| orzeczenie | – (czynność lub stan podmiotu) | co robi? co się z nim dzieje? |\n| przydawka | rzeczownik | jaki? który? czyj? ile? z czego? czego? |\n| dopełnienie | czasownik (rzadziej przymiotnik) | przypadki zależne: kogo? czego? komu? co? kim? czym? o czym? |\n| okolicznik | czasownik, przymiotnik, przysłówek | gdzie? kiedy? jak? dlaczego? po co? mimo czego? |\n\n## Rodzaje okoliczników\n- czasu: *wczoraj, o świcie, po lekcjach*\n- miejsca: *w lesie, do szkoły, stamtąd*\n- sposobu: *cicho, z uśmiechem*\n- celu: *po zakupy, na spacer*\n- przyczyny: *z powodu choroby, ze strachu*\n- warunku: *w razie deszczu*\n- przyzwolenia: *mimo zmęczenia*\n- stopnia: *bardzo (zmęczony), zbyt (głośno)*\n\n> *Wczoraj* (kiedy?) *starszy* (jaki?) *brat* (kto?) *naprawiał* (co robił?) *rower* (co?) *w garażu* (gdzie?).",
+      "pitfalls": [
+        "Pytanie zadawaj zawsze od wyrazu nadrzędnego, a nie „od całego zdania”. Ten sam rzeczownik może być przydawką albo dopełnieniem – zależnie od tego, co określa.",
+        "Dopełnienie nigdy nie stoi w mianowniku ani w wołaczu. Wyraz w mianowniku to najczęściej podmiot albo orzecznik."
+      ]
+    },
+    {
+      "id": "skladnia-t02",
+      "subtopic": "czesci-zdania",
+      "title": "Przydawka czy dopełnienie? Rzeczownik w dopełniaczu",
+      "body": "Rzeczownik w dopełniaczu (*kogo? czego?*) może być **przydawką** albo **dopełnieniem**. Sama forma przypadka niczego nie rozstrzyga – decyduje to, **jaki wyraz** ten rzeczownik określa.\n\n- Określa **rzeczownik** → przydawka: *zapach* (czego?) *chleba*, *dom* (czyj?) *sąsiada*, *kształt przyszłości*.\n- Określa **czasownik** → dopełnienie: *szukam* (czego?) *klucza*, *nie mam* (czego?) *czasu*, *boję się* (czego?) *burzy*.\n\nTak samo jest z wyrażeniami przyimkowymi: *opowieść o latarniku* (jaka opowieść?) – przydawka; *myślę o latarniku* (o kim myślę?) – dopełnienie.\n\n## Jak sprawdzić?\n1. Znajdź wyraz, od którego zależy badany rzeczownik.\n2. Jeśli to rzeczownik – masz przydawkę. Jeśli czasownik – dopełnienie.\n3. Upewnij się, że to nie okolicznik: okolicznik odpowiada na pytania *gdzie? kiedy? jak? dlaczego?*.\n\n> *Zapach świeżego chleba wypełnił kuchnię.* – *chleba* to przydawka (zapach czego?), *kuchnię* to dopełnienie (wypełnił co?).",
+      "pitfalls": [
+        "W 2026 r. zadanie na funkcję składniową wyrazu (podmiot czy przydawka) rozwiązało tylko 33% zdających. Zawsze najpierw ustal wyraz nadrzędny.",
+        "Po zaprzeczonym czasowniku biernik zamienia się w dopełniacz (*czytam książkę* → *nie czytam książki*), ale funkcja się nie zmienia – to nadal dopełnienie."
+      ]
+    },
+    {
+      "id": "skladnia-t03",
+      "subtopic": "rodzaje-podmiotu-i-orzeczenia",
+      "title": "Rodzaje podmiotu i zdania bezpodmiotowe",
+      "body": "Podmiot nazywa wykonawcę czynności albo to, o czym orzeka orzeczenie.\n\n- **gramatyczny** – rzeczownik lub zaimek w mianowniku: *Latarnik zapalił światło.*\n- **logiczny** – rzeczownik w dopełniaczu przy wyrazach typu *przybyło, ubyło*: *W rzece przybyło wody.*\n- **szeregowy** – kilka równorzędnych wyrazów: *Kirkor i Pustelnik rozmawiali.*\n- **domyślny** – nie jest wyrażony słowem, ale wynika z formy orzeczenia: *Czytałam do późna.* (ja)\n\nPodmiotem może być też wyrażenie z liczebnikiem: *Na zbiórkę przyszło dwudziestu harcerzy.*\n\n## Zdanie bezpodmiotowe\nPodmiotu nie ma i nie da się go dopowiedzieć:\n- zjawiska przyrody: *Grzmi. Zmierzcha.*\n- formy zakończone na *-no, -to*: *Zamknięto bramę.*\n- formy z *się*: *Na wsi wcześnie się wstaje.*\n- wyrazy *trzeba, można, należy*: *Trzeba wracać.*\n- wyrażenia typu *zrobiło się zimno, zaczęło padać*.",
+      "pitfalls": [
+        "Podmiot domyślny to nie brak podmiotu: w zdaniu *Poszliśmy do kina* podmiotem jest domyślne *my*, więc zdanie nie jest bezpodmiotowe.",
+        "W podmiocie szeregowym złożonym wyłącznie z rzeczowników żeńskich lub nijakich orzeczenie ma formę niemęskoosobową: *Ania i Ola poszły*; wystarczy jeden rzeczownik męskoosobowy, by użyć formy *poszli*."
+      ]
+    },
+    {
+      "id": "skladnia-t04",
+      "subtopic": "rodzaje-podmiotu-i-orzeczenia",
+      "title": "Orzeczenie czasownikowe i imienne",
+      "body": "**Orzeczenie czasownikowe** to osobowa forma czasownika (*czyta, przeczytał, będzie czytać, przeczytałby*) albo nieosobowa forma na *-no, -to* (*Ogłoszono wyniki*).\n\n**Orzeczenie imienne** składa się z dwóch części:\n- **łącznika** – osobowej formy czasowników *być, zostać, zostawać, stać się*;\n- **orzecznika** – wyrazu, który mówi, kim lub jaki jest podmiot: rzeczownika (*Tomek został kapitanem*), przymiotnika (*Noc była cicha*), imiesłowu przymiotnikowego (*Drzwi są zamknięte*), liczebnika (*Nasza drużyna była pierwsza*).\n\n## Test\nZadaj pytanie od łącznika: *kim jest? czym jest? jaki jest?* Jeśli odpowiedź istnieje – to orzeczenie imienne.\n\n> *Dziadek został w domu.* – *zostać* znaczy tu „nie wyjść”, nie ma orzecznika, więc orzeczenie jest czasownikowe.\n> *Dziadek został lekarzem.* – został kim? lekarzem → orzeczenie imienne.",
+      "pitfalls": [
+        "Czasowniki *być* i *zostać* mogą być samodzielne: *Ola była w kinie* (= przebywała) ma orzeczenie czasownikowe, bo *w kinie* odpowiada na pytanie *gdzie?*, a nie *jaka?*.",
+        "Orzecznik to wyraz najważniejszy po łączniku, a nie jego określenie: w zdaniu *Scrooge stał się hojnym człowiekiem* orzecznikiem jest *człowiekiem*, a *hojnym* to przydawka."
+      ]
+    },
+    {
+      "id": "skladnia-t05",
+      "subtopic": "zwiazki-wyrazow",
+      "title": "Związki wyrazów: główny, zgody, rządu, przynależności",
+      "body": "Związek wyrazów tworzą dwa wyrazy połączone zależnością: **nadrzędny** (określany) i **podrzędny** (określający).\n\n- **Związek główny** – podmiot i orzeczenie: *Ptaki śpiewają.*\n- **Związek zgody** – wyraz podrzędny przyjmuje tę samą formę (przypadek, liczbę, rodzaj) co nadrzędny: *zielona łąka, zielonej łąki, naszym domem, drugi rozdział*.\n- **Związek rządu** – wyraz nadrzędny narzuca podrzędnemu przypadek, który się nie zmienia: *czytam książkę, czytałem książkę*; *pomagam mamie*; *dom ojca, domem ojca*.\n- **Związek przynależności** – wyraz podrzędny jest nieodmienny (przysłówek, bezokolicznik): *biegnie szybko, bardzo ciekawy, chcę czytać*.\n\n## Test odmiany\nOdmień wyraz nadrzędny. Jeśli podrzędny zmienia formę razem z nim – to zgoda (*zielona łąka – zieloną łąką*). Jeśli zostaje w tym samym przypadku – rząd (*dom ojca – domowi ojca*). Jeśli w ogóle się nie odmienia – przynależność.",
+      "pitfalls": [
+        "Typowe błędy rządu z wypracowań: *podziękował lisa* (popr. *lisowi*), *skąpił dla biednych* (popr. *skąpił biednym*), *używał komputer* (popr. *komputera*), *zazdrościł brata* (popr. *bratu*).",
+        "Po zaprzeczonym czasowniku dopełnienie przechodzi z biernika do dopełniacza: *zauważył błąd*, ale *nie zauważył błędu* (nie: *nie zauważył błąd*)."
+      ]
+    },
+    {
+      "id": "skladnia-t06",
+      "subtopic": "wypowiedzenie-zdanie-rownowaznik",
+      "title": "Wypowiedzenie, zdanie, równoważnik zdania",
+      "body": "**Wypowiedzenie** to wypowiedź przekazująca zamkniętą myśl – od wielkiej litery do kropki, pytajnika lub wykrzyknika.\n\n- **Zdanie** ma orzeczenie (osobową formę czasownika, formę na *-no, -to* lub wyraz typu *trzeba, można* z bezokolicznikiem): *Grzmi. Zamknięto szkołę.*\n- **Równoważnik zdania** nie ma orzeczenia: *Cisza na sali! Wstęp wzbroniony. Pożar!*\n\n## Cel wypowiedzi\n- oznajmujące: *Jutro jest egzamin.*\n- pytające: *Czy jutro jest egzamin?*\n- rozkazujące: *Przygotuj się do egzaminu.*\nKażde może być też wykrzyknikowe, gdy wyraża silne emocje: *Jutro jest egzamin!*\n\n## Zdanie pojedyncze\n- **nierozwinięte** – tylko podmiot i orzeczenie albo samo orzeczenie: *Marta czyta. Świta.*\n- **rozwinięte** – ma też określenia: *Marta czyta wieczorem.*\n\n## Liczenie orzeczeń\nIle orzeczeń, tyle zdań składowych. Jedno orzeczenie – zdanie pojedyncze, dwa – złożone, trzy i więcej – wielokrotnie złożone.",
+      "pitfalls": [
+        "Wyrazy *mimo, oprócz, podczas, z powodu* to przyimki, nie spójniki. Wyrażenie *mimo późnej pory* nie tworzy nowego zdania, bo nie ma orzeczenia.",
+        "Jednowyrazowe *Grzmi.* jest zdaniem (ma orzeczenie), a długie *Piękny słoneczny poranek nad jeziorem.* – równoważnikiem."
+      ]
+    },
+    {
+      "id": "skladnia-t07",
+      "subtopic": "zdania-zlozone-wspolrzednie",
+      "title": "Zdania złożone współrzędnie",
+      "body": "Zdania składowe są **równorzędne** – żadne nie określa drugiego i od żadnego nie da się zadać pytania do drugiego.\n\n| Rodzaj | Znaczenie | Spójniki |\n|---|---|---|\n| łączne | czynności równoczesne lub następujące po sobie | i, oraz, także, też, ani |\n| rozłączne | wybór, wykluczanie się | lub, albo, czy, bądź |\n| przeciwstawne | przeciwieństwo | ale, lecz, jednak, natomiast, zaś, tylko |\n| wynikowe | drugie zdanie jest skutkiem pierwszego | więc, zatem, toteż, dlatego, wobec tego |\n\nZdania współrzędne mogą być połączone także **bez spójnika**: *Zadzwonił dzwonek, uczniowie wybiegli z klasy.*\n\n## Przecinek\n- **Nie** stawiamy go przed pojedynczym *i, oraz, lub, albo, ani, czy*.\n- **Stawiamy** go przed *ale, lecz, a, jednak, natomiast, więc, zatem, toteż, dlatego*.\n- Stawiamy go przed powtórzonym spójnikiem: *Ani nie zadzwonił, ani nie napisał.*",
+      "pitfalls": [
+        "*Dlatego* łączy zdania współrzędnie wynikowo, ale *dlatego że* wprowadza zdanie podrzędne przyczyny: *Było zimno, dlatego włożyłam szalik* (skutek) – *Włożyłam szalik, dlatego że było zimno* (przyczyna).",
+        "Spójnik *a* może łączyć zdania łącznie albo przeciwstawnie – o rodzaju decyduje sens. Przecinek przed *a* w zdaniu złożonym stawiamy zawsze."
+      ]
+    },
+    {
+      "id": "skladnia-t08",
+      "subtopic": "zdania-zlozone-podrzednie",
+      "title": "Zdania złożone podrzędnie – typy i pytania",
+      "body": "Zdanie **podrzędne** określa zdanie **nadrzędne** – tak jak część zdania określa inny wyraz. Typ zdania podrzędnego ustalasz, zadając **pytanie od zdania nadrzędnego**, a dokładniej od wyrazu, który zdanie podrzędne określa.\n\n| Typ | Pytanie | Przykład |\n|---|---|---|\n| podmiotowe | kto? co? | *Kto pyta, nie błądzi.* |\n| orzecznikowe | jaki jest? kim jest? | *Dom był taki, jak go zapamiętałam.* |\n| przydawkowe | jaki? który? czyj? | *To dom, w którym mieszkam.* |\n| dopełnieniowe | przypadki zależne | *Wiem, że zdążysz.* |\n| okolicznikowe | gdzie? kiedy? jak? dlaczego? po co? | *Wyjdę, gdy przestanie padać.* |\n\nOkolicznikowe dzielimy jak okoliczniki:\n- czasu: *gdy, kiedy, zanim, odkąd, dopóki*\n- miejsca: *gdzie, dokąd, skąd*\n- sposobu: *jak, jakby*\n- celu: *aby, żeby, by*\n- przyczyny: *ponieważ, bo, gdyż, dlatego że*\n- warunku: *jeśli, jeżeli, gdyby, o ile*\n- przyzwolenia: *chociaż, choć, mimo że, pomimo że*",
+      "pitfalls": [
+        "Wyraz wprowadzający zdanie podrzędne nie rozstrzyga o typie. *Gdzie* po rzeczowniku wprowadza zdanie przydawkowe (*miasto, gdzie się urodziłam* – które miasto?), a *kiedy* po *nie wiem* – dopełnieniowe (*Nie wiem, kiedy wrócisz* – czego nie wiem?).",
+        "*Że* nie zawsze wprowadza zdanie dopełnieniowe: *Martwiło nas to, że milczał* – co martwiło? → zdanie podmiotowe."
+      ]
+    },
+    {
+      "id": "skladnia-t09",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "title": "Zdanie wielokrotnie złożone – wykres opisany słowami",
+      "body": "Zdanie **wielokrotnie złożone** ma co najmniej trzy zdania składowe połączone współrzędnie, podrzędnie albo na oba sposoby.\n\n## Analiza krok po kroku\n1. Podkreśl wszystkie orzeczenia i ponumeruj zdania składowe w kolejności występowania.\n2. Wyznacz granice zdań – wskazują je spójniki, zaimki względne (*który, co, kto*) i przecinki.\n3. Znajdź zdanie, które nie określa żadnego innego – to zdanie **nadrzędne** (główne).\n4. Od każdego zdania nadrzędnego zadaj pytanie do zdania od niego zależnego – tak ustalisz typ zdania podrzędnego.\n5. Zdania połączone spójnikami współrzędnymi umieść na tym samym poziomie.\n\n> *Gdy wróciłam do domu (1), zadzwoniłam do babci (2), która czekała na wiadomość (3).*\n> Wykres słowami: zdanie 2 jest nadrzędne; zdanie 1 – podrzędne okolicznikowe czasu (kiedy zadzwoniłam?); zdanie 3 – podrzędne przydawkowe (do której babci?).\n\nZdanie składowe bywa **przerwane** zdaniem wtrąconym: *Autobus, którym jeżdżę, spóźnia się.* – zdanie *Autobus spóźnia się* jest rozdzielone zdaniem przydawkowym.",
+      "pitfalls": [
+        "Imiesłowowy równoważnik zdania nie ma orzeczenia, więc nie jest zdaniem składowym – nie wliczaj go do liczby zdań.",
+        "Dwa orzeczenia przy jednym podmiocie (*Ania wstała i wyszła*) to w szkolnej analizie dwa zdania składowe połączone współrzędnie."
+      ]
+    },
+    {
+      "id": "skladnia-t10",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "title": "Przecinek w zdaniu złożonym",
+      "body": "Podstawowa zasada: **granice zdań składowych zaznaczamy przecinkiem**. Wyjątkiem są zdania współrzędne połączone pojedynczym *i, oraz, lub, albo, ani, czy*.\n\n- Przed spójnikami i zaimkami wprowadzającymi zdanie podrzędne stawiamy przecinek: *że, żeby, aby, bo, ponieważ, gdy, kiedy, jeśli, chociaż, który, jaki, gdzie, czy, co*.\n- Zdanie wtrącone w środek innego zdania oddzielamy **dwoma** przecinkami: *Książka, którą czytam, jest ciekawa.*\n- Gdy zdanie wtrącone kończy się tuż przed spójnikiem *i*, przecinek stawiamy także przed *i*: *Powiedział, że przyjdzie, i przyszedł.*\n- Przy spójnikach złożonych przecinek stawiamy zwykle przed całością: *mimo że, chyba że, zwłaszcza że*.\n- Imiesłowowy równoważnik zdania oddzielamy przecinkiem tak jak zdanie.\n\n> *Kiedy zadzwonił budzik, Ola wstała i poszła do łazienki, chociaż bardzo chciało jej się spać.* – przecinki stoją na granicach zdań, ale nie przed *i*.",
+      "pitfalls": [
+        "Najczęstszy błąd egzaminacyjny to brak drugiego przecinka po zdaniu wtrąconym: *Chłopiec, który siedział obok mnie(,) wstał* – przecinek po *mnie* jest obowiązkowy.",
+        "Przecinek stawiamy przed *czy* wprowadzającym zdanie podrzędne (*Nie wiem, czy zdążę*), ale nie przed *czy* łączącym dwa wyrazy (*kawa czy herbata*)."
+      ]
+    },
+    {
+      "id": "skladnia-t11",
+      "subtopic": "imieslowowy-rownowaznik",
+      "title": "Imiesłowowy równoważnik zdania",
+      "body": "**Imiesłowowy równoważnik zdania** to wypowiedzenie z imiesłowem przysłówkowym w miejscu orzeczenia: *Wracając ze szkoły, spotkałam Anię.*\n\n- imiesłów **współczesny** (*-ąc*) – czynność dzieje się **w tym samym czasie** co czynność orzeczenia: *Słuchając muzyki, sprzątałam pokój.*\n- imiesłów **uprzedni** (*-wszy, -łszy*) – czynność odbyła się **wcześniej**: *Zjadłszy śniadanie, wyszłam.* Gdy temat czasu przeszłego kończy się samogłoską, dodajemy *-wszy* (*wrócił* → *wróciwszy*), gdy spółgłoską – *-łszy* (*przyszedł* → *przyszedłszy*).\n\n## Warunek poprawności\nWykonawca czynności z równoważnika musi być **ten sam**, co wykonawca czynności orzeczenia (podmiot zdania).\n- Poprawnie: *Czytając lekturę, robiłam notatki.* (ja czytam, ja notuję)\n- Błędnie: *Idąc do szkoły, padał deszcz.* (deszcz nie szedł do szkoły) → *Gdy szłam do szkoły, padał deszcz.*\n- Błędnie: *Oglądając film, zrobiło mi się smutno.* (brak wspólnego wykonawcy) → *Oglądając film, posmutniałam.*\n\nRównoważnik zawsze oddzielamy przecinkiem, a w środku zdania – z obu stron. *Nie* z imiesłowem przysłówkowym piszemy osobno: *nie wiedząc*.",
+      "pitfalls": [
+        "Imiesłowu uprzedniego używaj tylko wtedy, gdy czynność zakończyła się przed czynnością orzeczenia. *Wracając do domu, odrobiłam lekcje* znaczyłoby, że lekcje odrabiałaś w drodze.",
+        "Nie twórz form *przyszedłwszy, zjedszy, wróciłwszy* – poprawnie: *przyszedłszy, zjadłszy, wróciwszy*."
+      ]
+    },
+    {
+      "id": "skladnia-t12",
+      "subtopic": "przeksztalcenia",
+      "title": "Przekształcanie wypowiedzeń",
+      "body": "Przekształcając wypowiedzenie, zachowaj **sens**, czas i relację między czynnościami. Sprawdź interpunkcję i formy wyrazów.\n\n## Zdanie złożone → pojedyncze\nZdanie podrzędne zamieniasz na odpowiadającą mu część zdania:\n- *Kiedy zapadł zmrok, wróciliśmy.* → *O zmroku wróciliśmy.* (okolicznik czasu)\n- *Ponieważ padał deszcz, mecz przełożono.* → *Z powodu deszczu mecz przełożono.* (okolicznik przyczyny)\n- *Chociaż był zmęczony, skończył pracę.* → *Mimo zmęczenia skończył pracę.* (okolicznik przyzwolenia)\n- *Książka, którą przeczytałam, była nudna.* → *Przeczytana przeze mnie książka była nudna.* (przydawka)\n\n## Strona czynna i bierna\nDopełnienie w bierniku staje się podmiotem, a dawny podmiot – wyrażeniem *przez* + biernik. Zachowaj czas i aspekt: *Uczniowie posadzą drzewa.* → *Drzewa zostaną posadzone przez uczniów.*\n\n## Łączenie zdań bez powtórzeń\nPowtórzony rzeczownik zastąp zaimkiem względnym lub osobowym: *Spotkałam lisa. Lis był oswojony.* → *Spotkałam lisa, który był oswojony.*",
+      "pitfalls": [
+        "W zadaniu z ramką (*użyj dwóch spójników*) oceniana jest także interpunkcja – każda granica zdań składowych wymaga przecinka, chyba że łączy je pojedyncze *i, oraz, lub, albo*.",
+        "Przekształcenie nie może zmienić relacji: *Wróciwszy do domu* (najpierw wróciłam) to nie to samo co *Wracając do domu* (w trakcie powrotu)."
+      ]
+    },
+    {
+      "id": "skladnia-t13",
+      "subtopic": "mowa-zalezna-i-niezalezna",
+      "title": "Mowa zależna i niezależna",
+      "body": "**Mowa niezależna** przytacza słowa dosłownie: *Ola powiedziała: „Jestem zmęczona”.*\n**Mowa zależna** relacjonuje je w zdaniu podrzędnym: *Ola powiedziała, że jest zmęczona.*\n\n## Co się zmienia przy przekształcaniu\n- spójnik: zdanie oznajmujące → *że*; pytanie bez zaimka pytającego → *czy*; pytanie z zaimkiem → ten sam zaimek (*gdzie, kiedy, dlaczego*); polecenie lub prośba → *żeby, aby, by*;\n- osoba czasownika i zaimki: *„Pożyczę ci moją książkę”* → *że pożyczy mu swoją książkę*;\n- okoliczniki czasu i miejsca, jeśli zmienia się punkt widzenia: *jutro* → *następnego dnia*, *tutaj* → *tam*;\n- czas gramatyczny pozostaje taki jak w wypowiedzi przytoczonej: *powiedziała, że jest zmęczona*;\n- znikają dwukropek, cudzysłów, wołacze i wykrzykniki.\n\n## Interpunkcja mowy niezależnej\n- Wprowadzenie przed przytoczeniem: dwukropek i cudzysłów: *Tata powiedział: „Wrócę o szóstej”.*\n- Wprowadzenie po przytoczeniu: myślnik, bez przecinka: *„Wrócę o szóstej” – powiedział tata.*\n- W dialogu każdą wypowiedź zaczynamy od nowej linii i myślnika.",
+      "pitfalls": [
+        "W mowie zależnej nie cofamy czasu jak w angielskim: *Tomek powiedział: „Jestem głodny”* → *Tomek powiedział, że jest głodny* (nie: *że był głodny*).",
+        "Zaimek dzierżawczy odnoszący się do podmiotu zdania zamieniamy zwykle na *swój*: *że pożyczy mu swoją książkę*."
+      ]
+    },
+    {
+      "id": "skladnia-t14",
+      "subtopic": "wyrazy-poza-zdaniem-i-szyk",
+      "title": "Wyrazy poza zdaniem i szyk wyrazów",
+      "body": "Niektóre wyrazy i wyrażenia nie są częściami zdania – nie łączą się składniowo z innymi wyrazami. Oddzielamy je przecinkami (albo wykrzyknikiem).\n\n- **wołacz** – zwrot do adresata: *Aniu, chodź tutaj! Drodzy koledzy, …*\n- **wykrzyknik** – wyraża emocje: *Och, jak tu pięknie! Ach, zapomniałam!*\n- **wtrącenie** – dodatkowy komentarz, często całe zdanie: *Tomek, jak się okazało, wiedział o wszystkim.* Wtrącenie w środku zdania ujmujemy w **dwa** przecinki (albo w nawias, albo między myślniki).\n\n## Szyk wyrazów\nSzyk w polszczyźnie jest swobodny, ale nie dowolny.\n- Określenie stawiamy przy wyrazie, który określa – inaczej powstaje dwuznaczność: *Sprzedam wózek dla dziecka w dobrym stanie* (w dobrym stanie ma być wózek, a nie dziecko) → *Sprzedam dobrze zachowany wózek dziecięcy*.\n- Okolicznik na początku zdania **nie** jest wtrąceniem, więc nie oddzielamy go przecinkiem: *Pewnego dnia spotkałam przyjaciela.*",
+      "pitfalls": [
+        "Nadużywanie przecinków w zdaniu pojedynczym (*Pewnego dnia, spotkałem…*) to jeden z najczęstszych błędów interpunkcyjnych w wypracowaniach.",
+        "Wołacz w środku zdania wymaga przecinków z obu stron: *Wiesz, mamo, co się stało?*"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "skladnia-001",
+      "type": "sentence_analysis",
+      "subtopic": "czesci-zdania",
+      "prompt": "Określ, jaką funkcję składniową pełni każdy wyraz lub wyrażenie w zdaniu.",
+      "labels": [
+        "podmiot",
+        "orzeczenie",
+        "przydawka",
+        "dopełnienie",
+        "okolicznik"
+      ],
+      "segments": [
+        {
+          "text": "Starszy",
+          "label": "przydawka"
+        },
+        {
+          "text": "brat",
+          "label": "podmiot"
+        },
+        {
+          "text": "Ani",
+          "label": "przydawka"
+        },
+        {
+          "text": "naprawiał",
+          "label": "orzeczenie"
+        },
+        {
+          "text": "wczoraj",
+          "label": "okolicznik"
+        },
+        {
+          "text": "rower",
+          "label": "dopełnienie"
+        },
+        {
+          "text": "w garażu.",
+          "label": "okolicznik"
+        }
+      ],
+      "explanation": "Orzeczenie to czasownik *naprawiał*; podmiot odpowiada na pytanie *kto naprawiał?* – *brat*. *Starszy* (jaki brat?) i *Ani* (czyj brat?) określają rzeczownik, więc są przydawkami – także *Ani*, choć stoi w dopełniaczu. *Rower* (naprawiał co?) to dopełnienie, a *wczoraj* (kiedy?) i *w garażu* (gdzie?) to okoliczniki.",
+      "difficulty": 1,
+      "tags": [
+        "czesci-zdania",
+        "przydawka-rzeczowna"
+      ]
+    },
+    {
+      "id": "skladnia-002",
+      "type": "sentence_analysis",
+      "subtopic": "czesci-zdania",
+      "prompt": "Określ funkcję składniową każdego wyrazu lub wyrażenia. Uwaga: podmiot w tym zdaniu jest domyślny.",
+      "labels": [
+        "podmiot",
+        "orzeczenie",
+        "przydawka",
+        "dopełnienie",
+        "okolicznik"
+      ],
+      "segments": [
+        {
+          "text": "Szukałam",
+          "label": "orzeczenie"
+        },
+        {
+          "text": "klucza",
+          "label": "dopełnienie"
+        },
+        {
+          "text": "od piwnicy",
+          "label": "przydawka"
+        },
+        {
+          "text": "przez całe popołudnie.",
+          "label": "okolicznik"
+        }
+      ],
+      "explanation": "Podmiot (*ja*) wynika z formy *szukałam*. *Klucza* zależy od czasownika (*szukałam czego?*), więc jest dopełnieniem, mimo że stoi w dopełniaczu. *Od piwnicy* określa rzeczownik *klucza* (jakiego klucza?), więc jest przydawką, a nie dopełnieniem. *Przez całe popołudnie* odpowiada na pytanie *jak długo?* – to okolicznik czasu.",
+      "hint": "Przy każdym wyrażeniu sprawdź, czy określa czasownik, czy rzeczownik.",
+      "difficulty": 3,
+      "tags": [
+        "przydawka-czy-dopelnienie",
+        "podmiot-domyslny"
+      ]
+    },
+    {
+      "id": "skladnia-003",
+      "type": "sentence_analysis",
+      "subtopic": "czesci-zdania",
+      "prompt": "Określ, jaką funkcję składniową pełni każda część wypowiedzenia.",
+      "labels": [
+        "podmiot",
+        "orzeczenie",
+        "przydawka",
+        "dopełnienie",
+        "okolicznik"
+      ],
+      "segments": [
+        {
+          "text": "Pamięć",
+          "label": "podmiot"
+        },
+        {
+          "text": "o przyjaciołach",
+          "label": "przydawka"
+        },
+        {
+          "text": "dodawała",
+          "label": "orzeczenie"
+        },
+        {
+          "text": "bohaterom",
+          "label": "dopełnienie"
+        },
+        {
+          "text": "odwagi.",
+          "label": "dopełnienie"
+        }
+      ],
+      "explanation": "Orzeczeniem jest *dodawała*, podmiotem – *pamięć* (co dodawała?). Wyrażenie *o przyjaciołach* określa rzeczownik *pamięć* (jaka pamięć? o kim?), dlatego jest przydawką – gdyby określało czasownik (*myśleli o przyjaciołach*), byłoby dopełnieniem. *Bohaterom* (komu?) i *odwagi* (czego?) to dwa dopełnienia czasownika *dodawać*.",
+      "difficulty": 3,
+      "tags": [
+        "przydawka-przyimkowa",
+        "dopelnienie"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 16"
+    },
+    {
+      "id": "skladnia-004",
+      "type": "true_false",
+      "subtopic": "czesci-zdania",
+      "prompt": "Przeczytaj zdanie: *Zapach świeżego chleba wypełnił całą kuchnię.*\n\nOceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Wyraz *zapach* pełni w tym zdaniu funkcję podmiotu.",
+          "answer": true
+        },
+        {
+          "text": "Wyraz *chleba* pełni w tym zdaniu funkcję dopełnienia.",
+          "answer": false
+        },
+        {
+          "text": "Wyraz *kuchnię* jest okolicznikiem miejsca.",
+          "answer": false
+        }
+      ],
+      "explanation": "Podmiot odpowiada na pytanie *co wypełniło?* – *zapach*. *Chleba* określa rzeczownik *zapach* (zapach czego?), więc jest przydawką, nie dopełnieniem. *Kuchnię* odpowiada na pytanie *wypełnił co?* (biernik) i zależy od czasownika – to dopełnienie; okolicznik miejsca odpowiadałby na pytanie *gdzie?* (np. *w kuchni*).",
+      "difficulty": 2,
+      "tags": [
+        "funkcja-skladniowa",
+        "przydawka-rzeczowna"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 16"
+    },
+    {
+      "id": "skladnia-005",
+      "type": "single_choice",
+      "subtopic": "czesci-zdania",
+      "prompt": "W którym zdaniu podkreślony wyraz pełni funkcję dopełnienia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nie znalazłam __książki__ na półce."
+        },
+        {
+          "id": "B",
+          "text": "Okładka __książki__ była podarta."
+        },
+        {
+          "id": "C",
+          "text": "Lubię smak __malin__."
+        },
+        {
+          "id": "D",
+          "text": "Kupiłam bilet do __kina__."
+        }
+      ],
+      "answer": "A",
+      "explanation": "W zdaniu A *książki* zależy od czasownika (*nie znalazłam czego?*) – to dopełnienie w dopełniaczu, który pojawił się z powodu przeczenia. W B (*okładka czego?*), C (*smak czego?*) i D (*bilet dokąd? jaki?*) podkreślone wyrazy określają rzeczowniki, więc są przydawkami.",
+      "difficulty": 2,
+      "tags": [
+        "przydawka-czy-dopelnienie",
+        "dopelniacz"
+      ]
+    },
+    {
+      "id": "skladnia-006",
+      "type": "matching",
+      "subtopic": "czesci-zdania",
+      "prompt": "Przyporządkuj każdemu podkreślonemu okolicznikowi jego rodzaj. Jedna nazwa nie pasuje do żadnego przykładu.",
+      "leftTitle": "Zdanie",
+      "rightTitle": "Rodzaj okolicznika",
+      "left": [
+        {
+          "id": "1",
+          "text": "Wyszliśmy z domu __o świcie__."
+        },
+        {
+          "id": "2",
+          "text": "Ola została w domu __z powodu choroby__."
+        },
+        {
+          "id": "3",
+          "text": "Tata pojechał do miasta __po zakupy__."
+        },
+        {
+          "id": "4",
+          "text": "Babcia mówiła __cicho__."
+        },
+        {
+          "id": "5",
+          "text": "__Mimo zmęczenia__ skończyła pracę."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "okolicznik miejsca"
+        },
+        {
+          "id": "B",
+          "text": "okolicznik przyzwolenia"
+        },
+        {
+          "id": "C",
+          "text": "okolicznik celu"
+        },
+        {
+          "id": "D",
+          "text": "okolicznik czasu"
+        },
+        {
+          "id": "E",
+          "text": "okolicznik sposobu"
+        },
+        {
+          "id": "F",
+          "text": "okolicznik przyczyny"
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "F",
+        "3": "C",
+        "4": "E",
+        "5": "B"
+      },
+      "explanation": "Rodzaj okolicznika ustalasz pytaniem: *o świcie* – kiedy? (czasu), *z powodu choroby* – dlaczego? (przyczyny), *po zakupy* – po co? (celu), *cicho* – jak? (sposobu), *mimo zmęczenia* – mimo czego? (przyzwolenia). Okolicznika miejsca (*gdzie? dokąd?*) w przykładach nie podkreślono – *do miasta* nie jest podkreślone.",
+      "difficulty": 1,
+      "tags": [
+        "okolicznik",
+        "rodzaje-okolicznikow"
+      ]
+    },
+    {
+      "id": "skladnia-007",
+      "type": "single_choice",
+      "subtopic": "czesci-zdania",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nW zdaniu *Opowieść o samotnym latarniku poruszyła wszystkich czytelników* wyrażenie *o samotnym latarniku* jest",
+      "options": [
+        {
+          "id": "A",
+          "text": "dopełnieniem."
+        },
+        {
+          "id": "B",
+          "text": "okolicznikiem."
+        },
+        {
+          "id": "C",
+          "text": "przydawką."
+        },
+        {
+          "id": "D",
+          "text": "podmiotem."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Wyrażenie *o samotnym latarniku* określa rzeczownik *opowieść* (jaka opowieść? o kim?), a każde określenie rzeczownika to przydawka – tu przydawka przyimkowa. Odpowiedź A kusi, bo w zdaniu *Myślę o samotnym latarniku* to samo wyrażenie byłoby dopełnieniem – ale tylko dlatego, że określałoby czasownik.",
+      "difficulty": 2,
+      "tags": [
+        "przydawka-przyimkowa",
+        "przydawka-czy-dopelnienie"
+      ]
+    },
+    {
+      "id": "skladnia-008",
+      "type": "sentence_analysis",
+      "subtopic": "czesci-zdania",
+      "prompt": "Określ, jaką funkcję składniową pełni każdy wyraz lub wyrażenie w zdaniu.",
+      "labels": [
+        "podmiot",
+        "orzeczenie",
+        "przydawka",
+        "dopełnienie",
+        "okolicznik"
+      ],
+      "segments": [
+        {
+          "text": "Wieczorem",
+          "label": "okolicznik"
+        },
+        {
+          "text": "dzieci",
+          "label": "podmiot"
+        },
+        {
+          "text": "z sąsiedztwa",
+          "label": "przydawka"
+        },
+        {
+          "text": "grały",
+          "label": "orzeczenie"
+        },
+        {
+          "text": "w piłkę",
+          "label": "dopełnienie"
+        },
+        {
+          "text": "na boisku.",
+          "label": "okolicznik"
+        }
+      ],
+      "explanation": "Orzeczenie *grały* wskazuje podmiot: *kto grał?* – *dzieci*. *Z sąsiedztwa* mówi, jakie to dzieci, więc jest przydawką. *W piłkę* odpowiada na pytanie przypadka (*w co grały?*) i jest dopełnieniem. *Wieczorem* (kiedy?) i *na boisku* (gdzie?) to okoliczniki czasu i miejsca.",
+      "difficulty": 2,
+      "tags": [
+        "czesci-zdania",
+        "przydawka-przyimkowa"
+      ]
+    },
+    {
+      "id": "skladnia-009",
+      "type": "open_answer",
+      "subtopic": "czesci-zdania",
+      "prompt": "Ułóż dwa zdania z rzeczownikiem *przyjaciela*. W pierwszym ten wyraz ma pełnić funkcję przydawki, a w drugim – dopełnienia.",
+      "modelAnswer": "1. *Rower przyjaciela stał pod blokiem.* (rower czyj? – przydawka)\n2. *Długo szukałam przyjaciela w tłumie.* (szukałam kogo? – dopełnienie)",
+      "rubric": [
+        {
+          "text": "W pierwszym zdaniu wyraz *przyjaciela* określa rzeczownik (np. *rower przyjaciela*, *list przyjaciela*), więc jest przydawką.",
+          "points": 1
+        },
+        {
+          "text": "W drugim zdaniu wyraz *przyjaciela* określa czasownik (np. *szukałam przyjaciela*, *nie widziałam przyjaciela*), więc jest dopełnieniem.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "1. *Brat przyjaciela został moim trenerem.*\n2. *Nie zaprosiłam przyjaciela na urodziny.*"
+      ],
+      "explanation": "Ten sam rzeczownik w dopełniaczu może być przydawką albo dopełnieniem – rozstrzyga wyraz, od którego zależy. Jeśli zależy od rzeczownika (*rower, brat*), jest przydawką; jeśli od czasownika (*szukać, zaprosić*), jest dopełnieniem.",
+      "difficulty": 2,
+      "tags": [
+        "przydawka-czy-dopelnienie",
+        "tworzenie-zdan"
+      ]
+    },
+    {
+      "id": "skladnia-010",
+      "type": "sentence_analysis",
+      "subtopic": "czesci-zdania",
+      "prompt": "Określ, jaką funkcję składniową pełni każdy wyraz lub wyrażenie. Zwróć uwagę na szyk – podmiot nie stoi na początku.",
+      "labels": [
+        "podmiot",
+        "orzeczenie",
+        "przydawka",
+        "dopełnienie",
+        "okolicznik"
+      ],
+      "segments": [
+        {
+          "text": "Na szczycie",
+          "label": "okolicznik"
+        },
+        {
+          "text": "góry",
+          "label": "przydawka"
+        },
+        {
+          "text": "stała",
+          "label": "orzeczenie"
+        },
+        {
+          "text": "stara drewniana",
+          "label": "przydawka"
+        },
+        {
+          "text": "chata",
+          "label": "podmiot"
+        },
+        {
+          "text": "pasterzy.",
+          "label": "przydawka"
+        }
+      ],
+      "explanation": "Zacznij od orzeczenia *stała* i zapytaj: *co stało?* – *chata* (podmiot stoi tu po orzeczeniu). *Stara drewniana* (jaka chata?) i *pasterzy* (czyja chata?) to przydawki. *Na szczycie* (gdzie?) to okolicznik miejsca, a *góry* określa rzeczownik *szczycie* (szczyt czego?), więc również jest przydawką.",
+      "difficulty": 2,
+      "tags": [
+        "czesci-zdania",
+        "szyk-przestawny"
+      ]
+    },
+    {
+      "id": "skladnia-011",
+      "type": "matching",
+      "subtopic": "rodzaje-podmiotu-i-orzeczenia",
+      "prompt": "Przyporządkuj każdemu zdaniu rodzaj występującego w nim podmiotu. Jedna odpowiedź nie pasuje do żadnego zdania.",
+      "leftTitle": "Zdanie",
+      "rightTitle": "Podmiot",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Wczoraj do późna czytałam lekturę.*"
+        },
+        {
+          "id": "2",
+          "text": "*Po roztopach w rzece przybyło wody.*"
+        },
+        {
+          "id": "3",
+          "text": "*Kirkor i Pustelnik rozmawiali o przyszłości.*"
+        },
+        {
+          "id": "4",
+          "text": "*Latarnik co wieczór zapalał światło.*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "podmiot gramatyczny"
+        },
+        {
+          "id": "B",
+          "text": "podmiot logiczny"
+        },
+        {
+          "id": "C",
+          "text": "podmiot szeregowy"
+        },
+        {
+          "id": "D",
+          "text": "podmiot domyślny"
+        },
+        {
+          "id": "E",
+          "text": "brak podmiotu (zdanie bezpodmiotowe)"
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "B",
+        "3": "C",
+        "4": "A"
+      },
+      "explanation": "W zdaniu 1 podmiot *ja* wynika z formy *czytałam* – jest domyślny. W zdaniu 2 *wody* to podmiot logiczny w dopełniaczu przy *przybyło*. W zdaniu 3 podmiot tworzą dwa równorzędne rzeczowniki – to podmiot szeregowy. W zdaniu 4 *latarnik* to podmiot gramatyczny w mianowniku. Żadne zdanie nie jest bezpodmiotowe.",
+      "difficulty": 1,
+      "tags": [
+        "rodzaje-podmiotu"
+      ]
+    },
+    {
+      "id": "skladnia-012",
+      "type": "single_choice",
+      "subtopic": "rodzaje-podmiotu-i-orzeczenia",
+      "prompt": "Które wypowiedzenie jest zdaniem bezpodmiotowym?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Poszliśmy wieczorem do kina.*"
+        },
+        {
+          "id": "B",
+          "text": "*Ktoś zapukał do drzwi.*"
+        },
+        {
+          "id": "C",
+          "text": "*Wieczorem zaczęło padać.*"
+        },
+        {
+          "id": "D",
+          "text": "*Na zbiórkę przyszło dwudziestu harcerzy.*"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Zdanie C opisuje zjawisko przyrody i nie da się dopowiedzieć wykonawcy czynności – to zdanie bezpodmiotowe. W A podmiot *my* jest domyślny (wynika z formy *poszliśmy*), więc istnieje. W B podmiotem jest zaimek *ktoś*, a w D – wyrażenie *dwudziestu harcerzy*.",
+      "difficulty": 1,
+      "tags": [
+        "zdanie-bezpodmiotowe",
+        "podmiot-domyslny"
+      ]
+    },
+    {
+      "id": "skladnia-013",
+      "type": "true_false",
+      "subtopic": "rodzaje-podmiotu-i-orzeczenia",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W zdaniu *Nasz nowy sąsiad był bardzo samotny* występuje orzeczenie imienne.",
+          "answer": true
+        },
+        {
+          "text": "W zdaniu *Po tej nocy Scrooge stał się hojnym człowiekiem* orzecznikiem jest wyraz *hojnym*.",
+          "answer": false
+        },
+        {
+          "text": "W zdaniu *Tomek był wczoraj w teatrze* występuje orzeczenie czasownikowe.",
+          "answer": true
+        }
+      ],
+      "explanation": "W zdaniu 1 łącznik *był* i orzecznik *samotny* (jaki był?) tworzą orzeczenie imienne. W zdaniu 2 łącznikiem jest *stał się*, a orzecznikiem rzeczownik *człowiekiem* (kim się stał?); *hojnym* tylko określa ten rzeczownik, więc jest przydawką. W zdaniu 3 *był* znaczy „przebywał” i nie ma orzecznika (*w teatrze* odpowiada na pytanie *gdzie?*), więc orzeczenie jest czasownikowe.",
+      "difficulty": 3,
+      "tags": [
+        "orzeczenie-imienne",
+        "orzecznik"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "skladnia-014",
+      "type": "sentence_analysis",
+      "subtopic": "rodzaje-podmiotu-i-orzeczenia",
+      "prompt": "Określ funkcję każdego wyrazu w zdaniu z orzeczeniem imiennym.",
+      "labels": [
+        "podmiot",
+        "łącznik",
+        "orzecznik",
+        "przydawka",
+        "okolicznik",
+        "dopełnienie"
+      ],
+      "segments": [
+        {
+          "text": "Stary",
+          "label": "przydawka"
+        },
+        {
+          "text": "latarnik",
+          "label": "podmiot"
+        },
+        {
+          "text": "był",
+          "label": "łącznik"
+        },
+        {
+          "text": "wtedy",
+          "label": "okolicznik"
+        },
+        {
+          "text": "bardzo",
+          "label": "okolicznik"
+        },
+        {
+          "text": "szczęśliwy.",
+          "label": "orzecznik"
+        }
+      ],
+      "explanation": "Orzeczenie imienne tworzą łącznik *był* i orzecznik *szczęśliwy* (jaki był?). Podmiot to *latarnik*, a *stary* go określa (przydawka). *Wtedy* (kiedy?) to okolicznik czasu, a *bardzo* (w jakim stopniu szczęśliwy?) to okolicznik stopnia – określa przymiotnik, a nie rzeczownik, więc nie może być przydawką.",
+      "difficulty": 2,
+      "tags": [
+        "orzeczenie-imienne",
+        "okolicznik-stopnia"
+      ]
+    },
+    {
+      "id": "skladnia-015",
+      "type": "fill_blank",
+      "subtopic": "rodzaje-podmiotu-i-orzeczenia",
+      "prompt": "Uzupełnij zdanie. W każdą lukę wpisz jeden wyraz ze zdania przykładowego.",
+      "text": "W zdaniu *Kasia została przewodniczącą klasy* łącznikiem jest wyraz {{1}}, a orzecznikiem – wyraz {{2}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "została"
+          ],
+          "placeholder": "łącznik"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "przewodniczącą"
+          ],
+          "placeholder": "orzecznik"
+        }
+      ],
+      "explanation": "Łącznikiem jest osobowa forma czasownika *zostać* – *została*. Orzecznik odpowiada na pytanie *kim została?* – *przewodniczącą* (narzędnik). Wyraz *klasy* określa orzecznik (przewodniczącą czego?), więc jest przydawką, a nie częścią orzeczenia.",
+      "difficulty": 1,
+      "tags": [
+        "orzeczenie-imienne",
+        "lacznik-i-orzecznik"
+      ]
+    },
+    {
+      "id": "skladnia-016",
+      "type": "single_choice",
+      "subtopic": "rodzaje-podmiotu-i-orzeczenia",
+      "prompt": "W którym zdaniu występuje orzeczenie imienne?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Dziadek został w domu.*"
+        },
+        {
+          "id": "B",
+          "text": "*Ola była wczoraj w kinie.*"
+        },
+        {
+          "id": "C",
+          "text": "*Mama jest teraz w pracy.*"
+        },
+        {
+          "id": "D",
+          "text": "*Tomek został kapitanem drużyny.*"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tylko w zdaniu D po łączniku *został* występuje orzecznik odpowiadający na pytanie *kim został?* – *kapitanem*. W A, B i C czasowniki *zostać* i *być* znaczą „pozostać” lub „przebywać”, a wyrażenia *w domu, w kinie, w pracy* odpowiadają na pytanie *gdzie?* – to okoliczniki miejsca, więc orzeczenie jest czasownikowe.",
+      "difficulty": 3,
+      "tags": [
+        "orzeczenie-imienne",
+        "byc-zostac"
+      ]
+    },
+    {
+      "id": "skladnia-017",
+      "type": "matching",
+      "subtopic": "zwiazki-wyrazow",
+      "prompt": "Przyporządkuj każdemu związkowi wyrazów z wypowiedzenia *Małe ptaki śpiewają głośno piosenkę* jego rodzaj.",
+      "leftTitle": "Związek wyrazów",
+      "rightTitle": "Rodzaj związku",
+      "left": [
+        {
+          "id": "1",
+          "text": "*ptaki śpiewają*"
+        },
+        {
+          "id": "2",
+          "text": "*śpiewają głośno*"
+        },
+        {
+          "id": "3",
+          "text": "*małe ptaki*"
+        },
+        {
+          "id": "4",
+          "text": "*śpiewają piosenkę*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "związek zgody"
+        },
+        {
+          "id": "B",
+          "text": "związek główny"
+        },
+        {
+          "id": "C",
+          "text": "związek rządu"
+        },
+        {
+          "id": "D",
+          "text": "związek przynależności"
+        }
+      ],
+      "answer": {
+        "1": "B",
+        "2": "D",
+        "3": "A",
+        "4": "C"
+      },
+      "explanation": "Podmiot z orzeczeniem (*ptaki śpiewają*) tworzy związek główny. *Głośno* to nieodmienny przysłówek – związek przynależności. *Małe* zmienia formę razem z rzeczownikiem (*małych ptaków*) – związek zgody. *Śpiewają* narzuca biernik, który się nie zmienia (*śpiewali piosenkę*) – związek rządu.",
+      "difficulty": 1,
+      "tags": [
+        "zwiazki-wyrazow"
+      ]
+    },
+    {
+      "id": "skladnia-018",
+      "type": "single_choice",
+      "subtopic": "zwiazki-wyrazow",
+      "prompt": "Który związek wyrazów jest związkiem rządu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*bardzo ciekawy*"
+        },
+        {
+          "id": "B",
+          "text": "*nasz dom*"
+        },
+        {
+          "id": "C",
+          "text": "*drugi rozdział*"
+        },
+        {
+          "id": "D",
+          "text": "*pomagać mamie*"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Czasownik *pomagać* wymaga zawsze celownika (*pomagam mamie, pomagałem mamie*) – wyraz nadrzędny narzuca przypadek, więc to związek rządu. *Bardzo ciekawy* to związek przynależności (nieodmienny przysłówek), a *nasz dom* i *drugi rozdział* to związki zgody – zaimek i liczebnik odmieniają się razem z rzeczownikiem.",
+      "difficulty": 1,
+      "tags": [
+        "zwiazek-rzadu"
+      ]
+    },
+    {
+      "id": "skladnia-019",
+      "type": "true_false",
+      "subtopic": "zwiazki-wyrazow",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W związku wyrazowym *biegnie szybko* wyrazem nadrzędnym (określanym) jest *biegnie*.",
+          "answer": true
+        },
+        {
+          "text": "Wyrażenie *czytał chętnie* to związek zgody.",
+          "answer": false
+        },
+        {
+          "text": "W związku *dom dziadka* wyraz podrzędny pozostaje w dopełniaczu bez względu na przypadek wyrazu *dom*, dlatego jest to związek rządu.",
+          "answer": true
+        }
+      ],
+      "explanation": "Przysłówek *szybko* określa czasownik *biegnie*, więc to czasownik jest nadrzędny. *Chętnie* jest nieodmienne, a więc *czytał chętnie* to związek przynależności, nie zgody. W związku *dom dziadka* wyraz *dziadka* nie zmienia formy (*domem dziadka, o domu dziadka*) – rzeczownik nadrzędny rządzi dopełniaczem.",
+      "difficulty": 2,
+      "tags": [
+        "zwiazki-wyrazow",
+        "wyraz-nadrzedny"
+      ]
+    },
+    {
+      "id": "skladnia-020",
+      "type": "find_error",
+      "subtopic": "zwiazki-wyrazow",
+      "prompt": "We fragmencie uczniowskiego wypracowania są trzy błędy składniowe w związkach rządu. Zaznacz błędne fragmenty.",
+      "text": "Po wizycie duchów Scrooge przestał skąpić [[dla biednych|biednym]] pieniędzy. Wcześniej nie dostrzegał [[swój błąd|swojego błędu]], teraz zaś chętnie pomagał [[rodzinę|rodzinie]] Boba Cratchita.",
+      "explanation": "Czasownik *skąpić* łączy się z celownikiem (*skąpić komuś czegoś*), bez przyimka *dla*. Po zaprzeczonym czasowniku dopełnienie stoi w dopełniaczu: *nie dostrzegał swojego błędu*. *Pomagać* wymaga celownika: *pomagał rodzinie*. To błędy rządu – wyraz nadrzędny narzuca przypadek, którego trzeba użyć.",
+      "difficulty": 2,
+      "tags": [
+        "zwiazek-rzadu",
+        "bledy-skladniowe"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "skladnia-021",
+      "type": "inline_choice",
+      "subtopic": "zwiazki-wyrazow",
+      "prompt": "Wybierz poprawną formę w każdym miejscu.",
+      "text": "Kuba długo nie zauważał {{1}}, choć od dawna zazdrościł {{2}} sukcesów. W końcu postanowił podziękować {{3}} za szczerą rozmowę.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "swój błąd",
+            "swojego błędu"
+          ],
+          "answer": "swojego błędu"
+        },
+        {
+          "id": "2",
+          "options": [
+            "bratu",
+            "brata"
+          ],
+          "answer": "bratu"
+        },
+        {
+          "id": "3",
+          "options": [
+            "przyjaciela",
+            "przyjacielowi"
+          ],
+          "answer": "przyjacielowi"
+        }
+      ],
+      "explanation": "Zaprzeczony czasownik wymaga dopełniacza: *nie zauważał swojego błędu*. *Zazdrościć* łączy się z celownikiem osoby i dopełniaczem rzeczy (*zazdrościć komuś czegoś*), podobnie *podziękować komuś* – formy *brata* i *przyjaciela* to typowe błędy rządu.",
+      "difficulty": 2,
+      "tags": [
+        "zwiazek-rzadu",
+        "przeczenie-a-dopelniacz"
+      ]
+    },
+    {
+      "id": "skladnia-022",
+      "type": "single_choice",
+      "subtopic": "zwiazki-wyrazow",
+      "prompt": "W którym zdaniu występuje błąd w związku głównym (niepoprawna forma orzeczenia)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Ania i jej siostry poszli do teatru.*"
+        },
+        {
+          "id": "B",
+          "text": "*Większość uczniów napisała sprawdzian dobrze.*"
+        },
+        {
+          "id": "C",
+          "text": "*Bohaterowie lektury podjęli trudną decyzję.*"
+        },
+        {
+          "id": "D",
+          "text": "*Tomek i Ania pojechali nad morze.*"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Podmiot szeregowy *Ania i jej siostry* składa się wyłącznie z rzeczowników żeńskich, więc orzeczenie musi mieć formę niemęskoosobową: *poszły*. W D jeden rzeczownik męskoosobowy (*Tomek*) wystarcza, by użyć formy *pojechali*. W B orzeczenie zgadza się z rzeczownikiem *większość* (rodzaj żeński, liczba pojedyncza) – *napisała* jest poprawne.",
+      "difficulty": 3,
+      "tags": [
+        "zwiazek-glowny",
+        "podmiot-szeregowy"
+      ]
+    },
+    {
+      "id": "skladnia-023",
+      "type": "single_choice",
+      "subtopic": "wypowiedzenie-zdanie-rownowaznik",
+      "prompt": "Które wypowiedzenie jest równoważnikiem zdania?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Zadzwonił telefon.*"
+        },
+        {
+          "id": "B",
+          "text": "*Grzmi.*"
+        },
+        {
+          "id": "C",
+          "text": "*Zapada zmierzch.*"
+        },
+        {
+          "id": "D",
+          "text": "*Cisza na sali!*"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Równoważnik zdania nie ma orzeczenia – w wypowiedzeniu *Cisza na sali!* nie ma żadnej osobowej formy czasownika. Pozostałe wypowiedzenia mają orzeczenia (*zadzwonił, grzmi, zapada*), więc są zdaniami. Pułapką jest B: jeden wyraz, ale jest to czasownik w formie osobowej – zdanie bezpodmiotowe.",
+      "difficulty": 1,
+      "tags": [
+        "rownowaznik-zdania"
+      ]
+    },
+    {
+      "id": "skladnia-024",
+      "type": "true_false",
+      "subtopic": "wypowiedzenie-zdanie-rownowaznik",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Wypowiedzenie *Zamknij okno!* jest zdaniem rozkazującym.",
+          "answer": true
+        },
+        {
+          "text": "Wypowiedzenie *Co za piękny dzień!* jest zdaniem.",
+          "answer": false
+        },
+        {
+          "text": "Wypowiedzenie *Pada.* jest zdaniem pojedynczym nierozwiniętym.",
+          "answer": true
+        }
+      ],
+      "explanation": "*Zamknij* to tryb rozkazujący, więc wypowiedzenie jest rozkazujące. *Co za piękny dzień!* nie ma orzeczenia – to wykrzyknikowy równoważnik zdania, mimo silnych emocji. *Pada* to jedno orzeczenie bez żadnych określeń: zdanie pojedyncze nierozwinięte (bezpodmiotowe).",
+      "difficulty": 2,
+      "tags": [
+        "rodzaje-wypowiedzen",
+        "zdanie-nierozwiniete"
+      ]
+    },
+    {
+      "id": "skladnia-025",
+      "type": "sentence_analysis",
+      "subtopic": "wypowiedzenie-zdanie-rownowaznik",
+      "prompt": "Określ, czym jest każde wypowiedzenie w podanym tekście.",
+      "labels": [
+        "zdanie pojedyncze",
+        "zdanie złożone",
+        "równoważnik zdania"
+      ],
+      "segments": [
+        {
+          "text": "Wieczór w schronisku.",
+          "label": "równoważnik zdania"
+        },
+        {
+          "text": "Za oknem szaleje burza.",
+          "label": "zdanie pojedyncze"
+        },
+        {
+          "text": "Wszyscy siedzą przy kominku, a przewodnik opowiada legendy.",
+          "label": "zdanie złożone"
+        },
+        {
+          "text": "Nagle trzask!",
+          "label": "równoważnik zdania"
+        },
+        {
+          "text": "Gasną światła.",
+          "label": "zdanie pojedyncze"
+        }
+      ],
+      "explanation": "Licz orzeczenia. *Wieczór w schronisku* i *Nagle trzask!* nie mają orzeczenia – to równoważniki zdania (*trzask* to rzeczownik). *Szaleje* i *gasną* to jedyne orzeczenia w swoich wypowiedzeniach – zdania pojedyncze. Trzecie wypowiedzenie ma dwa orzeczenia (*siedzą, opowiada*), więc jest zdaniem złożonym.",
+      "difficulty": 2,
+      "tags": [
+        "rownowaznik-zdania",
+        "liczenie-orzeczen"
+      ]
+    },
+    {
+      "id": "skladnia-026",
+      "type": "fill_blank",
+      "subtopic": "wypowiedzenie-zdanie-rownowaznik",
+      "prompt": "Uzupełnij zdanie dotyczące budowy podanego wypowiedzenia.",
+      "text": "Wypowiedzenie *Zanim Mały Książę opuścił swoją planetę, starannie wyczyścił wulkany* zawiera {{1}} orzeczenia, dlatego jest zdaniem złożonym {{2}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "dwa",
+            "2"
+          ],
+          "placeholder": "liczba"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "podrzędnie"
+          ],
+          "placeholder": "jak?"
+        }
+      ],
+      "explanation": "Orzeczenia to *opuścił* i *wyczyścił* – dwa orzeczenia to dwa zdania składowe. Zdanie *Zanim Mały Książę opuścił swoją planetę* odpowiada na pytanie *kiedy wyczyścił?*, czyli określa drugie zdanie – to zdanie podrzędne okolicznikowe czasu, a całość jest złożona podrzędnie.",
+      "difficulty": 1,
+      "tags": [
+        "liczenie-orzeczen",
+        "zdanie-zlozone-podrzednie"
+      ],
+      "lektury": [
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "skladnia-027",
+      "type": "single_choice",
+      "subtopic": "wypowiedzenie-zdanie-rownowaznik",
+      "prompt": "Które zdanie jest zdaniem pojedynczym nierozwiniętym?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Marta czyta książkę.*"
+        },
+        {
+          "id": "B",
+          "text": "*Młoda Marta czyta.*"
+        },
+        {
+          "id": "C",
+          "text": "*Marta czyta.*"
+        },
+        {
+          "id": "D",
+          "text": "*Marta czyta wieczorem.*"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Zdanie nierozwinięte składa się tylko z podmiotu i orzeczenia (albo z samego orzeczenia). W C są wyłącznie *Marta* i *czyta*. Pozostałe zdania są rozwinięte, bo mają dodatkowe określenia: dopełnienie *książkę* (A), przydawkę *młoda* (B), okolicznik *wieczorem* (D).",
+      "difficulty": 1,
+      "tags": [
+        "zdanie-nierozwiniete"
+      ]
+    },
+    {
+      "id": "skladnia-028",
+      "type": "inline_choice",
+      "subtopic": "wypowiedzenie-zdanie-rownowaznik",
+      "prompt": "Dokończ zdanie. Wybierz odpowiedź spośród podanych w każdej luce.",
+      "text": "Wypowiedzenie *Mimo późnej pory w oknie wciąż paliło się światło* jest zdaniem {{1}}, ponieważ {{2}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "złożonym",
+            "pojedynczym"
+          ],
+          "answer": "pojedynczym"
+        },
+        {
+          "id": "2",
+          "options": [
+            "ma dwa człony połączone wyrazem mimo",
+            "zawiera tylko jedno orzeczenie"
+          ],
+          "answer": "zawiera tylko jedno orzeczenie"
+        }
+      ],
+      "explanation": "Jedynym orzeczeniem jest *paliło się*, więc wypowiedzenie jest zdaniem pojedynczym. *Mimo* to przyimek, a nie spójnik – wyrażenie *mimo późnej pory* nie ma orzeczenia i jest tylko okolicznikiem przyzwolenia. Złożone byłoby zdanie *Mimo że była późna pora, w oknie paliło się światło*.",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-pojedyncze",
+        "liczenie-orzeczen"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 8.1"
+    },
+    {
+      "id": "skladnia-029",
+      "type": "matching",
+      "subtopic": "zdania-zlozone-wspolrzednie",
+      "prompt": "Przyporządkuj każdemu wypowiedzeniu rodzaj zdania złożonego. Jedna nazwa nie pasuje do żadnego wypowiedzenia.",
+      "leftTitle": "Wypowiedzenie",
+      "rightTitle": "Rodzaj zdania złożonego",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Zrobiło się późno, więc goście zaczęli się żegnać.*"
+        },
+        {
+          "id": "2",
+          "text": "*Zostaniesz w domu albo pojedziesz z nami nad jezioro.*"
+        },
+        {
+          "id": "3",
+          "text": "*Chciał zdążyć na pociąg, lecz utknął w korku.*"
+        },
+        {
+          "id": "4",
+          "text": "*Zadzwonił dzwonek i uczniowie wybiegli na korytarz.*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "współrzędnie przeciwstawne"
+        },
+        {
+          "id": "B",
+          "text": "współrzędnie łączne"
+        },
+        {
+          "id": "C",
+          "text": "współrzędnie wynikowe"
+        },
+        {
+          "id": "D",
+          "text": "współrzędnie rozłączne"
+        },
+        {
+          "id": "E",
+          "text": "podrzędnie okolicznikowe przyczyny"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "D",
+        "3": "A",
+        "4": "B"
+      },
+      "explanation": "*Więc* wprowadza skutek – zdanie wynikowe. *Albo* przedstawia wybór – rozłączne. *Lecz* wyraża przeciwieństwo – przeciwstawne. *I* łączy czynności następujące po sobie – łączne. We wszystkich wypowiedzeniach zdania składowe są równorzędne (nie da się zadać pytania od jednego do drugiego), więc żadne nie jest złożone podrzędnie.",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-wspolrzedne",
+        "spojniki"
+      ]
+    },
+    {
+      "id": "skladnia-030",
+      "type": "single_choice",
+      "subtopic": "zdania-zlozone-wspolrzednie",
+      "prompt": "W którym wypowiedzeniu przecinek postawiono niezgodnie z zasadami interpunkcji?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Padał deszcz, więc zostaliśmy w domu.*"
+        },
+        {
+          "id": "B",
+          "text": "*Zjemy obiad w domu, albo pójdziemy do restauracji.*"
+        },
+        {
+          "id": "C",
+          "text": "*Chciałam zadzwonić, ale rozładował mi się telefon.*"
+        },
+        {
+          "id": "D",
+          "text": "*Nie lubię zimy, dlatego jeżdżę w góry tylko latem.*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Przed pojedynczym spójnikiem rozłącznym *albo* (podobnie jak przed *i, oraz, lub*) nie stawiamy przecinka. Przed spójnikami wynikowymi (*więc, dlatego*) i przeciwstawnymi (*ale, lecz*) przecinek jest obowiązkowy, dlatego A, C i D są zapisane poprawnie.",
+      "difficulty": 2,
+      "tags": [
+        "przecinek",
+        "zdanie-wspolrzedne"
+      ]
+    },
+    {
+      "id": "skladnia-031",
+      "type": "insert_punctuation",
+      "subtopic": "zdania-zlozone-wspolrzednie",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Bilety na koncert były już wyprzedane{,} więc musieliśmy zmienić plany. Wróciliśmy do domu i obejrzeliśmy stary film. Ania chciała jeszcze wyjść na spacer{,} lecz zaczęło padać{,} dlatego została z nami.",
+      "explanation": "Przecinek stawiamy przed spójnikami wynikowymi (*więc, dlatego*) i przeciwstawnymi (*lecz*), które łączą zdania współrzędne. W drugim zdaniu przecinka nie ma, bo pojedynczy spójnik *i* łączy zdania bez przecinka – to najczęstsze miejsce zbędnego przecinka.",
+      "difficulty": 2,
+      "tags": [
+        "przecinek",
+        "zdanie-wspolrzedne"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2025"
+    },
+    {
+      "id": "skladnia-032",
+      "type": "true_false",
+      "subtopic": "zdania-zlozone-wspolrzednie",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W wypowiedzeniu *Było zimno, dlatego włożyłam szalik* zdania składowe są połączone współrzędnie (wynikowo).",
+          "answer": true
+        },
+        {
+          "text": "W wypowiedzeniu *Włożyłam szalik, dlatego że było zimno* zdania składowe są połączone współrzędnie (wynikowo).",
+          "answer": false
+        }
+      ],
+      "explanation": "W pierwszym wypowiedzeniu *dlatego* wprowadza skutek pierwszego zdania – to zdanie współrzędne wynikowe. W drugim spójnik złożony *dlatego że* wprowadza przyczynę: od zdania *Włożyłam szalik* można zapytać *dlaczego?*, więc jest to zdanie podrzędne okolicznikowe przyczyny. Jedno słowo *że* zmienia rodzaj zdania.",
+      "difficulty": 3,
+      "tags": [
+        "zdanie-wynikowe",
+        "dlatego-ze"
+      ]
+    },
+    {
+      "id": "skladnia-033",
+      "type": "fill_blank",
+      "subtopic": "zdania-zlozone-wspolrzednie",
+      "prompt": "Wpisz rodzaj każdego zdania złożonego współrzędnie (jeden wyraz).",
+      "text": "*Nie odrobił lekcji, toteż dostał jedynkę.* – zdanie złożone współrzędnie {{1}}\n\n*Nie lubię jesieni, natomiast uwielbiam zimę.* – zdanie złożone współrzędnie {{2}}\n\n*Ani nie zadzwonił, ani nie napisał.* – zdanie złożone współrzędnie {{3}}",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "wynikowe"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "przeciwstawne"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "łączne"
+          ]
+        }
+      ],
+      "explanation": "*Toteż* (jak *więc, zatem*) wprowadza skutek – zdanie wynikowe. *Natomiast* (jak *ale, lecz*) wprowadza przeciwieństwo – zdanie przeciwstawne. Powtórzone *ani… ani* to spójnik łączny używany w zdaniach zaprzeczonych; przecinek stoi przed drugim *ani*, bo spójnik się powtarza.",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-wspolrzedne",
+        "spojniki"
+      ]
+    },
+    {
+      "id": "skladnia-034",
+      "type": "open_answer",
+      "subtopic": "zdania-zlozone-wspolrzednie",
+      "prompt": "Z każdej pary zdań utwórz jedno zdanie złożone współrzędnie wskazanego rodzaju. Uwaga: oceniana jest także poprawność interpunkcyjna.\n\na) przeciwstawne: *Ćwiczyłam codziennie. Nie dostałam się do finału.*\nb) wynikowe: *Ćwiczyłam codziennie. Dostałam się do finału.*",
+      "modelAnswer": "a) *Ćwiczyłam codziennie, ale nie dostałam się do finału.*\nb) *Ćwiczyłam codziennie, więc dostałam się do finału.*",
+      "rubric": [
+        {
+          "text": "W zdaniu a) użyłam spójnika przeciwstawnego (*ale, lecz, jednak, a*) i postawiłam przed nim przecinek.",
+          "points": 1
+        },
+        {
+          "text": "W zdaniu b) użyłam spójnika wynikowego (*więc, zatem, toteż, dlatego*) i postawiłam przed nim przecinek.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "a) *Ćwiczyłam codziennie, lecz nie dostałam się do finału.*\nb) *Ćwiczyłam codziennie, dlatego dostałam się do finału.*"
+      ],
+      "explanation": "Rodzaj zdania współrzędnego wyznacza spójnik i sens: przeciwieństwo wyrażają *ale, lecz, jednak*, a skutek – *więc, zatem, toteż, dlatego*. Przed wszystkimi tymi spójnikami stawiamy przecinek. Spójnik *i* nie pasuje do żadnego z poleceń, bo tworzy zdanie łączne.",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-wspolrzedne",
+        "przeksztalcanie-zdan"
+      ]
+    },
+    {
+      "id": "skladnia-035",
+      "type": "single_choice",
+      "subtopic": "zdania-zlozone-wspolrzednie",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWypowiedzenie *Wybierz tę drogę albo zawróć do schroniska* jest zdaniem złożonym współrzędnie",
+      "options": [
+        {
+          "id": "A",
+          "text": "łącznym."
+        },
+        {
+          "id": "B",
+          "text": "rozłącznym."
+        },
+        {
+          "id": "C",
+          "text": "przeciwstawnym."
+        },
+        {
+          "id": "D",
+          "text": "wynikowym."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Spójnik *albo* przedstawia dwie możliwości, z których można wybrać tylko jedną – to zdanie współrzędne rozłączne (jak przy *lub, czy, bądź*). Nie jest przeciwstawne, bo zdania nie wyrażają kontrastu, tylko wybór.",
+      "difficulty": 1,
+      "tags": [
+        "zdanie-rozlaczne"
+      ]
+    },
+    {
+      "id": "skladnia-036",
+      "type": "matching",
+      "subtopic": "zdania-zlozone-podrzednie",
+      "prompt": "Przyporządkuj każdemu wypowiedzeniu rodzaj zawartego w nim zdania podrzędnego. Jedna nazwa nie pasuje do żadnego wypowiedzenia.",
+      "leftTitle": "Wypowiedzenie",
+      "rightTitle": "Zdanie podrzędne",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Kto pyta, nie błądzi.*"
+        },
+        {
+          "id": "2",
+          "text": "*Opowiedz mi, co się wydarzyło.*"
+        },
+        {
+          "id": "3",
+          "text": "*To jest dom, w którym spędziłam dzieciństwo.*"
+        },
+        {
+          "id": "4",
+          "text": "*Wyjdziemy, gdy przestanie padać.*"
+        },
+        {
+          "id": "5",
+          "text": "*Dom był taki, jak go zapamiętałam.*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "okolicznikowe czasu"
+        },
+        {
+          "id": "B",
+          "text": "orzecznikowe"
+        },
+        {
+          "id": "C",
+          "text": "podmiotowe"
+        },
+        {
+          "id": "D",
+          "text": "przydawkowe"
+        },
+        {
+          "id": "E",
+          "text": "okolicznikowe miejsca"
+        },
+        {
+          "id": "F",
+          "text": "dopełnieniowe"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "F",
+        "3": "D",
+        "4": "A",
+        "5": "B"
+      },
+      "explanation": "Pytania od zdania nadrzędnego: *kto nie błądzi?* (podmiotowe), *opowiedz co?* (dopełnieniowe), *który dom?* (przydawkowe – określa rzeczownik, choć zawiera słowo *w którym*), *kiedy wyjdziemy?* (okolicznikowe czasu), *jaki był dom?* (orzecznikowe – uzupełnia łącznik *był*). Zdania okolicznikowego miejsca nie ma.",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-podrzedne",
+        "typy-zdan-podrzednych"
+      ]
+    },
+    {
+      "id": "skladnia-037",
+      "type": "single_choice",
+      "subtopic": "zdania-zlozone-podrzednie",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nW wypowiedzeniu *Wróciliśmy do miasteczka, gdzie spędziliśmy wakacje* zdanie podrzędne to zdanie",
+      "options": [
+        {
+          "id": "A",
+          "text": "okolicznikowe miejsca."
+        },
+        {
+          "id": "B",
+          "text": "przydawkowe."
+        },
+        {
+          "id": "C",
+          "text": "dopełnieniowe."
+        },
+        {
+          "id": "D",
+          "text": "okolicznikowe czasu."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Zdanie podrzędne określa rzeczownik *miasteczka* (do którego miasteczka?), więc jest przydawkowe – *gdzie* można tu zastąpić wyrazem *w którym*. Odpowiedź A kusi z powodu wyrazu *gdzie*, ale okolicznikowe miejsca byłoby w wypowiedzeniu *Wróciliśmy tam, gdzie spędziliśmy wakacje* (dokąd wróciliśmy?).",
+      "difficulty": 3,
+      "tags": [
+        "zdanie-przydawkowe",
+        "pulapka-spojnika"
+      ]
+    },
+    {
+      "id": "skladnia-038",
+      "type": "single_choice",
+      "subtopic": "zdania-zlozone-podrzednie",
+      "prompt": "W którym wypowiedzeniu zdanie podrzędne wprowadzone przez *że* jest zdaniem podmiotowym?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Wiem, że jutro będzie sprawdzian.*"
+        },
+        {
+          "id": "B",
+          "text": "*Mama powiedziała, że wróci wieczorem.*"
+        },
+        {
+          "id": "C",
+          "text": "*Martwiło nas to, że Ania długo nie dzwoniła.*"
+        },
+        {
+          "id": "D",
+          "text": "*Nauczyciel przypomniał, że zbliża się termin oddania prac.*"
+        }
+      ],
+      "answer": "C",
+      "explanation": "W C zdanie podrzędne odpowiada na pytanie *co martwiło?* – rozwija wyraz *to*, który pełni funkcję podmiotu, więc jest zdaniem podmiotowym. W A, B i D zdania z *że* odpowiadają na pytanie *co?* w bierniku (*wiem co? powiedziała co? przypomniał co?*), czyli uzupełniają czasownik – to zdania dopełnieniowe.",
+      "difficulty": 3,
+      "tags": [
+        "zdanie-podmiotowe",
+        "pulapka-spojnika"
+      ]
+    },
+    {
+      "id": "skladnia-039",
+      "type": "sentence_analysis",
+      "subtopic": "zdania-zlozone-podrzednie",
+      "prompt": "Określ funkcję każdego zdania składowego w wypowiedzeniu.",
+      "labels": [
+        "zdanie nadrzędne",
+        "zdanie podrzędne okolicznikowe czasu",
+        "zdanie podrzędne okolicznikowe warunku",
+        "zdanie podrzędne okolicznikowe celu",
+        "zdanie podrzędne dopełnieniowe"
+      ],
+      "segments": [
+        {
+          "text": "Jeśli chcesz napisać dobre wypracowanie,",
+          "label": "zdanie podrzędne okolicznikowe warunku"
+        },
+        {
+          "text": "zrób plan,",
+          "label": "zdanie nadrzędne"
+        },
+        {
+          "text": "zanim zaczniesz pisać.",
+          "label": "zdanie podrzędne okolicznikowe czasu"
+        }
+      ],
+      "explanation": "Zdaniem nadrzędnym jest *zrób plan* – nie określa żadnego innego zdania. Od niego pytamy: *pod jakim warunkiem?* – *jeśli chcesz napisać dobre wypracowanie* (okolicznikowe warunku), oraz *kiedy?* – *zanim zaczniesz pisać* (okolicznikowe czasu). Oba zdania podrzędne zależą od tego samego zdania nadrzędnego.",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-podrzedne",
+        "wykres-zdania"
+      ]
+    },
+    {
+      "id": "skladnia-040",
+      "type": "sentence_analysis",
+      "subtopic": "zdania-zlozone-podrzednie",
+      "prompt": "Określ funkcję każdego zdania składowego w wypowiedzeniu.",
+      "labels": [
+        "zdanie nadrzędne",
+        "zdanie podrzędne dopełnieniowe",
+        "zdanie podrzędne przydawkowe",
+        "zdanie podrzędne okolicznikowe przyczyny",
+        "zdanie podrzędne okolicznikowe czasu"
+      ],
+      "segments": [
+        {
+          "text": "Nie wiedziałam,",
+          "label": "zdanie nadrzędne"
+        },
+        {
+          "text": "dlaczego Ania nie przyszła na urodziny,",
+          "label": "zdanie podrzędne dopełnieniowe"
+        },
+        {
+          "text": "które dla niej zorganizowałyśmy.",
+          "label": "zdanie podrzędne przydawkowe"
+        }
+      ],
+      "explanation": "Zdanie nadrzędne to *Nie wiedziałam*. Pytamy od niego: *czego nie wiedziałam?* – drugie zdanie jest dopełnieniowe, mimo że zaczyna się od *dlaczego* (nie odpowiada na pytanie *dlaczego nie wiedziałam?*). Trzecie zdanie określa rzeczownik *urodziny* (które urodziny?), więc jest przydawkowe.",
+      "hint": "Pytanie zadawaj od zdania nadrzędnego, a nie powtarzaj słowa, od którego zaczyna się zdanie podrzędne.",
+      "difficulty": 3,
+      "tags": [
+        "zdanie-dopelnieniowe",
+        "pulapka-spojnika"
+      ]
+    },
+    {
+      "id": "skladnia-041",
+      "type": "fill_blank",
+      "subtopic": "zdania-zlozone-podrzednie",
+      "prompt": "Uzupełnij nazwy zdań podrzędnych okolicznikowych (wpisz jeden wyraz).",
+      "text": "*Choć było mi zimno, nie wróciłam do domu.* – zdanie podrzędne okolicznikowe {{1}}\n\n*Mówiłam głośno, żeby wszyscy mnie słyszeli.* – zdanie podrzędne okolicznikowe {{2}}\n\n*Jeżeli dostaniesz zaproszenie, przyjdź koniecznie.* – zdanie podrzędne okolicznikowe {{3}}\n\n*Wróciliśmy tam, skąd wyruszyliśmy.* – zdanie podrzędne okolicznikowe {{4}}",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "przyzwolenia"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "celu"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "warunku"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "miejsca"
+          ]
+        }
+      ],
+      "explanation": "Pytania od zdań nadrzędnych: *mimo czego nie wróciłam?* (przyzwolenia), *po co mówiłam głośno?* (celu), *pod jakim warunkiem przyjdź?* (warunku), *dokąd wróciliśmy?* (miejsca – tu zdanie podrzędne rozwija wyraz *tam*, który jest okolicznikiem miejsca).",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-okolicznikowe"
+      ]
+    },
+    {
+      "id": "skladnia-042",
+      "type": "true_false",
+      "subtopic": "zdania-zlozone-podrzednie",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W wypowiedzeniu *Wyszedł, zanim skończyłam mówić* zdaniem nadrzędnym jest *Wyszedł*.",
+          "answer": true
+        },
+        {
+          "text": "W wypowiedzeniu *Nie wiem, kiedy wrócisz* zdanie *kiedy wrócisz* jest podrzędne okolicznikowe czasu.",
+          "answer": false
+        }
+      ],
+      "explanation": "W pierwszym wypowiedzeniu pytamy od *Wyszedł*: *kiedy wyszedł?* – *zanim skończyłam mówić*, więc *Wyszedł* jest nadrzędne. W drugim od zdania *Nie wiem* pytamy *czego nie wiem?*, a nie *kiedy nie wiem?* – zdanie *kiedy wrócisz* jest dopełnieniowe. Wyraz *kiedy* nie przesądza o typie zdania.",
+      "difficulty": 3,
+      "tags": [
+        "zdanie-dopelnieniowe",
+        "pulapka-spojnika"
+      ]
+    },
+    {
+      "id": "skladnia-043",
+      "type": "open_answer",
+      "subtopic": "zdania-zlozone-podrzednie",
+      "prompt": "Przekształć każde zdanie pojedyncze w zdanie złożone podrzędnie: zamień podkreśloną część zdania na zdanie podrzędne. Zachowaj sens wypowiedzenia. Uwaga: oceniana jest także poprawność interpunkcyjna.\n\n1. __Po powrocie z wycieczki__ napisałam relację na szkolną stronę.\n2. Przeczytałam powieść __o odważnym chłopcu z Budapesztu__.",
+      "modelAnswer": "1. *Kiedy wróciłam z wycieczki, napisałam relację na szkolną stronę.* (zdanie podrzędne okolicznikowe czasu)\n2. *Przeczytałam powieść, która opowiada o odważnym chłopcu z Budapesztu.* (zdanie podrzędne przydawkowe)",
+      "rubric": [
+        {
+          "text": "W zdaniu 1. okolicznik czasu zamieniłam na zdanie z orzeczeniem (np. *Kiedy wróciłam…*, *Gdy wróciłam…*, *Po tym, jak wróciłam…*) i oddzieliłam je przecinkiem.",
+          "points": 1
+        },
+        {
+          "text": "W zdaniu 2. przydawkę zamieniłam na zdanie przydawkowe (np. *która opowiada o…*, *której bohaterem jest…*) i postawiłam przecinek przed zaimkiem *która* lub *której*.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "2. *Przeczytałam powieść, której bohaterem jest odważny chłopiec z Budapesztu.*"
+      ],
+      "explanation": "Zdanie podrzędne pełni tę samą funkcję co zastąpiona część zdania: okolicznik czasu staje się zdaniem okolicznikowym czasu, przydawka – zdaniem przydawkowym. Każde nowe zdanie musi mieć orzeczenie i być oddzielone przecinkiem od zdania nadrzędnego.",
+      "difficulty": 2,
+      "tags": [
+        "przeksztalcanie-zdan",
+        "zdanie-podrzedne"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "skladnia-044",
+      "type": "single_choice",
+      "subtopic": "zdania-zlozone-podrzednie",
+      "prompt": "Które wypowiedzenie zawiera zdanie podrzędne okolicznikowe przyczyny?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Zostałam w domu, ponieważ bolała mnie głowa.*"
+        },
+        {
+          "id": "B",
+          "text": "*Zostanę w domu, jeśli będzie padać.*"
+        },
+        {
+          "id": "C",
+          "text": "*Zostałam w domu, chociaż świeciło słońce.*"
+        },
+        {
+          "id": "D",
+          "text": "*Zostałam w domu, żeby odpocząć przed zawodami.*"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Na pytanie *dlaczego zostałam w domu?* odpowiada tylko zdanie *ponieważ bolała mnie głowa* – to zdanie okolicznikowe przyczyny. *Jeśli* wprowadza warunek (B), *chociaż* – przyzwolenie (C), a *żeby* – cel (D).",
+      "difficulty": 1,
+      "tags": [
+        "zdanie-okolicznikowe",
+        "spojniki"
+      ]
+    },
+    {
+      "id": "skladnia-045",
+      "type": "single_choice",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "prompt": "Ile zdań składowych zawiera wypowiedzenie?\n\n*Skawiński, który przez wiele lat tułał się po świecie, otrzymał posadę latarnika i wierzył, że wreszcie zazna spokoju.*",
+      "options": [
+        {
+          "id": "A",
+          "text": "dwa"
+        },
+        {
+          "id": "B",
+          "text": "trzy"
+        },
+        {
+          "id": "C",
+          "text": "cztery"
+        },
+        {
+          "id": "D",
+          "text": "pięć"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Orzeczenia to *tułał się, otrzymał, wierzył, zazna* – cztery orzeczenia, czyli cztery zdania składowe. Najczęściej pomijane jest *wierzył*: dwa orzeczenia połączone spójnikiem *i* przy jednym podmiocie to w szkolnej analizie dwa zdania współrzędne. Zdanie *który… tułał się po świecie* jest wtrącone w środek zdania *Skawiński otrzymał posadę latarnika*.",
+      "difficulty": 2,
+      "tags": [
+        "liczenie-orzeczen",
+        "zdanie-wielokrotnie-zlozone"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "skladnia-046",
+      "type": "sentence_analysis",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "prompt": "Określ funkcję każdego zdania składowego w wypowiedzeniu.",
+      "labels": [
+        "zdanie nadrzędne",
+        "zdanie podrzędne okolicznikowe czasu",
+        "zdanie podrzędne podmiotowe",
+        "zdanie podrzędne dopełnieniowe",
+        "zdanie podrzędne przydawkowe"
+      ],
+      "segments": [
+        {
+          "text": "Kiedy Bilbo wrócił do domu,",
+          "label": "zdanie podrzędne okolicznikowe czasu"
+        },
+        {
+          "text": "okazało się,",
+          "label": "zdanie nadrzędne"
+        },
+        {
+          "text": "że jego rzeczy wystawiono na licytację.",
+          "label": "zdanie podrzędne podmiotowe"
+        }
+      ],
+      "explanation": "Zdaniem nadrzędnym jest *okazało się*. Pytamy od niego: *kiedy się okazało?* – zdanie czasowe, oraz *co się okazało?* – zdanie *że jego rzeczy wystawiono na licytację*. Pytanie *co?* w mianowniku wskazuje podmiot, dlatego to zdanie podmiotowe, a nie dopełnieniowe – czasownik *okazało się* nie ma podmiotu wyrażonego słowem.",
+      "difficulty": 3,
+      "tags": [
+        "zdanie-podmiotowe",
+        "wykres-zdania"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "skladnia-047",
+      "type": "sentence_analysis",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "prompt": "Określ funkcję każdego zdania składowego. Zwróć uwagę, które zdania są równorzędne.",
+      "labels": [
+        "zdanie współrzędne",
+        "zdanie podrzędne okolicznikowe przyczyny",
+        "zdanie podrzędne okolicznikowe celu",
+        "zdanie podrzędne dopełnieniowe"
+      ],
+      "segments": [
+        {
+          "text": "Mama zadzwoniła do szkoły,",
+          "label": "zdanie współrzędne"
+        },
+        {
+          "text": "ale nikt nie odebrał,",
+          "label": "zdanie współrzędne"
+        },
+        {
+          "text": "bo wszyscy byli na apelu.",
+          "label": "zdanie podrzędne okolicznikowe przyczyny"
+        }
+      ],
+      "explanation": "Dwa pierwsze zdania są równorzędne – łączy je przeciwstawny spójnik *ale*, więc oba są zdaniami współrzędnymi. Trzecie zdanie wyjaśnia, dlaczego nikt nie odebrał – to zdanie podrzędne okolicznikowe przyczyny, dla którego zdanie *nikt nie odebrał* jest jednocześnie nadrzędne. Wykres słowami: zdania 1 i 2 leżą na tym samym poziomie, a zdanie 3 jest podrzędne wobec zdania 2.",
+      "difficulty": 3,
+      "tags": [
+        "zdanie-wielokrotnie-zlozone",
+        "wykres-zdania"
+      ]
+    },
+    {
+      "id": "skladnia-048",
+      "type": "open_answer",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "prompt": "Połącz podane zdania pojedyncze w jedno zdanie wielokrotnie złożone. Użyj dwóch wyrazów wybranych z ramki. Zachowaj sens i unikaj powtórzeń. Uwaga: oceniana jest także poprawność interpunkcyjna.\n\nRamka: *chociaż, która, więc, ponieważ*\n\n1. Kasia przeczytała *Balladynę*.\n2. Lektura bardzo spodobała się Kasi.\n3. Kasia poleciła *Balladynę* przyjaciółce.",
+      "modelAnswer": "*Kasia przeczytała Balladynę, która bardzo jej się spodobała, więc poleciła ją przyjaciółce.*",
+      "rubric": [
+        {
+          "text": "Napisałam jedno wypowiedzenie z trzema orzeczeniami, użyłam dwóch wyrazów z ramki, zachowałam sens i nie powtórzyłam niepotrzebnie wyrazów *Kasia* ani *Balladyna*.",
+          "points": 1
+        },
+        {
+          "text": "Postawiłam przecinki na granicach wszystkich zdań składowych (np. przed *która*, po zdaniu wtrąconym i przed *więc*) i nie popełniłam błędu językowego.",
+          "points": 1
+        }
+      ],
+      "explanation": "Zaimek *która* pozwala dołączyć zdanie przydawkowe zamiast powtarzać tytuł, a *więc* wyraża skutek: lektura się spodobała, dlatego Kasia ją poleciła. *Chociaż* zmieniłoby sens (przyzwolenie), a *ponieważ* jest możliwe tylko przy innym ułożeniu zdań. Powtórzenia zastępujemy zaimkami (*jej, ją*).",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-wielokrotnie-zlozone",
+        "laczenie-zdan",
+        "przecinek"
+      ],
+      "lektury": [
+        "balladyna"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 8.2"
+    },
+    {
+      "id": "skladnia-049",
+      "type": "open_answer",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "prompt": "Połącz podane zdania pojedyncze w jedno zdanie wielokrotnie złożone. Użyj dwóch wyrazów wybranych z ramki – tak, aby wyrazić relacje przyczyny i przyzwolenia. Uwaga: oceniana jest także poprawność interpunkcyjna.\n\nRamka: *choć, ponieważ, aby, który*\n\n1. Zbliżała się burza.\n2. Przewodnik zawrócił grupę do schroniska.\n3. Turyści chcieli wejść na szczyt.",
+      "modelAnswer": "*Choć turyści chcieli wejść na szczyt, przewodnik zawrócił grupę do schroniska, ponieważ zbliżała się burza.*",
+      "rubric": [
+        {
+          "text": "Napisałam jedno wypowiedzenie z trzema zdaniami składowymi; użyłam *ponieważ* przy zdaniu o burzy (przyczyna) i *choć* przy zdaniu o turystach (przyzwolenie).",
+          "points": 1
+        },
+        {
+          "text": "Postawiłam przecinki na obu granicach zdań i nie popełniłam błędu językowego.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Przewodnik zawrócił grupę do schroniska, ponieważ zbliżała się burza, choć turyści chcieli wejść na szczyt.*",
+        "*Ponieważ zbliżała się burza, przewodnik zawrócił grupę do schroniska, choć turyści chcieli wejść na szczyt.*"
+      ],
+      "explanation": "Zdaniem nadrzędnym jest *przewodnik zawrócił grupę do schroniska*. Burza to przyczyna (*dlaczego zawrócił?* – *ponieważ…*), a chęć turystów to okoliczność, która mogła przeszkodzić, ale nie przeszkodziła (*mimo czego zawrócił?* – *choć…*). Gdyby zamienić spójniki, wypowiedzenie straciłoby sens.",
+      "difficulty": 3,
+      "tags": [
+        "zdanie-wielokrotnie-zlozone",
+        "laczenie-zdan",
+        "przecinek"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 8.2"
+    },
+    {
+      "id": "skladnia-050",
+      "type": "sentence_analysis",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "prompt": "Określ funkcję każdego zdania składowego w wypowiedzeniu.",
+      "labels": [
+        "zdanie nadrzędne",
+        "zdanie podrzędne okolicznikowe czasu",
+        "zdanie podrzędne przydawkowe",
+        "zdanie podrzędne dopełnieniowe",
+        "zdanie współrzędne"
+      ],
+      "segments": [
+        {
+          "text": "Gdy Skawiński otworzył paczkę,",
+          "label": "zdanie podrzędne okolicznikowe czasu"
+        },
+        {
+          "text": "zobaczył polską książkę,",
+          "label": "zdanie nadrzędne"
+        },
+        {
+          "text": "którą przysłano mu z Nowego Jorku.",
+          "label": "zdanie podrzędne przydawkowe"
+        }
+      ],
+      "explanation": "Zdanie nadrzędne to *zobaczył polską książkę*. Od niego pytamy: *kiedy zobaczył?* – zdanie okolicznikowe czasu – oraz *którą książkę?* – zdanie przydawkowe, które określa rzeczownik *książkę*. Choć zaimek *którą* stoi w bierniku, zdanie nie jest dopełnieniowe, bo odnosi się do rzeczownika, a nie uzupełnia czasownika.",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-przydawkowe",
+        "wykres-zdania"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "skladnia-051",
+      "type": "sentence_analysis",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "prompt": "Określ funkcję każdego fragmentu wypowiedzenia. Uwaga: jedno zdanie składowe zostało przerwane zdaniem wtrąconym – obie jego części oznacz tak samo.",
+      "labels": [
+        "zdanie nadrzędne",
+        "zdanie podrzędne dopełnieniowe",
+        "zdanie podrzędne okolicznikowe przyczyny",
+        "zdanie podrzędne przydawkowe",
+        "zdanie współrzędne"
+      ],
+      "segments": [
+        {
+          "text": "Nie wiem,",
+          "label": "zdanie nadrzędne"
+        },
+        {
+          "text": "czy zdążę,",
+          "label": "zdanie podrzędne dopełnieniowe"
+        },
+        {
+          "text": "bo autobus,",
+          "label": "zdanie podrzędne okolicznikowe przyczyny"
+        },
+        {
+          "text": "którym zwykle jeżdżę,",
+          "label": "zdanie podrzędne przydawkowe"
+        },
+        {
+          "text": "dziś się spóźnia.",
+          "label": "zdanie podrzędne okolicznikowe przyczyny"
+        }
+      ],
+      "explanation": "Zdanie *Nie wiem* jest nadrzędne; *czy zdążę* odpowiada na pytanie *czego nie wiem?* (dopełnieniowe). Zdanie *bo autobus dziś się spóźnia* podaje przyczynę, ale zostało przerwane zdaniem *którym zwykle jeżdżę*, które określa rzeczownik *autobus* (przydawkowe). Dlatego wtrącenie jest otoczone dwoma przecinkami.",
+      "difficulty": 3,
+      "tags": [
+        "zdanie-wtracone",
+        "wykres-zdania"
+      ]
+    },
+    {
+      "id": "skladnia-052",
+      "type": "insert_punctuation",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Kiedy Mały Książę przybył na Ziemię{,} spotkał najpierw węża{,} który mówił zagadkami. Później poznał lisa i dowiedział się od niego{,} co znaczy oswoić.",
+      "explanation": "Zdanie podrzędne czasowe (*Kiedy Mały Książę przybył na Ziemię*) oddzielamy przecinkiem od nadrzędnego. Przecinek stawiamy też przed zaimkiem *który* rozpoczynającym zdanie przydawkowe i przed *co* wprowadzającym zdanie dopełnieniowe (dowiedział się czego?). Przed *i* przecinka nie ma, bo łączy ono dwa zdania współrzędne.",
+      "difficulty": 2,
+      "tags": [
+        "przecinek",
+        "zdanie-podrzedne"
+      ],
+      "lektury": [
+        "maly-ksiaze"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "skladnia-053",
+      "type": "single_choice",
+      "subtopic": "imieslowowy-rownowaznik",
+      "prompt": "Które zdanie zawiera poprawnie użyty imiesłowowy równoważnik zdania?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Wracając ze szkoły, zaczął padać deszcz.*"
+        },
+        {
+          "id": "B",
+          "text": "*Czytając Opowieść wigilijną, zwróciłam uwagę na postać Scrooge’a.*"
+        },
+        {
+          "id": "C",
+          "text": "*Wszedłszy do klasy, zadzwonił dzwonek.*"
+        },
+        {
+          "id": "D",
+          "text": "*Oglądając film, zrobiło mi się smutno.*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Równoważnik jest poprawny, gdy jego wykonawca jest podmiotem zdania. W B ta sama osoba czyta i zwraca uwagę. W A deszcz nie wracał ze szkoły, w C dzwonek nie wszedł do klasy, a w D zdanie jest bezpodmiotowe (*zrobiło mi się*), więc nie ma wspólnego wykonawcy czynności.",
+      "difficulty": 2,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "tozsamosc-wykonawcy"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "skladnia-054",
+      "type": "fill_blank",
+      "subtopic": "imieslowowy-rownowaznik",
+      "prompt": "Przekształć zdania złożone tak, aby zachować ich sens. W każdą lukę wpisz odpowiedni imiesłów przysłówkowy (w luce 3 – razem z przeczeniem).",
+      "text": "*Kiedy Tomek otworzył drzwi, zobaczył na progu paczkę.* → {{1}} drzwi, Tomek zobaczył na progu paczkę.\n\n*Gdy czytam lekturę, robię notatki.* → {{2}} lekturę, robię notatki.\n\n*Ponieważ nie znał drogi, turysta zabłądził.* → {{3}} drogi, turysta zabłądził.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Otworzywszy"
+          ],
+          "placeholder": "imiesłów"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "Czytając"
+          ],
+          "placeholder": "imiesłów"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Nie znając"
+          ],
+          "placeholder": "nie + imiesłów"
+        }
+      ],
+      "explanation": "Otwarcie drzwi poprzedza zobaczenie paczki, więc potrzebny jest imiesłów uprzedni *otworzywszy*. Czytanie i notowanie dzieją się jednocześnie – imiesłów współczesny *czytając*. W zdaniu 3 stan (*nie znał*) trwa w tym samym czasie, więc *nie znając* – *nie* z imiesłowem przysłówkowym piszemy osobno.",
+      "difficulty": 2,
+      "tags": [
+        "imieslow-uprzedni",
+        "imieslow-wspolczesny",
+        "przeksztalcanie-zdan"
+      ]
+    },
+    {
+      "id": "skladnia-055",
+      "type": "true_false",
+      "subtopic": "imieslowowy-rownowaznik",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W zdaniu *Zjadłszy śniadanie, wyszłam z domu* czynność z równoważnika jest wcześniejsza niż czynność wyrażona orzeczeniem.",
+          "answer": true
+        },
+        {
+          "text": "Zdanie *Słuchając muzyki, odrobiłam lekcje* jest niepoprawne, ponieważ zawiera imiesłów współczesny.",
+          "answer": false
+        },
+        {
+          "text": "Zdanie *Patrząc przez okno, zachwycił mnie widok gór* zawiera błędnie użyty równoważnik.",
+          "answer": true
+        }
+      ],
+      "explanation": "Imiesłów uprzedni *zjadłszy* oznacza czynność zakończoną przed wyjściem. Imiesłów współczesny jest poprawny, gdy obie czynności trwają jednocześnie i wykonuje je ta sama osoba – tak jest w zdaniu 2. W zdaniu 3 przez okno patrzę ja, a podmiotem jest *widok* – wykonawcy są różni, więc równoważnik jest błędny (poprawnie: *Patrząc przez okno, zachwyciłam się widokiem gór*).",
+      "difficulty": 2,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "tozsamosc-wykonawcy"
+      ]
+    },
+    {
+      "id": "skladnia-056",
+      "type": "open_answer",
+      "subtopic": "imieslowowy-rownowaznik",
+      "prompt": "Każde z podanych zdań zawiera błędnie użyty imiesłowowy równoważnik zdania. Wyjaśnij, na czym polega błąd, i zapisz poprawną wersję każdego zdania. Uwaga: oceniana jest także poprawność interpunkcyjna.\n\n1. *Wydając okrutne wyroki, los zemścił się na Balladynie.*\n2. *Idąc przez park, zaczął padać deszcz.*",
+      "modelAnswer": "Błąd polega na tym, że wykonawca czynności z równoważnika nie jest podmiotem zdania: wyroki wydawała Balladyna, a nie los; przez park szłam ja, a nie deszcz.\n\n1. *Gdy Balladyna wydawała okrutne wyroki, los się na niej zemścił.*\n2. *Gdy szłam przez park, zaczął padać deszcz.*",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam, że w obu zdaniach czynność z równoważnika wykonuje ktoś inny niż podmiot zdania.",
+          "points": 1
+        },
+        {
+          "text": "Poprawiłam zdanie 1. (np. zamieniając równoważnik na zdanie podrzędne z podmiotem *Balladyna*) i postawiłam przecinek między zdaniami.",
+          "points": 1
+        },
+        {
+          "text": "Poprawiłam zdanie 2. (np. *Gdy szłam przez park, zaczął padać deszcz* albo *Idąc przez park, zmokłam*) i postawiłam przecinek.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "1. *Wydając okrutne wyroki, Balladyna sama skazała się na śmierć.*\n2. *Idąc przez park, zmokłam do suchej nitki.*"
+      ],
+      "explanation": "Imiesłowowy równoważnik można zostawić tylko wtedy, gdy zmienimy podmiot zdania na wykonawcę czynności z równoważnika. Najbezpieczniej zamienić równoważnik na zdanie podrzędne z własnym podmiotem i orzeczeniem – wtedy każda czynność ma swojego wykonawcę.",
+      "difficulty": 3,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "tozsamosc-wykonawcy",
+        "poprawianie-bledow"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "skladnia-057",
+      "type": "sentence_analysis",
+      "subtopic": "imieslowowy-rownowaznik",
+      "prompt": "Określ, czym jest każdy fragment wypowiedzenia.",
+      "labels": [
+        "imiesłowowy równoważnik zdania",
+        "zdanie nadrzędne",
+        "zdanie podrzędne",
+        "zdanie współrzędne"
+      ],
+      "segments": [
+        {
+          "text": "Wróciwszy do domu,",
+          "label": "imiesłowowy równoważnik zdania"
+        },
+        {
+          "text": "Ania zadzwoniła do babci,",
+          "label": "zdanie nadrzędne"
+        },
+        {
+          "text": "która czekała na wiadomość.",
+          "label": "zdanie podrzędne"
+        }
+      ],
+      "explanation": "*Wróciwszy do domu* nie ma orzeczenia, tylko imiesłów przysłówkowy uprzedni – to imiesłowowy równoważnik zdania. Orzeczenia mają dwa pozostałe fragmenty: *zadzwoniła* (zdanie nadrzędne) i *czekała* (zdanie podrzędne przydawkowe, określa wyraz *babci*). Całe wypowiedzenie jest więc złożone z dwóch zdań i równoważnika.",
+      "difficulty": 2,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "liczenie-orzeczen"
+      ]
+    },
+    {
+      "id": "skladnia-058",
+      "type": "single_choice",
+      "subtopic": "imieslowowy-rownowaznik",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWypowiedzenie *Przeczytawszy list od siostry, Ania uśmiechnęła się i od razu odpisała* zawiera",
+      "options": [
+        {
+          "id": "A",
+          "text": "trzy zdania składowe."
+        },
+        {
+          "id": "B",
+          "text": "dwa zdania składowe i imiesłowowy równoważnik zdania."
+        },
+        {
+          "id": "C",
+          "text": "jedno zdanie składowe i imiesłowowy równoważnik zdania."
+        },
+        {
+          "id": "D",
+          "text": "dwa zdania składowe połączone podrzędnie."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Orzeczenia to *uśmiechnęła się* i *odpisała* – dwa zdania składowe połączone współrzędnie spójnikiem *i*. *Przeczytawszy list od siostry* to imiesłowowy równoważnik zdania: imiesłów nie jest orzeczeniem, więc nie tworzy zdania (odpada A). D jest błędne, bo zdania łączy spójnik współrzędny.",
+      "difficulty": 3,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "liczenie-orzeczen"
+      ]
+    },
+    {
+      "id": "skladnia-059",
+      "type": "fill_blank",
+      "subtopic": "imieslowowy-rownowaznik",
+      "prompt": "Przekształć wypowiedzenia z imiesłowowym równoważnikiem zdania w zdania złożone. Zachowaj sens, w tym relację czasową lub przyczynową. W każdą lukę wpisz jeden wyraz (w luce 2 możesz wpisać spójnik złożony).",
+      "text": "*Wysiadłszy z pociągu, Jan rozejrzał się po peronie.* → Kiedy Jan {{1}} z pociągu, rozejrzał się po peronie.\n\n*Nie mając biletu, nie mogłam wejść na koncert.* → {{2}} nie miałam biletu, nie mogłam wejść na koncert.\n\n*Słuchając wykładu, Ola notowała najważniejsze daty.* → Ola notowała najważniejsze daty, {{3}} słuchała wykładu.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "wysiadł"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "Ponieważ",
+            "Skoro",
+            "Jako że"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "gdy",
+            "kiedy",
+            "podczas gdy"
+          ]
+        }
+      ],
+      "explanation": "Imiesłów uprzedni *wysiadłszy* oznacza czynność wcześniejszą, więc w zdaniu podrzędnym potrzebny jest czas przeszły dokonany: *wysiadł*. Równoważnik *nie mając biletu* podaje przyczynę – zastępujemy go zdaniem przyczynowym (*Ponieważ…*). Imiesłów współczesny *słuchając* oznacza jednoczesność – oddaje ją spójnik *gdy* lub *kiedy*.",
+      "difficulty": 3,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "przeksztalcanie-zdan"
+      ]
+    },
+    {
+      "id": "skladnia-060",
+      "type": "insert_punctuation",
+      "subtopic": "imieslowowy-rownowaznik",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Wracając z wycieczki{,} uczniowie śpiewali piosenki. Dotarłszy do szkoły{,} pożegnali się z przewodnikiem i rozeszli się do domów. Opowiadając rodzicom o przygodach{,} Kasia mówiła głównie o górach.",
+      "explanation": "Imiesłowowy równoważnik zdania zawsze oddzielamy przecinkiem od reszty wypowiedzenia – tak jak zdanie podrzędne. Dotyczy to równoważników z imiesłowem współczesnym (*wracając, opowiadając*) i uprzednim (*dotarłszy*). Przed *i* przecinka nie stawiamy, bo łączy dwa zdania współrzędne.",
+      "difficulty": 2,
+      "tags": [
+        "przecinek",
+        "imieslowowy-rownowaznik-zdania"
+      ]
+    },
+    {
+      "id": "skladnia-061",
+      "type": "open_answer",
+      "subtopic": "imieslowowy-rownowaznik",
+      "prompt": "Przekształć każde zdanie złożone tak, aby jedno ze zdań składowych zastąpić imiesłowowym równoważnikiem zdania. Jeśli przekształcenie nie jest możliwe, wyjaśnij dlaczego.\n\n1. *Gdy Scrooge zobaczył ducha Marleya, bardzo się przeraził.*\n2. *Gdy Scrooge pracował w kantorze, jego pracownik Bob Cratchit marzł przy maleńkim ogniu.*",
+      "modelAnswer": "1. *Zobaczywszy ducha Marleya, Scrooge bardzo się przeraził.*\n2. Przekształcenie nie jest możliwe, ponieważ czynności w obu zdaniach składowych wykonują różne osoby: pracował Scrooge, a marzł Bob Cratchit. Imiesłowowy równoważnik wymaga tego samego wykonawcy.",
+      "rubric": [
+        {
+          "text": "Przekształciłam zdanie 1. poprawnie (np. *Zobaczywszy ducha Marleya, Scrooge…* albo *Widząc ducha Marleya, Scrooge…*) i oddzieliłam równoważnik przecinkiem.",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, że zdania 2. nie da się przekształcić, bo czynności wykonują różne osoby (Scrooge i Bob Cratchit).",
+          "points": 1
+        }
+      ],
+      "explanation": "Imiesłowowy równoważnik można utworzyć tylko wtedy, gdy oba zdania mają ten sam podmiot. W zdaniu 1. wykonawcą obu czynności jest Scrooge, więc przekształcenie jest możliwe. W zdaniu 2. równoważnik *Pracując w kantorze, Bob Cratchit marzł…* zmieniłby sens – pracowałby Bob, nie Scrooge.",
+      "difficulty": 3,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "tozsamosc-wykonawcy"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "skladnia-062",
+      "type": "find_error",
+      "subtopic": "imieslowowy-rownowaznik",
+      "prompt": "W tekście są trzy błędnie utworzone imiesłowy przysłówkowe uprzednie (błędy fleksyjne). Zaznacz je.",
+      "text": "[[Przyszedłwszy|Przyszedłszy]] do domu, Tomek od razu usiadł do lekcji. [[Zjedszy|Zjadłszy]] obiad, zadzwonił do kolegi. [[Wróciłwszy|Wróciwszy]] ze spaceru, zabrał się do czytania.",
+      "explanation": "Imiesłów uprzedni tworzymy od tematu czasu przeszłego: gdy temat kończy się samogłoską, dodajemy *-wszy* (*wróci-ł* → *wróciwszy*), a gdy spółgłoską – *-łszy* (*przyszedł* → *przyszedłszy*, *zjadł* → *zjadłszy*). Forma *przyszedłwszy* ma zbędne *-w-*, *wróciłwszy* – zbędne *-ł-*, a *zjedszy* jest utworzona od błędnego tematu (poprawnie *zjadł-*).",
+      "difficulty": 3,
+      "tags": [
+        "imieslow-uprzedni",
+        "blad-fleksyjny"
+      ]
+    },
+    {
+      "id": "skladnia-063",
+      "type": "fill_blank",
+      "subtopic": "przeksztalcenia",
+      "prompt": "Przekształć zdania złożone w zdania pojedyncze tak, aby zachować ich sens. W każdą lukę wpisz brakujący wyraz lub wyrażenie.",
+      "text": "*Ponieważ padał deszcz, mecz przełożono.* → {{1}} deszczu mecz przełożono.\n\n*Kiedy zapadł zmrok, wróciliśmy do domu.* → {{2}} wróciliśmy do domu.\n\n*Chociaż był zmęczony, skończył pracę.* → {{3}} zmęczenia skończył pracę.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Z powodu",
+            "Wskutek",
+            "Na skutek",
+            "W wyniku"
+          ],
+          "placeholder": "przyimek"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "O zmroku",
+            "Po zmroku",
+            "Wraz ze zmrokiem"
+          ],
+          "placeholder": "dwa wyrazy"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Mimo",
+            "Pomimo"
+          ],
+          "placeholder": "przyimek"
+        }
+      ],
+      "explanation": "Zdanie podrzędne zamieniamy na część zdania tego samego typu: przyczynowe na okolicznik przyczyny (*z powodu deszczu*), czasowe na okolicznik czasu (*o zmroku*), przyzwalające na okolicznik przyzwolenia (*mimo zmęczenia*). Po przekształceniu zostaje jedno orzeczenie, więc znika przecinek.",
+      "difficulty": 2,
+      "tags": [
+        "przeksztalcanie-zdan",
+        "zlozone-w-pojedyncze"
+      ]
+    },
+    {
+      "id": "skladnia-064",
+      "type": "fill_blank",
+      "subtopic": "przeksztalcenia",
+      "prompt": "Przekształć zdania ze strony czynnej na stronę bierną. W każdą lukę wpisz jeden wyraz.",
+      "text": "*Uczniowie posadzili drzewa.* → Drzewa {{1}} posadzone przez uczniów.\n\n*Dyrektor nagrodził najlepszych sportowców.* → Najlepsi sportowcy zostali {{2}} przez dyrektora.\n\n*Jacek Soplica zabił Stolnika.* → Stolnik został {{3}} przez Jacka Soplicę.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "zostały"
+          ],
+          "placeholder": "czasownik"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "nagrodzeni"
+          ],
+          "placeholder": "imiesłów"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "zabity",
+            "zastrzelony"
+          ],
+          "placeholder": "imiesłów"
+        }
+      ],
+      "explanation": "W stronie biernej dopełnienie (*drzewa, sportowców, Stolnika*) staje się podmiotem, orzeczenie tworzy forma czasownika *zostać* i imiesłów przymiotnikowy bierny, a dawny podmiot przechodzi do wyrażenia *przez* + biernik. Imiesłów zgadza się z nowym podmiotem: *sportowcy zostali nagrodzeni* (forma męskoosobowa).",
+      "difficulty": 2,
+      "tags": [
+        "strona-bierna",
+        "przeksztalcanie-zdan"
+      ],
+      "lektury": [
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "skladnia-065",
+      "type": "fill_blank",
+      "subtopic": "przeksztalcenia",
+      "prompt": "Przekształć zdania ze strony biernej na stronę czynną. Zachowaj czas i aspekt czasownika. W każdą lukę wpisz jeden wyraz.",
+      "text": "*List został napisany przez babcię.* → Babcia {{1}} list.\n\n*Most będzie zbudowany przez firmę z Gdańska.* → Firma z Gdańska {{2}} most.\n\n*Wyniki są ogłaszane przez komisję.* → Komisja {{3}} wyniki.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "napisała"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "zbuduje"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "ogłasza"
+          ]
+        }
+      ],
+      "explanation": "*Został napisany* to czas przeszły, aspekt dokonany → *napisała*. *Będzie zbudowany* to czas przyszły dokonany → *zbuduje* (nie *będzie budować*, bo to aspekt niedokonany). *Są ogłaszane* to czas teraźniejszy niedokonany → *ogłasza*. Dawne wyrażenie z *przez* staje się podmiotem, a podmiot – dopełnieniem.",
+      "difficulty": 3,
+      "tags": [
+        "strona-czynna",
+        "aspekt",
+        "przeksztalcanie-zdan"
+      ]
+    },
+    {
+      "id": "skladnia-066",
+      "type": "open_answer",
+      "subtopic": "przeksztalcenia",
+      "prompt": "Połącz każdą parę zdań w jedno zdanie złożone tak, aby uniknąć powtórzenia wyrazu. Uwaga: oceniana jest także poprawność interpunkcyjna.\n\n1. *Bohaterowie Kamieni na szaniec należeli do Szarych Szeregów. Szare Szeregi były konspiracyjną organizacją harcerską.*\n2. *Mały Książę spotkał na Ziemi lisa. Lis nauczył go, co znaczy oswoić.*",
+      "modelAnswer": "1. *Bohaterowie Kamieni na szaniec należeli do Szarych Szeregów, które były konspiracyjną organizacją harcerską.*\n2. *Mały Książę spotkał na Ziemi lisa, który nauczył go, co znaczy oswoić.*",
+      "rubric": [
+        {
+          "text": "W zdaniu 1. zastąpiłam powtórzone *Szare Szeregi* zaimkiem względnym (*które*) i postawiłam przed nim przecinek.",
+          "points": 1
+        },
+        {
+          "text": "W zdaniu 2. zastąpiłam powtórzonego *lisa* zaimkiem *który* i postawiłam przecinki przed *który* i przed *co*.",
+          "points": 1
+        }
+      ],
+      "explanation": "Zaimek względny (*który, która, które*) przejmuje rolę powtarzanego rzeczownika i tworzy zdanie podrzędne przydawkowe. Zaimek musi mieć rodzaj i liczbę rzeczownika, do którego się odnosi: *Szare Szeregi* (liczba mnoga, rodzaj niemęskoosobowy) → *które*, *lis* → *który*.",
+      "difficulty": 2,
+      "tags": [
+        "laczenie-zdan",
+        "zaimek-wzgledny"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec",
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "skladnia-067",
+      "type": "fill_blank",
+      "subtopic": "przeksztalcenia",
+      "prompt": "Zastąp zdania podrzędne przydawkowe odpowiednimi imiesłowami przymiotnikowymi. W każdą lukę wpisz jeden wyraz.",
+      "text": "*Chłopiec, który siedział przy oknie, zamyślił się.* → Chłopiec {{1}} przy oknie zamyślił się.\n\n*Książka, którą przeczytałam wczoraj, okazała się nudna.* → Książka {{2}} przeze mnie wczoraj okazała się nudna.\n\n*Pies, którego znaleziono w lesie, trafił do schroniska.* → Pies {{3}} w lesie trafił do schroniska.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "siedzący"
+          ],
+          "placeholder": "imiesłów"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "przeczytana"
+          ],
+          "placeholder": "imiesłów"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "znaleziony"
+          ],
+          "placeholder": "imiesłów"
+        }
+      ],
+      "explanation": "Gdy rzeczownik jest wykonawcą czynności (chłopiec siedział), używamy imiesłowu przymiotnikowego czynnego: *siedzący*. Gdy czynność jest wykonywana na nim (książkę ktoś przeczytał, psa ktoś znalazł), potrzebny jest imiesłów bierny: *przeczytana, znaleziony*. Imiesłów zgadza się z rzeczownikiem w rodzaju, liczbie i przypadku.",
+      "difficulty": 3,
+      "tags": [
+        "imieslow-przymiotnikowy",
+        "przeksztalcanie-zdan"
+      ]
+    },
+    {
+      "id": "skladnia-068",
+      "type": "open_answer",
+      "subtopic": "przeksztalcenia",
+      "prompt": "Przekształć zdania złożone w zdania pojedyncze tak, aby zachować ich sens.\n\n1. *Gdy skończyła się lekcja, uczniowie wybiegli na boisko.*\n2. *Kasia nie przyszła na trening, ponieważ była chora.*",
+      "modelAnswer": "1. *Po lekcji uczniowie wybiegli na boisko.*\n2. *Kasia nie przyszła na trening z powodu choroby.*",
+      "rubric": [
+        {
+          "text": "W zdaniu 1. zostawiłam tylko jedno orzeczenie (*wybiegli*), a zdanie czasowe zamieniłam na okolicznik czasu (np. *po lekcji*, *po zakończeniu lekcji*).",
+          "points": 1
+        },
+        {
+          "text": "W zdaniu 2. zostawiłam tylko jedno orzeczenie (*nie przyszła*), a zdanie przyczynowe zamieniłam na okolicznik przyczyny (np. *z powodu choroby*).",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "1. *Po zakończeniu lekcji uczniowie wybiegli na boisko.*\n2. *Z powodu choroby Kasia nie przyszła na trening.*"
+      ],
+      "explanation": "Zdanie pojedyncze ma tylko jedno orzeczenie, więc zdanie podrzędne trzeba zamienić na część zdania – zwykle rzeczownik z przyimkiem. Pomocne wyrażenia: czas – *po, przed, podczas, w czasie*; przyczyna – *z powodu, wskutek, z*; przyzwolenie – *mimo*; cel – *w celu, dla*.",
+      "difficulty": 2,
+      "tags": [
+        "zlozone-w-pojedyncze",
+        "przeksztalcanie-zdan"
+      ]
+    },
+    {
+      "id": "skladnia-069",
+      "type": "fill_blank",
+      "subtopic": "mowa-zalezna-i-niezalezna",
+      "prompt": "Przekształć wypowiedzi z mowy niezależnej na mowę zależną. Uzupełnij luki (w luce 3 wpisz dwa wyrazy).",
+      "text": "*Tomek powiedział: „Jestem zmęczony”.* → Tomek powiedział, że {{1}} zmęczony.\n\n*Ania zapytała mnie: „Czy pójdziesz ze mną do kina?”* → Ania zapytała mnie, czy {{2}} z nią do kina.\n\n*Trener powiedział do nas: „Zostańcie po treningu”.* → Trener polecił nam, {{3}} po treningu.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "jest"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "pójdę"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "żebyśmy zostali",
+            "abyśmy zostali",
+            "byśmy zostali",
+            "żebyśmy zostały",
+            "abyśmy zostały",
+            "byśmy zostały"
+          ],
+          "placeholder": "dwa wyrazy"
+        }
+      ],
+      "explanation": "W polskiej mowie zależnej zachowujemy czas wypowiedzi: Tomek mówił o teraźniejszości, więc *jest* (nie *był*). Zmieniamy natomiast osobę: pytanie skierowane do mnie (*pójdziesz*) relacjonuję w 1. osobie – *czy pójdę*. Polecenie w trybie rozkazującym zamieniamy na zdanie ze spójnikiem *żeby, aby, by*: *żebyśmy zostali*.",
+      "difficulty": 2,
+      "tags": [
+        "mowa-zalezna",
+        "przeksztalcanie-zdan"
+      ]
+    },
+    {
+      "id": "skladnia-070",
+      "type": "single_choice",
+      "subtopic": "mowa-zalezna-i-niezalezna",
+      "prompt": "Które zdanie jest poprawnym przekształceniem wypowiedzi *Kasia powiedziała do brata: „Pożyczę ci moją książkę”.* na mowę zależną?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Kasia powiedziała do brata, że pożyczy mu swoją książkę.*"
+        },
+        {
+          "id": "B",
+          "text": "*Kasia powiedziała do brata, że pożyczę ci moją książkę.*"
+        },
+        {
+          "id": "C",
+          "text": "*Kasia powiedziała do brata, że pożyczy ci swoją książkę.*"
+        },
+        {
+          "id": "D",
+          "text": "*Kasia powiedziała do brata: że pożyczy mu swoją książkę.*"
+        }
+      ],
+      "answer": "A",
+      "explanation": "W mowie zależnej relacjonujemy słowa z perspektywy narratora: *pożyczę* → *pożyczy* (3. osoba, bo mówi Kasia), *ci* → *mu* (chodzi o brata), *moją* → *swoją* (książka należy do podmiotu). B zostawia formy mowy niezależnej, C zmienia tylko część form, a D łączy dwukropek ze spójnikiem *że* – w mowie zależnej dwukropka nie stawiamy.",
+      "difficulty": 2,
+      "tags": [
+        "mowa-zalezna",
+        "zaimki"
+      ]
+    },
+    {
+      "id": "skladnia-071",
+      "type": "true_false",
+      "subtopic": "mowa-zalezna-i-niezalezna",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Zapis *Babcia powiedziała: „Uważaj na siebie”.* jest poprawny.",
+          "answer": true
+        },
+        {
+          "text": "W zapisie *„Wrócę o szóstej” – oznajmił tata.* przed myślnikiem powinien stać przecinek.",
+          "answer": false
+        },
+        {
+          "text": "W mowie zależnej słowa innej osoby ujmujemy w cudzysłów.",
+          "answer": false
+        }
+      ],
+      "explanation": "Gdy słowa wprowadzające stoją przed przytoczeniem, stawiamy dwukropek, a przytoczenie ujmujemy w cudzysłów – zapis 1 jest poprawny. Gdy słowa wprowadzające stoją po przytoczeniu, oddzielamy je samym myślnikiem, bez przecinka. W mowie zależnej nie ma cudzysłowu, bo słowa nie są przytaczane dosłownie, tylko relacjonowane w zdaniu podrzędnym.",
+      "difficulty": 2,
+      "tags": [
+        "mowa-niezalezna",
+        "interpunkcja-przytoczen"
+      ]
+    },
+    {
+      "id": "skladnia-072",
+      "type": "open_answer",
+      "subtopic": "mowa-zalezna-i-niezalezna",
+      "prompt": "Przekształć wypowiedzi zapisane w mowie niezależnej na mowę zależną. Uwaga: oceniana jest także poprawność interpunkcyjna.\n\n1. *Ola zapytała Kubę: „Dlaczego nie przyszedłeś wczoraj na próbę?”*\n2. *Kuba odpowiedział: „Musiałem zostać w domu z młodszą siostrą”.*",
+      "modelAnswer": "1. *Ola zapytała Kubę, dlaczego nie przyszedł poprzedniego dnia na próbę.*\n2. *Kuba odpowiedział, że musiał zostać w domu z młodszą siostrą.*",
+      "rubric": [
+        {
+          "text": "Zmieniłam osobę czasowników (*przyszedłeś* → *przyszedł*, *musiałem* → *musiał*) i nie zmieniłam ich czasu.",
+          "points": 1
+        },
+        {
+          "text": "Wprowadziłam zdania podrzędne właściwymi wyrazami (*dlaczego*, *że*), postawiłam przed nimi przecinki i usunęłam dwukropki, cudzysłowy i pytajnik.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "1. *Ola zapytała Kubę, dlaczego nie przyszedł wczoraj na próbę.* (jeśli relacja dotyczy tego samego dnia)"
+      ],
+      "explanation": "Pytanie z zaimkiem pytającym zachowuje ten zaimek (*dlaczego*), a zdanie oznajmujące wprowadzamy spójnikiem *że*. Zmienia się osoba (2. i 1. → 3.), a określenie *wczoraj* warto zastąpić wyrażeniem *poprzedniego dnia*, jeśli relacjonujemy rozmowę później. Wypowiedzenie w mowie zależnej kończy się kropką, nawet gdy przytaczało pytanie.",
+      "difficulty": 2,
+      "tags": [
+        "mowa-zalezna",
+        "przeksztalcanie-zdan"
+      ]
+    },
+    {
+      "id": "skladnia-073",
+      "type": "inline_choice",
+      "subtopic": "mowa-zalezna-i-niezalezna",
+      "prompt": "Wybierz formy, które poprawnie przekształcają wypowiedzi na mowę zależną.",
+      "text": "*Tata zapytał Tomka: „Gdzie zostawiłeś klucze?”* → Tata zapytał Tomka, gdzie {{1}} klucze.\n\n*Nauczycielka powiedziała do nas: „Jutro przyniesiecie wasze prace”.* → Nauczycielka powiedziała nam, że następnego dnia {{2}} {{3}} prace.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "zostawiłeś",
+            "zostawił",
+            "zostawiłem"
+          ],
+          "answer": "zostawił"
+        },
+        {
+          "id": "2",
+          "options": [
+            "przyniesiecie",
+            "przyniesiemy"
+          ],
+          "answer": "przyniesiemy"
+        },
+        {
+          "id": "3",
+          "options": [
+            "wasze",
+            "swoje"
+          ],
+          "answer": "swoje"
+        }
+      ],
+      "explanation": "Narrator mówi o Tomku w 3. osobie, więc *zostawiłeś* → *zostawił*. Słowa skierowane do *nas* relacjonujemy w 1. osobie liczby mnogiej: *przyniesiecie* → *przyniesiemy*. Prace należą do podmiotu zdania podrzędnego (*my*), dlatego zaimek *wasze* zamieniamy na *swoje*. Określenie *jutro* zmienia się w *następnego dnia*.",
+      "difficulty": 3,
+      "tags": [
+        "mowa-zalezna",
+        "zaimki"
+      ]
+    },
+    {
+      "id": "skladnia-074",
+      "type": "sentence_analysis",
+      "subtopic": "wyrazy-poza-zdaniem-i-szyk",
+      "prompt": "Wskaż w wypowiedzeniu wyrazy i wyrażenia, które nie są częściami zdania. Określ, czym jest każdy z oznaczonych fragmentów.",
+      "labels": [
+        "wołacz",
+        "wykrzyknik",
+        "wtrącenie",
+        "dopowiedzenie"
+      ],
+      "segments": [
+        {
+          "text": "Och,",
+          "label": "wykrzyknik"
+        },
+        {
+          "text": "Aniu,",
+          "label": "wołacz"
+        },
+        {
+          "text": "ten film był,",
+          "label": null
+        },
+        {
+          "text": "jak się okazało,",
+          "label": "wtrącenie"
+        },
+        {
+          "text": "zupełnie inny od książki.",
+          "label": null
+        }
+      ],
+      "explanation": "*Och* wyraża emocję – to wykrzyknik. *Aniu* to zwrot do adresatki w wołaczu. *Jak się okazało* to wtrącony komentarz mówiącego, który można usunąć bez szkody dla budowy zdania – dlatego jest ujęty w dwa przecinki. Żaden z tych elementów nie jest podmiotem, orzeczeniem ani określeniem.",
+      "difficulty": 2,
+      "tags": [
+        "wyrazy-poza-zdaniem",
+        "wtracenie"
+      ]
+    },
+    {
+      "id": "skladnia-075",
+      "type": "single_choice",
+      "subtopic": "wyrazy-poza-zdaniem-i-szyk",
+      "prompt": "Które ogłoszenie zostało sformułowane tak, że szyk wyrazów nie powoduje dwuznaczności?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Sprzedam wózek dla dziecka w dobrym stanie.*"
+        },
+        {
+          "id": "B",
+          "text": "*Kupię stół dla rodziny z drewnianymi nogami.*"
+        },
+        {
+          "id": "C",
+          "text": "*Zatrudnię opiekunkę do dziecka z prawem jazdy.*"
+        },
+        {
+          "id": "D",
+          "text": "*Sprzedam dobrze zachowany wózek dziecięcy.*"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Określenie powinno stać przy wyrazie, który określa. W A, B i C przydawki (*w dobrym stanie, z drewnianymi nogami, z prawem jazdy*) stoją przy niewłaściwym rzeczowniku, więc można je odnieść do dziecka lub rodziny. W D przydawki *dobrze zachowany* i *dziecięcy* jednoznacznie określają wózek.",
+      "difficulty": 2,
+      "tags": [
+        "szyk",
+        "dwuznacznosc"
+      ]
+    },
+    {
+      "id": "skladnia-076",
+      "type": "true_false",
+      "subtopic": "wyrazy-poza-zdaniem-i-szyk",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W zdaniu *Pewnego dnia spotkałam w parku dawną koleżankę* po wyrażeniu *Pewnego dnia* należy postawić przecinek.",
+          "answer": false
+        },
+        {
+          "text": "Wołacz oddzielamy od reszty zdania przecinkiem lub wykrzyknikiem.",
+          "answer": true
+        },
+        {
+          "text": "W zdaniu *Jak wiesz, egzamin odbędzie się w maju* wyrażenie *Jak wiesz* jest wtrąceniem.",
+          "answer": true
+        }
+      ],
+      "explanation": "*Pewnego dnia* to zwykły okolicznik czasu, część zdania – nie oddzielamy go przecinkiem (to jeden z najczęstszych błędów w wypracowaniach). Wołacz stoi poza zdaniem, więc zawsze go wydzielamy. *Jak wiesz* to wtrącony komentarz skierowany do odbiorcy, niezwiązany składniowo z resztą zdania.",
+      "difficulty": 2,
+      "tags": [
+        "wyrazy-poza-zdaniem",
+        "przecinek"
+      ]
+    },
+    {
+      "id": "skladnia-077",
+      "type": "inline_choice",
+      "subtopic": "wyrazy-poza-zdaniem-i-szyk",
+      "prompt": "Zdecyduj, czy w podanych miejscach należy postawić przecinek.",
+      "text": "Mamo{{1}} pamiętasz{{2}} jak pewnego dnia{{3}} zgubiliśmy się w lesie?",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            ",",
+            "(brak znaku)"
+          ],
+          "answer": ","
+        },
+        {
+          "id": "2",
+          "options": [
+            "(brak znaku)",
+            ","
+          ],
+          "answer": ","
+        },
+        {
+          "id": "3",
+          "options": [
+            ",",
+            "(brak znaku)"
+          ],
+          "answer": "(brak znaku)"
+        }
+      ],
+      "explanation": "Wołacz *Mamo* oddzielamy przecinkiem. Przed *jak* wprowadzającym zdanie podrzędne dopełnieniowe (*pamiętasz co?*) stawiamy przecinek. *Pewnego dnia* to okolicznik czasu wewnątrz zdania podrzędnego, więc nie oddzielamy go przecinkiem.",
+      "difficulty": 2,
+      "tags": [
+        "wolacz",
+        "przecinek"
+      ]
+    },
+    {
+      "id": "skladnia-078",
+      "type": "insert_punctuation",
+      "subtopic": "wyrazy-poza-zdaniem-i-szyk",
+      "prompt": "W poniższym tekście brakuje czterech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Tomku{,} czy wiesz{,} dokąd poszła Ania? Ona{,} jak sądzę{,} czeka już na nas przed wejściem do szkoły.",
+      "explanation": "Wołacz *Tomku* oddzielamy przecinkiem. Przed *dokąd* zaczyna się zdanie podrzędne dopełnieniowe (wiesz co?), więc stawiamy przecinek. Wtrącenie *jak sądzę* w środku zdania wymaga dwóch przecinków – z obu stron. Częsty błąd to postawienie tylko jednego z nich.",
+      "difficulty": 3,
+      "tags": [
+        "wtracenie",
+        "wolacz",
+        "przecinek"
+      ]
+    }
+  ]
+}

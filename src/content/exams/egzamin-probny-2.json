@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 1,
+  "kind": "exam",
+  "id": "egzamin-probny-2",
+  "title": "Egzamin próbny nr 2",
+  "description": "Arkusz nieco trudniejszy od egzaminu: wiersz Adama Asnyka spoza listy lektur i tekst publicystyczny o nostalgii, 19 zadań za 25 punktów oraz wypracowanie (przemówienie albo opowiadanie).",
+  "durationMinutes": 150,
+  "passages": [
+    {
+      "id": "egzamin-probny-2-tekst-1",
+      "kind": "poezja",
+      "title": "Daremne żale",
+      "author": "Adam Asnyk",
+      "source": "Adam Asnyk, Poezye, t. 3, Warszawa 1898 (tekst według Wolnych Lektur)",
+      "text": "Daremne żale, próżny trud,\nBezsilne złorzeczenia!\nPrzeżytych kształtów żaden cud\nNie wróci do istnienia.\n\nŚwiat wam nie odda, idąc wstecz,\nZniknionych mar (1) szeregu:\nNie zdoła ogień ani miecz\nPowstrzymać myśli w biegu.\n\nTrzeba z Żywymi naprzód iść,\nPo życie sięgać nowe:\nA nie w uwiędłych laurów (2) liść\nZ uporem stroić głowę!\n\nWy nie cofniecie życia fal!\nNic skargi nie pomogą!\nBezsilne gniewy, próżny żal!\nŚwiat pójdzie swoją drogą.",
+      "footnotes": [
+        "mara – zjawa, widziadło; tu: obraz czegoś, co już przeminęło.",
+        "laur (wawrzyn) – roślina, z której liści wito wieńce dla zwycięzców; symbol sławy i triumfu."
+      ]
+    },
+    {
+      "id": "egzamin-probny-2-tekst-2",
+      "kind": "nieliteracki",
+      "title": "Czy kiedyś naprawdę było lepiej?",
+      "source": "Tekst autorski przygotowany na potrzeby aplikacji",
+      "numberParagraphs": true,
+      "text": "Wystarczy posłuchać rozmów w tramwaju albo przy rodzinnym stole, by usłyszeć, że kiedyś było lepiej: lata były cieplejsze, chleb smaczniejszy, a młodzież grzeczniejsza. Narzekanie na teraźniejszość jest jednak starsze, niż mogłoby się wydawać. Już starożytni pisarze utyskiwali, że młodzi nie szanują starszych i myślą wyłącznie o przyjemnościach. Skoro świat od tysięcy lat bezustannie się psuje, powinien był dawno się rozpaść. Tymczasem trwa – i ma się całkiem nieźle.\n\nPsychologowie mają na to wyjaśnienie. Nasza pamięć nie działa jak kamera, która wiernie zapisuje obraz. Przypomina raczej opowieść, którą za każdym razem opowiadamy na nowo – i przy okazji trochę upiększamy. Badania pokazują, że przykre emocje związane z dawnymi wydarzeniami słabną szybciej niż przyjemne. Po latach pamiętamy więc wakacyjne przygody, a zapominamy o deszczu, nudzie i komarach.\n\nDrugi powód jest prostszy: dawne czasy kojarzą się nam z młodością. Kiedy dziadek mówi, że dawniej było lepiej, często ma na myśli to, że on sam był wtedy młody, zdrowy i pełen planów. Tęskni nie tyle za epoką, ile za sobą sprzed lat.\n\nNie znaczy to, że wspominanie jest czymś złym. Nostalgia, czyli tęsknota za przeszłością, potrafi poprawić nastrój, dodać otuchy w trudnym okresie i wzmocnić więź z bliskimi. Wspólne oglądanie starych zdjęć bywa dla rodziny cenniejsze niż niejedna wycieczka. Kłopot zaczyna się wtedy, gdy przeszłość staje się kryjówką przed teraźniejszością.\n\nA tak dzieje się dość często. Kto jest przekonany, że wszystko, co najlepsze, już minęło, przestaje się starać. Nowych pomysłów nie sprawdza, tylko z góry je odrzuca, bo „za moich czasów robiło się to inaczej”. Nie dostrzega też, że wiele rzeczy naprawdę zmieniło się na lepsze: ludzie żyją dłużej, choroby niegdyś śmiertelne dają się leczyć, a dostęp do wiedzy nigdy nie był tak łatwy.\n\nMoim zdaniem warto więc traktować przeszłość jak album, a nie jak dom. Do albumu zagląda się z przyjemnością, ale mieszka się gdzie indziej – w teraźniejszości, z jej kłopotami i szansami. Pamięć o tym, co było, ma nam pomagać budować to, co będzie, a nie zastępować nam życia. Bo czy ktoś z nas naprawdę chciałby wrócić do czasów, gdy list szedł przez kraj tydzień, a na ból zęba jedynym lekarstwem były obcęgi?"
+    }
+  ],
+  "tasks": [
+    {
+      "number": "1",
+      "passageId": "egzamin-probny-2-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z01",
+        "type": "true_false",
+        "subtopic": "czytanie-tekst-literacki",
+        "prompt": "Na podstawie wiersza Adama Asnyka oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+        "statements": [
+          {
+            "text": "Podmiot liryczny zwraca się bezpośrednio do adresatów, których postawę ocenia.",
+            "answer": true
+          },
+          {
+            "text": "Podmiot liryczny ubolewa nad tym, że dawny świat bezpowrotnie przeminął.",
+            "answer": false
+          }
+        ],
+        "explanation": "Podmiot liryczny mówi do adresatów w 2. osobie liczby mnogiej (*wam*, *Wy nie cofniecie*) i ocenia ich postawę jako daremną. Nie żałuje przeszłości – przeciwnie, wzywa, by *z Żywymi naprzód iść*. Żal wyrażają adresaci wiersza, a podmiot liryczny nazywa go *daremnym* i *próżnym*. To częsta pułapka: tytuł nie oznacza, że to podmiot liryczny się żali.",
+        "difficulty": 2,
+        "tags": [
+          "podmiot-liryczny",
+          "adresat"
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "passageId": "egzamin-probny-2-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z02",
+        "type": "single_choice",
+        "subtopic": "czytanie-tekst-literacki",
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nAdresatami wiersza są ludzie, którzy",
+        "options": [
+          {
+            "id": "A",
+            "text": "walczą z bronią w ręku o przywrócenie dawnych porządków."
+          },
+          {
+            "id": "B",
+            "text": "zbyt łatwo zapominają o dorobku swoich przodków."
+          },
+          {
+            "id": "C",
+            "text": "nie potrafią pogodzić się ze zmianami i uparcie trzymają się przeszłości."
+          },
+          {
+            "id": "D",
+            "text": "boją się przyszłości, dlatego zachęcają innych do ostrożności."
+          }
+        ],
+        "answer": "C",
+        "explanation": "Adresaci *złorzeczą*, *skarżą się*, *z uporem* stroją głowy w *uwiędłe laury* – to ludzie, którzy nie akceptują przemian. Odpowiedź A to pułapka: wers *Nie zdoła ogień ani miecz / Powstrzymać myśli w biegu* mówi, że nawet przemoc nie zatrzyma postępu, a nie, że adresaci walczą zbrojnie. Odpowiedź B odwraca sens wiersza.",
+        "difficulty": 2,
+        "tags": [
+          "adresat",
+          "glowna-mysl"
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "passageId": "egzamin-probny-2-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z03",
+        "type": "open_answer",
+        "subtopic": "czytanie-srodki-stylistyczne",
+        "prompt": "Wyjaśnij, co w kontekście całego wiersza oznaczają wersy *A nie w uwiędłych laurów liść / Z uporem stroić głowę!*.",
+        "modelAnswer": "Oznaczają uparte szczycenie się dawną chwałą i sukcesami, które już przebrzmiały i straciły znaczenie (laury zwiędły) – zamiast działać i zdobywać nowe osiągnięcia.",
+        "rubric": [
+          {
+            "text": "Wyjaśniłam przenośnię: laury to dawna sława i sukcesy, „uwiędłe” – czyli przebrzmiałe; adresaci uparcie się nimi szczycą, zamiast iść naprzód.",
+            "points": 1
+          }
+        ],
+        "explanation": "Wieniec laurowy od starożytności był nagrodą dla zwycięzców, więc *laury* to symbol triumfu i sławy. Epitet *uwiędłe* pokazuje, że ta chwała należy do przeszłości. Odpowiedź, która mówi tylko o „starych liściach na głowie”, odczytuje wers dosłownie i nie zdobywa punktu.",
+        "difficulty": 2,
+        "tags": [
+          "przenosnia",
+          "symbol"
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "passageId": "egzamin-probny-2-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z04",
+        "type": "true_false",
+        "subtopic": "czytanie-budowa-wiersza",
+        "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+        "statements": [
+          {
+            "text": "Każda strofa wiersza składa się z czterech wersów.",
+            "answer": true
+          },
+          {
+            "text": "W wierszu zastosowano rymy parzyste (typu aabb).",
+            "answer": false
+          }
+        ],
+        "explanation": "Wiersz ma cztery czterowersowe strofy. Rymują się wersy pierwszy z trzecim i drugi z czwartym (*trud – cud*, *złorzeczenia – istnienia*), czyli są to rymy krzyżowe (abab), a nie parzyste. Rymy parzyste łączyłyby dwa sąsiednie wersy.",
+        "difficulty": 1,
+        "tags": [
+          "strofa",
+          "rym-krzyzowy"
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "passageId": "egzamin-probny-2-tekst-1",
+      "points": 2,
+      "exercise": {
+        "id": "egzamin-probny-2-z05",
+        "type": "open_answer",
+        "subtopic": "czytanie-interpretacja",
+        "prompt": "W wierszu zostały przeciwstawione dwie postawy wobec przemian świata. Nazwij każdą z nich i do każdej przytocz odpowiedni cytat z wiersza.",
+        "modelAnswer": "Postawa krytykowana przez podmiot liryczny to rozpamiętywanie przeszłości i bunt przeciwko zmianom, np. *Bezsilne gniewy, próżny żal!*.\n\nPostawa, którą podmiot liryczny zaleca, to przyjmowanie zmian i aktywne budowanie przyszłości: *Trzeba z Żywymi naprzód iść, / Po życie sięgać nowe*.",
+        "rubric": [
+          {
+            "text": "Nazwałam postawę krytykowaną (rozpamiętywanie przeszłości, opór wobec zmian) i podałam pasujący cytat.",
+            "points": 1
+          },
+          {
+            "text": "Nazwałam postawę zalecaną (akceptacja zmian, dążenie naprzód) i podałam pasujący cytat.",
+            "points": 1
+          }
+        ],
+        "explanation": "Każdy punkt wymaga dwóch rzeczy: nazwania postawy własnymi słowami i poparcia jej cytatem. Sam cytat bez nazwania postawy albo samo nazwanie bez cytatu nie wystarczają. Do postawy krytykowanej pasuje też np. *Daremne żale, próżny trud, / Bezsilne złorzeczenia!*.",
+        "difficulty": 2,
+        "tags": [
+          "postawa",
+          "cytat-jako-dowod"
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "passageId": "egzamin-probny-2-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z06",
+        "type": "single_choice",
+        "subtopic": "czytanie-srodki-stylistyczne",
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWykrzyknienia w ostatniej strofie (*Wy nie cofniecie życia fal! / Nic skargi nie pomogą!*) służą przede wszystkim",
+        "options": [
+          {
+            "id": "A",
+            "text": "nadaniu wypowiedzi stanowczego, przekonującego tonu."
+          },
+          {
+            "id": "B",
+            "text": "wyrażeniu radości podmiotu lirycznego z nadchodzących zmian."
+          },
+          {
+            "id": "C",
+            "text": "zasygnalizowaniu, że podmiot liryczny waha się i nie jest pewien swoich racji."
+          },
+          {
+            "id": "D",
+            "text": "ośmieszeniu podmiotu lirycznego przez autora wiersza."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Wiersz ma charakter perswazyjny – podmiot liryczny chce przekonać adresatów, a wykrzyknienia wzmacniają stanowczość jego słów. W strofie nie ma radości (B) ani wahania (C). Wykrzyknienie nie zawsze wyraża entuzjazm: tu wyraża przekonanie i napomnienie.",
+        "difficulty": 2,
+        "tags": [
+          "wykrzyknienie",
+          "perswazja"
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "passageId": "egzamin-probny-2-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z07",
+        "type": "single_choice",
+        "subtopic": "jezyk-frazeologia",
+        "prompt": "Które przysłowie wyraża myśl najbliższą przesłaniu wiersza? Wybierz właściwą odpowiedź spośród podanych.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Kto pod kim dołki kopie, ten sam w nie wpada."
+          },
+          {
+            "id": "B",
+            "text": "Lepszy wróbel w garści niż gołąb na dachu."
+          },
+          {
+            "id": "C",
+            "text": "Darowanemu koniowi nie zagląda się w zęby."
+          },
+          {
+            "id": "D",
+            "text": "Co było, a nie jest, nie pisze się w rejestr."
+          }
+        ],
+        "answer": "D",
+        "explanation": "Przysłowie *Co było, a nie jest, nie pisze się w rejestr* znaczy: nie warto wracać do tego, co minęło, i rozpamiętywać przeszłości – to sedno wiersza Asnyka. Przysłowie B zaleca zadowalanie się tym, co pewne, A mówi o karze za knowania wobec innych, a C – o przyjmowaniu prezentów bez narzekania.",
+        "difficulty": 1,
+        "tags": [
+          "przyslowie",
+          "frazeologia"
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "points": 2,
+      "exercise": {
+        "id": "egzamin-probny-2-z08",
+        "type": "open_answer",
+        "subtopic": "lektura-opowiesc-wigilijna",
+        "prompt": "W *Opowieści wigilijnej* Karola Dickensa pierwszy z duchów zabiera Scrooge’a w podróż do jego przeszłości. Wyjaśnij, czemu służył ten powrót do przeszłości. Opisz jedną scenę, którą bohater wtedy zobaczył.",
+        "modelAnswer": "Powrót do przeszłości miał przypomnieć Scrooge’owi, jakim człowiekiem był kiedyś, i pokazać mu, w którym momencie zaczął się zmieniać w skąpca. Wspomnienia obudziły w nim dawne uczucia i były pierwszym krokiem do jego przemiany – przeszłość nie miała go więc w sobie zamknąć, lecz pomóc mu zmienić przyszłość.\n\nScrooge zobaczył na przykład swoją narzeczoną Bellę, która zerwała z nim zaręczyny, ponieważ zrozumiała, że bardziej od niej pokochał pieniądze.",
+        "rubric": [
+          {
+            "text": "Wyjaśniłam cel powrotu do przeszłości (przypomnienie Scrooge’owi, jaki był dawniej, obudzenie uczuć, początek przemiany).",
+            "points": 1
+          },
+          {
+            "text": "Opisałam jedną scenę z przeszłości zgodnie z treścią lektury.",
+            "points": 1
+          }
+        ],
+        "altAnswers": [
+          "Inne sceny z wędrówki z pierwszym duchem: mały Ebenezer sam w szkole w czasie świąt, gdy wszyscy rozjechali się do domów; siostra Fan, która przyjeżdża, by zabrać brata do domu; wesoły bal wigilijny u pana Fezziwiga, u którego Scrooge terminował; Bella po latach jako szczęśliwa żona i matka."
+        ],
+        "explanation": "Zadanie łączy się z tematem arkusza: u Dickensa przeszłość nie służy rozpamiętywaniu, ale zmianie. Uwaga na błędy rzeczowe: duchy były trzy (oprócz zjawy Marleya), a sceny z rodziną Cratchitów i z własnym grobem Scrooge ogląda dopiero z drugim i trzecim duchem, nie w podróży do przeszłości.",
+        "difficulty": 2,
+        "tags": [
+          "przemiana-bohatera",
+          "przeszlosc"
+        ],
+        "lektury": [
+          "opowiesc-wigilijna"
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z09",
+        "type": "true_false",
+        "subtopic": "lektura-hobbit",
+        "stimulus": {
+          "kind": "opis_obrazu",
+          "title": "Ilustracja do lektury – opis",
+          "text": "Ilustracja przedstawia porośnięte trawą zbocze wzgórza, w które wbudowano idealnie okrągłe, zielone drzwi z błyszczącą mosiężną gałką pośrodku. Obok drzwi widać okrągłe okienko. Przed wejściem tłoczą się niscy, pulchni mieszkańcy okolicy; niektórzy wynoszą z domu krzesła, zegar i naczynia. Na drzwiach wisi duża kartka z napisem LICYTACJA. Na ścieżce prowadzącej do drzwi stoi niewysoki przybysz w zakurzonym płaszczu z kapturem, z kucykiem objuczonym dwiema skrzynkami, i ze zdumieniem patrzy na to, co się dzieje."
+        },
+        "prompt": "Opis przedstawia ilustrację do jednej z lektur obowiązkowych. Na podstawie opisu i znajomości lektury oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+        "statements": [
+          {
+            "text": "Ilustracja przedstawia powrót Bilba Bagginsa z wyprawy: sąsiedzi uznali go za zmarłego i sprzedawali jego dobytek.",
+            "answer": true
+          },
+          {
+            "text": "Po powrocie bohater zerwał wszelkie kontakty z elfami i krasnoludami, by odzyskać szacunek sąsiadów.",
+            "answer": false
+          }
+        ],
+        "explanation": "Gdy Bilbo wrócił do domu, trwała licytacja jego rzeczy, bo sądzono, że zginął. Stracił wtedy dobrą opinię wśród sąsiadów, ale wcale się tym nie przejmował: pisał wiersze, odwiedzał elfy, a po latach gościł Gandalfa i krasnoluda Balina. Przemiana bohatera – od statecznego hobbita do kogoś, kto ceni przygodę i przyjaźń – to sens podtytułu *Tam i z powrotem*.",
+        "difficulty": 2,
+        "tags": [
+          "tekst-kultury",
+          "zakonczenie-lektury"
+        ],
+        "lektury": [
+          "hobbit"
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z10",
+        "type": "find_error",
+        "subtopic": "jezyk-ortografia",
+        "prompt": "We fragmencie uczniowskiego wypracowania są trzy błędy ortograficzne. Zaznacz błędnie zapisane wyrazy.",
+        "text": "[[Bochater|Bohater]] „Opowieści wigilijnej” [[niechciał|nie chciał]] wracać do wspomnień, ale pierwszy z duchów pokazał mu dawne święta. Dopiero wtedy Scrooge zrozumiał, że [[wogóle|w ogóle]] nie pamiętał już, jak bardzo był kiedyś szczęśliwy.",
+        "explanation": "*Bohater* piszemy przez *h* – to wyraz do zapamiętania, bez wymiany. Partykułę *nie* z czasownikami piszemy rozdzielnie: *nie chciał*. *W ogóle* to wyrażenie przyimkowe, pisane zawsze rozdzielnie, tak jak *na pewno* czy *od razu*. Tytuł utworu w cudzysłowie jest zapisany poprawnie – wielką literą tylko pierwszy wyraz.",
+        "difficulty": 1,
+        "tags": [
+          "h-ch",
+          "nie-z-czasownikami",
+          "wyrazenia-przyimkowe"
+        ],
+        "lektury": [
+          "opowiesc-wigilijna"
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z11",
+        "type": "inline_choice",
+        "subtopic": "jezyk-slowniki",
+        "stimulus": {
+          "kind": "haslo_slownikowe",
+          "title": "Hasło słownikowe",
+          "text": "**nostalgia** [gr. *nóstos* ‘powrót do domu’ + *álgos* ‘ból’] *ż* I, *DCMs.* -ii, *blm* – tęsknota za krajem ojczystym, za przeszłością lub za czymś, co minęło: *Nostalgia za dzieciństwem.*",
+          "source": "Hasło opracowane na potrzeby zadania"
+        },
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź w każdej luce.",
+        "text": "Przytoczone hasło najprawdopodobniej pochodzi ze słownika {{1}}, ponieważ zawiera {{2}}.",
+        "gaps": [
+          {
+            "id": "1",
+            "options": [
+              "frazeologicznego",
+              "wyrazów obcych"
+            ],
+            "answer": "wyrazów obcych"
+          },
+          {
+            "id": "2",
+            "options": [
+              "informację o pochodzeniu wyrazu z języka greckiego",
+              "przykłady związków frazeologicznych z tym wyrazem"
+            ],
+            "answer": "informację o pochodzeniu wyrazu z języka greckiego"
+          }
+        ],
+        "explanation": "Słownik wyrazów obcych objaśnia wyrazy zapożyczone i podaje ich pochodzenie – tu greckie źródła słowa *nostalgia* w nawiasie kwadratowym. Słownik frazeologiczny objaśnia stałe związki wyrazowe (np. *mieć muchy w nosie*), a nie pojedyncze wyrazy; przykład *nostalgia za dzieciństwem* to zwykłe połączenie wyrazów, nie frazeologizm.",
+        "difficulty": 2,
+        "tags": [
+          "rodzaje-slownikow",
+          "zapozyczenia"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2025"
+      }
+    },
+    {
+      "number": "12",
+      "passageId": "egzamin-probny-2-tekst-2",
+      "points": 2,
+      "scoring": "proportional",
+      "exercise": {
+        "id": "egzamin-probny-2-z12",
+        "type": "matching",
+        "subtopic": "czytanie-tekst-nieliteracki",
+        "prompt": "Z podanych pytań wybierz te, na które odpowiedzi zawarto we wskazanych akapitach tekstu *Czy kiedyś naprawdę było lepiej?*. Każdemu akapitowi przyporządkuj jedno pytanie. Dwa pytania zostały podane dodatkowo i nie pasują do żadnego akapitu.",
+        "leftTitle": "Akapit",
+        "rightTitle": "Pytanie",
+        "left": [
+          {
+            "id": "1",
+            "text": "Akapit 2."
+          },
+          {
+            "id": "2",
+            "text": "Akapit 3."
+          },
+          {
+            "id": "3",
+            "text": "Akapit 5."
+          }
+        ],
+        "right": [
+          {
+            "id": "A",
+            "text": "Dlaczego starsi ludzie często idealizują czasy swojej młodości?"
+          },
+          {
+            "id": "B",
+            "text": "Jakie korzyści może przynieść nostalgia?"
+          },
+          {
+            "id": "C",
+            "text": "W jaki sposób pamięć zmienia nasze wspomnienia?"
+          },
+          {
+            "id": "D",
+            "text": "Do czego prowadzi przekonanie, że najlepsze czasy już minęły?"
+          },
+          {
+            "id": "E",
+            "text": "Jak długo ludzie narzekają na młodsze pokolenia?"
+          }
+        ],
+        "answer": {
+          "1": "C",
+          "2": "A",
+          "3": "D"
+        },
+        "explanation": "Akapit 2. tłumaczy, że pamięć upiększa wspomnienia, a przykre emocje słabną szybciej (C). Akapit 3. wyjaśnia, że tęsknota za dawnymi czasami to często tęsknota za własną młodością (A). Akapit 5. pokazuje skutki życia przeszłością: rezygnację z wysiłku i odrzucanie nowości (D). Pytanie B dotyczy akapitu 4., a E – akapitu 1.",
+        "difficulty": 2,
+        "tags": [
+          "pytania-do-akapitow"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 11"
+      }
+    },
+    {
+      "number": "13",
+      "passageId": "egzamin-probny-2-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z13",
+        "type": "single_choice",
+        "subtopic": "czytanie-tekst-nieliteracki",
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nZdanie *Tęskni nie tyle za epoką, ile za sobą sprzed lat* (akapit 3.) oznacza, że",
+        "options": [
+          {
+            "id": "A",
+            "text": "dziadek źle pamięta czasy swojej młodości."
+          },
+          {
+            "id": "B",
+            "text": "w tęsknocie za dawnymi czasami kryje się żal za utraconą młodością."
+          },
+          {
+            "id": "C",
+            "text": "dziadek żałuje, że nie urodził się w innej epoce."
+          },
+          {
+            "id": "D",
+            "text": "starsi ludzie nie interesują się historią swojej epoki."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Konstrukcja *nie tyle…, ile…* wskazuje, co jest ważniejsze: dziadek tęskni bardziej za sobą – młodym, zdrowym i pełnym planów – niż za samymi czasami. Odpowiedź A łączy się z akapitem 2., ale nie wynika z tego zdania. Odpowiedź C zmienia sens: dziadek tęskni za epoką, w której żył, a nie za inną.",
+        "difficulty": 2,
+        "tags": [
+          "znaczenie-zdania",
+          "nie-tyle-ile"
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "passageId": "egzamin-probny-2-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z14",
+        "type": "true_false",
+        "subtopic": "czytanie-porownanie-tekstow",
+        "prompt": "Na podstawie wiersza Adama Asnyka i tekstu *Czy kiedyś naprawdę było lepiej?* oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+        "statements": [
+          {
+            "text": "Zarówno autor tekstu, jak i podmiot liryczny wiersza przestrzegają przed życiem przeszłością.",
+            "answer": true
+          },
+          {
+            "text": "Autor tekstu, podobnie jak podmiot liryczny wiersza, ocenia wspominanie przeszłości wyłącznie negatywnie.",
+            "answer": false
+          }
+        ],
+        "explanation": "Oba teksty zachęcają, by nie zamykać się w przeszłości: Asnyk wzywa, by *z Żywymi naprzód iść*, a autor artykułu pisze, że pamięć nie może *zastępować nam życia*. Autor tekstu dostrzega jednak dobre strony nostalgii (akapit 4.: poprawia nastrój, dodaje otuchy, wzmacnia więzi), więc jego ocena nie jest wyłącznie negatywna.",
+        "difficulty": 3,
+        "tags": [
+          "porownanie-tekstow",
+          "opinia-autora"
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "passageId": "egzamin-probny-2-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z15",
+        "type": "open_answer",
+        "subtopic": "czytanie-interpretacja",
+        "prompt": "Autor pisze, że warto traktować przeszłość *jak album, a nie jak dom* (akapit 6.). Wyjaśnij, na czym polega różnica między tymi dwoma sposobami traktowania przeszłości.",
+        "modelAnswer": "Przeszłość traktowana jak album to wspomnienia, do których chętnie się wraca, ale tylko na chwilę – potem żyje się dalej w teraźniejszości. Przeszłość traktowana jak dom to taka, w której się „mieszka”: człowiek stale w niej przebywa myślami, ucieka do niej przed teraźniejszością i przestaje działać.",
+        "rubric": [
+          {
+            "text": "Wyjaśniłam obie części porównania: album – okazjonalne, przyjemne wracanie do wspomnień; dom – ciągłe życie przeszłością zamiast teraźniejszością.",
+            "points": 1
+          }
+        ],
+        "explanation": "Porównanie opiera się na tym, jak korzystamy z obu przedmiotów: albumu używamy od czasu do czasu, a w domu przebywamy stale. Odpowiedź wyjaśniająca tylko jedną część porównania jest niepełna. Myśl ta rozwija zdanie z akapitu 4. o przeszłości jako *kryjówce przed teraźniejszością*.",
+        "difficulty": 2,
+        "tags": [
+          "przenosnia",
+          "interpretacja-porownania"
+        ]
+      }
+    },
+    {
+      "number": "16.1",
+      "passageId": "egzamin-probny-2-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z16a",
+        "type": "inline_choice",
+        "subtopic": "jezyk-skladnia",
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź w każdej luce.",
+        "text": "Wypowiedzenie *Nasza pamięć nie działa jak kamera, która wiernie zapisuje obraz* (akapit 2.) jest zdaniem {{1}}, ponieważ {{2}}.",
+        "gaps": [
+          {
+            "id": "1",
+            "options": [
+              "pojedynczym",
+              "złożonym"
+            ],
+            "answer": "złożonym"
+          },
+          {
+            "id": "2",
+            "options": [
+              "ma trzy orzeczenia, bo porównanie jak kamera tworzy osobne zdanie",
+              "ma dwa orzeczenia: działa i zapisuje"
+            ],
+            "answer": "ma dwa orzeczenia: działa i zapisuje"
+          }
+        ],
+        "explanation": "Liczba zdań składowych równa się liczbie orzeczeń. Są tu dwa: *działa* i *zapisuje*, więc wypowiedzenie jest zdaniem złożonym (podrzędnie, z podrzędnym przydawkowym *która wiernie zapisuje obraz*). Wyrażenie porównawcze *jak kamera* nie ma orzeczenia, więc nie jest osobnym zdaniem i nie oddziela się go przecinkiem.",
+        "difficulty": 2,
+        "tags": [
+          "zdanie-zlozone",
+          "liczenie-orzeczen"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 8.1"
+      }
+    },
+    {
+      "number": "16.2",
+      "passageId": "egzamin-probny-2-tekst-2",
+      "points": 2,
+      "exercise": {
+        "id": "egzamin-probny-2-z16b",
+        "type": "open_answer",
+        "subtopic": "jezyk-skladnia",
+        "prompt": "Połącz podane zdania pojedyncze w jedno zdanie wielokrotnie złożone. Użyj dwóch różnych spójników spośród podanych: *ale*, *ponieważ*, *więc*, *że*. Nie zmieniaj sensu wypowiedzi.\n\n*Dziadek często wspomina swoją młodość. Wspomnienia poprawiają mu nastrój. Dziadek nie chce jednak wracać do dawnych czasów.*\n\nUwaga: w ocenie będzie brana pod uwagę poprawność językowa i interpunkcyjna.",
+        "modelAnswer": "Dziadek często wspomina swoją młodość, ponieważ wspomnienia poprawiają mu nastrój, ale nie chce wracać do dawnych czasów.",
+        "rubric": [
+          {
+            "text": "Utworzyłam jedno zdanie wielokrotnie złożone (trzy zdania składowe), użyłam dwóch różnych spójników z podanych i zachowałam sens wypowiedzi.",
+            "points": 1
+          },
+          {
+            "text": "Moje zdanie jest poprawne językowo i interpunkcyjnie: przecinki stoją przed spójnikami, nie powtórzyłam niepotrzebnie podmiotu ani nie zostawiłam zbędnego *jednak* obok *ale*.",
+            "points": 1
+          }
+        ],
+        "altAnswers": [
+          "Wspomnienia poprawiają dziadkowi nastrój, więc często wspomina swoją młodość, ale nie chce wracać do dawnych czasów."
+        ],
+        "explanation": "Trzy zdania pojedyncze dają trzy orzeczenia, więc powstaje zdanie wielokrotnie złożone. Typowe błędy: połączenie *ale jednak* (dwa wyrazy o tym samym znaczeniu), brak przecinka przed *ponieważ* lub *ale*, zmiana sensu (np. *Dziadek nie chce wracać do dawnych czasów, ponieważ wspomnienia poprawiają mu nastrój* – to fałszywa zależność przyczynowa).",
+        "difficulty": 3,
+        "tags": [
+          "zdanie-wielokrotnie-zlozone",
+          "przeksztalcanie-zdan",
+          "przecinek"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 8.2"
+      }
+    },
+    {
+      "number": "17",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-2-z17",
+        "type": "insert_punctuation",
+        "subtopic": "jezyk-interpunkcja",
+        "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+        "text": "Podmiot liryczny{,} zwracając się do ludzi przywiązanych do przeszłości{,} przekonuje{,} że świat i tak pójdzie swoją drogą. Wzywa też do działania i nie pozostawia adresatom złudzeń.",
+        "explanation": "Imiesłowowy równoważnik zdania wtrącony w środek zdania (*zwracając się do ludzi przywiązanych do przeszłości*) oddzielamy przecinkami z obu stron – najczęstszy błąd to postawienie tylko jednego. Trzeci przecinek stoi przed *że*, które wprowadza zdanie podrzędne. Przed *i* łączącym zdania współrzędne (*Wzywa… i nie pozostawia…*) przecinka nie stawiamy.",
+        "difficulty": 3,
+        "tags": [
+          "przecinek",
+          "imieslowowy-rownowaznik-zdania",
+          "wtracenie"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+      }
+    },
+    {
+      "number": "18",
+      "points": 3,
+      "exercise": {
+        "id": "egzamin-probny-2-z18",
+        "type": "open_answer",
+        "subtopic": "forma-uzytkowa",
+        "prompt": "Twoja klasa przygotowuje spotkanie *Kiedyś i dziś*, na którym dziadkowie uczniów opowiedzą o swoim dzieciństwie, a uczniowie pokażą im współczesne sposoby nauki i zabawy. Zredaguj zaproszenie na to spotkanie skierowane do dziadków uczniów. Zachęć do udziału w spotkaniu, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do tematyki spotkania.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+        "modelAnswer": "**ZAPROSZENIE**\n\nDrodzy Dziadkowie!\n\nUczniowie klasy 8b serdecznie zapraszają na spotkanie *Kiedyś i dziś*, które odbędzie się w piątek 17 kwietnia o godz. 16.00 w auli naszej szkoły.\n\nBardzo chcemy usłyszeć, jak wyglądało Wasze dzieciństwo, w co się bawiliście i jak się uczyliście – Wasze wspomnienia to żywa historia, której nie znajdziemy w żadnym podręczniku. W zamian pokażemy Wam, jak dziś korzystamy z wiedzy i jak się bawimy, a także poczęstujemy ciastem upieczonym według Waszych przepisów.\n\nCzekamy na Was!\n\nUczniowie klasy 8b",
+        "rubric": [
+          {
+            "text": "Moje zaproszenie zawiera wszystkie pięć elementów: kto zaprasza, kogo, na co, kiedy i gdzie.",
+            "points": 1
+          },
+          {
+            "text": "Użyłam dwóch różnych argumentów zachęcających do udziału, a co najmniej jeden z nich nawiązuje do tematyki spotkania (dawniej i dziś).",
+            "points": 1
+          },
+          {
+            "text": "W całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne.",
+            "points": 1
+          }
+        ],
+        "explanation": "Zaproszenie ocenia się tak jak ogłoszenie: 2 punkty za treść i formę (pięć elementów oraz dwa argumenty, w tym jeden związany z tematem), 1 punkt za poprawność. W zaproszeniu zaimki i formy grzecznościowe odnoszące się do adresata (*Wasze*, *Was*) zwyczajowo piszemy wielką literą. Częsty błąd to pominięcie nadawcy na końcu tekstu.",
+        "difficulty": 2,
+        "tags": [
+          "zaproszenie",
+          "argumentowanie"
+        ],
+        "minWords": 40,
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 17"
+      }
+    }
+  ],
+  "essayTopics": [
+    {
+      "id": "egzamin-probny-2-temat-1",
+      "form": "przemowienie",
+      "prompt": "Napisz przemówienie skierowane do swoich rówieśników, w którym przekonasz ich, że zmiany – choć często są trudne – mogą wyjść człowiekowi na dobre. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam przemówienie: jest zwrot do adresatów na początku i bezpośrednie zwroty do słuchaczy w tekście.",
+        "Przekonuję, że zmiany – choć trudne – mogą wyjść człowiekowi na dobre; cała praca dotyczy tego problemu.",
+        "Odwołałam się do wybranej lektury obowiązkowej.",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "przemiana-bohatera",
+        "dojrzewanie",
+        "podroz"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Bolesna konfrontacja z przeszłością i przyszłością zmienia Scrooge’a w hojnego, życzliwego człowieka."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Bilbo niechętnie porzuca wygodną norkę, a wyprawa czyni z niego odważnego, mądrego i lojalnego hobbita."
+        },
+        {
+          "lektura": "opowiesci-z-narnii",
+          "why": "Edmund po zdradzie i doświadczeniu niewoli u Białej Czarownicy przechodzi przemianę i staje się dzielnym, sprawiedliwym królem."
+        },
+        {
+          "lektura": "quo-vadis",
+          "why": "Winicjusz pod wpływem miłości do Ligii i zetknięcia z chrześcijanami z porywczego patrycjusza staje się człowiekiem łagodnym i wyrozumiałym."
+        }
+      ],
+      "planHints": [
+        "Zacznij od zwrotu do słuchaczy i pytania retorycznego, np. o to, czy ktoś lubi przeprowadzki albo zmianę szkoły.",
+        "Argument 1: zmiana pozwala odkryć w sobie cechy, o których nie wiedzieliśmy (przykład: Bilbo w *Hobbicie*).",
+        "Argument 2: trudne doświadczenie może skłonić do naprawienia błędów i stać się początkiem lepszego życia (przykład: Scrooge lub Edmund).",
+        "Możesz przywołać kontrargument (zmiany budzą lęk) i go odeprzeć, nawiązując np. do wiersza Asnyka.",
+        "Zakończ apelem do słuchaczy – przemówienie ma ich do czegoś przekonać."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "egzamin-probny-2-temat-2",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o tym, jak bohater wybranej lektury obowiązkowej trafił na jeden dzień do współczesnego świata. Najbardziej zaskoczyło go coś, co dla Ciebie jest zupełnie zwyczajne. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie: narracja jest konsekwentna, a wydarzenia ułożone w logicznym porządku.",
+        "Bohater lektury obowiązkowej trafia na jeden dzień do współczesnego świata.",
+        "Pokazałam, co go najbardziej zaskoczyło, choć dla mnie jest zwyczajne.",
+        "Wykorzystałam wiedzę o lekturze twórczo i bez błędów rzeczowych."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": false,
+      "motifs": [
+        "podroz",
+        "tradycja-i-obyczaj"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "zemsta",
+          "why": "Cześnik albo Papkin we współczesnym mieście to gotowy materiał na komizm sytuacyjny i językowy – np. Cześnik dyktujący SMS-a."
+        },
+        {
+          "lektura": "pan-tadeusz",
+          "why": "Gerwazy lub Wojski zderzeni ze współczesnością mogą bronić staropolskich obyczajów – i odkryć, że część z nich przetrwała."
+        },
+        {
+          "lektura": "latarnik",
+          "why": "Skawiński zobaczyłby zautomatyzowaną latarnię i nawigację satelitarną – to okazja do refleksji o samotności i tęsknocie."
+        },
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Mały Książę dziwiłby się dorosłym zapatrzonym w ekrany – jego naiwne pytania mogą odsłonić absurdy współczesności."
+        }
+      ],
+      "planHints": [
+        "Bohater powinien zachowywać się i mówić tak, jak w lekturze – jego zaskoczenie wynika z tego, kim jest i skąd przybywa.",
+        "Zaplanuj co najmniej sześć elementów twórczych: np. opis miejsca, dialog, monolog wewnętrzny bohatera, zwrot akcji, punkt kulminacyjny, puentę.",
+        "Wykorzystaj komizm albo refleksję – wybierz jedną tonację i trzymaj się jej konsekwentnie.",
+        "Nie streszczaj lektury; nawiązania do niej wplataj we wspomnienia i wypowiedzi bohatera.",
+        "Puenta może pokazać, co bohater (albo narrator) zrozumiał dzięki temu spotkaniu."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

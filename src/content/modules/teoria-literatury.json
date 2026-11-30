@@ -1,0 +1,4024 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "teoria-literatury",
+  "title": "Teoria literatury i analiza wiersza",
+  "description": "Rodzaje i gatunki literackie, środki stylistyczne i ich funkcje, budowa wiersza, narrator i podmiot liryczny oraz analiza wierszy krok po kroku.",
+  "area": "literackie",
+  "order": 5,
+  "subtopics": [
+    {
+      "id": "rodzaje-literackie",
+      "title": "Epika, liryka, dramat"
+    },
+    {
+      "id": "gatunki-epickie",
+      "title": "Gatunki epickie"
+    },
+    {
+      "id": "gatunki-liryczne",
+      "title": "Gatunki liryczne i ballada"
+    },
+    {
+      "id": "gatunki-dramatyczne-i-budowa-dramatu",
+      "title": "Dramat: komedia, tragedia, budowa"
+    },
+    {
+      "id": "srodki-stylistyczne",
+      "title": "Środki stylistyczne i ich funkcje"
+    },
+    {
+      "id": "budowa-wiersza",
+      "title": "Budowa wiersza"
+    },
+    {
+      "id": "narracja-i-swiat-przedstawiony",
+      "title": "Narrator i świat przedstawiony"
+    },
+    {
+      "id": "podmiot-liryczny-i-sytuacja-liryczna",
+      "title": "Podmiot liryczny, adresat, sytuacja liryczna"
+    },
+    {
+      "id": "komizm-ironia-symbol-alegoria",
+      "title": "Komizm, ironia, symbol, alegoria"
+    },
+    {
+      "id": "analiza-wiersza",
+      "title": "Analiza i interpretacja wiersza"
+    },
+    {
+      "id": "konteksty",
+      "title": "Konteksty i nawiązania"
+    }
+  ],
+  "theory": [
+    {
+      "id": "teoria-literatury-t01",
+      "subtopic": "rodzaje-literackie",
+      "title": "Epika, liryka, dramat – jak je rozpoznać",
+      "body": "## Trzy rodzaje literackie\n\n| Rodzaj | Kto mówi? | Co dominuje? | Przykłady |\n|---|---|---|---|\n| epika | narrator | fabuła – opowieść o zdarzeniach | *Latarnik*, *Kamienie na szaniec*, *Pan Tadeusz* |\n| liryka | podmiot liryczny | uczucia, przeżycia, refleksje | *Treny*, fraszki, *Rota* |\n| dramat | postacie (dialogi, monologi) | akcja przeznaczona do wystawienia na scenie | *Zemsta*, *Balladyna*, *Dziady cz. II* |\n\n- O rodzaju decyduje **sposób przedstawienia świata**, a nie to, czy tekst jest pisany wierszem. *Pan Tadeusz* jest pisany wierszem, ale to epika – ma narratora i rozbudowaną fabułę.\n- W dramacie nie ma narratora: tekst główny to wypowiedzi postaci, a uwagi autora to **didaskalia**.\n- Liryka nie potrzebuje fabuły – wystarczy sytuacja, w której ktoś wyraża uczucia lub przemyślenia.\n\n> Ballada łączy cechy wszystkich trzech rodzajów, dlatego nazywa się ją gatunkiem synkretycznym (mieszanym).",
+      "pitfalls": [
+        "Wiersz to nie to samo co liryka. *Pan Tadeusz* i bajki Krasickiego są pisane wierszem, a jednak mają narratora i fabułę – to epika.",
+        "Rodzaj (epika, liryka, dramat) to szersza kategoria niż gatunek (np. nowela, fraszka, komedia). Każdy gatunek należy do jakiegoś rodzaju."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t02",
+      "subtopic": "gatunki-epickie",
+      "title": "Gatunki epickie – od baśni do epopei",
+      "body": "- **Baśń** – fantastyka, walka dobra ze złem, nieokreślony czas i miejsce akcji, szczęśliwe zakończenie.\n- **Legenda** – opowieść związana z postacią historyczną, miejscem lub wydarzeniem; prawda miesza się w niej z fikcją (*legenda o Wandzie*).\n- **Mit** – opowieść o bogach i herosach, wyjaśniająca powstanie świata i zjawisk (*mit o Prometeuszu*).\n- **Przypowieść** – prosta historia z ukrytym, ogólnym przesłaniem moralnym, które trzeba odczytać przenośnie (*przypowieść o talentach*).\n- **Bajka** – krótki utwór, najczęściej wierszem; zwierzęta uosabiają ludzkie cechy; zawiera **morał**.\n- **Opowiadanie** – krótki utwór prozą, niewielu bohaterów, prosta fabuła.\n- **Nowela** – zwarta budowa, jeden wątek, wyraźny **punkt kulminacyjny** (*Latarnik*).\n- **Powieść** – rozbudowana fabuła, wiele wątków i postaci; odmiany: historyczna (*Quo vadis*), obyczajowa, przygodowa, fantasy (*Hobbit*), fantastycznonaukowa, detektywistyczna.\n- **Epopeja** – obszerny utwór wierszem ukazujący losy całej społeczności na tle przełomowych wydarzeń historycznych; rozpoczyna się **inwokacją** (*Pan Tadeusz*).",
+      "pitfalls": [
+        "Nowela i opowiadanie są krótkie, ale nowelę wyróżnia zwarta kompozycja z wyraźnym punktem kulminacyjnym – w *Latarniku* jest nim noc, w której zaczytany Skawiński nie zapala latarni.",
+        "Mit opowiada o bogach i początkach świata, legenda – o postaciach i miejscach z dziejów danego narodu.",
+        "Morał bajki nie zawsze stoi na końcu: w *Kruku i lisie* Krasicki umieścił go na początku."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t03",
+      "subtopic": "gatunki-liryczne",
+      "title": "Fraszka, pieśń, tren, hymn, sonet",
+      "body": "- **Fraszka** – krótki utwór, żartobliwy albo refleksyjny, często zakończony puentą (Kochanowski: *Na lipę*, *Na zdrowie*).\n- **Pieśń** – utwór o regularnej budowie stroficznej, często wyrażający refleksję o życiu i wartościach; bywa przeznaczona do śpiewu.\n- **Tren** – utwór żałobny: wyraża żal po zmarłym, wspomina go i chwali jego zalety (Kochanowski, *Treny* – po śmierci córki Urszulki).\n- **Hymn** – uroczysty, podniosły utwór wyrażający cześć dla Boga, ojczyzny lub ważnej idei (pieśń Kochanowskiego *Czego chcesz od nas, Panie…*; *Mazurek Dąbrowskiego* – hymn państwowy).\n- **Sonet** – 14 wersów: dwie strofy czterowersowe i dwie trzywersowe; zwykle część opisowa, potem refleksyjna (*Stepy akermańskie*).\n- **Elegia** – utwór o smutnym, refleksyjnym nastroju, mówiący o stracie lub przemijaniu.\n\n## Ballada\n\nŁączy cechy trzech rodzajów: **epiki** (narrator, fabuła), **liryki** (wersy, rymy, nastrój, emocje) i **dramatu** (dialogi). Typowe są fantastyka, tajemnicza przyroda i ludowa wiara, że wina zostanie ukarana (Mickiewicz, *Świtezianka*).",
+      "pitfalls": [
+        "Fraszka nie musi być zabawna – *Na zdrowie* jest fraszką refleksyjną.",
+        "Na egzaminie samo nazwanie gatunku nie wystarcza – trzeba wskazać jego cechy w konkretnym tekście."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t04",
+      "subtopic": "gatunki-dramatyczne-i-budowa-dramatu",
+      "title": "Komedia, tragedia i budowa dramatu",
+      "body": "## Budowa dramatu\n\n- **Akt** – największa część dramatu (*Zemsta* ma cztery akty, *Balladyna* – pięć).\n- **Scena** – mniejsza część aktu; zwykle zmienia się wtedy, gdy postacie wchodzą lub wychodzą.\n- **Tekst główny** – wypowiedzi postaci: **dialogi** (rozmowy) i **monologi** (dłuższe wypowiedzi jednej postaci). Pojedyncza wypowiedź postaci to **kwestia**.\n- **Didaskalia** (tekst poboczny) – wskazówki autora dla reżysera i aktorów: miejsce akcji, wygląd postaci, gesty, sposób mówienia.\n\n> *Cześnik w białym żupanie, bez pasa i w szlafmycy siedzi przy stole […], okulary na nosie, czyta papiery* – didaskalia z początku *Zemsty*.\n\n## Gatunki\n\n- **Komedia** – zabawne postacie i sytuacje, ośmieszanie ludzkich wad, szczęśliwe zakończenie (*Zemsta*: spór o mur kończy się zgodą i ślubem Wacława z Klarą).\n- **Tragedia** – bohater uwikłany w konflikt, który prowadzi do klęski; wina i kara, poważny nastrój (*Balladyna* – w podtytule: tragedia w pięciu aktach).",
+      "pitfalls": [
+        "W dramacie nie ma narratora. Opis miejsca czy wyglądu postaci to didaskalia, a nie słowa narratora.",
+        "Nie każdy dramat dzieli się na akty – *Dziady cz. II* nie mają podziału na akty ani sceny."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t05",
+      "subtopic": "srodki-stylistyczne",
+      "title": "Środki stylistyczne – obrazowanie",
+      "body": "| Środek | Na czym polega | Przykład |\n|---|---|---|\n| epitet | określenie rzeczownika, które nadaje mu wyrazistość | *złoty róg*, *sinej Świtezi wody* |\n| porównanie | zestawienie dwóch zjawisk za pomocą *jak, jakby, niby, niczym, jako* | *Wóz nurza się w zieloność i jak łódka brodzi* |\n| przenośnia (metafora) | połączenie wyrazów, które razem zyskują nowe, niedosłowne znaczenie | *suchego przestwór oceanu* (= step) |\n| uosobienie (personifikacja) | nadanie zwierzętom, roślinom, przedmiotom, zjawiskom cech **ludzkich** | lipa, która mówi do gościa i coś mu przyrzeka |\n| ożywienie (animizacja) | nadanie przedmiotom lub zjawiskom cech **istot żywych**, ale nie typowo ludzkich | *wiatr wył i drapał w okiennice* |\n| wyrazy dźwiękonaśladowcze | naśladują dźwięki | *szumi*, *plusk*, *bzyczy* |\n| zdrobnienie / zgrubienie | wyraz z formantem nadającym odcień czułości / lekceważenia | *syneczku* / *psisko* |\n| neologizm | nowo utworzony wyraz | wyrazy wymyślone przez poetę |\n\nKażdy środek **nazywasz i określasz jego funkcję**: co dzięki niemu widzimy, słyszymy lub czujemy?",
+      "pitfalls": [
+        "Porównanie ma wyraz porównujący (*jak, niby, jakby*), przenośnia – nie ma go.",
+        "Uosobienie: cechy człowieka (mówi, myśli, przyrzeka, płacze). Ożywienie: cechy zwierzęcia lub istoty żywej (wyje, biegnie, oddycha)."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t06",
+      "subtopic": "srodki-stylistyczne",
+      "title": "Środki stylistyczne – zwroty, powtórzenia i funkcje",
+      "body": "- **Apostrofa** – bezpośredni, uroczysty zwrot do osoby, rzeczy, idei: *Litwo! Ojczyzno moja!*\n- **Inwokacja** – apostrofa rozpoczynająca utwór (zwłaszcza epopeję), często z prośbą o natchnienie lub pomoc.\n- **Pytanie retoryczne** – pytanie, na które nie oczekuje się odpowiedzi; skłania do refleksji: *Czy to jest przyjaźń? czy to jest kochanie?*\n- **Powtórzenie** – ten sam wyraz lub zwrot użyty kilka razy; gdy stoi na początku kolejnych wersów, nazywamy je **anaforą** (*Prócz…*, *Prócz…*).\n- **Wyliczenie** – nagromadzenie wyrazów tego samego rodzaju: *Perły, kamienie, / Także wiek młody*.\n- **Wykrzyknienie** – zdanie wyrażające silne emocje: *Stójmy! – Jak cicho!*\n\n## Typowe funkcje\n\nobrazowanie (plastyczność opisu) • wyrażenie emocji podmiotu • budowanie nastroju • podkreślenie ważnej myśli • wywołanie wrażeń słuchowych • kontakt z adresatem • komizm.\n\n> Wzór odpowiedzi: **nazwa** + **przykład z tekstu** + **funkcja w tym utworze**.",
+      "pitfalls": [
+        "Każda inwokacja jest apostrofą, ale nie każda apostrofa jest inwokacją.",
+        "Epitet to pojęcie ze stylistyki, a przydawka – z nauki o zdaniu. W wyrażeniu *złoty róg* wyraz *złoty* jest jednocześnie epitetem i przydawką.",
+        "Funkcja ogólna („ozdabia tekst”) nie daje punktu – trzeba powiedzieć, co środek robi w tym konkretnym wierszu."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t07",
+      "subtopic": "budowa-wiersza",
+      "title": "Wers, strofa, rym, rytm",
+      "body": "- **Wers** – pojedyncza linijka wiersza. **Strofa** (zwrotka) – grupa wersów wyodrębniona graficznie: dwuwiersz, tercyna (3 wersy), czterowiersz (4 wersy).\n- **Refren** – wers lub grupa wersów powtarzana w stałym miejscu, np. *Tak nam dopomóż Bóg!* w *Rocie*.\n- **Rym** – współbrzmienie zakończeń wersów. Układy: **parzysty** (aabb), **krzyżowy** (abab), **okalający** (abba).\n- **Rym żeński** – akcent pada na przedostatnią sylabę rymujących się wyrazów (*zdrowie – dowie*). **Rym męski** – akcent pada na ostatnią sylabę, najczęściej w wyrazach jednosylabowych (*ród – lud*).\n- **Rytm** – regularne powtarzanie się elementów: jednakowej liczby sylab w wersach, akcentów, średniówki.\n- **Średniówka** – stała przerwa w dłuższym wersie; w trzynastozgłoskowcu pada po 7. sylabie (*Litwo! Ojczyzno moja! / ty jesteś jak zdrowie*).\n- **Wiersz regularny** ma stałą liczbę sylab i rymy; **wiersz wolny** – wersy różnej długości, często bez rymów.\n\n> Sylab w wyrazie jest tyle, ile samogłosek; *i* przed samogłoską oznacza zwykle tylko zmiękczenie: *nie-bo* (2 sylaby).",
+      "pitfalls": [
+        "Rymy wyznaczasz literami według zakończeń wersów, a nie według strof: abab to rym krzyżowy nawet wtedy, gdy strofa ma więcej wersów.",
+        "Licząc sylaby, nie licz przyimków bez samogłoski (*z*, *w*) jako osobnych sylab."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t08",
+      "subtopic": "narracja-i-swiat-przedstawiony",
+      "title": "Narrator i rodzaje narracji",
+      "body": "**Narrator** to wykreowana w utworze osoba, która opowiada o zdarzeniach. Nie jest autorem!\n\n| Narracja | Cechy | Przykład |\n|---|---|---|\n| trzecioosobowa | narrator stoi poza światem przedstawionym; często jest **wszechwiedzący** – zna myśli i uczucia postaci, ich przeszłość i przyszłość | *Latarnik*, *Quo vadis* |\n| pierwszoosobowa | narrator jest **bohaterem lub świadkiem** zdarzeń; wie tylko tyle, ile sam przeżył i zobaczył; relacja bywa subiektywna i emocjonalna | *Akademia Pana Kleksa* (Adaś Niezgódka), *Reduta Ordona* (adiutant) |\n\n- Narrator może **komentować** zdarzenia i zwracać się do czytelnika – tak robi np. narrator *Hobbita*.\n- Wypowiedzi postaci narrator przytacza w **mowie niezależnej** (dosłownie, w dialogu) albo **zależnej** (własnymi słowami).\n- Sygnały narracji 1-osobowej: czasowniki i zaimki w 1. osobie (*wstąpiłem*, *spojrzałem*, *ja*).",
+      "pitfalls": [
+        "Narrator pierwszoosobowy nie musi być głównym bohaterem – może być świadkiem, jak adiutant w *Reducie Ordona*.",
+        "Mickiewicz nie brał udziału w obronie reduty – to adiutant jest narratorem. Nie utożsamiaj narratora z autorem."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t09",
+      "subtopic": "narracja-i-swiat-przedstawiony",
+      "title": "Świat przedstawiony i kompozycja utworu",
+      "body": "- **Świat przedstawiony** – bohaterowie, zdarzenia, czas i miejsce akcji.\n- **Fabuła** – wszystkie zdarzenia utworu ułożone chronologicznie; **akcja** – najważniejsze zdarzenia powiązane przyczynowo-skutkowo.\n- **Wątek główny** dotyczy głównego bohatera i najważniejszego problemu; **wątki poboczne** go uzupełniają.\n- Etapy akcji: zawiązanie → rozwinięcie → **punkt kulminacyjny** (moment największego napięcia) → rozwiązanie.\n- **Retrospekcja** – powrót do zdarzeń wcześniejszych (Skawiński na balkonie latarni wspomina swoją tułaczkę).\n- **Puenta** – wyraziste, często zaskakujące zakończenie, które nadaje sens całości.\n- **Tytuł**, **podtytuł** (*Reduta Ordona. Opowiadanie adiutanta*), **motto** – cytat poprzedzający utwór (w *Dziadach cz. II* – słowa z *Hamleta* Szekspira).\n- **Realizm** – świat zgodny z prawami rzeczywistości (*Latarnik*); **fantastyka** – istoty i zdarzenia nadprzyrodzone (*Balladyna*, *Świtezianka*, duchy w *Opowieści wigilijnej*).",
+      "pitfalls": [
+        "Punkt kulminacyjny to nie zakończenie, tylko moment, w którym rozstrzyga się los bohatera.",
+        "Motto nie jest częścią akcji – to cytat, który podpowiada, jak czytać utwór."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t10",
+      "subtopic": "podmiot-liryczny-i-sytuacja-liryczna",
+      "title": "Podmiot liryczny, adresat, sytuacja liryczna",
+      "body": "**Podmiot liryczny** to „ja” mówiące w wierszu. Nie utożsamiaj go automatycznie z autorem – pisz: *podmiot liryczny wyraża…*, a nie *autor mówi…*.\n\n- **Liryka bezpośrednia** – podmiot ujawnia się, mówi o sobie (*Gdy cię nie widzę, nie wzdycham, nie płaczę*).\n- **Liryka zwrotu do adresata** – podmiot zwraca się do kogoś wprost (*Moja droga Orszulo*).\n- **Liryka roli** – podmiotem jest postać wyraźnie inna niż poeta, np. drzewo we fraszce *Na lipę*.\n- **Liryka pośrednia (opisowa)** – podmiot się nie ujawnia, opisuje świat.\n- **Podmiot zbiorowy** – mówi w imieniu grupy: *my*, *nasz* (*Rota*).\n\n**Sytuacja liryczna** = kto mówi? do kogo? w jakich okolicznościach? co przeżywa?\n\n**Nastrój** to atmosfera wiersza (np. spokój, smutek, groza, uniesienie). Poznajesz go po słownictwie, obrazach, interpunkcji (wykrzyknienia, wielokropki), rytmie.",
+      "pitfalls": [
+        "Adresat wiersza to nie to samo co czytelnik – adresatem może być np. zmarła córka, gość, ojczyzna.",
+        "Nastrój trzeba uzasadnić konkretnym słowem lub obrazem z tekstu."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t11",
+      "subtopic": "komizm-ironia-symbol-alegoria",
+      "title": "Komizm i ironia",
+      "body": "## Rodzaje komizmu\n\n- **Komizm postaci** – śmieszą cechy i zachowanie bohatera: Papkin przedstawia się jako *lew północy*, a jest tchórzem i samochwałą.\n- **Komizm sytuacyjny** – śmieszą zdarzenia, zbiegi okoliczności, nieporozumienia: Papkin, przekonany, że wypił zatrute wino, z płaczem układa testament.\n- **Komizm słowny** – śmieszy język: powiedzonka (*Mocium panie* Cześnika, *Niech się dzieje wola nieba* Rejenta), gry słów, przejęzyczenia.\n\nFunkcje komizmu: rozbawienie odbiorcy, ale też **ośmieszenie wad** (pychy, chciwości, zawziętości, obłudy).\n\n## Ironia\n\nMówienie czegoś innego, niż się naprawdę myśli – zwykle pozorna pochwała, która jest naganą: *Ależ jesteś punktualny – tylko godzina spóźnienia!* Ironię rozpoznajemy z kontekstu. **Satyra** to utwór, który ośmiesza wady ludzi lub społeczeństwa (np. satyry Krasickiego).",
+      "pitfalls": [
+        "Komizm słowny dotyczy sposobu mówienia, a nie treści zdarzeń – tę samą scenę może cechować kilka rodzajów komizmu, ale w zadaniu wybierz ten, który dominuje."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t12",
+      "subtopic": "komizm-ironia-symbol-alegoria",
+      "title": "Symbol i alegoria",
+      "body": "| | Alegoria | Symbol |\n|---|---|---|\n| znaczenie | **jedno**, ustalone, łatwe do odczytania | **wiele** możliwych znaczeń, zależnych od kontekstu |\n| przykład | lis w bajce = przebiegłość; kruk w *Kruku i lisie* = próżność; klatka w *Ptaszkach w klatce* = niewola | róża w *Małym Księciu* – miłość, ukochana osoba, odpowiedzialność za kogoś bliskiego |\n\n- Alegorie są typowe dla **bajek** i **przypowieści**: postacie i zdarzenia ilustrują ogólną prawdę.\n- W *Małym Księciu* mieszkańcy planet to alegorie ludzkich postaw (np. pragnący podziwu próżny – pycha; pijak, który pije, by zapomnieć, że się wstydzi picia – błędne koło nałogu).\n- Symbol wymaga interpretacji: piszesz *może oznaczać…*, *można go odczytać jako…* i uzasadniasz.",
+      "pitfalls": [
+        "Alegoria = jedno znaczenie, symbol = wiele znaczeń. Nie zamieniaj tych pojęć.",
+        "Interpretując symbol, zawsze podaj uzasadnienie z tekstu – sama deklaracja znaczenia nie wystarczy."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t13",
+      "subtopic": "analiza-wiersza",
+      "title": "Analiza wiersza krok po kroku",
+      "body": "1. Przeczytaj wiersz dwa razy. Ustal **temat**: o czym jest?\n2. Określ **sytuację liryczną**: kto mówi, do kogo, gdzie i kiedy.\n3. Nazwij **nastrój** i sprawdź, czy się zmienia (np. zachwyt → smutek).\n4. Wskaż **środki stylistyczne** – zawsze z funkcją w tym wierszu.\n5. Zbadaj **budowę**: strofy, rymy, refren, powtórzenia. Co podkreślają?\n6. Odczytaj **sens przenośny**: co znaczą obrazy poza dosłownym opisem?\n7. Sformułuj **własne rozumienie** – stanowisko + uzasadnienie z odwołaniem do tekstu.\n\n## Jak pisać odpowiedź otwartą\n\n> Podmiot liryczny tęskni za ojczyzną, o czym świadczy zakończenie: *Że słyszałbym głos z Litwy. – Jedźmy, nikt nie woła!* Wędrowiec tak bardzo pragnie usłyszeć głos z kraju, że wytęża słuch, ale nikt go nie wzywa.\n\nNajpierw odpowiedź (teza), potem dowód z tekstu, na końcu wyjaśnienie, jak dowód potwierdza tezę.",
+      "pitfalls": [
+        "Odpowiedź bez odwołania do tekstu (cytatu lub konkretnego obrazu) zwykle nie dostaje punktu.",
+        "Nie streszczaj wiersza – odpowiadaj dokładnie na polecenie."
+      ]
+    },
+    {
+      "id": "teoria-literatury-t14",
+      "subtopic": "konteksty",
+      "title": "Konteksty i nawiązania",
+      "body": "- **Kontekst biograficzny** – fakty z życia autora: *Treny* powstały po śmierci córki Kochanowskiego; *Pan Tadeusz* – na emigracji w Paryżu, z tęsknoty za Litwą.\n- **Kontekst historyczny** – czasy powstania utworu: *Rota* (1908) – sprzeciw wobec germanizacji w zaborze pruskim; wiersze Baczyńskiego – okupacja niemiecka i walka konspiracyjna.\n- **Kontekst kulturowy** – mity, Biblia, inne dzieła: frazeologizmy *syzyfowa praca*, *puszka Pandory*, *nić Ariadny* (mitologia), *dobry Samarytanin*, *zakopać talent* (Biblia).\n- **Nawiązania w tytułach**: *Kamienie na szaniec* – cytat z *Testamentu mojego* Słowackiego; *Syzyfowe prace* – mit o Syzyfie; *Quo vadis* – pytanie, które według tradycji Piotr zadał Chrystusowi, uciekając z Rzymu.\n- **Wartości uniwersalne** – miłość, przyjaźń, wolność, odpowiedzialność – sprawiają, że dawne utwory są wciąż aktualne.\n- **Nawiązania w kulturze popularnej**: adaptacje filmowe i teatralne, komiksy, piosenki, reklamy wykorzystujące motywy z lektur.",
+      "pitfalls": [
+        "Kontekst trzeba **połączyć z interpretacją**: nie wystarczy podać daty, trzeba powiedzieć, co ona wyjaśnia w utworze."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "teoria-literatury-001",
+      "type": "single_choice",
+      "subtopic": "rodzaje-literackie",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\n*Pan Tadeusz* należy do epiki, ponieważ",
+      "options": [
+        {
+          "id": "A",
+          "text": "ma narratora, który opowiada o zdarzeniach składających się na fabułę."
+        },
+        {
+          "id": "B",
+          "text": "jest napisany regularnym trzynastozgłoskowcem."
+        },
+        {
+          "id": "C",
+          "text": "zawiera liczne opisy przyrody i obyczajów szlacheckich."
+        },
+        {
+          "id": "D",
+          "text": "rozpoczyna się apostrofą do ojczyzny."
+        }
+      ],
+      "answer": "A",
+      "explanation": "O przynależności do rodzaju decyduje sposób przedstawienia świata: w epice o zdarzeniach opowiada narrator. Wiersz (B) nie przesądza o rodzaju – wierszem pisze się też epikę i dramat. Opisy (C) i apostrofy (D) występują we wszystkich rodzajach, więc nie są cechą wyróżniającą epikę.",
+      "difficulty": 2,
+      "tags": [
+        "epika",
+        "cechy-rodzajow"
+      ],
+      "lektury": [
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "teoria-literatury-002",
+      "type": "true_false",
+      "subtopic": "rodzaje-literackie",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "*Dziady cz. II* są dramatem, mimo że napisano je wierszem.",
+          "answer": true
+        },
+        {
+          "text": "Bajki Krasickiego należą do liryki, ponieważ są krótkie i pisane wierszem.",
+          "answer": false
+        },
+        {
+          "text": "W utworze lirycznym osobą mówiącą jest podmiot liryczny, a w utworze epickim – narrator.",
+          "answer": true
+        }
+      ],
+      "explanation": "*Dziady cz. II* składają się z wypowiedzi postaci i didaskaliów, a forma wierszowa nie zmienia rodzaju. Bajki Krasickiego mają narratora, bohaterów i fabułę (choćby kilkuwersową), dlatego zalicza się je do epiki – długość i wiersz o niczym tu nie przesądzają. Trzecie zdanie poprawnie przypisuje osobę mówiącą do rodzaju.",
+      "difficulty": 2,
+      "tags": [
+        "rodzaje-literackie",
+        "bajka"
+      ],
+      "lektury": [
+        "dziady-cz-2",
+        "bajki-krasickiego"
+      ]
+    },
+    {
+      "id": "teoria-literatury-003",
+      "type": "multiple_choice",
+      "subtopic": "rodzaje-literackie",
+      "prompt": "Które z wymienionych utworów należą do dramatu? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Balladyna*"
+        },
+        {
+          "id": "B",
+          "text": "*Reduta Ordona*"
+        },
+        {
+          "id": "C",
+          "text": "*Zemsta*"
+        },
+        {
+          "id": "D",
+          "text": "*Świtezianka*"
+        },
+        {
+          "id": "E",
+          "text": "*Dziady cz. II*"
+        },
+        {
+          "id": "F",
+          "text": "*Latarnik*"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explanation": "*Balladyna*, *Zemsta* i *Dziady cz. II* są przeznaczone do wystawienia na scenie: składają się z kwestii postaci i didaskaliów. *Świtezianka* zawiera dialogi, ale to ballada – opowiada ją narrator. *Reduta Ordona* to relacja adiutanta, a *Latarnik* – nowela z narratorem trzecioosobowym.",
+      "difficulty": 2,
+      "tags": [
+        "dramat",
+        "przypisywanie-do-rodzaju"
+      ],
+      "lektury": [
+        "balladyna",
+        "zemsta",
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "teoria-literatury-004",
+      "type": "single_choice",
+      "subtopic": "rodzaje-literackie",
+      "prompt": "Który fragment pochodzi z utworu dramatycznego?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Litwo! Ojczyzno moja! ty jesteś jak zdrowie;*\n*Ile cię trzeba cenić, ten tylko się dowie,*\n*Kto cię stracił.*"
+        },
+        {
+          "id": "B",
+          "text": "*Powiedz mi piękna, luba dziewczyno,*\n*Na co nam te tajemnice –*\n*Jaką przybiegłaś do mnie drożyną?*\n*Gdzie dom twój, gdzie są rodzice?*"
+        },
+        {
+          "id": "C",
+          "text": "*CHÓR*\n*Ciemno wszędzie, głucho wszędzie,*\n*Co to będzie, co to będzie?*\n*GUŚLARZ*\n*Zamknijcie drzwi od kaplicy*"
+        },
+        {
+          "id": "D",
+          "text": "*Gdy cię nie widzę, nie wzdycham, nie płaczę,*\n*Nie tracę zmysłów, kiedy cię zobaczę;*"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fragment z *Dziadów cz. II* ma budowę tekstu dramatycznego: przed każdą kwestią stoi nazwa mówiącego (*CHÓR*, *GUŚLARZ*). Odpowiedź B kusi, bo to dialog, ale pochodzi ze *Świtezianki* – wypowiedź strzelca jest przytoczona przez narratora ballady. A to początek epopei, D – wiersz liryczny Mickiewicza (*Niepewność*).",
+      "difficulty": 3,
+      "tags": [
+        "dramat",
+        "tekst-glowny",
+        "rozpoznawanie-rodzaju"
+      ],
+      "lektury": [
+        "dziady-cz-2",
+        "switezianka",
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "teoria-literatury-005",
+      "type": "open_answer",
+      "subtopic": "rodzaje-literackie",
+      "prompt": "Uczeń napisał: „*Pan Tadeusz* to liryka, bo jest napisany wierszem i jest w nim dużo uczuć”. Oceń, czy uczeń ma rację. Uzasadnij odpowiedź, odwołując się do cech rodzajów literackich.",
+      "modelAnswer": "Uczeń nie ma racji. Forma wierszowa nie decyduje o rodzaju literackim, a uczucia mogą się pojawiać w każdym utworze. *Pan Tadeusz* jest epiką, bo ma narratora, który opowiada o zdarzeniach (np. o sporze Sędziego z Hrabią o zamek), oraz rozbudowaną fabułę z wieloma bohaterami.",
+      "rubric": [
+        {
+          "text": "Stwierdziłam, że uczeń nie ma racji, i wyjaśniłam, że wiersz (lub obecność uczuć) nie decyduje o rodzaju.",
+          "points": 1
+        },
+        {
+          "text": "Podałam co najmniej jedną cechę epiki obecną w *Panu Tadeuszu* (narrator, fabuła, zdarzenia, bohaterowie).",
+          "points": 1
+        }
+      ],
+      "explanation": "Rodzaj rozpoznajemy po sposobie przedstawienia świata: epika – narrator i fabuła, liryka – podmiot liryczny wyrażający przeżycia, dramat – dialog postaci przeznaczony na scenę. Cechy formalne (wiersz, proza) i obecność emocji to cechy pozorne.",
+      "difficulty": 2,
+      "tags": [
+        "epika",
+        "uzasadnianie"
+      ],
+      "lektury": [
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "teoria-literatury-006",
+      "type": "flashcard",
+      "subtopic": "rodzaje-literackie",
+      "prompt": "Rodzaj literacki a gatunek literacki – czym się różnią?",
+      "back": "**Rodzaje** są trzy: epika, liryka, dramat – to najszersze grupy utworów.\n\n**Gatunek** to węższa odmiana w obrębie rodzaju, np. epika: nowela, powieść, bajka; liryka: fraszka, tren, hymn; dramat: komedia, tragedia.\n\n> Ballada łączy cechy trzech rodzajów.",
+      "difficulty": 1,
+      "tags": [
+        "rodzaj-a-gatunek"
+      ]
+    },
+    {
+      "id": "teoria-literatury-007",
+      "type": "matching",
+      "subtopic": "gatunki-epickie",
+      "prompt": "Do każdego gatunku dobierz jego charakterystyczną cechę. Jedna cecha nie pasuje do żadnego gatunku.",
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "B",
+        "4": "A",
+        "5": "F"
+      },
+      "leftTitle": "Gatunek",
+      "rightTitle": "Cecha",
+      "left": [
+        {
+          "id": "1",
+          "text": "nowela"
+        },
+        {
+          "id": "2",
+          "text": "baśń"
+        },
+        {
+          "id": "3",
+          "text": "przypowieść"
+        },
+        {
+          "id": "4",
+          "text": "epopeja"
+        },
+        {
+          "id": "5",
+          "text": "legenda"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "ukazuje losy całej społeczności na tle przełomowych wydarzeń historycznych i rozpoczyna się inwokacją"
+        },
+        {
+          "id": "B",
+          "text": "za pomocą prostej historii przekazuje ogólną prawdę moralną, którą trzeba odczytać przenośnie"
+        },
+        {
+          "id": "C",
+          "text": "ma zwartą budowę, jeden wątek i wyraźny punkt kulminacyjny"
+        },
+        {
+          "id": "D",
+          "text": "opowiada o bogach i herosach oraz wyjaśnia powstanie świata"
+        },
+        {
+          "id": "E",
+          "text": "zawiera fantastykę, nieokreślony czas i miejsce akcji, a dobro zwycięża zło"
+        },
+        {
+          "id": "F",
+          "text": "wiąże zdarzenia z postacią historyczną lub konkretnym miejscem, łącząc prawdę z fikcją"
+        }
+      ],
+      "explanation": "Nowelę wyróżnia zwarta kompozycja z punktem kulminacyjnym, baśń – fantastyka i nieokreślony czas, przypowieść – ukryte przesłanie moralne, epopeję – szeroki obraz społeczności i inwokacja, legendę – związek z historią lub miejscem. Cecha D opisuje mit, którego nie ma w lewej kolumnie – łatwo go pomylić z legendą.",
+      "difficulty": 2,
+      "tags": [
+        "cechy-gatunkowe",
+        "epika"
+      ]
+    },
+    {
+      "id": "teoria-literatury-008",
+      "type": "single_choice",
+      "subtopic": "gatunki-epickie",
+      "prompt": "Która cecha *Latarnika* świadczy o tym, że utwór jest nowelą?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Akcja toczy się w Ameryce, z dala od Polski."
+        },
+        {
+          "id": "B",
+          "text": "Narrator zna myśli i uczucia bohatera."
+        },
+        {
+          "id": "C",
+          "text": "Utwór ma jeden wątek, a jego punktem kulminacyjnym jest noc, w której zaczytany Skawiński nie zapala latarni."
+        },
+        {
+          "id": "D",
+          "text": "Bohater jest emigrantem tęskniącym za ojczyzną."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Nowelę wyróżnia zwarta budowa: jeden wątek i wyraźny punkt kulminacyjny, od którego zależy los bohatera. Miejsce akcji (A), narrator wszechwiedzący (B) i motyw tęsknoty (D) to prawdziwe informacje o *Latarniku*, ale nie są cechami gatunku – mogą wystąpić w powieści czy opowiadaniu.",
+      "difficulty": 2,
+      "tags": [
+        "nowela",
+        "punkt-kulminacyjny"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "teoria-literatury-009",
+      "type": "true_false",
+      "subtopic": "gatunki-epickie",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "O tym, że *Pan Tadeusz* jest epopeją, świadczą m.in. inwokacja oraz szeroki obraz życia szlachty na tle wydarzeń historycznych.",
+          "answer": true
+        },
+        {
+          "text": "Każdy obszerny utwór pisany wierszem, w którym występuje narrator, jest epopeją.",
+          "answer": false
+        }
+      ],
+      "explanation": "Epopeję tworzy zespół cech: rozbudowana fabuła, obraz całej społeczności, przełomowe wydarzenia historyczne w tle, inwokacja. Sama objętość, wiersz i narrator nie wystarczą – takie cechy ma też np. powieść poetycka. Dlatego drugie zdanie jest zbyt szerokim uogólnieniem.",
+      "difficulty": 3,
+      "tags": [
+        "epopeja",
+        "inwokacja"
+      ],
+      "lektury": [
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "teoria-literatury-010",
+      "type": "single_choice",
+      "subtopic": "gatunki-epickie",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\n*Mały Książę* bywa nazywany przypowieścią (baśnią filozoficzną), ponieważ",
+      "options": [
+        {
+          "id": "A",
+          "text": "zdarzenia i postacie mają drugie, ogólne znaczenie dotyczące ludzkiego życia."
+        },
+        {
+          "id": "B",
+          "text": "jego bohaterem jest dziecko, które przybyło z innej planety."
+        },
+        {
+          "id": "C",
+          "text": "narratorem jest pilot, który opowiada o własnych przeżyciach."
+        },
+        {
+          "id": "D",
+          "text": "autor sam zilustrował swoją książkę."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Przypowieść to opowieść, której zdarzenia trzeba odczytać przenośnie – jako prawdy o świecie i ludziach. Tak czytamy wędrówkę Małego Księcia, oswajanie lisa czy mieszkańców planet. Fantastyka (B) zbliża utwór do baśni, ale sama nie tworzy przypowieści; typ narratora (C) i ilustracje (D) nie są cechami gatunku.",
+      "difficulty": 3,
+      "tags": [
+        "przypowiesc",
+        "sens-przenosny"
+      ],
+      "lektury": [
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "teoria-literatury-011",
+      "type": "fill_blank",
+      "subtopic": "gatunki-epickie",
+      "prompt": "Uzupełnij zdania. W każdą lukę wpisz jeden wyraz.",
+      "text": "*Quo vadis* Henryka Sienkiewicza to powieść {{1}}: fikcyjni bohaterowie, Winicjusz i Ligia, działają na tle prawdziwych wydarzeń z czasów cesarza Nerona.\n\n*Hobbit* J.R.R. Tolkiena to powieść {{2}}: akcja toczy się w wymyślonym świecie, w którym żyją smoki, elfy i krasnoludy.\n\nPouczenie zawarte w bajce to {{3}}. W *Kruku i lisie* Krasicki umieścił je na początku utworu: *Bywa często zwiedzionym, / Kto lubi być chwalonym*.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "historyczna"
+          ],
+          "placeholder": "odmiana powieści"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "fantasy",
+            "fantastyczna"
+          ],
+          "placeholder": "odmiana powieści"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "morał"
+          ]
+        }
+      ],
+      "explanation": "Powieść historyczna łączy fikcję z prawdziwymi wydarzeniami i postaciami (Neron, pożar Rzymu, prześladowania chrześcijan). Fantasy tworzy własny, magiczny świat z odrębnymi rasami i prawami. Morał – pouczenie wynikające z bajki – zwykle stoi na końcu, ale nie zawsze: w *Kruku i lisie* otwiera utwór.",
+      "difficulty": 2,
+      "tags": [
+        "powiesc-historyczna",
+        "fantasy",
+        "moral"
+      ],
+      "lektury": [
+        "quo-vadis",
+        "hobbit",
+        "bajki-krasickiego"
+      ]
+    },
+    {
+      "id": "teoria-literatury-012",
+      "type": "open_answer",
+      "subtopic": "gatunki-epickie",
+      "prompt": "Wykaż, że *Kruk i lis* jest bajką. Podaj dwie cechy gatunku i każdą z nich poprzyj odwołaniem do tekstu.",
+      "stimulus": {
+        "kind": "wiersz",
+        "title": "Kruk i lis",
+        "text": "Bywa często zwiedzionym,\nKto lubi być chwalonym.\nKruk miał w pysku ser ogromny;\nLis, niby skromny,\nPrzyszedł do niego i rzekł: „Miły bracie,\nNie mogę się nacieszyć, kiedy patrzę na cię!\nCóż to za oczy!\nIch blask aż mroczy!\nCzyż można dostać\nTakową postać?\nA pióra jakie!\nSzklniące, jednakie.\nA jeśli nie jestem w błędzie,\nPewnie i głos śliczny będzie.”\nWięc kruk w kantaty; skoro pysk rozdziawił,\nSer wypadł, lis go porwał i kruka zostawił.",
+        "source": "Ignacy Krasicki, Kruk i lis"
+      },
+      "modelAnswer": "Bohaterami są zwierzęta, które uosabiają ludzkie cechy: lis to przebiegły pochlebca, który chwali oczy, pióra i głos kruka tylko po to, by zdobyć ser, a kruk – próżny, łasy na komplementy. Utwór zawiera morał: *Bywa często zwiedzionym, / Kto lubi być chwalonym*.",
+      "rubric": [
+        {
+          "text": "Podałam pierwszą cechę bajki (np. zwierzęta jako alegorie ludzkich cech) i poparłam ją przykładem z tekstu.",
+          "points": 1
+        },
+        {
+          "text": "Podałam drugą, inną cechę (np. morał, krótka akcja zakończona puentą) i poparłam ją odwołaniem do tekstu.",
+          "points": 1
+        }
+      ],
+      "explanation": "Na egzaminie samo wyliczenie cech gatunku nie wystarcza – każdą trzeba pokazać w tekście. W bajce najłatwiej wskazać: zwierzęta jako alegorie ludzkich postaw, krótką i dynamiczną akcję z puentą (*Ser wypadł, lis go porwał*) oraz morał.",
+      "difficulty": 2,
+      "tags": [
+        "bajka",
+        "cechy-gatunkowe",
+        "alegoria"
+      ],
+      "lektury": [
+        "bajki-krasickiego"
+      ]
+    },
+    {
+      "id": "teoria-literatury-013",
+      "type": "matching",
+      "subtopic": "gatunki-liryczne",
+      "prompt": "Przyporządkuj każdemu fragmentowi nazwę gatunku utworu, z którego pochodzi. Dwie nazwy nie pasują do żadnego fragmentu.",
+      "answer": {
+        "1": "B",
+        "2": "D",
+        "3": "E",
+        "4": "A"
+      },
+      "leftTitle": "Fragment",
+      "rightTitle": "Gatunek",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Ślachetne zdrowie,*\n*Nikt się nie dowie,*\n*Jako smakujesz,*\n*Aż się zepsujesz.*"
+        },
+        {
+          "id": "2",
+          "text": "*Wielkieś mi uczyniła pustki w domu moim,*\n*Moja droga Orszulo, tym zniknienim swoim.*"
+        },
+        {
+          "id": "3",
+          "text": "*Bywa często zwiedzionym,*\n*Kto lubi być chwalonym.*"
+        },
+        {
+          "id": "4",
+          "text": "*Jakiż to chłopiec piękny i młody?*\n*Jaka to obok dziewica?*\n*Brzegami sinej Świtezi wody*\n*Idą przy świetle księżyca.*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "ballada"
+        },
+        {
+          "id": "B",
+          "text": "fraszka"
+        },
+        {
+          "id": "C",
+          "text": "sonet"
+        },
+        {
+          "id": "D",
+          "text": "tren"
+        },
+        {
+          "id": "E",
+          "text": "bajka"
+        },
+        {
+          "id": "F",
+          "text": "hymn"
+        }
+      ],
+      "explanation": "Fragment 1 to fraszka Kochanowskiego *Na zdrowie* – krótka refleksja zakończona puentą. Fragment 2 pochodzi z *Trenu VIII*: ojciec zwraca się do zmarłej córki. Fragment 3 to morał bajki Krasickiego *Kruk i lis*. Fragment 4 otwiera *Świteziankę* – balladę, w której narrator zaczyna opowieść od tajemniczych pytań. Sonet i hymn są dystraktorami.",
+      "difficulty": 2,
+      "tags": [
+        "fraszka",
+        "tren",
+        "ballada"
+      ],
+      "lektury": [
+        "kochanowski-fraszki",
+        "kochanowski-treny",
+        "switezianka",
+        "bajki-krasickiego"
+      ]
+    },
+    {
+      "id": "teoria-literatury-014",
+      "type": "true_false",
+      "subtopic": "gatunki-liryczne",
+      "prompt": "Przeczytaj fraszkę Jana Kochanowskiego. Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "stimulus": {
+        "kind": "wiersz",
+        "title": "Na zdrowie",
+        "text": "Ślachetne zdrowie,\nNikt się nie dowie,\nJako smakujesz,\nAż się zepsujesz.\nTam człowiek prawie\nWidzi na jawie\nI sam to powie,\nŻe nic nad zdrowie\nAni lepszego,\nAni droższego;\nBo dobre mienie,\nPerły, kamienie,\nTakże wiek młody\nI dar urody,\nMieśca wysokie,\nWładze szerokie\nDobre są, ale –\nGdy zdrowie w cale.\nGdzie nie masz siły,\nI świat niemiły.\nKlinocie drogi,\nMój dom ubogi\nOddany tobie\nUlubuj sobie!",
+        "source": "Jan Kochanowski, Fraszki, Na zdrowie"
+      },
+      "statements": [
+        {
+          "text": "To fraszka o charakterze refleksyjnym, a nie żartobliwym.",
+          "answer": true
+        },
+        {
+          "text": "Podmiot liryczny twierdzi, że bogactwo, uroda i władza nie mają żadnej wartości.",
+          "answer": false
+        },
+        {
+          "text": "W ostatnich czterech wersach podmiot zwraca się bezpośrednio do zdrowia, nazywając je *klinotem* (klejnotem).",
+          "answer": true
+        }
+      ],
+      "explanation": "Fraszka może być poważna – ta wyraża refleksję, że zdrowie doceniamy dopiero, gdy je tracimy. Drugie zdanie to pułapka: podmiot mówi, że dobra materialne *Dobre są, ale – / Gdy zdrowie w cale*, czyli mają wartość tylko wtedy, gdy człowiek jest zdrowy. Zakończenie *Klinocie drogi […] Ulubuj sobie!* to apostrofa do zdrowia.",
+      "difficulty": 3,
+      "tags": [
+        "fraszka",
+        "apostrofa",
+        "czytanie-uwazne"
+      ],
+      "lektury": [
+        "kochanowski-fraszki"
+      ]
+    },
+    {
+      "id": "teoria-literatury-015",
+      "type": "open_answer",
+      "subtopic": "gatunki-liryczne",
+      "prompt": "Wykaż, że *Świtezianka* Adama Mickiewicza łączy cechy trzech rodzajów literackich. Podaj po jednym argumencie dla epiki, liryki i dramatu.",
+      "modelAnswer": "- Epika: narrator opowiada historię strzelca, który przysięga wierność dziewczynie, łamie przysięgę i zostaje ukarany – jest fabuła.\n- Liryka: utwór ma wersy, strofy i rymy, tworzy tajemniczy, nocny nastrój, a narrator wyraża swoje emocje (*Kto jest dziewczyna? ja nie wiem*).\n- Dramat: znaczną część utworu stanowią dialogi strzelca i dziewczyny.",
+      "rubric": [
+        {
+          "text": "Podałam cechę epiki (narrator, fabuła, zdarzenia) z odniesieniem do treści ballady.",
+          "points": 1
+        },
+        {
+          "text": "Podałam cechę liryki (wersy i rymy, nastrój, emocje osoby mówiącej).",
+          "points": 1
+        },
+        {
+          "text": "Podałam cechę dramatu (dialogi postaci).",
+          "points": 1
+        }
+      ],
+      "explanation": "Ballada to gatunek synkretyczny – łączy fabułę i narratora (epika), wierszową formę, nastrój i emocje (liryka) oraz dialogi (dramat). W odpowiedzi trzeba każdą cechę przypisać do właściwego rodzaju; samo „ma dialogi i rymy” daje najwyżej część punktów.",
+      "difficulty": 2,
+      "tags": [
+        "ballada",
+        "synkretyzm"
+      ],
+      "lektury": [
+        "switezianka"
+      ]
+    },
+    {
+      "id": "teoria-literatury-016",
+      "type": "flashcard",
+      "subtopic": "gatunki-liryczne",
+      "prompt": "Hymn – jakie ma cechy? Podaj przykład.",
+      "back": "Uroczysty, podniosły utwór wyrażający cześć dla Boga, ojczyzny lub ważnej idei. Typowe: apostrofy, wykrzyknienia, zbiorowy podmiot, poważny ton.\n\n> Jan Kochanowski, *Czego chcesz od nas, Panie…*; *Mazurek Dąbrowskiego* (hymn państwowy).",
+      "difficulty": 1,
+      "tags": [
+        "hymn",
+        "gatunki"
+      ],
+      "lektury": [
+        "kochanowski-piesni"
+      ]
+    },
+    {
+      "id": "teoria-literatury-017",
+      "type": "single_choice",
+      "subtopic": "gatunki-liryczne",
+      "prompt": "Przeczytaj początek pieśni Jana Kochanowskiego.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nUtwór ten nazywa się często hymnem, ponieważ",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "Czego chcesz od nas, Panie, za Twe hojne dary?\nCzego za dobrodziejstwa, którym nie masz miary?\nKościół Cię nie ogarnie, wszędy pełno Ciebie,\nI w otchłaniach, i w morzu, na ziemi, na niebie.",
+        "source": "Jan Kochanowski, Pieśń (Czego chcesz od nas, Panie…)"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ma regularną budowę i rymy parzyste."
+        },
+        {
+          "id": "B",
+          "text": "został napisany po śmierci córki poety."
+        },
+        {
+          "id": "C",
+          "text": "kończy się morałem skierowanym do czytelnika."
+        },
+        {
+          "id": "D",
+          "text": "jest uroczystym wyrazem wdzięczności i czci dla Boga – Stwórcy świata."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Hymn wyróżnia podniosły ton i treść: cześć oddawana Bogu, ojczyźnie lub idei. Podmiot dziękuje Bogu za *hojne dary* i podkreśla, że Bóg jest wszędzie (*wszędy pełno Ciebie*). Rymy parzyste (A) ma wiele utworów, więc nie decydują o gatunku. Po śmierci córki (B) Kochanowski napisał *Treny*, a morał (C) to cecha bajki.",
+      "difficulty": 2,
+      "tags": [
+        "hymn",
+        "cechy-gatunkowe"
+      ],
+      "lektury": [
+        "kochanowski-piesni"
+      ]
+    },
+    {
+      "id": "teoria-literatury-018",
+      "type": "multiple_choice",
+      "subtopic": "gatunki-liryczne",
+      "prompt": "Przeczytaj *Tren VIII* Jana Kochanowskiego. Które cechy gatunkowe trenu można wskazać w tym utworze? Zaznacz wszystkie poprawne odpowiedzi.",
+      "stimulus": {
+        "kind": "wiersz",
+        "title": "Tren VIII",
+        "text": "Wielkieś mi uczyniła pustki w domu moim,\nMoja droga Orszulo, tym zniknienim swoim.\nPełno nas, a jakoby nikogo nie było:\nJedną maluczką duszą tak wiele ubyło.\nTyś za wszytki mówiła, za wszytki śpiewała,\nWszytkiś w domu kąciki zawżdy pobiegała.\nNie dopuściłaś nigdy matce sie frasować\nAni ojcu myśleniem zbytnim głowy psować,\nTo tego, to owego wdzięcznie obłapiając\nI onym swym uciesznym śmiechem zabawiając.\nTeraz wszytko umilkło, szczere pustki w domu,\nNie masz zabawki, nie masz rośmiać sie nikomu.\nZ każdego kąta żałość człowieka ujmuje,\nA serce swej pociechy darmo upatruje.",
+        "source": "Jan Kochanowski, Treny, Tren VIII"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "wyrażenie żalu po stracie bliskiej osoby"
+        },
+        {
+          "id": "B",
+          "text": "wspomnienie zmarłej i jej zachowania za życia"
+        },
+        {
+          "id": "C",
+          "text": "pochwała zalet zmarłej"
+        },
+        {
+          "id": "D",
+          "text": "pocieszenie – przekonanie, że zmarła jest szczęśliwa w niebie"
+        },
+        {
+          "id": "E",
+          "text": "morał skierowany do czytelników"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Podmiot opłakuje córkę (*Z każdego kąta żałość człowieka ujmuje*), wspomina, jak mówiła i śpiewała za wszystkich, i chwali jej wesołość oraz czułość wobec rodziców. Pocieszenia (D) w *Trenie VIII* nie ma – rozpacz nie zostaje złagodzona; pojawia się ono dopiero w ostatnim trenie cyklu. Morał (E) to cecha bajki, nie trenu.",
+      "difficulty": 3,
+      "tags": [
+        "tren",
+        "cechy-gatunkowe"
+      ],
+      "lektury": [
+        "kochanowski-treny"
+      ]
+    },
+    {
+      "id": "teoria-literatury-019",
+      "type": "matching",
+      "subtopic": "gatunki-dramatyczne-i-budowa-dramatu",
+      "prompt": "Do każdego terminu dobierz jego definicję. Jedna definicja nie pasuje do żadnego terminu.",
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "A",
+        "4": "B"
+      },
+      "leftTitle": "Termin",
+      "rightTitle": "Definicja",
+      "left": [
+        {
+          "id": "1",
+          "text": "didaskalia"
+        },
+        {
+          "id": "2",
+          "text": "akt"
+        },
+        {
+          "id": "3",
+          "text": "monolog"
+        },
+        {
+          "id": "4",
+          "text": "kwestia"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "dłuższa wypowiedź jednej postaci, często wygłaszana w samotności"
+        },
+        {
+          "id": "B",
+          "text": "pojedyncza wypowiedź postaci w dialogu"
+        },
+        {
+          "id": "C",
+          "text": "wskazówki autora dotyczące miejsca akcji, wyglądu i zachowania postaci"
+        },
+        {
+          "id": "D",
+          "text": "słowa narratora wprowadzające czytelnika w akcję dramatu"
+        },
+        {
+          "id": "E",
+          "text": "największa część dramatu, dzieląca się na sceny"
+        }
+      ],
+      "explanation": "Didaskalia to tekst poboczny – uwagi dla reżysera i aktorów. Akt jest większą jednostką niż scena. Monolog to dłuższa wypowiedź jednej postaci, a kwestia – pojedyncza wypowiedź w rozmowie. Definicja D jest błędna, bo w dramacie nie ma narratora.",
+      "difficulty": 2,
+      "tags": [
+        "budowa-dramatu",
+        "didaskalia"
+      ]
+    },
+    {
+      "id": "teoria-literatury-020",
+      "type": "single_choice",
+      "subtopic": "gatunki-dramatyczne-i-budowa-dramatu",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPrzytoczony fragment *Zemsty* to",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "*Cześnik w białym żupanie, bez pasa i w szlafmycy siedzi przy stole po prawej od aktorów stronie, okulary na nosie, czyta papiery – za stołem, trochę w głębi, stoi Dyndalski, ręce w tył założone.*",
+        "source": "Aleksander Fredro, Zemsta, akt I, scena 1"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "opis narratora, który wprowadza czytelnika w akcję."
+        },
+        {
+          "id": "B",
+          "text": "kwestia Cześnika należąca do tekstu głównego."
+        },
+        {
+          "id": "C",
+          "text": "didaskalia – wskazówki dla reżysera i aktorów dotyczące wyglądu postaci i ich ustawienia na scenie."
+        },
+        {
+          "id": "D",
+          "text": "monolog Dyndalskiego."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fragment informuje o stroju Cześnika, jego zajęciu i miejscu postaci na scenie (*po prawej od aktorów stronie*) – to typowe didaskalia. Odpowiedź A to częsty błąd: w dramacie nie ma narratora. Nikt tu nie mówi, więc nie jest to ani kwestia (B), ani monolog (D).",
+      "difficulty": 2,
+      "tags": [
+        "didaskalia",
+        "tekst-poboczny"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "teoria-literatury-021",
+      "type": "true_false",
+      "subtopic": "gatunki-dramatyczne-i-budowa-dramatu",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "*Zemsta* jest komedią, ponieważ ośmiesza ludzkie wady, a spór bohaterów kończy się pogodzeniem.",
+          "answer": true
+        },
+        {
+          "text": "W tragedii bohater zawsze wychodzi z konfliktu zwycięsko dzięki pomocy sił nadprzyrodzonych.",
+          "answer": false
+        },
+        {
+          "text": "*Balladyna* jest tragedią – zbrodnie tytułowej bohaterki prowadzą ją do zguby.",
+          "answer": true
+        }
+      ],
+      "explanation": "Komedia ośmiesza wady (zawziętość Cześnika, obłudę Rejenta, tchórzostwo Papkina) i kończy się szczęśliwie – zgodą i ślubem Wacława z Klarą. Tragedia przeciwnie: bohater ponosi klęskę. Balladyna, która zabija kolejne osoby, by zdobyć władzę, ginie rażona piorunem – to kara za winę.",
+      "difficulty": 2,
+      "tags": [
+        "komedia",
+        "tragedia"
+      ],
+      "lektury": [
+        "zemsta",
+        "balladyna"
+      ]
+    },
+    {
+      "id": "teoria-literatury-022",
+      "type": "fill_blank",
+      "subtopic": "gatunki-dramatyczne-i-budowa-dramatu",
+      "prompt": "Uzupełnij tekst odpowiednimi terminami. W każdą lukę wpisz jeden wyraz.",
+      "text": "Dramat dzieli się na większe części, czyli {{1}}, a te – na mniejsze, czyli {{2}}. Wypowiedzi postaci tworzą tekst główny, a uwagi autora, np. o wyglądzie sceny i zachowaniu aktorów, to {{3}}. Dłuższa wypowiedź jednej postaci, w której bohater np. sam na scenie rozważa swoje plany, to {{4}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "akty"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "sceny"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "didaskalia"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "monolog"
+          ]
+        }
+      ],
+      "explanation": "Akt to największa jednostka dramatu, scena – mniejsza (zmienia się zwykle z wejściem lub wyjściem postaci). Didaskalia to tekst poboczny, którego widz nie słyszy – realizują go reżyser i aktorzy. Monolog różni się od dialogu tym, że mówi jedna postać.",
+      "difficulty": 1,
+      "tags": [
+        "budowa-dramatu",
+        "terminy"
+      ]
+    },
+    {
+      "id": "teoria-literatury-023",
+      "type": "open_answer",
+      "subtopic": "gatunki-dramatyczne-i-budowa-dramatu",
+      "prompt": "Wyjaśnij, jaką funkcję pełnią didaskalia w przytoczonym fragmencie. Co dzięki nim wiemy o Rejencie, czego nie przekazałyby same jego słowa?",
+      "stimulus": {
+        "kind": "cytat",
+        "title": "Rozmowa Rejenta z synem",
+        "text": "WACŁAW\nI przysięgam.\nREJENT\n*(surowo)*\nZamilcz wasze!\n*(ze słodyczą)*\nCo los spuści, przyjąć trzeba:\nNiech się dzieje wola nieba. –\nLecz, serdeńko, gdyś tak stały,\nGdzież dawniejsze twe zapały?\nMilczysz – jakże?\n*(ironicznie)*\nNie do wiary […]",
+        "source": "Aleksander Fredro, Zemsta, akt III"
+      },
+      "modelAnswer": "Didaskalia pokazują, jak Rejent mówi: najpierw *surowo* każe synowi milczeć, a zaraz potem *ze słodyczą* powtarza pobożne powiedzonko, a na końcu mówi *ironicznie*. Dzięki temu widzimy, że Rejent jest obłudny i potrafi błyskawicznie zmieniać maskę – jego pobożne słowa są tylko pozą, a naprawdę zależy mu na postawieniu na swoim.",
+      "rubric": [
+        {
+          "text": "Napisałam, że didaskalia określają sposób mówienia lub zachowanie postaci (wskazówki dla aktora).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, co zmiana tonu (*surowo* → *ze słodyczą*) mówi o Rejencie: obłuda, dwulicowość, udawana pobożność.",
+          "points": 1
+        }
+      ],
+      "explanation": "Didaskalia nie tylko opisują scenę – często charakteryzują postać. Kontrast dwóch wskazówek w jednej kwestii Rejenta odsłania jego dwulicowość, a zarazem jest źródłem komizmu. Odpowiedź „didaskalia to wskazówki dla aktorów” bez odniesienia do Rejenta jest niepełna.",
+      "difficulty": 3,
+      "tags": [
+        "didaskalia",
+        "charakterystyka-postaci"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "teoria-literatury-024",
+      "type": "multiple_choice",
+      "subtopic": "gatunki-dramatyczne-i-budowa-dramatu",
+      "prompt": "Które elementy są charakterystyczne dla tekstu dramatu? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "didaskalia"
+        },
+        {
+          "id": "B",
+          "text": "narrator opowiadający o zdarzeniach"
+        },
+        {
+          "id": "C",
+          "text": "podział na akty i sceny"
+        },
+        {
+          "id": "D",
+          "text": "nazwy postaci poprzedzające ich wypowiedzi"
+        },
+        {
+          "id": "E",
+          "text": "inwokacja na początku utworu"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "Tekst dramatu składa się z tekstu głównego (kwestie poprzedzone nazwami postaci) i didaskaliów, a zwykle dzieli się na akty i sceny. Narrator (B) to cecha epiki – w dramacie nikt nie opowiada zdarzeń, rozgrywają się one na oczach widza. Inwokacja (E) jest typowa dla epopei.",
+      "difficulty": 2,
+      "tags": [
+        "budowa-dramatu",
+        "cechy-rodzajow"
+      ]
+    },
+    {
+      "id": "teoria-literatury-025",
+      "type": "matching",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "Każdemu przykładowi przyporządkuj nazwę środka stylistycznego, który jest w nim najważniejszy. Jedna nazwa nie pasuje do żadnego przykładu.",
+      "answer": {
+        "1": "D",
+        "2": "E",
+        "3": "A",
+        "4": "B",
+        "5": "C"
+      },
+      "leftTitle": "Przykład",
+      "rightTitle": "Środek stylistyczny",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Płynie, wije się rzeczka*\n*Jak błyszcząca wstążeczka*"
+        },
+        {
+          "id": "2",
+          "text": "*Wpłynąłem na suchego przestwór oceanu* (o wjeździe na step)"
+        },
+        {
+          "id": "3",
+          "text": "*Czy to jest przyjaźń? czy to jest kochanie?*"
+        },
+        {
+          "id": "4",
+          "text": "*Brzegami sinej Świtezi wody*"
+        },
+        {
+          "id": "5",
+          "text": "*Panno święta, co Jasnej bronisz Częstochowy*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "pytanie retoryczne"
+        },
+        {
+          "id": "B",
+          "text": "epitet"
+        },
+        {
+          "id": "C",
+          "text": "apostrofa"
+        },
+        {
+          "id": "D",
+          "text": "porównanie"
+        },
+        {
+          "id": "E",
+          "text": "przenośnia"
+        },
+        {
+          "id": "F",
+          "text": "wyraz dźwiękonaśladowczy"
+        }
+      ],
+      "explanation": "Wyraz *jak* sygnalizuje porównanie rzeczki do wstążeczki. Step nazwany *suchym oceanem* to przenośnia – bez wyrazu porównującego. Pytanie z *Niepewności* pozostaje bez odpowiedzi, więc jest retoryczne. *Sinej* to epitet określający wodę jeziora. Uroczysty zwrot do Matki Boskiej w *Panu Tadeuszu* to apostrofa (część inwokacji). Wyrazu dźwiękonaśladowczego nie ma w żadnym przykładzie.",
+      "difficulty": 2,
+      "tags": [
+        "porownanie",
+        "przenosnia",
+        "apostrofa",
+        "epitet"
+      ],
+      "lektury": [
+        "pan-tadeusz",
+        "switezianka"
+      ]
+    },
+    {
+      "id": "teoria-literatury-026",
+      "type": "matching",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "Przyporządkuj każdemu zdaniu nazwę zastosowanego w nim środka stylistycznego. Uwaga na pary środków, które łatwo pomylić. Jedna nazwa nie pasuje do żadnego zdania.",
+      "answer": {
+        "1": "D",
+        "2": "E",
+        "3": "B",
+        "4": "A"
+      },
+      "leftTitle": "Zdanie",
+      "rightTitle": "Środek stylistyczny",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Stary dąb opowiadał wiatrom historię wsi.*"
+        },
+        {
+          "id": "2",
+          "text": "*Burza ryczała nad lasem.*"
+        },
+        {
+          "id": "3",
+          "text": "*Jezioro było gładkie jak lustro.*"
+        },
+        {
+          "id": "4",
+          "text": "*Złote morze zbóż falowało pod wiatrem.*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "przenośnia"
+        },
+        {
+          "id": "B",
+          "text": "porównanie"
+        },
+        {
+          "id": "C",
+          "text": "apostrofa"
+        },
+        {
+          "id": "D",
+          "text": "uosobienie"
+        },
+        {
+          "id": "E",
+          "text": "ożywienie"
+        }
+      ],
+      "explanation": "Opowiadanie historii to czynność typowo ludzka – dąb zostaje uosobiony. Ryk to głos zwierzęcia, więc burza zostaje ożywiona, a nie uosobiona. Wyraz *jak* tworzy porównanie jeziora do lustra. *Morze zbóż* to przenośnia: pole porusza się jak fale, ale brak wyrazu porównującego. Apostrofy nie ma – nikt nie zwraca się tu do nikogo.",
+      "difficulty": 3,
+      "tags": [
+        "uosobienie",
+        "ozywienie",
+        "porownanie",
+        "przenosnia"
+      ]
+    },
+    {
+      "id": "teoria-literatury-027",
+      "type": "single_choice",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "Przeczytaj fragment *Trenu VIII*.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nZestawienie wersów 5–6 z wersem 11 służy przede wszystkim",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "(5) Tyś za wszytki mówiła, za wszytki śpiewała,\n(6) Wszytkiś w domu kąciki zawżdy pobiegała.\n[…]\n(11) Teraz wszytko umilkło, szczere pustki w domu,",
+        "source": "Jan Kochanowski, Treny, Tren VIII"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "podkreśleniu, jak wielką pustkę pozostawiła po sobie śmierć dziecka."
+        },
+        {
+          "id": "B",
+          "text": "pokazaniu, że Urszula była niesfornym i hałaśliwym dzieckiem."
+        },
+        {
+          "id": "C",
+          "text": "opisaniu wyglądu domu poety w Czarnolesie."
+        },
+        {
+          "id": "D",
+          "text": "wyrażeniu nadziei, że w domu znów zapanuje radość."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Wersy 5–6 pokazują dom pełen życia: Urszula mówi i śpiewa *za wszytki*, biega po wszystkich kątach. Wers 11 przynosi kontrast – *wszytko umilkło*. Zestawienie tych obrazów uwydatnia rozmiar straty. Wspomnienie nie ma charakteru nagany (B), nie jest opisem architektury (C), a w *Trenie VIII* nie ma pocieszenia ani nadziei (D).",
+      "difficulty": 2,
+      "tags": [
+        "kontrast",
+        "funkcja-srodka"
+      ],
+      "lektury": [
+        "kochanowski-treny"
+      ]
+    },
+    {
+      "id": "teoria-literatury-028",
+      "type": "fill_blank",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "Uzupełnij zdania nazwami środków stylistycznych. W każdą lukę wpisz jeden wyraz.",
+      "text": "W wersie *Jedną maluczką duszą tak wiele ubyło* wyraz *maluczką* utworzono od przymiotnika *mała* za pomocą przyrostka. To {{1}}, które wyraża czułość ojca wobec zmarłej córki.\n\nBezpośredni zwrot do adresata otwierający fraszkę *Gościu, siądź pod mym liściem, a odpoczni sobie!* to {{2}}.\n\nApostrofa rozpoczynająca epopeję, w której poeta zwraca się do ojczyzny i do Matki Boskiej z prośbą o powrót do kraju, to {{3}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "zdrobnienie",
+            "deminutywum",
+            "spieszczenie"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "apostrofa"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "inwokacja"
+          ]
+        }
+      ],
+      "explanation": "*Maluczka* to zdrobnienie – formant nadaje wyrazowi odcień czułości i podkreśla, że zmarła była małym dzieckiem. Zwrot *Gościu* to apostrofa. Inwokacja to szczególna apostrofa: otwiera epopeję i zawiera prośbę. Każda inwokacja jest apostrofą, ale nie na odwrót.",
+      "difficulty": 2,
+      "tags": [
+        "zdrobnienie",
+        "apostrofa",
+        "inwokacja"
+      ],
+      "lektury": [
+        "kochanowski-treny",
+        "kochanowski-fraszki",
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "teoria-literatury-029",
+      "type": "open_answer",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "Nazwij środek stylistyczny zastosowany w podkreślonym fragmencie i określ jego funkcję w opisie bitwy.",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "Przeciw nim sterczy biała, wąska, zaostrzona,\n__Jak głaz, bodzący morze__, reduta Ordona.",
+        "source": "Adam Mickiewicz, Reduta Ordona"
+      },
+      "modelAnswer": "To porównanie (wyraz *jak*). Mała reduta zostaje porównana do skały, o którą rozbijają się fale, a nacierające wojsko – do morza. Porównanie podkreśla, że obrońcy są nieliczni, ale twardzi i nieugięci wobec ogromnej przewagi wroga.",
+      "rubric": [
+        {
+          "text": "Nazwałam środek: porównanie.",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam funkcję: reduta jako mała, ale nieugięta skała wobec ogromu wojsk (kontrast sił, podziw dla obrońców).",
+          "points": 1
+        }
+      ],
+      "explanation": "Wyraz *jak* jednoznacznie wskazuje porównanie. Funkcję trzeba odnieść do sytuacji: obraz głazu i morza buduje kontrast między niewielką redutą a masą wojsk, a zarazem wyraża podziw narratora dla obrońców. Odpowiedź „porównanie ozdabia tekst” nie dostałaby drugiego punktu.",
+      "hint": "Pomyśl, czym jest *morze* w tym obrazie – kilka wersów wcześniej mowa o ogromnych szeregach rosyjskiego wojska.",
+      "difficulty": 3,
+      "tags": [
+        "porownanie",
+        "funkcja-srodka"
+      ],
+      "lektury": [
+        "reduta-ordona"
+      ]
+    },
+    {
+      "id": "teoria-literatury-030",
+      "type": "single_choice",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "W którym zdaniu zastosowano ożywienie, a nie uosobienie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Księżyc z ciekawością zaglądał do okien i plotkował z gwiazdami.*"
+        },
+        {
+          "id": "B",
+          "text": "*Las szeptał modlitwę za zmarłych.*"
+        },
+        {
+          "id": "C",
+          "text": "*Rzeka była jak srebrna wstęga.*"
+        },
+        {
+          "id": "D",
+          "text": "*Wiatr wył pod oknami i drapał w okiennice.*"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Wiatr, który *wyje* i *drapie*, zachowuje się jak zwierzę – to ożywienie (nadanie cech istoty żywej, ale nie człowieka). Plotkowanie (A) i modlitwa (B) to czynności typowo ludzkie, więc są to uosobienia. W zdaniu C występuje porównanie (*jak*).",
+      "difficulty": 3,
+      "tags": [
+        "ozywienie",
+        "uosobienie",
+        "pary-mylone"
+      ]
+    },
+    {
+      "id": "teoria-literatury-031",
+      "type": "multiple_choice",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "W których przykładach zastosowano porównanie? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Wóz nurza się w zieloność i jak łódka brodzi*"
+        },
+        {
+          "id": "B",
+          "text": "*Wpłynąłem na suchego przestwór oceanu*"
+        },
+        {
+          "id": "C",
+          "text": "*Jak mokry jaskier wschodzi na bagnie, / Jak ognik nocny przepada.*"
+        },
+        {
+          "id": "D",
+          "text": "*Imię moje tak przeszło, jako błyskawica*"
+        },
+        {
+          "id": "E",
+          "text": "*Twierdzą nam będzie każdy próg.*"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "Porównanie łączy dwa elementy wyrazem porównującym: *jak* (A, C) albo dawnym *jako* (D – imię przeminęło szybko jak błyskawica). W B i E brak takiego wyrazu – step zostaje nazwany oceanem, a próg twierdzą wprost. To przenośnie.",
+      "difficulty": 2,
+      "tags": [
+        "porownanie",
+        "przenosnia",
+        "pary-mylone"
+      ],
+      "lektury": [
+        "switezianka"
+      ]
+    },
+    {
+      "id": "teoria-literatury-032",
+      "type": "find_error",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "We fragmencie uczniowskiej analizy *Stepów akermańskich* są trzy błędy rzeczowe w użyciu terminów. Zaznacz błędnie użyte terminy.",
+      "text": "*Stepy akermańskie* to [[fraszka|sonet]], ponieważ utwór ma czternaście wersów ułożonych w dwie strofy czterowersowe i dwie trzywersowe. Osobą mówiącą jest [[narrator|podmiot liryczny]] – wędrowiec przemierzający step. W pierwszym wersie step zostaje przedstawiony jako ocean. To [[porównanie|przenośnia]], ponieważ nie ma tu wyrazu *jak*. Wers o wozie, który *jak łódka brodzi*, zawiera natomiast porównanie.",
+      "explanation": "Czternaście wersów w układzie 4 + 4 + 3 + 3 to cecha sonetu, a nie fraszki. W utworze lirycznym mówi podmiot liryczny – narrator występuje w epice. Brak wyrazu porównującego oznacza przenośnię; uczeń sam to zauważył, ale nazwał środek błędnie. Ostatnie zdanie jest poprawne.",
+      "difficulty": 2,
+      "tags": [
+        "sonet",
+        "podmiot-liryczny",
+        "przenosnia"
+      ]
+    },
+    {
+      "id": "teoria-literatury-033",
+      "type": "true_false",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Każda inwokacja jest apostrofą, ale nie każda apostrofa jest inwokacją.",
+          "answer": true
+        },
+        {
+          "text": "W wykrzyknieniu *Jak cicho!* ze *Stepów akermańskich* zastosowano porównanie.",
+          "answer": false
+        },
+        {
+          "text": "W wyrażeniu *złoty róg* wyraz *złoty* jest epitetem, a w zdaniu pełni funkcję przydawki.",
+          "answer": true
+        }
+      ],
+      "explanation": "Inwokacja to apostrofa otwierająca utwór, więc jest jej szczególnym przypadkiem. Samo słowo *jak* nie tworzy porównania: w *Jak cicho!* wzmacnia wykrzyknienie i nie zestawia dwóch rzeczy. Epitet to termin ze stylistyki, a przydawka – ze składni; jeden wyraz może być jednocześnie jednym i drugim.",
+      "difficulty": 3,
+      "tags": [
+        "inwokacja",
+        "porownanie",
+        "epitet-a-przydawka"
+      ],
+      "lektury": [
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "teoria-literatury-034",
+      "type": "open_answer",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "Wyjaśnij, jaką funkcję pełni w tym fragmencie nagromadzenie czasowników opisujących lot kuli. W odpowiedzi nazwij co najmniej jeden środek stylistyczny.",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "Tam kula, lecąc, z dala grozi, szumi, wyje,\nRyczy, jak byk przed bitwą, miota się, grunt ryje;",
+        "source": "Adam Mickiewicz, Reduta Ordona"
+      },
+      "modelAnswer": "Kula zostaje ożywiona – zachowuje się jak rozjuszone zwierzę: wyje, ryczy, miota się, porównana jest do byka przed bitwą. Wyrazy dźwiękonaśladowcze (*szumi*, *wyje*, *ryczy*) pozwalają usłyszeć huk bitwy, a szybkie wyliczenie czasowników oddaje dynamizm i grozę walki.",
+      "rubric": [
+        {
+          "text": "Nazwałam co najmniej jeden środek (ożywienie, porównanie, wyliczenie, wyrazy dźwiękonaśladowcze) i wskazałam go w tekście.",
+          "points": 1
+        },
+        {
+          "text": "Określiłam funkcję: dynamizm, groza, wrażenia słuchowe bitwy, niszczycielska siła pocisku.",
+          "points": 1
+        }
+      ],
+      "explanation": "Nagromadzenie czasowników to wyliczenie, które przyspiesza tempo opisu. Czasowniki typowe dla zwierząt (wyje, ryczy, ryje) ożywiają kulę, a porównanie do byka wzmacnia wrażenie dzikiej siły. Funkcję zawsze odnosimy do sytuacji – tu do grozy bitwy.",
+      "difficulty": 3,
+      "tags": [
+        "ozywienie",
+        "wyliczenie",
+        "funkcja-srodka"
+      ],
+      "lektury": [
+        "reduta-ordona"
+      ]
+    },
+    {
+      "id": "teoria-literatury-035",
+      "type": "flashcard",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "Uosobienie a ożywienie – jak je odróżnić?",
+      "back": "**Uosobienie** – rzecz, zwierzę lub zjawisko otrzymuje cechy **człowieka**: mówi, myśli, przyrzeka, płacze (*lipa obiecuje gościowi cień*).\n\n**Ożywienie** – przedmiot lub zjawisko otrzymuje cechy **istoty żywej**, ale nie ludzkie: wyje, biegnie, oddycha (*kula wyje i ryczy*).",
+      "difficulty": 1,
+      "tags": [
+        "uosobienie",
+        "ozywienie"
+      ]
+    },
+    {
+      "id": "teoria-literatury-036",
+      "type": "single_choice",
+      "subtopic": "budowa-wiersza",
+      "prompt": "Przeczytaj początek *Roty* Marii Konopnickiej.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nW czterech pierwszych wersach zastosowano rymy",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "Nie rzucim ziemi, skąd nasz ród.\nNie damy pogrześć mowy,\nPolski my naród, polski lud,\nKrólewski szczep piastowy.",
+        "source": "Maria Konopnicka, Rota"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "parzyste (aabb)."
+        },
+        {
+          "id": "B",
+          "text": "okalające (abba)."
+        },
+        {
+          "id": "C",
+          "text": "krzyżowe (abab)."
+        },
+        {
+          "id": "D",
+          "text": "wewnętrzne – wyłącznie w środku wersów."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Rymują się wersy 1. i 3. (*ród – lud*) oraz 2. i 4. (*mowy – piastowy*), więc układ to abab – rymy krzyżowe. Przy rymach parzystych rymowałyby się wersy sąsiednie (1–2, 3–4), a przy okalających – skrajne (1–4) i środkowe (2–3).",
+      "difficulty": 2,
+      "tags": [
+        "rym-krzyzowy",
+        "uklad-rymow"
+      ]
+    },
+    {
+      "id": "teoria-literatury-037",
+      "type": "fill_blank",
+      "subtopic": "budowa-wiersza",
+      "prompt": "Policz sylaby w podanych wersach i wpisz liczby. W ostatnią lukę wpisz nazwę miary wiersza.",
+      "text": "*Płynie, wije się rzeczka* – {{1}} sylab\n\n*Ślachetne zdrowie* – {{2}} sylab\n\n*Litwo! Ojczyzno moja! ty jesteś jak zdrowie* – {{3}} sylab\n\nWers złożony z trzynastu sylab ze średniówką po siódmej sylabie to {{4}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "7",
+            "siedem"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "5",
+            "pięć"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "13",
+            "trzynaście"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "trzynastozgłoskowiec",
+            "13-zgłoskowiec"
+          ]
+        }
+      ],
+      "explanation": "Sylab jest tyle, ile samogłosek: *Pły-nie-wi-je-się-rzecz-ka* (7), *Śla-chet-ne-zdro-wie* (5), *Li-two-Oj-czyz-no-mo-ja-ty-je-steś-jak-zdro-wie* (13). W *nie* i *się* litera *i* tylko zmiękcza spółgłoskę, nie tworzy osobnej sylaby. Trzynastozgłoskowcem (7 + 6) napisany jest cały *Pan Tadeusz*.",
+      "difficulty": 2,
+      "tags": [
+        "liczenie-sylab",
+        "trzynastozgloskowiec"
+      ],
+      "lektury": [
+        "pan-tadeusz",
+        "kochanowski-fraszki"
+      ]
+    },
+    {
+      "id": "teoria-literatury-038",
+      "type": "matching",
+      "subtopic": "budowa-wiersza",
+      "prompt": "Do każdego terminu dobierz definicję. Jedna definicja nie pasuje do żadnego terminu.",
+      "answer": {
+        "1": "E",
+        "2": "C",
+        "3": "D",
+        "4": "A"
+      },
+      "leftTitle": "Termin",
+      "rightTitle": "Definicja",
+      "left": [
+        {
+          "id": "1",
+          "text": "refren"
+        },
+        {
+          "id": "2",
+          "text": "średniówka"
+        },
+        {
+          "id": "3",
+          "text": "strofa"
+        },
+        {
+          "id": "4",
+          "text": "rym"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "współbrzmienie zakończeń wersów"
+        },
+        {
+          "id": "B",
+          "text": "wyraziste, zaskakujące zakończenie utworu"
+        },
+        {
+          "id": "C",
+          "text": "stała przerwa w dłuższym wersie, dzieląca go na dwie części"
+        },
+        {
+          "id": "D",
+          "text": "grupa wersów wyodrębniona graficznie w wierszu"
+        },
+        {
+          "id": "E",
+          "text": "wers lub grupa wersów powtarzana w stałym miejscu utworu"
+        }
+      ],
+      "explanation": "Refren to powtarzany fragment (np. *Tak nam dopomóż Bóg!*), średniówka – przerwa wewnątrz wersu, strofa – zwrotka, rym – współbrzmienie końcówek. Definicja B opisuje puentę, która jest elementem kompozycji, a nie budowy wersu.",
+      "difficulty": 2,
+      "tags": [
+        "terminy",
+        "budowa-wiersza"
+      ]
+    },
+    {
+      "id": "teoria-literatury-039",
+      "type": "single_choice",
+      "subtopic": "budowa-wiersza",
+      "prompt": "W której parze wyrazów występuje rym męski?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*zdrowie – dowie*"
+        },
+        {
+          "id": "B",
+          "text": "*ród – lud*"
+        },
+        {
+          "id": "C",
+          "text": "*oceanu – burzanu*"
+        },
+        {
+          "id": "D",
+          "text": "*maliny – dziewczyny*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Rym męski powstaje, gdy akcent pada na ostatnią sylabę rymujących się wyrazów – najczęściej są to wyrazy jednosylabowe, jak *ród – lud*. Pozostałe pary mają akcent na przedostatniej sylabie (*zdro-wie*, *o-ce-a-nu*, *ma-li-ny*), więc tworzą rymy żeńskie – w polszczyźnie najczęstsze.",
+      "difficulty": 3,
+      "tags": [
+        "rym-meski",
+        "rym-zenski",
+        "akcent"
+      ]
+    },
+    {
+      "id": "teoria-literatury-040",
+      "type": "inline_choice",
+      "subtopic": "budowa-wiersza",
+      "prompt": "Przeczytaj pierwszą strofę *Stepów akermańskich*. Wybierz właściwe określenia, tak aby powstał poprawny opis budowy utworu.",
+      "stimulus": {
+        "kind": "wiersz",
+        "text": "Wpłynąłem na suchego przestwór oceanu,\nWóz nurza się w zieloność i jak łódka brodzi,\nŚród fali łąk szumiących, śród kwiatów powodzi,\nOmijam koralowe ostrowy burzanu.",
+        "source": "Adam Mickiewicz, Sonety krymskie, Stepy akermańskie"
+      },
+      "text": "*Stepy akermańskie* to {{1}}: utwór ma czternaście wersów. Dwie pierwsze strofy to {{2}}, a dwie ostatnie – {{3}}. W pierwszej strofie rymują się wersy 1. i 4. oraz 2. i 3., więc są to rymy {{4}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "fraszka",
+            "sonet",
+            "tren"
+          ],
+          "answer": "sonet"
+        },
+        {
+          "id": "2",
+          "options": [
+            "dwuwiersze",
+            "tercyny",
+            "czterowiersze"
+          ],
+          "answer": "czterowiersze"
+        },
+        {
+          "id": "3",
+          "options": [
+            "tercyny",
+            "czterowiersze",
+            "dwuwiersze"
+          ],
+          "answer": "tercyny"
+        },
+        {
+          "id": "4",
+          "options": [
+            "parzyste",
+            "krzyżowe",
+            "okalające"
+          ],
+          "answer": "okalające"
+        }
+      ],
+      "explanation": "Sonet ma stałą budowę: 14 wersów w dwóch czterowierszach i dwóch tercynach (strofach trzywersowych). W pierwszej strofie *oceanu – burzanu* (wersy 1. i 4.) obejmują parę *brodzi – powodzi* (wersy 2. i 3.), co daje układ abba – rymy okalające.",
+      "difficulty": 2,
+      "tags": [
+        "sonet",
+        "rym-okalajacy",
+        "strofa"
+      ]
+    },
+    {
+      "id": "teoria-literatury-041",
+      "type": "inline_choice",
+      "subtopic": "budowa-wiersza",
+      "prompt": "Przeczytaj początek wiersza Juliusza Słowackiego. Wybierz właściwe określenia.",
+      "stimulus": {
+        "kind": "wiersz",
+        "text": "Żyłem z wami, cierpiałem i płakałem z wami;\nNigdy mi, kto szlachetny, nie był obojętny:\nDziś was rzucam i dalej idę w cień – z duchami,\nA jak gdyby tu szczęście było, idę smętny.",
+        "source": "Juliusz Słowacki, Testament mój"
+      },
+      "text": "Rymy w tej strofie są {{1}}. Wszystkie rymy są {{2}}, bo akcent pada na przedostatnią sylabę. Każdy wers liczy {{3}} sylab. W pierwszym wersie zastosowano {{4}} wyrażenia *z wami*.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "parzyste",
+            "krzyżowe",
+            "okalające"
+          ],
+          "answer": "krzyżowe"
+        },
+        {
+          "id": "2",
+          "options": [
+            "męskie",
+            "żeńskie"
+          ],
+          "answer": "żeńskie"
+        },
+        {
+          "id": "3",
+          "options": [
+            "jedenaście",
+            "trzynaście",
+            "czternaście"
+          ],
+          "answer": "trzynaście"
+        },
+        {
+          "id": "4",
+          "options": [
+            "porównanie",
+            "powtórzenie",
+            "zdrobnienie"
+          ],
+          "answer": "powtórzenie"
+        }
+      ],
+      "explanation": "Rymują się wersy 1. i 3. (*wami – duchami*) oraz 2. i 4. (*obojętny – smętny*) – układ abab, czyli rymy krzyżowe. Wszystkie są żeńskie (*wa-mi*, *smęt-ny*). Pierwszy wers: *Ży-łem-wa-mi-cier-pia-łem-i-pła-ka-łem-wa-mi* – 13 sylab (przyimek *z* nie tworzy sylaby). Powtórzenie *z wami* podkreśla wspólnotę losu poety i rodaków.",
+      "difficulty": 3,
+      "tags": [
+        "rym-krzyzowy",
+        "liczenie-sylab",
+        "powtorzenie"
+      ]
+    },
+    {
+      "id": "teoria-literatury-042",
+      "type": "single_choice",
+      "subtopic": "narracja-i-swiat-przedstawiony",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nNarrator *Akademii Pana Kleksa* to",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adaś Niezgódka – uczeń Akademii, który w pierwszej osobie opowiada o własnych przeżyciach."
+        },
+        {
+          "id": "B",
+          "text": "Pan Kleks, który opowiada o swojej szkole."
+        },
+        {
+          "id": "C",
+          "text": "narrator trzecioosobowy, wszechwiedzący, który nie bierze udziału w zdarzeniach."
+        },
+        {
+          "id": "D",
+          "text": "autor książki, Jan Brzechwa, wspominający własne dzieciństwo."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Narratorem jest Adaś Niezgódka – bohater, który mówi o sobie w pierwszej osobie, dlatego zna tylko to, co sam przeżył i usłyszał. Pan Kleks (B) jest bohaterem opisywanym przez Adasia. Odpowiedź D to typowy błąd: narratora nie wolno utożsamiać z autorem.",
+      "difficulty": 2,
+      "tags": [
+        "narracja-pierwszoosobowa",
+        "narrator-a-autor"
+      ],
+      "lektury": [
+        "akademia-pana-kleksa"
+      ]
+    },
+    {
+      "id": "teoria-literatury-043",
+      "type": "true_false",
+      "subtopic": "narracja-i-swiat-przedstawiony",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Narrator *Reduty Ordona* jest uczestnikiem i świadkiem opisywanych wydarzeń.",
+          "answer": true
+        },
+        {
+          "text": "Narrator trzecioosobowy nigdy nie zna myśli i uczuć bohaterów.",
+          "answer": false
+        },
+        {
+          "text": "W *Latarniku* narrator opowiada o Skawińskim w trzeciej osobie.",
+          "answer": true
+        }
+      ],
+      "explanation": "*Reduta Ordona* ma podtytuł *Opowiadanie adiutanta* – narrator mówi w pierwszej osobie (*Wstąpiłem na działo*) i był na polu bitwy. Narrator trzecioosobowy często jest wszechwiedzący: w *Latarniku* zna wspomnienia, uczucia i myśli Skawińskiego, choć mówi o nim *on*.",
+      "difficulty": 2,
+      "tags": [
+        "narrator",
+        "narracja-trzecioosobowa"
+      ],
+      "lektury": [
+        "reduta-ordona",
+        "latarnik"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 5"
+    },
+    {
+      "id": "teoria-literatury-044",
+      "type": "ordering",
+      "subtopic": "narracja-i-swiat-przedstawiony",
+      "prompt": "Uporządkuj zdarzenia z *Latarnika* w kolejności, w jakiej następują w utworze.",
+      "answer": [
+        "c",
+        "e",
+        "a",
+        "d",
+        "b"
+      ],
+      "items": [
+        {
+          "id": "a",
+          "text": "Skawiński dostaje paczkę z polskimi książkami, a wśród nich *Pana Tadeusza*."
+        },
+        {
+          "id": "b",
+          "text": "Starzec odpływa z Aspinwall do Nowego Jorku, przyciskając książkę do piersi."
+        },
+        {
+          "id": "c",
+          "text": "Skawiński zgłasza się do konsula Falconbridge’a i opowiada o swoich losach."
+        },
+        {
+          "id": "d",
+          "text": "Zaczytany bohater zapomina zapalić latarnię i traci posadę."
+        },
+        {
+          "id": "e",
+          "text": "Nowy latarnik stoi na balkonie wieży i wspomina swoją tułaczkę po świecie."
+        }
+      ],
+      "explanation": "Akcję zawiązuje rozmowa z konsulem, który przyjmuje Skawińskiego na posadę. Pierwszego wieczoru bohater wspomina swoją tułaczkę (retrospekcja). Paczka z książkami prowadzi do punktu kulminacyjnego – latarnia nie zostaje zapalona. Rozwiązaniem jest utrata posady i wyjazd, a puentą – obraz starca z książką na piersiach.",
+      "difficulty": 2,
+      "tags": [
+        "kolejnosc-zdarzen",
+        "punkt-kulminacyjny"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "teoria-literatury-045",
+      "type": "matching",
+      "subtopic": "narracja-i-swiat-przedstawiony",
+      "prompt": "Do każdego terminu dobierz przykład z lektury. Jeden przykład nie pasuje do żadnego terminu.",
+      "answer": {
+        "1": "D",
+        "2": "E",
+        "3": "A",
+        "4": "B"
+      },
+      "leftTitle": "Termin",
+      "rightTitle": "Przykład",
+      "left": [
+        {
+          "id": "1",
+          "text": "retrospekcja"
+        },
+        {
+          "id": "2",
+          "text": "puenta"
+        },
+        {
+          "id": "3",
+          "text": "motto"
+        },
+        {
+          "id": "4",
+          "text": "punkt kulminacyjny"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "słowa z *Hamleta* Szekspira umieszczone przed początkiem *Dziadów cz. II*"
+        },
+        {
+          "id": "B",
+          "text": "noc, w której zaczytany Skawiński nie zapala latarni"
+        },
+        {
+          "id": "C",
+          "text": "inwokacja rozpoczynająca *Pana Tadeusza*"
+        },
+        {
+          "id": "D",
+          "text": "Skawiński na balkonie latarni wspomina, jak był kopaczem złota w Australii i rozbił się na Amazonce"
+        },
+        {
+          "id": "E",
+          "text": "zakończenie *Kruka i lisa*: ser wypada z dzioba, a lis go porywa"
+        }
+      ],
+      "explanation": "Retrospekcja to powrót do wcześniejszych zdarzeń – wspomnienia Skawińskiego. Puenta to wyraziste zakończenie, które nadaje sens całości – w bajce pokazuje skutek próżności kruka. Motto poprzedza tekst i podsuwa sposób odczytania utworu. Punkt kulminacyjny to moment, w którym rozstrzyga się los bohatera. Inwokacja (C) jest apostrofą, a nie elementem kompozycji fabuły.",
+      "difficulty": 3,
+      "tags": [
+        "retrospekcja",
+        "puenta",
+        "motto",
+        "punkt-kulminacyjny"
+      ],
+      "lektury": [
+        "latarnik",
+        "dziady-cz-2",
+        "bajki-krasickiego"
+      ]
+    },
+    {
+      "id": "teoria-literatury-046",
+      "type": "fill_blank",
+      "subtopic": "narracja-i-swiat-przedstawiony",
+      "prompt": "Uzupełnij zdania. W każdą lukę wpisz jeden wyraz.",
+      "text": "Świat przedstawiony tworzą bohaterowie, zdarzenia oraz czas i {{1}} akcji. Moment największego napięcia, w którym rozstrzygają się losy bohatera, to punkt {{2}}. Najważniejszy ciąg zdarzeń związany z głównym bohaterem to wątek {{3}}, a wątki, które go uzupełniają, to wątki {{4}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "miejsce"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "kulminacyjny"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "główny"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "poboczne",
+            "uboczne"
+          ]
+        }
+      ],
+      "explanation": "To podstawowe pojęcia opisu utworu epickiego i dramatycznego. Punkt kulminacyjny to nie zakończenie, tylko szczyt napięcia (w *Latarniku* – noc nad *Panem Tadeuszem*). Wątki poboczne rozwijają losy postaci drugoplanowych, np. miłość Wacława i Klary w *Zemście* obok sporu Cześnika z Rejentem.",
+      "difficulty": 1,
+      "tags": [
+        "swiat-przedstawiony",
+        "watki"
+      ]
+    },
+    {
+      "id": "teoria-literatury-047",
+      "type": "single_choice",
+      "subtopic": "narracja-i-swiat-przedstawiony",
+      "prompt": "W którym utworze świat przedstawiony jest realistyczny – nie występują w nim istoty ani zdarzenia fantastyczne?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Balladyna*"
+        },
+        {
+          "id": "B",
+          "text": "*Latarnik*"
+        },
+        {
+          "id": "C",
+          "text": "*Opowieść wigilijna*"
+        },
+        {
+          "id": "D",
+          "text": "*Świtezianka*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "W *Latarniku* wszystko mogłoby wydarzyć się naprawdę: emigrant dostaje pracę, czyta książkę i traci posadę. W *Balladynie* działają Goplana, Skierka i Chochlik, w *Opowieści wigilijnej* – duchy, a w *Świteziance* – tajemnicza nimfa jeziora, która karze wiarołomnego strzelca.",
+      "difficulty": 2,
+      "tags": [
+        "realizm",
+        "fantastyka"
+      ],
+      "lektury": [
+        "latarnik",
+        "balladyna",
+        "opowiesc-wigilijna",
+        "switezianka"
+      ]
+    },
+    {
+      "id": "teoria-literatury-048",
+      "type": "open_answer",
+      "subtopic": "narracja-i-swiat-przedstawiony",
+      "prompt": "Określ typ narracji w przytoczonym fragmencie. Uzasadnij odpowiedź, odwołując się do dwóch cech tekstu.",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "Nam strzelać nie kazano. – Wstąpiłem na działo\nI spojrzałem na pole; dwieście armat grzmiało.\nArtyleryji ruskiej ciągną się szeregi,\nProsto, długo, daleko, jako morza brzegi;\nI widziałem ich wodza; – przybiegł, mieczem skinął\nI jak ptak jedno skrzydło wojska swego zwinął.",
+        "source": "Adam Mickiewicz, Reduta Ordona. Opowiadanie adiutanta"
+      },
+      "modelAnswer": "To narracja pierwszoosobowa. Narrator mówi o sobie, używając czasowników w 1. osobie (*wstąpiłem*, *spojrzałem*, *widziałem*). Jest świadkiem i uczestnikiem bitwy – stoi na dziale i obserwuje wroga, a podtytuł mówi, że to opowiadanie adiutanta.",
+      "rubric": [
+        {
+          "text": "Nazwałam typ narracji: pierwszoosobowa.",
+          "points": 1
+        },
+        {
+          "text": "Podałam dwie cechy potwierdzające odpowiedź (czasowniki w 1. osobie, narrator jako świadek/uczestnik, podtytuł, subiektywna relacja).",
+          "points": 1
+        }
+      ],
+      "explanation": "Typ narracji rozpoznajemy po formach gramatycznych i po miejscu narratora wobec świata przedstawionego. Adiutant relacjonuje to, co sam widział, dlatego jego opowieść jest emocjonalna i subiektywna – na tym polega siła *Reduty Ordona*.",
+      "difficulty": 2,
+      "tags": [
+        "narracja-pierwszoosobowa",
+        "uzasadnianie"
+      ],
+      "lektury": [
+        "reduta-ordona"
+      ]
+    },
+    {
+      "id": "teoria-literatury-049",
+      "type": "single_choice",
+      "subtopic": "narracja-i-swiat-przedstawiony",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPodtytuł *Reduty Ordona* – *Opowiadanie adiutanta* – informuje przede wszystkim o tym, że",
+      "options": [
+        {
+          "id": "A",
+          "text": "utwór jest relacją świadka i uczestnika walki."
+        },
+        {
+          "id": "B",
+          "text": "autor sam brał udział w obronie reduty i opisuje własne przeżycia."
+        },
+        {
+          "id": "C",
+          "text": "utwór jest dramatem, w którym występuje jedna postać."
+        },
+        {
+          "id": "D",
+          "text": "wydarzenia opisane w utworze są w całości zmyślone."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Podtytuł wskazuje narratora: adiutanta, który widział bitwę na własne oczy. Odpowiedź B to pułapka – Mickiewicz nie walczył na reducie, oparł się na relacji uczestnika; narratora nie utożsamiamy z autorem. Utwór nie jest dramatem (C), a obrona reduty to rzeczywiste wydarzenie z 1831 roku (D).",
+      "difficulty": 3,
+      "tags": [
+        "podtytul",
+        "narrator-a-autor"
+      ],
+      "lektury": [
+        "reduta-ordona"
+      ]
+    },
+    {
+      "id": "teoria-literatury-050",
+      "type": "matching",
+      "subtopic": "podmiot-liryczny-i-sytuacja-liryczna",
+      "prompt": "Przyporządkuj każdemu fragmentowi określenie osoby mówiącej (podmiotu lirycznego). Jedno określenie nie pasuje do żadnego fragmentu.",
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "D",
+        "4": "A"
+      },
+      "leftTitle": "Fragment",
+      "rightTitle": "Podmiot liryczny",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Gościu, siądź pod mym liściem, a odpoczni sobie!*"
+        },
+        {
+          "id": "2",
+          "text": "*Nie rzucim ziemi, skąd nasz ród.*\n*Nie damy pogrześć mowy*"
+        },
+        {
+          "id": "3",
+          "text": "*Wielkieś mi uczyniła pustki w domu moim,*\n*Moja droga Orszulo, tym zniknienim swoim.*"
+        },
+        {
+          "id": "4",
+          "text": "*Patrzę w niebo, gwiazd szukam przewodniczek łodzi*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "wędrowiec przemierzający nieznany krajobraz"
+        },
+        {
+          "id": "B",
+          "text": "dziecko wspominające zmarłego ojca"
+        },
+        {
+          "id": "C",
+          "text": "drzewo przemawiające do człowieka"
+        },
+        {
+          "id": "D",
+          "text": "ojciec opłakujący zmarłą córkę"
+        },
+        {
+          "id": "E",
+          "text": "wspólnota narodowa mówiąca o sobie *my*"
+        }
+      ],
+      "explanation": "We fraszce *Na lipę* mówi drzewo – to liryka roli. W *Rocie* czasowniki w 1. osobie liczby mnogiej (*nie rzucim*, *nie damy*) wskazują podmiot zbiorowy. W *Trenie VIII* ojciec zwraca się do zmarłej Urszuli. W *Stepach akermańskich* mówi wędrowiec, który w nocy na stepie szuka drogi po gwiazdach. Określenie B jest odwróceniem sytuacji z trenu.",
+      "difficulty": 2,
+      "tags": [
+        "podmiot-liryczny",
+        "liryka-roli",
+        "podmiot-zbiorowy"
+      ],
+      "lektury": [
+        "kochanowski-fraszki",
+        "kochanowski-treny"
+      ]
+    },
+    {
+      "id": "teoria-literatury-051",
+      "type": "true_false",
+      "subtopic": "podmiot-liryczny-i-sytuacja-liryczna",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W *Trenie VIII* podmiot liryczny zwraca się bezpośrednio do zmarłej córki.",
+          "answer": true
+        },
+        {
+          "text": "Podmiot liryczny jest zawsze tą samą osobą co autor wiersza.",
+          "answer": false
+        },
+        {
+          "text": "Adresatem wypowiedzi we fraszce *Na lipę* jest gość, który może odpocząć pod drzewem.",
+          "answer": true
+        }
+      ],
+      "explanation": "Zwrot *Moja droga Orszulo* i formy 2. osoby (*Wielkieś mi uczyniła*, *Tyś za wszytki mówiła*) wskazują adresatkę – zmarłą córkę. Podmiot liryczny to postać wykreowana w tekście: w *Na lipę* mówi drzewo, więc nie może być utożsamiony z Kochanowskim. Nawet gdy wiersz ma tło biograficzne, piszemy *podmiot liryczny*, nie *autor*.",
+      "difficulty": 3,
+      "tags": [
+        "adresat",
+        "podmiot-a-autor"
+      ],
+      "lektury": [
+        "kochanowski-treny",
+        "kochanowski-fraszki"
+      ]
+    },
+    {
+      "id": "teoria-literatury-052",
+      "type": "single_choice",
+      "subtopic": "podmiot-liryczny-i-sytuacja-liryczna",
+      "prompt": "Przeczytaj wiersz Juliana Tuwima.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nZwrot *jak wiecie* w ostatniej strofie służy przede wszystkim",
+      "stimulus": {
+        "kind": "wiersz",
+        "title": "Rzeczka",
+        "text": "Płynie, wije się rzeczka\nJak błyszcząca wstążeczka,\nTu się srebrzy, tam ginie,\nA tam znowu wypłynie.\n\nWoda w rzeczce przejrzysta,\nZimna, bystra i czysta,\nBiegnąc mruczy i szumi,\nAle kto ją rozumie?\n\nTylko kamień i ryba\nZnają mowę tę chyba,\nAle one, jak wiecie,\nZnane milczki na świecie.",
+        "source": "Julian Tuwim, Rzeczka"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "wyrażeniu żalu, że nikt nie rozumie przyrody."
+        },
+        {
+          "id": "B",
+          "text": "ośmieszeniu czytelników, którzy nie znają mowy rzeki."
+        },
+        {
+          "id": "C",
+          "text": "podkreśleniu, że wiersz jest skierowany do ryb i kamieni."
+        },
+        {
+          "id": "D",
+          "text": "nawiązaniu kontaktu z odbiorcami i nadaniu zakończeniu żartobliwego, pogodnego tonu."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Podmiot zwraca się wprost do odbiorców, jakby wspólnie z nimi wiedział, że kamień i ryba to *znane milczki*. To żartobliwa puenta: jedyni, którzy rozumieją mowę rzeki, nikomu jej nie zdradzą. Nastrój wiersza jest pogodny, więc A nie pasuje; nie ma tu kpiny z czytelnika (B), a ryby i kamienie są bohaterami, nie adresatami (C).",
+      "difficulty": 2,
+      "tags": [
+        "adresat",
+        "nastroj",
+        "puenta"
+      ]
+    },
+    {
+      "id": "teoria-literatury-053",
+      "type": "open_answer",
+      "subtopic": "podmiot-liryczny-i-sytuacja-liryczna",
+      "prompt": "Opisz sytuację liryczną w *Trenie VIII*: kto mówi, do kogo i w jakich okolicznościach. Wskaż jeden sposób, w jaki podmiot wyraża swoje uczucia.",
+      "stimulus": {
+        "kind": "wiersz",
+        "title": "Tren VIII",
+        "text": "Wielkieś mi uczyniła pustki w domu moim,\nMoja droga Orszulo, tym zniknienim swoim.\nPełno nas, a jakoby nikogo nie było:\nJedną maluczką duszą tak wiele ubyło.\nTyś za wszytki mówiła, za wszytki śpiewała,\nWszytkiś w domu kąciki zawżdy pobiegała.\nNie dopuściłaś nigdy matce sie frasować\nAni ojcu myśleniem zbytnim głowy psować,\nTo tego, to owego wdzięcznie obłapiając\nI onym swym uciesznym śmiechem zabawiając.\nTeraz wszytko umilkło, szczere pustki w domu,\nNie masz zabawki, nie masz rośmiać sie nikomu.\nZ każdego kąta żałość człowieka ujmuje,\nA serce swej pociechy darmo upatruje.",
+        "source": "Jan Kochanowski, Treny, Tren VIII"
+      },
+      "modelAnswer": "Mówi ojciec, który zwraca się do zmarłej córki Urszuli (*Moja droga Orszulo*). Jest w domu, który po jej śmierci wydaje mu się pusty, choć mieszka w nim cała rodzina (*Pełno nas, a jakoby nikogo nie było*). Swój ból wyraża przez kontrast wspomnień z teraźniejszością: kiedyś córka śpiewała i biegała po wszystkich kątach, a *teraz wszytko umilkło*.",
+      "rubric": [
+        {
+          "text": "Napisałam, kto mówi (ojciec) i do kogo (do zmarłej córki Urszuli).",
+          "points": 1
+        },
+        {
+          "text": "Określiłam okoliczności: dom po śmierci dziecka, poczucie pustki.",
+          "points": 1
+        },
+        {
+          "text": "Wskazałam sposób wyrażenia uczuć (np. kontrast przeszłości i teraźniejszości, apostrofa, zdrobnienie *maluczką*) z odwołaniem do tekstu.",
+          "points": 1
+        }
+      ],
+      "explanation": "Sytuacja liryczna to odpowiedź na pytania: kto mówi, do kogo, gdzie i kiedy, co przeżywa. W *Trenie VIII* paradoks *Pełno nas, a jakoby nikogo nie było* streszcza całą sytuację: dom jest pełen ludzi, ale bez Urszuli wydaje się pusty.",
+      "difficulty": 2,
+      "tags": [
+        "sytuacja-liryczna",
+        "tren"
+      ],
+      "lektury": [
+        "kochanowski-treny"
+      ]
+    },
+    {
+      "id": "teoria-literatury-054",
+      "type": "flashcard",
+      "subtopic": "podmiot-liryczny-i-sytuacja-liryczna",
+      "prompt": "Liryka bezpośrednia, liryka zwrotu do adresata, liryka roli – czym się różnią?",
+      "back": "**Bezpośrednia** – podmiot mówi o sobie (*Gdy cię nie widzę…*).\n\n**Zwrotu do adresata** – podmiot zwraca się wprost do kogoś (*Moja droga Orszulo*).\n\n**Roli** – mówi postać wyraźnie różna od poety, np. lipa we fraszce *Na lipę*.",
+      "difficulty": 1,
+      "tags": [
+        "typy-liryki"
+      ]
+    },
+    {
+      "id": "teoria-literatury-055",
+      "type": "matching",
+      "subtopic": "komizm-ironia-symbol-alegoria",
+      "prompt": "Przyporządkuj każdemu przykładowi z *Zemsty* rodzaj komizmu, który w nim dominuje. Jedna nazwa nie pasuje do żadnego przykładu.",
+      "answer": {
+        "1": "B",
+        "2": "C",
+        "3": "A"
+      },
+      "leftTitle": "Przykład",
+      "rightTitle": "Rodzaj komizmu",
+      "left": [
+        {
+          "id": "1",
+          "text": "Papkin przedstawia się jako *lew północy*, sławny rotmistrz i postrach wrogów, choć jest tchórzem i samochwałą."
+        },
+        {
+          "id": "2",
+          "text": "Rejent przy każdej okazji powtarza: *Niech się dzieje wola nieba, / Z nią się zawsze zgadzać trzeba*."
+        },
+        {
+          "id": "3",
+          "text": "Papkin, przekonany, że wypił zatrute wino, z płaczem układa testament."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "komizm sytuacyjny"
+        },
+        {
+          "id": "B",
+          "text": "komizm postaci"
+        },
+        {
+          "id": "C",
+          "text": "komizm słowny"
+        },
+        {
+          "id": "D",
+          "text": "tragizm"
+        }
+      ],
+      "explanation": "Papkin śmieszy przede wszystkim jako typ – fanfaron, którego przechwałki kłócą się z tchórzostwem (komizm postaci). Powiedzonko Rejenta to komizm słowny – śmieszy sposób mówienia, zwłaszcza gdy pobożne słowa nie pasują do jego intryg. Testament układany z powodu wyimaginowanego otrucia to komizm sytuacyjny – śmieszy zdarzenie oparte na nieporozumieniu. Tragizm dotyczy tragedii, nie komedii.",
+      "difficulty": 2,
+      "tags": [
+        "komizm-postaci",
+        "komizm-slowny",
+        "komizm-sytuacyjny"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "teoria-literatury-056",
+      "type": "single_choice",
+      "subtopic": "komizm-ironia-symbol-alegoria",
+      "prompt": "W którym zdaniu zastosowano ironię?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Jesteś punktualny jak szwajcarski zegarek.*"
+        },
+        {
+          "id": "B",
+          "text": "*Ależ jesteś punktualny – spóźniłeś się tylko godzinę!*"
+        },
+        {
+          "id": "C",
+          "text": "*Czy znowu się spóźnisz?*"
+        },
+        {
+          "id": "D",
+          "text": "*Spóźniłeś się, więc musieliśmy na ciebie czekać.*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ironia polega na pozornej pochwale, która w rzeczywistości jest naganą: słowa *jesteś punktualny* znaczą tu coś przeciwnego, co wynika z dalszej części zdania. A to porównanie (pochwała szczera), C – zwykłe pytanie, D – rzeczowe stwierdzenie bez drugiego dna.",
+      "difficulty": 2,
+      "tags": [
+        "ironia"
+      ]
+    },
+    {
+      "id": "teoria-literatury-057",
+      "type": "true_false",
+      "subtopic": "komizm-ironia-symbol-alegoria",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W bajkach Krasickiego zwierzęta są alegoriami: lis oznacza przebiegłość, a kruk w *Kruku i lisie* – próżność łasą na pochlebstwa.",
+          "answer": true
+        },
+        {
+          "text": "Symbol ma zawsze jedno, ściśle określone znaczenie, takie samo w każdym utworze.",
+          "answer": false
+        },
+        {
+          "text": "Róża w *Małym Księciu* może być odczytywana jako symbol miłości, ale także ukochanej osoby, za którą jesteśmy odpowiedzialni.",
+          "answer": true
+        }
+      ],
+      "explanation": "Alegoria ma jedno, ustalone znaczenie – dlatego bajkowe zwierzęta łatwo „przetłumaczyć” na ludzkie cechy. Symbol jest wieloznaczny: jego sens zależy od kontekstu i wymaga interpretacji. Drugie zdanie opisuje więc alegorię, a nie symbol. Róża jest symbolem – można ją odczytać na kilka uzasadnionych sposobów.",
+      "difficulty": 3,
+      "tags": [
+        "alegoria",
+        "symbol"
+      ],
+      "lektury": [
+        "bajki-krasickiego",
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "teoria-literatury-058",
+      "type": "open_answer",
+      "subtopic": "komizm-ironia-symbol-alegoria",
+      "prompt": "Przeczytaj bajkę Ignacego Krasickiego. Wyjaśnij, co w przenośni oznacza klatka, i porównaj postawy obu ptaków. Odwołaj się do tekstu.",
+      "stimulus": {
+        "kind": "wiersz",
+        "title": "Ptaszki w klatce",
+        "text": "„Czegoż płaczesz? – staremu mówił czyżyk młody –\nMasz teraz lepsze w klatce niż w polu wygody”.\n„Tyś w niej zrodzon – rzekł stary – przeto ci wybaczę;\nJam był wolny, dziś w klatce – i dlatego płaczę”.",
+        "source": "Ignacy Krasicki, Bajki i przypowieści, Ptaszki w klatce"
+      },
+      "modelAnswer": "Klatka oznacza niewolę, utratę wolności. Młody czyżyk urodził się w klatce (*Tyś w niej zrodzon*), nie zna wolności, więc ceni wygody i nie rozumie płaczu. Stary pamięta życie na swobodzie (*Jam był wolny*), dlatego żadne wygody nie zastąpią mu wolności. Bajka pokazuje, że wolność ceni ten, kto jej doświadczył.",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam, że klatka oznacza niewolę (brak wolności).",
+          "points": 1
+        },
+        {
+          "text": "Porównałam postawy: młody ceni wygody, bo nie zna wolności; stary tęskni za wolnością, bo ją pamięta – z odwołaniem do słów ptaków.",
+          "points": 1
+        }
+      ],
+      "explanation": "Bajka jest alegorią: ptaki to ludzie, a klatka – niewola. Bywa odczytywana w kontekście historycznym jako obraz utraty niepodległości. Kluczowy jest kontrast pokoleń: kto urodził się w niewoli, może jej nie dostrzegać, a kto pamięta wolność – cierpi.",
+      "difficulty": 3,
+      "tags": [
+        "alegoria",
+        "bajka",
+        "wolnosc"
+      ],
+      "lektury": [
+        "bajki-krasickiego"
+      ]
+    },
+    {
+      "id": "teoria-literatury-059",
+      "type": "single_choice",
+      "subtopic": "komizm-ironia-symbol-alegoria",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nMieszkaniec jednej z planet odwiedzonych przez Małego Księcia, który chce, by wszyscy go podziwiali i bili mu brawo, jest alegorią",
+      "options": [
+        {
+          "id": "A",
+          "text": "pychy i żądzy uznania."
+        },
+        {
+          "id": "B",
+          "text": "chciwości."
+        },
+        {
+          "id": "C",
+          "text": "obowiązkowości."
+        },
+        {
+          "id": "D",
+          "text": "lenistwa."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Postać, która oczekuje jedynie podziwu i oklasków, uosabia próżność – pychę i potrzebę uznania. Chciwość (B) uosabia mieszkaniec, który liczy gwiazdy, by je posiadać, a obowiązkowość (C) – latarnik, który wiernie zapala i gasi latarnię. Mieszkańcy planet to alegorie, bo każdy reprezentuje jedną ludzką postawę.",
+      "difficulty": 2,
+      "tags": [
+        "alegoria",
+        "maly-ksiaze"
+      ],
+      "lektury": [
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "teoria-literatury-060",
+      "type": "flashcard",
+      "subtopic": "komizm-ironia-symbol-alegoria",
+      "prompt": "Trzy rodzaje komizmu – czym się różnią?",
+      "back": "**Postaci** – śmieszą cechy i zachowanie bohatera (Papkin – tchórz udający bohatera).\n\n**Sytuacyjny** – śmieszą zdarzenia i nieporozumienia (Papkin układa testament, bo myśli, że go otruto).\n\n**Słowny** – śmieszy język: powiedzonka, gry słów (*Mocium panie*).",
+      "difficulty": 1,
+      "tags": [
+        "komizm"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "teoria-literatury-061",
+      "type": "matching",
+      "subtopic": "konteksty",
+      "prompt": "Do każdego tytułu dobierz źródło, do którego się on odwołuje. Dwa źródła nie pasują do żadnego tytułu.",
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "A"
+      },
+      "leftTitle": "Tytuł",
+      "rightTitle": "Źródło nawiązania",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Kamienie na szaniec*"
+        },
+        {
+          "id": "2",
+          "text": "*Syzyfowe prace*"
+        },
+        {
+          "id": "3",
+          "text": "*Quo vadis*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "pytanie, które według tradycji apostoł Piotr zadał Chrystusowi, opuszczając Rzym"
+        },
+        {
+          "id": "B",
+          "text": "mit o Prometeuszu, który wykradł bogom ogień"
+        },
+        {
+          "id": "C",
+          "text": "wiersz Juliusza Słowackiego *Testament mój*"
+        },
+        {
+          "id": "D",
+          "text": "przypowieść o talentach"
+        },
+        {
+          "id": "E",
+          "text": "mit o królu skazanym na wieczne wtaczanie głazu pod górę"
+        }
+      ],
+      "explanation": "Tytuł Kamińskiego to cytat z *Testamentu mojego*: młodzi mają iść na śmierć *Jak kamienie, przez Boga rzucane na szaniec*. Żeromski odwołuje się do mitu o Syzyfie – rusyfikacja to praca daremna. *Quo vadis, Domine?* (Dokąd idziesz, Panie?) to pytanie Piotra z tradycji chrześcijańskiej, które wieńczy ważną scenę powieści Sienkiewicza. Mit o Prometeuszu i przypowieść o talentach są dystraktorami.",
+      "difficulty": 2,
+      "tags": [
+        "nawiazania",
+        "sens-tytulu"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec",
+        "syzyfowe-prace",
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "teoria-literatury-062",
+      "type": "single_choice",
+      "subtopic": "konteksty",
+      "prompt": "Które zdanie poprawnie wskazuje kontekst utworu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Rota* powstała jako protest przeciwko rusyfikacji w zaborze rosyjskim."
+        },
+        {
+          "id": "B",
+          "text": "*Pan Tadeusz* powstał, gdy Mickiewicz mieszkał na Litwie i na bieżąco obserwował życie szlachty."
+        },
+        {
+          "id": "C",
+          "text": "*Treny* Kochanowskiego powstały po śmierci córki poety – to kontekst biograficzny."
+        },
+        {
+          "id": "D",
+          "text": "*Elegia o… [chłopcu polskim]* Baczyńskiego powstała po zakończeniu II wojny światowej."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Śmierć Urszulki jest bezpośrednim źródłem *Trenów*. *Rota* sprzeciwia się germanizacji w zaborze pruskim (*Nie będzie Niemiec pluł nam w twarz*), a nie rusyfikacji. *Pan Tadeusz* powstał na emigracji w Paryżu – z tęsknoty, jako wspomnienie kraju. Wiersz Baczyńskiego jest datowany na 20 marca 1944 roku, czyli powstał w czasie okupacji.",
+      "difficulty": 3,
+      "tags": [
+        "kontekst-biograficzny",
+        "kontekst-historyczny"
+      ],
+      "lektury": [
+        "kochanowski-treny",
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "teoria-literatury-063",
+      "type": "open_answer",
+      "subtopic": "konteksty",
+      "prompt": "Przeczytaj fragment wiersza Juliusza Słowackiego. Wyjaśnij, jaki jest związek między tym fragmentem a tytułem i bohaterami *Kamieni na szaniec* Aleksandra Kamińskiego.",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "Lecz zaklinam: niech żywi nie tracą nadziei\nI przed narodem niosą oświaty kaganiec;\nA kiedy trzeba, na śmierć idą po kolei,\nJak kamienie, przez Boga rzucane na szaniec!",
+        "source": "Juliusz Słowacki, Testament mój"
+      },
+      "modelAnswer": "Tytuł książki Kamińskiego jest cytatem z tego wiersza. Słowacki wzywa, by młodzi, *kiedy trzeba*, oddawali życie za ojczyznę jak kamienie rzucane na szaniec, czyli wał obronny – pojedynczy kamień jest mały, ale razem tworzą umocnienie. Tak postąpili Rudy, Alek i Zośka: harcerze Szarych Szeregów, którzy walczyli z okupantem i zginęli, budując swoim poświęceniem obronę ojczyzny.",
+      "rubric": [
+        {
+          "text": "Napisałam, że tytuł *Kamieni na szaniec* jest cytatem z tego wiersza (lub do niego nawiązuje).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam przenośnię (młodzi oddający życie za ojczyznę jak kamienie rzucane na wał obronny) i odniosłam ją do losów bohaterów książki.",
+          "points": 1
+        }
+      ],
+      "explanation": "Kontekst literacki pozwala odczytać sens tytułu: bohaterowie Kamińskiego spełniają wezwanie Słowackiego – są ofiarni, gotowi na śmierć, a jednocześnie, jak żąda poeta, nie tracą nadziei. Sama informacja „to cytat ze Słowackiego” bez wyjaśnienia przenośni jest niewystarczająca.",
+      "difficulty": 2,
+      "tags": [
+        "nawiazania",
+        "sens-tytulu",
+        "kontekst-literacki"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec"
+      ]
+    },
+    {
+      "id": "teoria-literatury-064",
+      "type": "multiple_choice",
+      "subtopic": "konteksty",
+      "prompt": "Które związki frazeologiczne mają źródło w mitologii greckiej? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "puszka Pandory"
+        },
+        {
+          "id": "B",
+          "text": "syzyfowa praca"
+        },
+        {
+          "id": "C",
+          "text": "dobry Samarytanin"
+        },
+        {
+          "id": "D",
+          "text": "nić Ariadny"
+        },
+        {
+          "id": "E",
+          "text": "zakopać talent"
+        },
+        {
+          "id": "F",
+          "text": "wieża Babel"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Pandora otworzyła puszkę, z której wydostały się nieszczęścia; Syzyf w nieskończoność wtacza głaz pod górę; Ariadna dała Tezeuszowi nić, dzięki której wyszedł z labiryntu. *Dobry Samarytanin* i *zakopać talent* pochodzą z przypowieści biblijnych, a *wieża Babel* – z Księgi Rodzaju.",
+      "difficulty": 2,
+      "tags": [
+        "frazeologizmy-mitologiczne",
+        "kontekst-kulturowy"
+      ],
+      "lektury": [
+        "mity-greckie",
+        "biblia"
+      ]
+    },
+    {
+      "id": "teoria-literatury-065",
+      "type": "true_false",
+      "subtopic": "konteksty",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Adaptacja filmowa lektury to przykład przeniesienia utworu do innej dziedziny sztuki.",
+          "answer": true
+        },
+        {
+          "text": "Kontekstem historycznym *Roty* jest walka Polaków z germanizacją w zaborze pruskim na początku XX wieku.",
+          "answer": true
+        },
+        {
+          "text": "O kontekście biograficznym mówimy wtedy, gdy utwór nawiązuje do mitu lub Biblii.",
+          "answer": false
+        }
+      ],
+      "explanation": "Film na podstawie książki przenosi jej treść do innego tworzywa (obraz, dźwięk, gra aktorska). *Rota* powstała w 1908 roku jako odpowiedź na germanizację. Nawiązanie do mitu lub Biblii to kontekst kulturowy (literacki); kontekst biograficzny dotyczy życia autora, np. śmierci córki Kochanowskiego.",
+      "difficulty": 2,
+      "tags": [
+        "adaptacja",
+        "rodzaje-kontekstow"
+      ]
+    },
+    {
+      "id": "teoria-literatury-066",
+      "type": "reading",
+      "subtopic": "analiza-wiersza",
+      "prompt": "Przeczytaj wiersz i wykonaj zadania.",
+      "passage": {
+        "kind": "poezja",
+        "title": "Stepy akermańskie",
+        "author": "Adam Mickiewicz",
+        "source": "Adam Mickiewicz, Sonety krymskie",
+        "text": "Wpłynąłem na suchego przestwór (1) oceanu,\nWóz nurza się w zieloność i jak łódka brodzi,\nŚród fali łąk szumiących, śród kwiatów powodzi,\nOmijam koralowe ostrowy (2) burzanu (3).\n\nJuż mrok zapada, nigdzie drogi ni kurhanu (4);\nPatrzę w niebo, gwiazd szukam przewodniczek łodzi;\nTam z dala błyszczy obłok? tam jutrzenka wschodzi?\nTo błyszczy Dniestr, to weszła lampa Akermanu (5).\n\nStójmy! – Jak cicho! – Słyszę ciągnące żurawie,\nKtórych by nie dościgły źrenice sokoła;\nSłyszę, kędy się motyl kołysa na trawie,\n\nKędy wąż śliską piersią dotyka się zioła.\nW takiej ciszy – tak ucho natężam ciekawie,\nŻe słyszałbym głos z Litwy. – Jedźmy, nikt nie woła!",
+        "footnotes": [
+          "przestwór – przestrzeń",
+          "ostrowy – wyspy",
+          "burzan – wysokie zarośla porastające step",
+          "kurhan – usypany kopiec, dawna mogiła na stepie",
+          "Akerman – miasto nad Dniestrem (dziś Białogród nad Dniestrem)"
+        ]
+      },
+      "questions": [
+        {
+          "id": "teoria-literatury-066-q1",
+          "type": "single_choice",
+          "subtopic": "srodki-stylistyczne",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nObrazy w pierwszej strofie łączy jedna rozbudowana przenośnia. Step zostaje w niej przedstawiony jako",
+          "options": [
+            {
+              "id": "A",
+              "text": "pustynia, na której nie ma życia."
+            },
+            {
+              "id": "B",
+              "text": "las pełen dzikich zwierząt."
+            },
+            {
+              "id": "C",
+              "text": "morze, po którym wóz płynie jak łódź."
+            },
+            {
+              "id": "D",
+              "text": "ogród założony przez człowieka."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Wszystkie obrazy strofy pochodzą ze słownictwa morskiego: *wpłynąłem*, *oceanu*, *nurza się*, *łódka brodzi*, *fale łąk*, *ostrowy* (wyspy). Step jest bezkresny i falujący jak morze. Pustynia (A) kłóci się z bujną zielenią i kwiatami, a w opisie nie ma ani lasu (B), ani śladów ludzkiej pracy (D).",
+          "difficulty": 2,
+          "tags": [
+            "przenosnia",
+            "obrazowanie"
+          ]
+        },
+        {
+          "id": "teoria-literatury-066-q2",
+          "type": "true_false",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "W drugiej strofie podmiot liryczny początkowo bierze światła w oddali za obłok i jutrzenkę.",
+              "answer": true
+            },
+            {
+              "text": "W ostatnim wersie podmiot słyszy głos wołający go z Litwy.",
+              "answer": false
+            }
+          ],
+          "explanation": "Pytania *Tam z dala błyszczy obłok? tam jutrzenka wschodzi?* pokazują, że wędrowiec nie jest pewien, co widzi, dopiero potem rozpoznaje Dniestr i lampę Akermanu. W zakończeniu tryb przypuszczający *słyszałbym* oznacza, że głos z Litwy jest tylko marzeniem – *nikt nie woła*.",
+          "difficulty": 2,
+          "tags": [
+            "czytanie-uwazne",
+            "tryb-przypuszczajacy"
+          ]
+        },
+        {
+          "id": "teoria-literatury-066-q3",
+          "type": "ordering",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Uporządkuj przeżycia podmiotu lirycznego w kolejności, w jakiej przedstawiono je w wierszu.",
+          "answer": [
+            "c",
+            "b",
+            "e",
+            "a",
+            "d"
+          ],
+          "items": [
+            {
+              "id": "a",
+              "text": "zatrzymanie się i wsłuchiwanie w ciszę stepu"
+            },
+            {
+              "id": "b",
+              "text": "szukanie drogi po gwiazdach, gdy zapada zmrok"
+            },
+            {
+              "id": "c",
+              "text": "wjazd w step, który przypomina morze"
+            },
+            {
+              "id": "d",
+              "text": "uświadomienie sobie, że nikt nie woła go z ojczyzny"
+            },
+            {
+              "id": "e",
+              "text": "rozpoznanie w oddali Dniestru i świateł Akermanu"
+            }
+          ],
+          "explanation": "Sonet ma budowę typową dla gatunku: dwie pierwsze strofy są opisowe (wjazd w step, zmierzch, światła w oddali), a tercyny przynoszą refleksję. Zatrzymanie (*Stójmy!*) i wsłuchanie się w ciszę prowadzą do puenty – bolesnego stwierdzenia, że z Litwy nikt nie woła.",
+          "difficulty": 2,
+          "tags": [
+            "kompozycja",
+            "sonet"
+          ]
+        },
+        {
+          "id": "teoria-literatury-066-q4",
+          "type": "single_choice",
+          "subtopic": "srodki-stylistyczne",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWykrzyknienia *Stójmy!* i *Jak cicho!* oraz myślniki w trzeciej strofie przede wszystkim",
+          "options": [
+            {
+              "id": "A",
+              "text": "wyrażają radość z dotarcia do celu podróży."
+            },
+            {
+              "id": "B",
+              "text": "oddają nagłe zatrzymanie się wędrowca i napięcie, z jakim wsłuchuje się w ciszę."
+            },
+            {
+              "id": "C",
+              "text": "naśladują odgłosy żurawi i owadów."
+            },
+            {
+              "id": "D",
+              "text": "są poleceniem dla woźnicy, by przyspieszył jazdę."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Krótkie wykrzyknienia rozdzielone myślnikami przerywają płynny opis: wędrowiec nagle się zatrzymuje i nasłuchuje. Zmienia się tempo i nastrój – od zachwytu do napięcia. Podróż nie dobiegła końca (A), a słowo *Stójmy!* jest wezwaniem do zatrzymania, nie do przyspieszenia (D). Odgłosy zwierząt pojawiają się w kolejnych wersach, ale nie przez wykrzyknienia (C).",
+          "difficulty": 3,
+          "tags": [
+            "wykrzyknienie",
+            "funkcja-interpunkcji",
+            "nastroj"
+          ]
+        },
+        {
+          "id": "teoria-literatury-066-q5",
+          "type": "fill_blank",
+          "subtopic": "srodki-stylistyczne",
+          "prompt": "Uzupełnij zdania. W każdą lukę wpisz jeden wyraz.",
+          "text": "W wersach *Słyszę, kędy się motyl kołysa na trawie, / Kędy wąż śliską piersią dotyka się zioła* wyraz *kędy* to archaizm. Dziś powiedzielibyśmy w tym miejscu: {{1}}. Powtórzenie tego wyrazu na początku dwóch kolejnych wersów to {{2}}.",
+          "blanks": [
+            {
+              "id": "1",
+              "accepted": [
+                "gdzie"
+              ]
+            },
+            {
+              "id": "2",
+              "accepted": [
+                "anafora",
+                "powtórzenie"
+              ]
+            }
+          ],
+          "explanation": "*Kędy* to dawny odpowiednik zaimka *gdzie*. Archaizmy nadają tekstowi dawny, podniosły charakter. Powtórzenie na początku wersów (anafora) podkreśla wyostrzony słuch wędrowca, który wychwytuje nawet najcichsze dźwięki: ruch motyla i węża w trawie.",
+          "difficulty": 2,
+          "tags": [
+            "archaizm",
+            "anafora"
+          ]
+        },
+        {
+          "id": "teoria-literatury-066-q6",
+          "type": "open_answer",
+          "subtopic": "podmiot-liryczny-i-sytuacja-liryczna",
+          "prompt": "Jakie uczucie wyraża zakończenie wiersza: *Że słyszałbym głos z Litwy. – Jedźmy, nikt nie woła!*? Uzasadnij odpowiedź, odwołując się do całego utworu.",
+          "modelAnswer": "Zakończenie wyraża tęsknotę za ojczyzną i poczucie osamotnienia. Wędrowiec słyszy w ciszy stepu nawet ciągnące żurawie i węża w trawie, więc tak bardzo wytęża słuch, że *słyszałby głos z Litwy* – ale nikt go nie woła. Po zachwycie nad pięknem stepu przychodzi smutek: piękny, obcy krajobraz nie zastąpi utraconej ojczyzny.",
+          "rubric": [
+            {
+              "text": "Nazwałam uczucie: tęsknota za ojczyzną (Litwą), smutek, poczucie samotności lub zapomnienia.",
+              "points": 1
+            },
+            {
+              "text": "Uzasadniłam, odwołując się do tekstu: natężony słuch w ciszy stepu i kontrast z tym, że *nikt nie woła* (lub zmiana nastroju od zachwytu do smutku).",
+              "points": 1
+            }
+          ],
+          "altAnswers": [
+            "Można też wskazać rozczarowanie i gorycz wygnańca, o którym w kraju zapomniano – pod warunkiem, że uzasadnienie odwołuje się do słów *nikt nie woła*."
+          ],
+          "explanation": "Puenta sonetu zmienia sens całego opisu: wędrowiec jest wygnańcem, a cisza stepu uświadamia mu rozłąkę z krajem. Kontekst biograficzny potwierdza tę interpretację – Mickiewicz napisał *Sonety krymskie* jako zesłaniec w Rosji, ale odpowiedź powinna opierać się przede wszystkim na tekście.",
+          "difficulty": 3,
+          "tags": [
+            "puenta",
+            "tesknota",
+            "interpretacja"
+          ]
+        }
+      ],
+      "explanation": "Sonet przedstawia nocną podróż przez step: zachwyt nad przyrodą przechodzi w tęsknotę wygnańca za ojczyzną, z której nikt go nie woła.",
+      "difficulty": 3,
+      "tags": [
+        "sonet",
+        "tesknota-za-ojczyzna"
+      ]
+    },
+    {
+      "id": "teoria-literatury-067",
+      "type": "reading",
+      "subtopic": "analiza-wiersza",
+      "prompt": "Przeczytaj wiersz i wykonaj zadania.",
+      "passage": {
+        "kind": "poezja",
+        "title": "Niepewność",
+        "author": "Adam Mickiewicz",
+        "source": "Adam Mickiewicz, Niepewność",
+        "text": "Gdy cię nie widzę, nie wzdycham, nie płaczę,\nNie tracę zmysłów, kiedy cię zobaczę;\nJednakże gdy cię długo nie oglądam,\nCzegoś mi braknie, kogoś widzieć żądam;\nI tęskniąc, sobie zadaję pytanie:\nCzy to jest przyjaźń? czy to jest kochanie?\n\nGdy z oczu znikniesz, nie mogę ni razu\nW myśli twojego odnowić obrazu;\nJednakże nieraz czuję mimo chęci,\nŻe on jest zawsze blisko mej pamięci.\nI znowu sobie powtarzam pytanie:\nCzy to jest przyjaźń? czy to jest kochanie?\n\nCierpiałem nieraz, nie myślałem wcale,\nAbym przed tobą szedł wylewać żale;\nIdąc bez celu, nie pilnując drogi,\nSam nie pojmuję, jak w twe zajdę progi;\nI wchodząc, sobie zadaję pytanie:\nCo tu mię wiodło? przyjaźń czy kochanie?\n\nDla twego zdrowia życia bym nie skąpił;\nPo twą spokojność do piekieł bym zstąpił;\nChoć śmiałej żądzy nie ma w sercu mojem,\nBym był dla ciebie zdrowiem i pokojem.\nI znowu sobie powtarzam pytanie:\nCzy to jest przyjaźń? czy to jest kochanie?\n\nKiedy położysz rękę na me dłonie,\nLuba (1) mię jakaś spokojność owionie;\nZda się, że lekkim snem zakończę życie,\nLecz mnie przebudza żywsze serca bicie,\nKtóre mi głośno zadaje pytanie:\nCzy to jest przyjaźń? czyli też kochanie?\n\nKiedym dla ciebie tę piosenkę składał,\nWieszczy (2) duch mymi ustami nie władał;\nPełen zdziwienia, sam się nie postrzegłem,\nSkąd wziąłem myśli, jak na rymy wbiegłem;\nI zapisałem na końcu pytanie:\nCo mię natchnęło? przyjaźń czy kochanie?",
+        "footnotes": [
+          "luba – miła, przyjemna",
+          "wieszczy – proroczy, natchniony"
+        ]
+      },
+      "questions": [
+        {
+          "id": "teoria-literatury-067-q1",
+          "type": "single_choice",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nTytuł wiersza odnosi się przede wszystkim do",
+          "options": [
+            {
+              "id": "A",
+              "text": "obawy podmiotu, że adresatka nie odwzajemnia jego uczuć."
+            },
+            {
+              "id": "B",
+              "text": "wahania podmiotu przed wyruszeniem w podróż."
+            },
+            {
+              "id": "C",
+              "text": "braku pewności, czy uczucie podmiotu do adresatki jest przyjaźnią, czy miłością."
+            },
+            {
+              "id": "D",
+              "text": "niepewności co do tego, czy adresatka jest zdrowa."
+            }
+          ],
+          "answer": "C",
+          "explanation": "W każdej strofie powraca pytanie *Czy to jest przyjaźń? czy to jest kochanie?* – podmiot nie potrafi nazwać własnego uczucia. Wiersz nie mówi o tym, co czuje adresatka (A). Wędrówka *bez celu* (B) i troska o jej zdrowie (D) to tylko przykłady zachowań, które mają pomóc rozstrzygnąć wątpliwość.",
+          "difficulty": 2,
+          "tags": [
+            "sens-tytulu",
+            "temat-wiersza"
+          ]
+        },
+        {
+          "id": "teoria-literatury-067-q2",
+          "type": "true_false",
+          "subtopic": "budowa-wiersza",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Każda strofa liczy sześć wersów i kończy się pytaniem.",
+              "answer": true
+            },
+            {
+              "text": "W wierszu przeważają rymy krzyżowe.",
+              "answer": false
+            }
+          ],
+          "explanation": "Utwór składa się z sześciu sześciowersowych strof zamkniętych pytaniem – to rodzaj refrenu. Rymują się wersy sąsiednie: *płaczę – zobaczę*, *oglądam – żądam*, *pytanie – kochanie*, więc są to rymy parzyste (aabbcc), a nie krzyżowe.",
+          "difficulty": 2,
+          "tags": [
+            "refren",
+            "rym-parzysty"
+          ]
+        },
+        {
+          "id": "teoria-literatury-067-q3",
+          "type": "multiple_choice",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Które cytaty świadczą o tym, że adresatka jest podmiotowi bardzo bliska? Zaznacz wszystkie poprawne odpowiedzi.",
+          "options": [
+            {
+              "id": "A",
+              "text": "*Czegoś mi braknie, kogoś widzieć żądam*"
+            },
+            {
+              "id": "B",
+              "text": "*Sam nie pojmuję, jak w twe zajdę progi*"
+            },
+            {
+              "id": "C",
+              "text": "*Gdy cię nie widzę, nie wzdycham, nie płaczę*"
+            },
+            {
+              "id": "D",
+              "text": "*Po twą spokojność do piekieł bym zstąpił*"
+            },
+            {
+              "id": "E",
+              "text": "*Wieszczy duch mymi ustami nie władał*"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "explanation": "Brak adresatki wywołuje tęsknotę (A), nogi same prowadzą podmiot do jej domu (B), a dla jej spokoju zszedłby do piekieł (D). Cytat C mówi coś przeciwnego – podmiot zaprzecza typowym objawom zakochania, i właśnie stąd bierze się jego niepewność. Cytat E dotyczy pisania wiersza, nie relacji z adresatką.",
+          "difficulty": 2,
+          "tags": [
+            "czytanie-uwazne",
+            "cytat-jako-dowod"
+          ]
+        },
+        {
+          "id": "teoria-literatury-067-q4",
+          "type": "single_choice",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nW ostatniej strofie pytanie przybiera postać *Co mię natchnęło? przyjaźń czy kochanie?*. Ta zmiana",
+          "options": [
+            {
+              "id": "A",
+              "text": "oznacza, że podmiot ostatecznie uznał swoje uczucie za przyjaźń."
+            },
+            {
+              "id": "B",
+              "text": "pokazuje, że niepewność obejmuje nawet sam akt pisania wiersza – podmiot nie wie, co go natchnęło."
+            },
+            {
+              "id": "C",
+              "text": "świadczy o tym, że podmiot przestał myśleć o adresatce."
+            },
+            {
+              "id": "D",
+              "text": "jest dowodem na to, że wiersz napisał ktoś inny niż podmiot liryczny."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Ostatnia strofa mówi o tworzeniu wiersza (*Kiedym dla ciebie tę piosenkę składał*). Pytanie o źródło natchnienia przenosi niepewność na samą poezję: nawet utwór powstał pod wpływem nienazwanego uczucia. Pytanie pozostaje otwarte, więc podmiot niczego nie rozstrzygnął (A), a cały wiersz jest skierowany do adresatki (C).",
+          "difficulty": 3,
+          "tags": [
+            "refren",
+            "puenta"
+          ]
+        },
+        {
+          "id": "teoria-literatury-067-q5",
+          "type": "fill_blank",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Uzupełnij zdanie. W lukę wpisz jeden wyraz.",
+          "text": "W wersie *Co tu mię wiodło? przyjaźń czy kochanie?* forma *mię* to dawna postać zaimka, który dziś ma w tym miejscu formę {{1}}.",
+          "blanks": [
+            {
+              "id": "1",
+              "accepted": [
+                "mnie"
+              ]
+            }
+          ],
+          "explanation": "*Mię* to dawna forma biernika zaimka *ja*; współcześnie: *Co tu mnie wiodło?*. Takie archaiczne formy nadają wierszowi dawny koloryt, a jednocześnie pomagają zachować liczbę sylab w wersie.",
+          "difficulty": 1,
+          "tags": [
+            "archaizm",
+            "zaimek"
+          ]
+        },
+        {
+          "id": "teoria-literatury-067-q6",
+          "type": "open_answer",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Jak rozumiesz uczucie podmiotu lirycznego – czy jest ono raczej przyjaźnią, czy miłością? Sformułuj stanowisko i uzasadnij je dwoma odwołaniami do tekstu.",
+          "modelAnswer": "Uważam, że to miłość, choć podmiot boi się ją nazwać. Świadczy o tym gotowość do największych poświęceń: *Po twą spokojność do piekieł bym zstąpił*. Poza tym dotyk dłoni adresatki wywołuje *żywsze serca bicie* – reakcję typową dla zakochania, a nie dla przyjaźni.",
+          "rubric": [
+            {
+              "text": "Sformułowałam jasne stanowisko (przyjaźń, miłość albo uczucie łączące oba).",
+              "points": 1
+            },
+            {
+              "text": "Uzasadniłam je dwoma trafnymi odwołaniami do tekstu (cytatami lub konkretnymi obrazami).",
+              "points": 1
+            }
+          ],
+          "altAnswers": [
+            "Można bronić tezy, że to przyjaźń: podmiot zapewnia, że *nie wzdycha* i *nie płacze*, a *śmiałej żądzy nie ma w sercu*, pragnie jedynie spokoju i zdrowia adresatki."
+          ],
+          "explanation": "W zadaniach na własne rozumienie utworu oceniane jest uzasadnienie, a nie wybór stanowiska. Wiersz celowo nie rozstrzyga wątpliwości, więc obie odpowiedzi są dopuszczalne, jeśli wsparte są tekstem.",
+          "difficulty": 3,
+          "tags": [
+            "wlasne-rozumienie",
+            "uzasadnianie"
+          ]
+        }
+      ],
+      "explanation": "Podmiot liryczny analizuje swoje uczucie do adresatki i nie potrafi rozstrzygnąć, czy jest ono przyjaźnią, czy miłością – ta niepewność staje się tematem całego wiersza.",
+      "difficulty": 3,
+      "tags": [
+        "liryka-milosna",
+        "refren"
+      ]
+    },
+    {
+      "id": "teoria-literatury-068",
+      "type": "reading",
+      "subtopic": "analiza-wiersza",
+      "prompt": "Przeczytaj wiersz i wykonaj zadania.",
+      "passage": {
+        "kind": "poezja",
+        "title": "Między nami nic nie było",
+        "author": "Adam Asnyk",
+        "source": "Adam Asnyk, Między nami nic nie było",
+        "text": "Między nami nic nie było!\nŻadnych zwierzeń, wyznań żadnych!\nNic nas z sobą nie łączyło –\nPrócz wiosennych marzeń zdradnych;\n\nPrócz tych woni, barw i blasków,\nUnoszących się w przestrzeni;\nPrócz szumiących śpiewem lasków\nI tej świeżej łąk zieleni;\n\nPrócz tych kaskad i potoków,\nZraszających każdy parów (1),\nPrócz girlandy tęcz, obłoków,\nPrócz natury słodkich czarów;\n\nPrócz tych wspólnych, jasnych zdrojów (2),\nZ których serce zachwyt piło;\nPrócz pierwiosnków i powojów (3) –\nMiędzy nami nic nie było!",
+        "footnotes": [
+          "parów – wąwóz",
+          "zdrój – źródło",
+          "powój – pnącze o dzwonkowatych kwiatach"
+        ]
+      },
+      "questions": [
+        {
+          "id": "teoria-literatury-068-q1",
+          "type": "true_false",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Podmiot liryczny twierdzi, że łączyły go z adresatką zwierzenia i wyznania.",
+              "answer": false
+            },
+            {
+              "text": "Wszystko, co podmiot wylicza po słowie *Prócz*, to obrazy przyrody i wspólnych przeżyć.",
+              "answer": true
+            }
+          ],
+          "explanation": "Drugi wers mówi wyraźnie: *Żadnych zwierzeń, wyznań żadnych!*. Po słowie *Prócz* pojawiają się natomiast wonie, barwy, lasy, łąki, potoki, tęcze, źródła i kwiaty – wspólnie przeżywana wiosenna przyroda.",
+          "difficulty": 2,
+          "tags": [
+            "czytanie-uwazne"
+          ]
+        },
+        {
+          "id": "teoria-literatury-068-q2",
+          "type": "single_choice",
+          "subtopic": "srodki-stylistyczne",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPowtórzenie wyrazu *Prócz* na początku kolejnych wersów służy przede wszystkim",
+          "options": [
+            {
+              "id": "A",
+              "text": "spiętrzeniu wspólnych przeżyć, przez co zapewnienie *nic nie było* staje się coraz mniej wiarygodne."
+            },
+            {
+              "id": "B",
+              "text": "podkreśleniu, że podmiot nudził się podczas spacerów."
+            },
+            {
+              "id": "C",
+              "text": "naśladowaniu szumu lasu i potoków."
+            },
+            {
+              "id": "D",
+              "text": "ukazaniu, że przyroda była dla bohaterów obojętna."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Anafora *Prócz…* tworzy długie wyliczenie: z każdym wersem przybywa wspólnych zachwytów, aż okazuje się, że „nic” to w rzeczywistości bardzo wiele. Wyliczenie jest pełne zachwytu (*słodkich czarów*, *serce zachwyt piło*), więc odpowiedzi B i D są sprzeczne z tekstem, a powtórzenie wyrazu nie naśladuje dźwięków (C).",
+          "difficulty": 2,
+          "tags": [
+            "anafora",
+            "wyliczenie",
+            "funkcja-srodka"
+          ]
+        },
+        {
+          "id": "teoria-literatury-068-q3",
+          "type": "single_choice",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPrzekora tego wiersza polega na tym, że podmiot liryczny",
+          "options": [
+            {
+              "id": "A",
+              "text": "opisuje zimę, choć twierdzi, że mówi o wiośnie."
+            },
+            {
+              "id": "B",
+              "text": "zwraca się do przyrody, choć udaje, że mówi do ukochanej."
+            },
+            {
+              "id": "C",
+              "text": "najpierw wyznaje miłość, a potem się jej wypiera."
+            },
+            {
+              "id": "D",
+              "text": "zapewnia, że nic go z adresatką nie łączyło, a jednocześnie wylicza przeżycia świadczące o głębokiej więzi."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Wiersz zaczyna się i kończy tym samym zaprzeczeniem, ale środek utworu mu przeczy: wspólne zachwyty, *z których serce zachwyt piło*, pokazują rodzące się uczucie. Podmiot nie wyznaje miłości wprost (C) – właśnie dlatego zaprzecza. W wierszu panuje wiosna (A), a adresatką pozostaje ukochana osoba (B).",
+          "difficulty": 3,
+          "tags": [
+            "sens-przenosny",
+            "interpretacja"
+          ]
+        },
+        {
+          "id": "teoria-literatury-068-q4",
+          "type": "fill_blank",
+          "subtopic": "budowa-wiersza",
+          "prompt": "Uzupełnij zdania. W każdą lukę wpisz jeden wyraz.",
+          "text": "Pierwszy i ostatni wers wiersza są takie same. Taka budowa to kompozycja {{1}}. W wyrażeniu *wiosennych marzeń zdradnych* wyrazy *wiosennych* i *zdradnych* to {{2}}.",
+          "blanks": [
+            {
+              "id": "1",
+              "accepted": [
+                "klamrowa",
+                "okalająca",
+                "ramowa",
+                "pierścieniowa"
+              ]
+            },
+            {
+              "id": "2",
+              "accepted": [
+                "epitety"
+              ]
+            }
+          ],
+          "explanation": "Kompozycja klamrowa (okalająca, ramowa) to powtórzenie tego samego elementu na początku i na końcu utworu – tu zdanie *Między nami nic nie było!*, które po lekturze środka wiersza brzmi zupełnie inaczej. *Wiosennych* i *zdradnych* określają rzeczownik *marzeń*, są więc epitetami; *zdradnych* (zdradliwych) zapowiada, że marzenia mogą zawieść.",
+          "difficulty": 2,
+          "tags": [
+            "kompozycja-klamrowa",
+            "epitet"
+          ]
+        },
+        {
+          "id": "teoria-literatury-068-q5",
+          "type": "open_answer",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Wyjaśnij, jak należy rozumieć zdanie *Między nami nic nie było!*, gdy powraca ono w zakończeniu wiersza. Uzasadnij odpowiedź, odwołując się do tekstu.",
+          "modelAnswer": "W zakończeniu tego zdania nie można już rozumieć dosłownie. Podmiot wyliczył tyle wspólnych przeżyć – woń, barwy, lasy, potoki, źródła, z których *serce zachwyt piło* – że widać, iż łączyło ich bardzo wiele. Zaprzeczenie jest przekorne: podmiot nie umie lub nie chce wprost wyznać uczucia, więc ukrywa je pod słowami *nic nie było*.",
+          "rubric": [
+            {
+              "text": "Napisałam, że zdanie w zakończeniu ma sens przeciwny do dosłownego (przekora, ironia, ukrywanie uczucia).",
+              "points": 1
+            },
+            {
+              "text": "Uzasadniłam, odwołując się do wyliczenia wspólnych przeżyć lub konkretnego cytatu.",
+              "points": 1
+            }
+          ],
+          "explanation": "Powtórzenie tego samego zdania na początku i końcu nie oznacza powtórzenia sensu: po drodze czytelnik dostaje dowody, które temu zdaniu przeczą. Interpretacja musi wskazać tę zmianę i oprzeć się na tekście.",
+          "difficulty": 3,
+          "tags": [
+            "interpretacja",
+            "kompozycja-klamrowa"
+          ]
+        }
+      ],
+      "explanation": "Podmiot liryczny zapewnia, że nic go nie łączyło z ukochaną, ale wyliczenie wspólnie przeżytych wiosennych zachwytów zdradza niewypowiedziane uczucie.",
+      "difficulty": 3,
+      "tags": [
+        "liryka-milosna",
+        "przekora"
+      ]
+    },
+    {
+      "id": "teoria-literatury-069",
+      "type": "reading",
+      "subtopic": "analiza-wiersza",
+      "prompt": "Przeczytaj wiersz i wykonaj zadania.",
+      "passage": {
+        "kind": "poezja",
+        "title": "Rota",
+        "author": "Maria Konopnicka",
+        "source": "Maria Konopnicka, Rota",
+        "text": "Nie rzucim ziemi, skąd nasz ród.\nNie damy pogrześć (1) mowy,\nPolski my naród, polski lud,\nKrólewski szczep piastowy.\nNie damy, by nas gnębił wróg.\nTak nam dopomóż Bóg!\nTak nam dopomóż Bóg!\n\nDo krwi ostatniej kropli z żył\nBronić będziemy ducha,\nAż się rozpadnie w proch i pył\nKrzyżacka zawierucha.\nTwierdzą nam będzie każdy próg.\nTak nam dopomóż Bóg!\nTak nam dopomóż Bóg!\n\nNie będzie Niemiec pluł nam w twarz,\nNi dzieci nam germanił (2),\nOrężny (3) wstanie hufiec (4) nasz,\nDuch będzie nam hetmanił (5).\nPójdziem, gdy zabrzmi złoty róg.\nTak nam dopomóż Bóg!\nTak nam dopomóż Bóg!\n\nNie damy miana Polski zgnieść,\nNie pójdziem żywo w trumnę,\nW Ojczyzny imię i w jej cześć\nPodnosim czoła dumne.\nOdzyska ziemię dziadów wnuk.\nTak nam dopomóż Bóg!\nTak nam dopomóż Bóg!",
+        "footnotes": [
+          "pogrześć – pogrzebać",
+          "germanić – zniemczać, odbierać polskość",
+          "orężny – zbrojny",
+          "hufiec – oddział wojska",
+          "hetmanić – dowodzić (hetman – najwyższy wódz wojska w dawnej Polsce)"
+        ]
+      },
+      "questions": [
+        {
+          "id": "teoria-literatury-069-q1",
+          "type": "single_choice",
+          "subtopic": "podmiot-liryczny-i-sytuacja-liryczna",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nO tym, że podmiot liryczny *Roty* jest zbiorowy, świadczą przede wszystkim",
+          "options": [
+            {
+              "id": "A",
+              "text": "wykrzyknienia zamykające każdą strofę."
+            },
+            {
+              "id": "B",
+              "text": "czasowniki i zaimki w 1. osobie liczby mnogiej, np. *nie rzucim*, *nie damy*, *nasz ród*."
+            },
+            {
+              "id": "C",
+              "text": "rymy męskie w wersach piątych."
+            },
+            {
+              "id": "D",
+              "text": "nawiązania do historii Polski."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Podmiot mówi *my*: *Polski my naród, polski lud*. Formy 1. osoby liczby mnogiej sprawiają, że *Rota* brzmi jak przysięga składana wspólnie przez cały naród. Wykrzyknienia (A), rymy (C) i odwołania do historii (D) występują w utworze, ale nie wskazują, kto mówi.",
+          "difficulty": 2,
+          "tags": [
+            "podmiot-zbiorowy"
+          ]
+        },
+        {
+          "id": "teoria-literatury-069-q2",
+          "type": "true_false",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Refren *Tak nam dopomóż Bóg!* nadaje utworowi charakter uroczystej przysięgi.",
+              "answer": true
+            },
+            {
+              "text": "Utwór wzywa do pogodzenia się z utratą ziemi i języka.",
+              "answer": false
+            }
+          ],
+          "explanation": "Słowa *Tak nam dopomóż Bóg* to formuła kończąca przysięgę – podmiot zbiorowy ślubuje wierność ojczyźnie, wzywając Boga na świadka. Wymowa utworu jest przeciwna pogodzeniu: *Nie rzucim ziemi*, *Nie damy pogrześć mowy*, *Odzyska ziemię dziadów wnuk*.",
+          "difficulty": 2,
+          "tags": [
+            "refren",
+            "przysiega"
+          ]
+        },
+        {
+          "id": "teoria-literatury-069-q3",
+          "type": "matching",
+          "subtopic": "srodki-stylistyczne",
+          "prompt": "Do każdego sformułowania z *Roty* dobierz jego znaczenie. Jedno znaczenie nie pasuje do żadnego sformułowania.",
+          "answer": {
+            "1": "D",
+            "2": "C",
+            "3": "B",
+            "4": "A"
+          },
+          "leftTitle": "Sformułowanie",
+          "rightTitle": "Znaczenie",
+          "left": [
+            {
+              "id": "1",
+              "text": "*Twierdzą nam będzie każdy próg.*"
+            },
+            {
+              "id": "2",
+              "text": "*Krzyżacka zawierucha*"
+            },
+            {
+              "id": "3",
+              "text": "*Duch będzie nam hetmanił.*"
+            },
+            {
+              "id": "4",
+              "text": "*Nie pójdziem żywo w trumnę*"
+            }
+          ],
+          "right": [
+            {
+              "id": "A",
+              "text": "naród nie pozwoli się unicestwić"
+            },
+            {
+              "id": "B",
+              "text": "siła ducha i wiara poprowadzą naród jak wódz"
+            },
+            {
+              "id": "C",
+              "text": "ucisk ze strony zaborcy, porównanego do dawnych Krzyżaków"
+            },
+            {
+              "id": "D",
+              "text": "każdy dom będzie broniony jak warownia"
+            },
+            {
+              "id": "E",
+              "text": "naród zapomni o przeszłości"
+            }
+          ],
+          "explanation": "Próg to symbol domu – każdy będzie broniony jak twierdza. *Krzyżacka zawierucha* łączy ucisk zaborcy z pamięcią o Krzyżakach, odwiecznych wrogach Polski. *Duch będzie nam hetmanił* – siła moralna zastąpi wodza. *Nie pójdziem żywo w trumnę* – naród nie da się pogrzebać za życia. Znaczenie E przeczy wymowie utworu.",
+          "difficulty": 3,
+          "tags": [
+            "przenosnia",
+            "znaczenie-przenosne"
+          ]
+        },
+        {
+          "id": "teoria-literatury-069-q4",
+          "type": "single_choice",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nW wersie *Nie damy pogrześć mowy* wyraz *mowa* oznacza",
+          "options": [
+            {
+              "id": "A",
+              "text": "przemówienie wygłoszone publicznie."
+            },
+            {
+              "id": "B",
+              "text": "zdolność wydawania dźwięków."
+            },
+            {
+              "id": "C",
+              "text": "rozmowę dwóch osób."
+            },
+            {
+              "id": "D",
+              "text": "język ojczysty."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Wyraz *mowa* jest wieloznaczny, a jego sens wynika z kontekstu. W *Rocie* chodzi o obronę polskości przed germanizacją, czyli o język polski, którego zaborca chciał zakazać w szkołach. Pozostałe znaczenia są słownikowo poprawne, ale nie pasują do tego wersu.",
+          "difficulty": 2,
+          "tags": [
+            "wyraz-wieloznaczny",
+            "znaczenie-w-kontekscie"
+          ]
+        },
+        {
+          "id": "teoria-literatury-069-q5",
+          "type": "open_answer",
+          "subtopic": "konteksty",
+          "prompt": "Wyjaśnij, przed jakim zagrożeniem bronią się mówiący w *Rocie*, i podaj dwie wartości, których zamierzają bronić. Odwołaj się do tekstu.",
+          "modelAnswer": "Zagrożeniem jest germanizacja, czyli odbieranie Polakom polskości przez zaborcę niemieckiego (*Nie będzie Niemiec pluł nam w twarz, / Ni dzieci nam germanił*). Mówiący zamierzają bronić ojczystej ziemi (*Nie rzucim ziemi, skąd nasz ród*) i języka polskiego (*Nie damy pogrześć mowy*).",
+          "rubric": [
+            {
+              "text": "Nazwałam zagrożenie (germanizacja, wynarodowienie przez zaborcę niemieckiego) z odwołaniem do tekstu.",
+              "points": 1
+            },
+            {
+              "text": "Podałam dwie wartości (np. ziemia, język, imię Polski, wiara, wychowanie dzieci) poparte tekstem.",
+              "points": 1
+            }
+          ],
+          "explanation": "Kontekst historyczny pomaga zrozumieć utwór: *Rota* powstała w 1908 roku jako protest przeciwko germanizacji w zaborze pruskim. Odpowiedź powinna jednak opierać się na tekście – słowa *Niemiec* i *germanił* wskazują zagrożenie wprost.",
+          "difficulty": 3,
+          "tags": [
+            "kontekst-historyczny",
+            "wartosci"
+          ]
+        }
+      ],
+      "explanation": "*Rota* to uroczysta przysięga narodu, który zobowiązuje się bronić ziemi, języka i polskości przed germanizacją.",
+      "difficulty": 3,
+      "tags": [
+        "przysiega",
+        "patriotyzm"
+      ]
+    },
+    {
+      "id": "teoria-literatury-070",
+      "type": "reading",
+      "subtopic": "analiza-wiersza",
+      "prompt": "Przeczytaj wiersz i wykonaj zadania.",
+      "passage": {
+        "kind": "poezja",
+        "title": "Elegia o… [chłopcu polskim]",
+        "author": "Krzysztof Kamil Baczyński",
+        "source": "Krzysztof Kamil Baczyński, Elegia o… [chłopcu polskim]",
+        "text": "Oddzielili cię, syneczku, od snów, co jak motyl drżą,\nhaftowali ci, syneczku, smutne oczy rudą krwią,\nmalowali krajobrazy w żółte ściegi pożóg (1),\nwyszywali wisielcami drzew płynące morze.\n\nWyuczyli cię, syneczku, ziemi twej na pamięć\ngdyś jej ścieżki powycinał żelaznymi łzami.\nOdchowali cię w ciemności, odkarmili bochnem trwóg,\nprzemierzyłeś po omacku najwstydliwsze z ludzkich dróg.\n\nI wyszedłeś, jasny synku, z czarną bronią w noc,\ni poczułeś, jak się jeży w dźwięku minut – zło.\nZanim padłeś, jeszcze ziemię przeżegnałeś ręką.\nCzy to była kula, synku, czy to serce pękło?\n\n20 marca 1944",
+        "footnotes": [
+          "pożoga – wielki pożar"
+        ]
+      },
+      "questions": [
+        {
+          "id": "teoria-literatury-070-q1",
+          "type": "single_choice",
+          "subtopic": "podmiot-liryczny-i-sytuacja-liryczna",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPodmiot liryczny zwraca się do",
+          "options": [
+            {
+              "id": "A",
+              "text": "młodego chłopca, którego dzieciństwo przerwała wojna i który poszedł walczyć."
+            },
+            {
+              "id": "B",
+              "text": "własnego ojca, który zginął na wojnie."
+            },
+            {
+              "id": "C",
+              "text": "wrogów, którzy zniszczyli jego kraj."
+            },
+            {
+              "id": "D",
+              "text": "Boga z prośbą o zakończenie wojny."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Zwroty *syneczku* i *synku* oraz formy 2. osoby (*padłeś*, *przeżegnałeś*) wskazują adresata – chłopca, którego *odchowali w ciemności*, a potem *wyszedł z czarną bronią w noc*. O wrogach mówi się w 3. osobie (*oddzielili*, *haftowali*), więc nie są adresatami (C).",
+          "difficulty": 2,
+          "tags": [
+            "adresat",
+            "apostrofa"
+          ]
+        },
+        {
+          "id": "teoria-literatury-070-q2",
+          "type": "multiple_choice",
+          "subtopic": "srodki-stylistyczne",
+          "prompt": "Które sformułowania to przenośnie ukazujące okrucieństwo wojny? Zaznacz wszystkie poprawne odpowiedzi.",
+          "options": [
+            {
+              "id": "A",
+              "text": "*haftowali ci, syneczku, smutne oczy rudą krwią*"
+            },
+            {
+              "id": "B",
+              "text": "*wyszywali wisielcami drzew płynące morze*"
+            },
+            {
+              "id": "C",
+              "text": "*Zanim padłeś, jeszcze ziemię przeżegnałeś ręką.*"
+            },
+            {
+              "id": "D",
+              "text": "*malowali krajobrazy w żółte ściegi pożóg*"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "explanation": "W A, B i D okrucieństwo wojny zostaje opisane słowami kojarzącymi się z robótkami ręcznymi i malowaniem (*haftowali*, *wyszywali*, *ściegi*, *malowali*): krew, wisielcy i pożary są „wzorem” wyszytym na życiu chłopca. Zdanie C opisuje dosłowny gest – żołnierz przed śmiercią żegna ziemię znakiem krzyża.",
+          "difficulty": 3,
+          "tags": [
+            "przenosnia",
+            "obrazowanie"
+          ]
+        },
+        {
+          "id": "teoria-literatury-070-q3",
+          "type": "single_choice",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nZestawienie słów kojarzących się z dzieciństwem i domem (*syneczku*, *haftowali*, *wyszywali*) z obrazami krwi i śmierci",
+          "options": [
+            {
+              "id": "A",
+              "text": "łagodzi grozę wojny i nadaje wierszowi pogodny nastrój."
+            },
+            {
+              "id": "B",
+              "text": "pokazuje, że chłopiec nie rozumiał, co się wokół niego dzieje."
+            },
+            {
+              "id": "C",
+              "text": "podkreśla kontrast między dzieciństwem a wojną, która brutalnie odebrała chłopcu młodość."
+            },
+            {
+              "id": "D",
+              "text": "świadczy o tym, że wiersz jest skierowany do małych dzieci."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Czułe, domowe słownictwo zderza się z obrazami krwi, pożarów i wisielców. Kontrast pokazuje, że zamiast spokojnego dzieciństwa chłopiec otrzymał wojnę – a groza staje się przez to jeszcze silniejsza (dlatego A jest błędne). Tekst nie mówi, że chłopiec nie rozumiał sytuacji (B): przeciwnie, świadomie wyszedł walczyć.",
+          "difficulty": 3,
+          "tags": [
+            "kontrast",
+            "funkcja-srodka"
+          ]
+        },
+        {
+          "id": "teoria-literatury-070-q4",
+          "type": "fill_blank",
+          "subtopic": "srodki-stylistyczne",
+          "prompt": "Uzupełnij zdanie. W każdą lukę wpisz jeden wyraz.",
+          "text": "Wyraz *syneczku* to {{1}}, a forma ta została użyta w przypadku zwanym {{2}}, który służy do zwracania się do kogoś.",
+          "blanks": [
+            {
+              "id": "1",
+              "accepted": [
+                "zdrobnienie",
+                "spieszczenie"
+              ]
+            },
+            {
+              "id": "2",
+              "accepted": [
+                "wołaczem",
+                "wołacz"
+              ]
+            }
+          ],
+          "explanation": "*Syneczek* to zdrobnienie od *syn* – wyraża czułość i podkreśla młody wiek chłopca. Forma *syneczku* to wołacz, przypadek używany w apostrofach. Zdrobnienie w wierszu o śmierci żołnierza wzmacnia tragizm: ginie właściwie dziecko.",
+          "difficulty": 2,
+          "tags": [
+            "zdrobnienie",
+            "wolacz"
+          ]
+        },
+        {
+          "id": "teoria-literatury-070-q5",
+          "type": "open_answer",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Wiersz kończy się pytaniem: *Czy to była kula, synku, czy to serce pękło?*. Nazwij ten środek stylistyczny i wyjaśnij, co pytanie sugeruje o losie bohatera.",
+          "modelAnswer": "To pytanie retoryczne – podmiot nie oczekuje odpowiedzi. Sugeruje, że chłopiec zginął nie tylko od kuli: wojna zniszczyła go wcześniej od środka, odebrała mu dzieciństwo i kazała przeżyć zbyt wiele cierpienia. Jego śmierć jest więc zarazem fizyczna i duchowa.",
+          "rubric": [
+            {
+              "text": "Nazwałam środek: pytanie retoryczne.",
+              "points": 1
+            },
+            {
+              "text": "Wyjaśniłam, że pytanie sugeruje śmierć nie tylko fizyczną, ale i z powodu cierpienia (pękniętego serca) – wojna zniszczyła chłopca od środka.",
+              "points": 1
+            }
+          ],
+          "explanation": "Pytanie retoryczne zmusza czytelnika do refleksji. Kontekst biograficzny wzmacnia jego wymowę: Baczyński, żołnierz Armii Krajowej, napisał wiersz w marcu 1944 roku, a kilka miesięcy później zginął w powstaniu warszawskim – jak bohater własnej elegii.",
+          "difficulty": 3,
+          "tags": [
+            "pytanie-retoryczne",
+            "kontekst-historyczny",
+            "interpretacja"
+          ]
+        }
+      ],
+      "explanation": "Elegia opłakuje młodego chłopca, któremu wojna odebrała dzieciństwo, a potem życie – czułe zwroty i domowe słownictwo zderzają się w niej z obrazami krwi i śmierci.",
+      "difficulty": 3,
+      "tags": [
+        "elegia",
+        "wojna"
+      ]
+    },
+    {
+      "id": "teoria-literatury-071",
+      "type": "reading",
+      "subtopic": "analiza-wiersza",
+      "prompt": "Przeczytaj wiersz i wykonaj zadania.",
+      "passage": {
+        "kind": "poezja",
+        "title": "Na lipę",
+        "author": "Jan Kochanowski",
+        "source": "Jan Kochanowski, Fraszki, Księgi wtóre, Na lipę",
+        "text": "Gościu, siądź pod mym liściem, a odpoczni (1) sobie!\nNie dojdzie cię tu słońce, przyrzekam ja tobie,\nChoć się nawysszej wzbije, a proste promienie\nŚciągną pod swoje drzewa rozstrzelane (2) cienie.\nTu zawżdy chłodne wiatry z pola zawiewają,\nTu słowicy, tu szpacy wdzięcznie narzekają (3).\nZ mego wonnego kwiatu pracowite pszczoły\nBiorą miód, który potym szlachci (4) pańskie stoły.\nA ja swym cichym szeptem sprawić umiem snadnie,\nŻe człowiekowi łacno (5) słodki sen przypadnie.\nJabłek wprawdzie nie rodzę, lecz mię pan tak kładzie (6)\nJako szczep napłodniejszy w hesperyskim sadzie.",
+        "footnotes": [
+          "odpoczni – odpocznij",
+          "rozstrzelane – tu: rozproszone, rozciągnięte szeroko",
+          "narzekają – tu: śpiewają, kwilą",
+          "szlachci – zdobi, uświetnia",
+          "snadnie, łacno – łatwo",
+          "kładzie – tu: ceni, uważa (za kogoś); szczep napłodniejszy – najbardziej owocujące drzewo"
+        ]
+      },
+      "questions": [
+        {
+          "id": "teoria-literatury-071-q1",
+          "type": "single_choice",
+          "subtopic": "podmiot-liryczny-i-sytuacja-liryczna",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPodmiotem lirycznym fraszki jest",
+          "options": [
+            {
+              "id": "A",
+              "text": "Jan Kochanowski odpoczywający w ogrodzie."
+            },
+            {
+              "id": "B",
+              "text": "gość siedzący pod drzewem."
+            },
+            {
+              "id": "C",
+              "text": "pan, który posadził drzewo."
+            },
+            {
+              "id": "D",
+              "text": "lipa, która zwraca się do gościa."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Mówi drzewo: *pod mym liściem*, *Z mego wonnego kwiatu*, *Jabłek wprawdzie nie rodzę*. To liryka roli – poeta oddaje głos postaci innej niż on sam. Gość jest adresatem (B), a pan zostaje tylko wspomniany w 3. osobie (C). Utożsamienie podmiotu z autorem (A) to typowy błąd.",
+          "difficulty": 2,
+          "tags": [
+            "liryka-roli",
+            "podmiot-liryczny"
+          ]
+        },
+        {
+          "id": "teoria-literatury-071-q2",
+          "type": "multiple_choice",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Co lipa obiecuje gościowi? Zaznacz wszystkie poprawne odpowiedzi.",
+          "options": [
+            {
+              "id": "A",
+              "text": "cień i ochronę przed słońcem"
+            },
+            {
+              "id": "B",
+              "text": "słodkie owoce"
+            },
+            {
+              "id": "C",
+              "text": "łatwy, przyjemny sen"
+            },
+            {
+              "id": "D",
+              "text": "schronienie przed burzą"
+            },
+            {
+              "id": "E",
+              "text": "chłodny wiatr"
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "E"
+          ],
+          "explanation": "Lipa zapewnia, że *Nie dojdzie cię tu słońce*, że *chłodne wiatry z pola zawiewają* i że jej szept sprawi, iż *słodki sen przypadnie*. Owoców nie obiecuje – sama przyznaje: *Jabłek wprawdzie nie rodzę*. O burzy nie ma mowy.",
+          "difficulty": 2,
+          "tags": [
+            "czytanie-uwazne"
+          ]
+        },
+        {
+          "id": "teoria-literatury-071-q3",
+          "type": "true_false",
+          "subtopic": "srodki-stylistyczne",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Lipa uważa, że pan ceni ją mniej niż drzewa owocowe.",
+              "answer": false
+            },
+            {
+              "text": "W utworze zastosowano uosobienie: drzewo mówi, przyrzeka i chwali się swoimi zaletami.",
+              "answer": true
+            }
+          ],
+          "explanation": "W ostatnich wersach lipa mówi, że choć nie rodzi jabłek, pan ceni ją (*tak kładzie*) jak najpłodniejsze drzewo z mitycznego sadu – a więc bardzo wysoko. Drzewo mówi, obiecuje i zachęca gościa jak gospodarz – są to cechy ludzkie, więc mamy uosobienie.",
+          "difficulty": 3,
+          "tags": [
+            "uosobienie",
+            "czytanie-uwazne"
+          ]
+        },
+        {
+          "id": "teoria-literatury-071-q4",
+          "type": "single_choice",
+          "subtopic": "konteksty",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWyrażenie *w hesperyskim sadzie* jest nawiązaniem do",
+          "options": [
+            {
+              "id": "A",
+              "text": "Biblii – rajskiego ogrodu, z którego wygnano Adama i Ewę."
+            },
+            {
+              "id": "B",
+              "text": "mitologii greckiej – ogrodu Hesperyd, w którym rosły złote jabłka."
+            },
+            {
+              "id": "C",
+              "text": "polskiej legendy o założeniu Krakowa."
+            },
+            {
+              "id": "D",
+              "text": "przypowieści o siewcy."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Hesperydy to w mitologii greckiej nimfy strzegące sadu ze złotymi jabłkami (zdobycie ich było jedną z prac Heraklesa). Kochanowski, wykształcony humanista, chętnie sięgał po motywy antyczne. Raj (A) kusi, bo też wiąże się z jabłkiem, ale przymiotnik *hesperyski* jednoznacznie wskazuje na mit.",
+          "difficulty": 3,
+          "tags": [
+            "kontekst-mitologiczny",
+            "nawiazania"
+          ]
+        },
+        {
+          "id": "teoria-literatury-071-q5",
+          "type": "fill_blank",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Zastąp dawne wyrazy z fraszki ich współczesnymi odpowiednikami. W każdą lukę wpisz jeden wyraz.",
+          "text": "*Tu zawżdy chłodne wiatry z pola zawiewają* – *zawżdy* = {{1}}\n\n*Choć się nawysszej wzbije* – *nawysszej* = {{2}}",
+          "blanks": [
+            {
+              "id": "1",
+              "accepted": [
+                "zawsze"
+              ]
+            },
+            {
+              "id": "2",
+              "accepted": [
+                "najwyżej"
+              ]
+            }
+          ],
+          "explanation": "Fraszka pochodzi z XVI wieku, dlatego zawiera dawne formy wyrazów (archaizmy). *Zawżdy* to dawne *zawsze*, a *nawysszej* – *najwyżej* (dawniej stopień najwyższy tworzono z przedrostkiem *na-*). Rozpoznawanie archaizmów pomaga zrozumieć dosłowny sens tekstu.",
+          "difficulty": 1,
+          "tags": [
+            "archaizm"
+          ]
+        },
+        {
+          "id": "teoria-literatury-071-q6",
+          "type": "open_answer",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Jakie wartości wyraża fraszka *Na lipę*? Podaj jedną wartość i uzasadnij odpowiedź dwoma przykładami z tekstu.",
+          "modelAnswer": "Fraszka wyraża pochwałę spokojnego, prostego życia w harmonii z przyrodą. Lipa daje człowiekowi to, czego potrzebuje do odpoczynku: chroni przed słońcem (*Nie dojdzie cię tu słońce*) i sprawia, że *słodki sen przypadnie*. Natura jest tu życzliwa człowiekowi, a odpoczynek pod drzewem – wartością samą w sobie.",
+          "rubric": [
+            {
+              "text": "Nazwałam wartość (np. odpoczynek, spokój, harmonia człowieka z przyrodą, gościnność).",
+              "points": 1
+            },
+            {
+              "text": "Uzasadniłam ją dwoma trafnymi przykładami z tekstu.",
+              "points": 1
+            }
+          ],
+          "altAnswers": [
+            "Można wskazać gościnność: lipa zachowuje się jak gospodarz, który zaprasza gościa i oferuje mu wszystko, co ma najlepszego."
+          ],
+          "explanation": "Kochanowski w wielu utworach chwali spokojne życie na wsi, w zgodzie z naturą. W odpowiedzi ważne jest powiązanie wartości z konkretnymi obrazami z tekstu – lista zalet lipy jest tu gotowym materiałem.",
+          "difficulty": 2,
+          "tags": [
+            "wartosci",
+            "uzasadnianie"
+          ]
+        }
+      ],
+      "explanation": "Lipa zaprasza gościa do odpoczynku w swoim cieniu i wylicza dary, które oferuje człowiekowi – fraszka chwali spokój i harmonię z przyrodą.",
+      "difficulty": 3,
+      "tags": [
+        "fraszka",
+        "liryka-roli"
+      ]
+    },
+    {
+      "id": "teoria-literatury-072",
+      "type": "reading",
+      "subtopic": "analiza-wiersza",
+      "prompt": "Przeczytaj wiersz i wykonaj zadania.",
+      "passage": {
+        "kind": "poezja",
+        "title": "Daremne żale",
+        "author": "Adam Asnyk",
+        "source": "Adam Asnyk, Daremne żale",
+        "text": "Daremne żale, próżny trud,\nBezsilne złorzeczenia (1)!\nPrzeżytych kształtów żaden cud\nNie wróci do istnienia.\n\nŚwiat wam nie odda, idąc wstecz,\nZniknionych mar (2) szeregu:\nNie zdoła ogień ani miecz\nPowstrzymać myśli w biegu.\n\nTrzeba z Żywymi naprzód iść,\nPo życie sięgać nowe:\nA nie w uwiędłych laurów (3) liść\nZ uporem stroić głowę!\n\nWy nie cofniecie życia fal!\nNic skargi nie pomogą!\nBezsilne gniewy, próżny żal!\nŚwiat pójdzie swoją drogą.",
+        "footnotes": [
+          "złorzeczenie – przeklinanie, wyrażanie gniewu",
+          "mara – zjawa, widziadło",
+          "laur – wawrzyn; wieniec laurowy był nagrodą dla zwycięzców i poetów"
+        ]
+      },
+      "questions": [
+        {
+          "id": "teoria-literatury-072-q1",
+          "type": "single_choice",
+          "subtopic": "podmiot-liryczny-i-sytuacja-liryczna",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPodmiot liryczny zwraca się do",
+          "options": [
+            {
+              "id": "A",
+              "text": "młodzieży wyruszającej na wojnę."
+            },
+            {
+              "id": "B",
+              "text": "zmarłych przodków."
+            },
+            {
+              "id": "C",
+              "text": "ludzi, którzy żałują przeszłości i nie chcą przyjąć zmian."
+            },
+            {
+              "id": "D",
+              "text": "Boga z prośbą o zatrzymanie czasu."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Adresaci są nazwani zaimkiem *wy* (*Świat wam nie odda*, *Wy nie cofniecie życia fal!*) i opisani przez swoje postawy: żale, złorzeczenia, gniewy, przywiązanie do *przeżytych kształtów*. To ludzie zapatrzeni w przeszłość. Podmiot nie zwraca się do Boga (D) ani do zmarłych (B), a o wojnie nie ma mowy (A).",
+          "difficulty": 2,
+          "tags": [
+            "adresat",
+            "liryka-apelu"
+          ]
+        },
+        {
+          "id": "teoria-literatury-072-q2",
+          "type": "true_false",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Podmiot uważa, że przemocą (*ogień ani miecz*) można zatrzymać rozwój nowych idei.",
+              "answer": false
+            },
+            {
+              "text": "Wezwanie *Trzeba z Żywymi naprzód iść* wyraża przekonanie, że należy przyjąć zmiany i budować przyszłość.",
+              "answer": true
+            }
+          ],
+          "explanation": "Wersy *Nie zdoła ogień ani miecz / Powstrzymać myśli w biegu* mówią coś przeciwnego niż pierwsze zdanie: przemoc nie zatrzyma postępu. Trzecia strofa przynosi wniosek: zamiast rozpaczać, trzeba iść z *Żywymi*, czyli z tymi, którzy tworzą nowe życie.",
+          "difficulty": 3,
+          "tags": [
+            "czytanie-uwazne",
+            "glowna-mysl"
+          ]
+        },
+        {
+          "id": "teoria-literatury-072-q3",
+          "type": "single_choice",
+          "subtopic": "srodki-stylistyczne",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nSformułowanie *w uwiędłych laurów liść / Z uporem stroić głowę* oznacza",
+          "options": [
+            {
+              "id": "A",
+              "text": "opłakiwać poległych bohaterów."
+            },
+            {
+              "id": "B",
+              "text": "chlubić się dawnymi, przebrzmiałymi zasługami i sukcesami."
+            },
+            {
+              "id": "C",
+              "text": "dbać o wygląd zewnętrzny."
+            },
+            {
+              "id": "D",
+              "text": "uprawiać rośliny w ogrodzie."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Wieniec laurowy to symbol zwycięstwa i sławy, a *uwiędłe* laury to sława dawna, która straciła znaczenie. *Z uporem stroić głowę* takim wieńcem to przywiązanie do przeszłych sukcesów zamiast działania. Odpowiedzi C i D odczytują przenośnię dosłownie, a A myli laur z wieńcem żałobnym.",
+          "difficulty": 3,
+          "tags": [
+            "przenosnia",
+            "symbol"
+          ]
+        },
+        {
+          "id": "teoria-literatury-072-q4",
+          "type": "inline_choice",
+          "subtopic": "budowa-wiersza",
+          "prompt": "Wybierz właściwe określenia, tak aby powstał poprawny opis budowy pierwszej strofy.",
+          "text": "Rymy w pierwszej strofie są {{1}}. Wersy nieparzyste mają po {{2}} sylab, a parzyste – po {{3}}. Rym *trud – cud* jest {{4}}, a rym *złorzeczenia – istnienia* – {{5}}.",
+          "gaps": [
+            {
+              "id": "1",
+              "options": [
+                "parzyste",
+                "krzyżowe",
+                "okalające"
+              ],
+              "answer": "krzyżowe"
+            },
+            {
+              "id": "2",
+              "options": [
+                "siedem",
+                "osiem",
+                "dziewięć"
+              ],
+              "answer": "osiem"
+            },
+            {
+              "id": "3",
+              "options": [
+                "sześć",
+                "siedem",
+                "osiem"
+              ],
+              "answer": "siedem"
+            },
+            {
+              "id": "4",
+              "options": [
+                "żeński",
+                "męski"
+              ],
+              "answer": "męski"
+            },
+            {
+              "id": "5",
+              "options": [
+                "męski",
+                "żeński"
+              ],
+              "answer": "żeński"
+            }
+          ],
+          "explanation": "Rymują się wersy 1. i 3. (*trud – cud*) oraz 2. i 4. (*złorzeczenia – istnienia*) – układ abab. *Da-rem-ne-ża-le-próż-ny-trud* to 8 sylab, *Bez-sil-ne-zło-rze-cze-nia* – 7. Jednosylabowe *trud – cud* tworzą rym męski (akcent na ostatniej sylabie), a *-cze-nia – -nie-nia* – rym żeński. Przemienność dłuższych i krótszych wersów z różnymi rymami nadaje wierszowi marszowy, stanowczy rytm.",
+          "difficulty": 3,
+          "tags": [
+            "rym-krzyzowy",
+            "rym-meski",
+            "liczenie-sylab"
+          ]
+        },
+        {
+          "id": "teoria-literatury-072-q5",
+          "type": "open_answer",
+          "subtopic": "analiza-wiersza",
+          "prompt": "Sformułuj w jednym–dwóch zdaniach główną myśl wiersza, a następnie odnieś ją do współczesnego życia – podaj jeden przykład sytuacji, w której ta myśl jest aktualna.",
+          "modelAnswer": "Główna myśl: nie warto rozpaczać nad tym, co minęło, bo przeszłości nie da się przywrócić – trzeba przyjąć zmiany i iść naprzód. Przykład: ktoś, kto narzeka, że dawniej nie było smartfonów, i odrzuca nowe technologie, zamiast nauczyć się mądrze z nich korzystać, zachowuje się jak adresaci wiersza.",
+          "rubric": [
+            {
+              "text": "Sformułowałam główną myśl: przeszłości nie da się cofnąć, trzeba przyjąć zmiany i działać dla przyszłości.",
+              "points": 1
+            },
+            {
+              "text": "Podałam współczesny przykład, który rzeczywiście ilustruje tę myśl (a nie tylko ją powtarza).",
+              "points": 1
+            }
+          ],
+          "explanation": "Główna myśl to uogólnienie przesłania utworu, a nie streszczenie. Najwyraźniej wyrażają ją wersy *Trzeba z Żywymi naprzód iść, / Po życie sięgać nowe*. Przykład musi pokazywać konkretną sytuację, w której ktoś trzyma się przeszłości albo przyjmuje zmiany.",
+          "difficulty": 3,
+          "tags": [
+            "glowna-mysl",
+            "aktualizacja"
+          ]
+        }
+      ],
+      "explanation": "Podmiot liryczny przekonuje ludzi zapatrzonych w przeszłość, że jej nie przywrócą – trzeba przyjąć zmiany i iść naprzód razem z życiem.",
+      "difficulty": 3,
+      "tags": [
+        "liryka-apelu",
+        "przemijanie"
+      ]
+    }
+  ]
+}

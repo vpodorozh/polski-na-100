@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "kind": "exam",
+  "id": "egzamin-testowy",
+  "title": "Egzamin testowy",
+  "description": "Krótki arkusz testowy: siedem zadań i wypracowanie.",
+  "durationMinutes": 150,
+  "passages": [
+    {
+      "id": "egzamin-testowy-tekst-1",
+      "kind": "epika",
+      "title": "Latarnia (fragment)",
+      "source": "Tekst autorski przygotowany na potrzeby aplikacji",
+      "text": "Stary latarnik co wieczór wspinał się po krętych schodach na szczyt wieży. Znał każdy stopień i każdą rysę na ścianie, a jednak tego dnia szedł wolniej niż zwykle.\n\nNa dole czekała na niego paczka z książkami, które przysłano mu z dalekiego kraju. Przez całą noc czytał je przy świetle latarni i zapomniał o wszystkim innym."
+    },
+    {
+      "id": "egzamin-testowy-tekst-2",
+      "kind": "nieliteracki",
+      "title": "Dlaczego warto czytać na głos?",
+      "source": "Tekst autorski przygotowany na potrzeby aplikacji",
+      "numberParagraphs": true,
+      "text": "Czytanie na głos było kiedyś czymś zupełnie naturalnym. W wielu domach wieczorem jedna osoba czytała, a reszta rodziny słuchała.\n\nBadania pokazują, że głośne czytanie pomaga zapamiętać tekst, bo angażuje jednocześnie wzrok, mowę i słuch.\n\nDziś wracamy do tej tradycji dzięki audiobookom, które pozwalają słuchać książek w drodze do szkoły."
+    }
+  ],
+  "tasks": [
+    {
+      "number": "1",
+      "passageId": "egzamin-testowy-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-testowy-z01",
+        "type": "true_false",
+        "subtopic": "czytanie-tekst-literacki",
+        "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+        "statements": [
+          { "text": "Latarnik dobrze znał schody prowadzące na wieżę.", "answer": true },
+          { "text": "Latarnik odłożył lekturę do rana.", "answer": false }
+        ],
+        "explanation": "Narrator mówi, że latarnik znał każdy stopień. Książki czytał przez całą noc, więc nie odłożył lektury do rana.",
+        "difficulty": 1,
+        "tags": ["informacje-wprost"]
+      }
+    },
+    {
+      "number": "2",
+      "passageId": "egzamin-testowy-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-testowy-z02",
+        "type": "single_choice",
+        "subtopic": "czytanie-narrator",
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nW przytoczonym fragmencie narrator",
+        "options": [
+          { "id": "A", "text": "jest jednym z bohaterów." },
+          { "id": "B", "text": "opowiada w 3. osobie." },
+          { "id": "C", "text": "zwraca się do czytelnika." },
+          { "id": "D", "text": "ocenia zachowanie latarnika." }
+        ],
+        "answer": "B",
+        "explanation": "Narrator nie uczestniczy w wydarzeniach i opowiada o latarniku w 3. osobie (*wspinał się*, *czytał*). Nie zwraca się do czytelnika i nie ocenia bohatera.",
+        "difficulty": 2,
+        "tags": ["narrator"]
+      }
+    },
+    {
+      "number": "3",
+      "passageId": "egzamin-testowy-tekst-2",
+      "points": 2,
+      "scoring": "proportional",
+      "exercise": {
+        "id": "egzamin-testowy-z03",
+        "type": "matching",
+        "subtopic": "czytanie-tekst-nieliteracki",
+        "prompt": "Każdemu akapitowi przyporządkuj pytanie, na które odpowiada. Jedno pytanie nie pasuje do żadnego akapitu.",
+        "leftTitle": "Akapit",
+        "rightTitle": "Pytanie",
+        "left": [
+          { "id": "1", "text": "Akapit 1." },
+          { "id": "2", "text": "Akapit 2." },
+          { "id": "3", "text": "Akapit 3." }
+        ],
+        "right": [
+          { "id": "A", "text": "Dlaczego głośne czytanie ułatwia zapamiętywanie?" },
+          { "id": "B", "text": "Jak dawniej spędzano wieczory z książką?" },
+          { "id": "C", "text": "Ile kosztuje audiobook?" },
+          { "id": "D", "text": "W jaki sposób współcześnie wracamy do słuchania książek?" }
+        ],
+        "answer": { "1": "B", "2": "A", "3": "D" },
+        "explanation": "Akapit 1. opisuje dawne rodzinne czytanie, akapit 2. – wyniki badań nad zapamiętywaniem, akapit 3. – audiobooki. O cenie audiobooków tekst nie mówi.",
+        "difficulty": 1,
+        "tags": ["pytania-do-akapitow"]
+      }
+    },
+    {
+      "number": "4",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-testowy-z04",
+        "type": "insert_punctuation",
+        "subtopic": "jezyk-interpunkcja",
+        "prompt": "W poniższym tekście brakuje dwóch przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+        "text": "Wróciwszy ze szkoły{,} od razu usiadłam do książki{,} którą dostałam od babci na urodziny.",
+        "explanation": "Imiesłowowy równoważnik zdania (*Wróciwszy ze szkoły*) oddzielamy przecinkiem. Przecinek stawiamy też przed zdaniem podrzędnym wprowadzonym przez zaimek *którą*.",
+        "difficulty": 2,
+        "tags": ["przecinek"]
+      }
+    },
+    {
+      "number": "5",
+      "points": 2,
+      "scoring": "proportional",
+      "exercise": {
+        "id": "egzamin-testowy-z05",
+        "type": "fill_blank",
+        "subtopic": "jezyk-imieslowy",
+        "prompt": "Uzupełnij luki odpowiednimi imiesłowami utworzonymi od czasownika *czytać*.",
+        "text": "{{1}} książkę, zapomniała o całym świecie. Chłopiec {{2}} na głos nie zauważył, że wszyscy go słuchają.",
+        "blanks": [
+          { "id": "1", "accepted": ["Czytając"] },
+          { "id": "2", "accepted": ["czytający"] }
+        ],
+        "explanation": "W pierwszym zdaniu potrzebny jest imiesłów przysłówkowy współczesny *czytając* (czynności równoczesne). W drugim – imiesłów przymiotnikowy czynny *czytający*, który określa rzeczownik *chłopiec*.",
+        "difficulty": 2,
+        "tags": ["imieslowy"]
+      }
+    },
+    {
+      "number": "6",
+      "points": 2,
+      "exercise": {
+        "id": "egzamin-testowy-z06",
+        "type": "open_answer",
+        "subtopic": "lektura-tekst-kultury",
+        "prompt": "Wyjaśnij, z którą lekturą obowiązkową można powiązać opisany plakat. Uzasadnij odpowiedź, odwołując się do jednego elementu plakatu i do treści lektury.",
+        "stimulus": {
+          "kind": "opis_obrazu",
+          "title": "Plakat – opis",
+          "text": "Na granatowym tle widać małą planetę, na której rośnie jedna czerwona róża osłonięta szklanym kloszem. Obok róży stoi chłopiec w długim płaszczu i z szalem powiewającym na wietrze."
+        },
+        "modelAnswer": "Plakat można powiązać z *Małym Księciem*. Róża pod kloszem przypomina różę, którą Mały Książę opiekował się na swojej planecie i za którą czuł się odpowiedzialny.",
+        "rubric": [
+          { "text": "Podałam tytuł właściwej lektury (*Mały Książę*).", "points": 1 },
+          { "text": "Uzasadniłam wybór, łącząc element plakatu z wydarzeniem lub motywem z lektury.", "points": 1 }
+        ],
+        "explanation": "Róża pod kloszem i mała planeta to rozpoznawalne elementy świata przedstawionego *Małego Księcia*. Uzasadnienie musi łączyć element plakatu z treścią utworu, a nie tylko go opisywać.",
+        "difficulty": 2,
+        "tags": ["przeklad-intersemiotyczny"],
+        "lektury": ["maly-ksiaze"]
+      }
+    },
+    {
+      "number": "7",
+      "points": 3,
+      "exercise": {
+        "id": "egzamin-testowy-z07",
+        "type": "open_answer",
+        "subtopic": "forma-uzytkowa",
+        "prompt": "Zredaguj zaproszenie na szkolny wieczór czytania na głos. Zachęć do udziału, używając dwóch argumentów.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+        "modelAnswer": "**ZAPROSZENIE**\n\nSamorząd Uczniowski zaprasza wszystkich uczniów na wieczór czytania na głos, który odbędzie się w piątek 12 marca o godz. 18.00 w bibliotece szkolnej.\n\nPrzyjdźcie, bo usłyszycie fragmenty ulubionych lektur w nowej odsłonie, a głośne czytanie pomoże Wam lepiej je zapamiętać przed egzaminem.\n\nSamorząd Uczniowski",
+        "rubric": [
+          { "text": "Moje zaproszenie zawiera: kto zaprasza, kogo, na co, kiedy i gdzie.", "points": 1 },
+          { "text": "Użyłam dwóch argumentów zachęcających do udziału.", "points": 1 },
+          { "text": "W tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne.", "points": 1 }
+        ],
+        "explanation": "Zaproszenie musi zawierać pięć elementów formy i dwa argumenty; trzeci punkt przyznaje się za poprawność – najwyżej dwa błędy w całym tekście.",
+        "difficulty": 2,
+        "tags": ["zaproszenie"]
+      }
+    }
+  ],
+  "essayTopics": [
+    {
+      "id": "egzamin-testowy-temat-1",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której rozważysz, czy książki mogą zmienić życie człowieka. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę z tezą lub hipotezą.",
+        "Rozważam, czy książki mogą zmienić życie człowieka.",
+        "Odwołałam się do wybranej lektury obowiązkowej.",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": ["sila-wyobrazni-i-ksiazek"],
+      "suggestedLektury": [
+        { "lektura": "latarnik", "why": "Skawiński pod wpływem lektury *Pana Tadeusza* zapomina o obowiązkach i traci posadę." },
+        { "lektura": "syzyfowe-prace", "why": "Lekcja z Zygierem budzi w uczniach świadomość narodową." },
+        { "lektura": "akademia-pana-kleksa", "why": "Świat wyobraźni zmienia sposób myślenia uczniów." }
+      ],
+      "planHints": ["Teza: książki mogą zmienić życie.", "Argument: lektura budzi uczucia i wspomnienia (Skawiński).", "Argument: literatura kształtuje postawy (Syzyfowe prace)."],
+      "difficulty": 2
+    },
+    {
+      "id": "egzamin-testowy-temat-2",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o nocy spędzonej w bibliotece razem z bohaterem wybranej lektury obowiązkowej. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie.",
+        "Opisałam noc w bibliotece z bohaterem lektury obowiązkowej.",
+        "Twórczo wykorzystałam wiedzę o lekturze."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": false,
+      "motifs": ["sila-wyobrazni-i-ksiazek", "przyjazn"],
+      "suggestedLektury": [
+        { "lektura": "akademia-pana-kleksa", "why": "Pan Kleks i jego magiczne pomysły pasują do niezwykłej nocy." },
+        { "lektura": "maly-ksiaze", "why": "Mały Książę może opowiadać o swoich podróżach." },
+        { "lektura": "opowiesc-wigilijna", "why": "Scrooge mógłby odkryć w książkach historię własnej przemiany." }
+      ],
+      "planHints": ["Zaplanuj zwrot akcji.", "Wpleć dialog i opis.", "Zakończ puentą."],
+      "difficulty": 2
+    }
+  ]
+}

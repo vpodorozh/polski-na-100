@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "fixture-modul",
+  "title": "Moduł testowy",
+  "description": "Moduł z przykładami ze schematu treści – po jednym ćwiczeniu każdego typu.",
+  "area": "jezykowe",
+  "order": 1,
+  "subtopics": [
+    { "id": "zdania-wielokrotnie-zlozone", "title": "Zdania wielokrotnie złożone" },
+    { "id": "imieslowy", "title": "Imiesłowy" },
+    { "id": "rodzina-wyrazow", "title": "Rodzina wyrazów" },
+    { "id": "srodki-stylistyczne", "title": "Środki stylistyczne i ich funkcje" },
+    { "id": "imieslowowy-rownowaznik", "title": "Imiesłowowy równoważnik zdania" },
+    { "id": "pisownia-laczna-i-rozdzielna", "title": "Pisownia łączna i rozdzielna" },
+    { "id": "balladyna", "title": "Balladyna" },
+    { "id": "bledy-w-wypracowaniu", "title": "Korekta tekstu – błędy mieszane" },
+    { "id": "przecinek-w-zdaniu-zlozonym", "title": "Przecinek w zdaniu złożonym" },
+    { "id": "czesci-zdania", "title": "Części zdania" },
+    { "id": "temat-i-glowna-mysl", "title": "Temat i główna myśl" },
+    { "id": "fakt-i-opinia", "title": "Fakt i opinia" },
+    { "id": "relacje-miedzy-akapitami", "title": "Budowa tekstu i związki między akapitami" },
+    { "id": "srodki-jezykowe-w-tekscie", "title": "Język i styl tekstu" },
+    { "id": "ogloszenie", "title": "Ogłoszenie" },
+    { "id": "gatunki-liryczne", "title": "Gatunki liryczne i ballada" }
+  ],
+  "theory": [
+    {
+      "id": "fixture-modul-t01",
+      "subtopic": "imieslowowy-rownowaznik",
+      "title": "Imiesłowowy równoważnik zdania",
+      "body": "Imiesłowowy równoważnik zdania to wyrażenie z imiesłowem przysłówkowym, które zastępuje zdanie podrzędne.\n\n## Warunek poprawności\n\n- wykonawca czynności w równoważniku i w zdaniu nadrzędnym jest **ten sam**;\n- imiesłów na *-ąc* oznacza czynność równoczesną, na *-wszy* lub *-łszy* – wcześniejszą.\n\n> *Wróciwszy do domu, odrobiła lekcje.* – poprawnie.\n> *Idąc do szkoły, padał deszcz.* – błąd: deszcz nie szedł do szkoły.\n\n| Imiesłów | Relacja czasowa |\n|---|---|\n| *czytając* | równoczesność |\n| *przeczytawszy* | uprzedniość |\n\nRównoważnik zawsze oddzielamy przecinkiem od reszty zdania.",
+      "pitfalls": ["Sprawdź, czy podmiot zdania nadrzędnego wykonuje też czynność nazwaną imiesłowem."]
+    },
+    {
+      "id": "fixture-modul-t02",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "title": "Liczenie zdań składowych",
+      "body": "Zdanie wielokrotnie złożone ma **co najmniej trzy** zdania składowe. Najprostszy sposób, by je policzyć, to odnaleźć wszystkie orzeczenia – każde orzeczenie wyznacza jedno zdanie składowe.\n\n1. Podkreśl orzeczenia.\n2. Wyznacz granice zdań składowych (spójniki, zaimki względne, przecinki).\n3. Ustal relacje: które zdanie jest nadrzędne, które podrzędne, a które współrzędne.\n\n> *Kiedy wróciłam do domu, od razu zadzwoniłam do babci, która czekała na wiadomość.* – trzy orzeczenia, więc trzy zdania składowe.\n\nPamiętaj, że imiesłowowy równoważnik zdania nie jest zdaniem składowym, bo nie ma orzeczenia. To samo dotyczy równoważników zdań bez czasownika w formie osobowej."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "fixture-modul-001",
+      "type": "single_choice",
+      "subtopic": "zdania-wielokrotnie-zlozone",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWypowiedzenie *Kiedy wróciłam do domu, od razu zadzwoniłam do babci, która czekała na wiadomość* jest zdaniem",
+      "options": [
+        { "id": "A", "text": "pojedynczym rozwiniętym." },
+        { "id": "B", "text": "złożonym współrzędnie." },
+        { "id": "C", "text": "złożonym podrzędnie z jednym zdaniem podrzędnym." },
+        { "id": "D", "text": "wielokrotnie złożonym." }
+      ],
+      "answer": "D",
+      "explanation": "W wypowiedzeniu są trzy orzeczenia: *wróciłam*, *zadzwoniłam*, *czekała*, a więc trzy zdania składowe. Wypowiedzenie o więcej niż dwóch zdaniach składowych to zdanie wielokrotnie złożone. Odpowiedź C kusi, bo oba zdania poboczne są podrzędne, ale jest ich dwa, nie jedno.",
+      "difficulty": 2,
+      "tags": ["zdanie-wielokrotnie-zlozone", "liczenie-orzeczen"],
+      "source": "na podstawie arkusza CKE, maj 2025, zad. 16"
+    },
+    {
+      "id": "fixture-modul-002",
+      "type": "multiple_choice",
+      "subtopic": "imieslowy",
+      "prompt": "Które z podanych wyrazów są imiesłowami przysłówkowymi? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        { "id": "A", "text": "czytając" },
+        { "id": "B", "text": "przeczytany" },
+        { "id": "C", "text": "przeczytawszy" },
+        { "id": "D", "text": "czytający" },
+        { "id": "E", "text": "czytano" }
+      ],
+      "answer": ["A", "C"],
+      "explanation": "Imiesłowy przysłówkowe są nieodmienne: współczesny kończy się na *-ąc* (*czytając*), uprzedni na *-wszy* lub *-łszy* (*przeczytawszy*). *Przeczytany* i *czytający* to imiesłowy przymiotnikowe (odmieniają się jak przymiotniki), a *czytano* to nieosobowa forma czasownika.",
+      "difficulty": 2,
+      "tags": ["imieslow-przyslowkowy", "formy-nieosobowe"]
+    },
+    {
+      "id": "fixture-modul-003",
+      "type": "true_false",
+      "subtopic": "rodzina-wyrazow",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        { "text": "Wyrazy *dom* i *domownik* należą do tej samej rodziny wyrazów.", "answer": true },
+        { "text": "W wyrazie *domek* formant pełni tę samą funkcję co formant w wyrazie *pisarz*.", "answer": false }
+      ],
+      "explanation": "*Dom* i *domownik* mają wspólny rdzeń *dom-*, więc są wyrazami pokrewnymi. W wyrazie *domek* formant *-ek* tworzy zdrobnienie, natomiast w wyrazie *pisarz* formant *-arz* tworzy nazwę wykonawcy czynności – to różne funkcje.",
+      "difficulty": 2,
+      "tags": ["rodzina-wyrazow", "funkcja-formantu"],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 6"
+    },
+    {
+      "id": "fixture-modul-004",
+      "type": "matching",
+      "subtopic": "srodki-stylistyczne",
+      "prompt": "Każdemu przykładowi przyporządkuj nazwę środka stylistycznego, który w nim zastosowano. Jedna nazwa nie pasuje do żadnego przykładu.",
+      "leftTitle": "Przykład",
+      "rightTitle": "Środek stylistyczny",
+      "left": [
+        { "id": "1", "text": "*Litwo! Ojczyzno moja!*" },
+        { "id": "2", "text": "*Wiatr szeptał coś do ucha starym topolom.*" },
+        { "id": "3", "text": "*Ojczyzno moja! ty jesteś jak zdrowie*" },
+        { "id": "4", "text": "*srebrzysta, cicha noc*" }
+      ],
+      "right": [
+        { "id": "A", "text": "epitet" },
+        { "id": "B", "text": "porównanie" },
+        { "id": "C", "text": "wyraz dźwiękonaśladowczy" },
+        { "id": "D", "text": "apostrofa" },
+        { "id": "E", "text": "uosobienie" }
+      ],
+      "answer": { "1": "D", "2": "E", "3": "B", "4": "A" },
+      "explanation": "Bezpośredni, uroczysty zwrot do ojczyzny to apostrofa. Wiatr, który *szepcze do ucha*, otrzymuje cechy ludzkie – to uosobienie. Słowo *jak* wprowadza porównanie. Określenia rzeczownika *noc* to epitety. Wyrazu dźwiękonaśladowczego nie ma w żadnym przykładzie (*szeptał* nazywa czynność, ale tu ważniejsze jest nadanie wiatrowi cech człowieka).",
+      "difficulty": 1,
+      "tags": ["apostrofa", "uosobienie", "porownanie", "epitet"],
+      "lektury": ["pan-tadeusz"]
+    },
+    {
+      "id": "fixture-modul-005",
+      "type": "fill_blank",
+      "subtopic": "imieslowowy-rownowaznik",
+      "prompt": "Przekształć zdania tak, aby zachować ich sens. W każdą lukę wpisz jeden wyraz – odpowiedni imiesłów.",
+      "text": "*Gdy wróciła do domu, odrobiła lekcje.* → {{1}} do domu, odrobiła lekcje.\n\n*Uczeń, który czyta książkę, nie słyszy dzwonka.* → Uczeń {{2}} książkę nie słyszy dzwonka.",
+      "blanks": [
+        { "id": "1", "accepted": ["Wróciwszy"], "placeholder": "imiesłów" },
+        { "id": "2", "accepted": ["czytający"], "placeholder": "imiesłów" }
+      ],
+      "explanation": "Czynność *wróciła* jest wcześniejsza niż *odrobiła*, dlatego potrzebny jest imiesłów przysłówkowy uprzedni: *wróciwszy*. Imiesłów współczesny *wracając* zmieniłby sens (odrabiałaby lekcje w drodze). Zdanie podrzędne przydawkowe *który czyta* zastępujemy imiesłowem przymiotnikowym czynnym *czytający*.",
+      "difficulty": 3,
+      "tags": ["imieslow-uprzedni", "przeksztalcanie-zdan"]
+    },
+    {
+      "id": "fixture-modul-006",
+      "type": "inline_choice",
+      "subtopic": "pisownia-laczna-i-rozdzielna",
+      "prompt": "Wybierz poprawny zapis w każdym miejscu.",
+      "text": "{{1}} nie wiedziałem, co odpowiedzieć, więc {{2}} zmieniłem temat. Chętnie {{3}} z wami do kina, ale muszę się uczyć.",
+      "gaps": [
+        { "id": "1", "options": ["Naprawdę", "Na prawdę"], "answer": "Naprawdę" },
+        { "id": "2", "options": ["odrazu", "od razu"], "answer": "od razu" },
+        { "id": "3", "options": ["poszedł bym", "poszedłbym"], "answer": "poszedłbym" }
+      ],
+      "explanation": "*Naprawdę* (= rzeczywiście) piszemy łącznie. *Od razu* to wyrażenie przyimkowe – zawsze rozdzielnie, podobnie jak *na pewno*, *w ogóle*, *po prostu*. Cząstkę *-bym* z osobową formą czasownika piszemy łącznie: *poszedłbym*.",
+      "difficulty": 2,
+      "tags": ["wyrazenia-przyimkowe", "by-z-czasownikami"]
+    },
+    {
+      "id": "fixture-modul-007",
+      "type": "ordering",
+      "subtopic": "balladyna",
+      "prompt": "Uporządkuj wydarzenia z *Balladyny* w kolejności, w jakiej następują w utworze.",
+      "items": [
+        { "id": "a", "text": "Balladyna zabija Alinę w lesie." },
+        { "id": "b", "text": "Balladyna ginie od uderzenia pioruna." },
+        { "id": "c", "text": "Kirkor prosi Pustelnika o radę w sprawie wyboru żony." },
+        { "id": "d", "text": "W czasie uczty Balladyna wypiera się własnej matki." },
+        { "id": "e", "text": "Kirkor trafia do chaty Wdowy i poznaje jej córki." }
+      ],
+      "answer": ["c", "e", "a", "d", "b"],
+      "explanation": "Akcję rozpoczyna rozmowa Kirkora z Pustelnikiem. Potem Kirkor trafia do chaty Wdowy, gdzie o jego rękę rywalizują siostry – w czasie zbierania malin Balladyna zabija Alinę. Już jako pani zamku wypiera się matki, a na końcu, jako królowa, sama wydaje na siebie wyroki i ginie od pioruna.",
+      "difficulty": 1,
+      "tags": ["kolejnosc-zdarzen"],
+      "lektury": ["balladyna"]
+    },
+    {
+      "id": "fixture-modul-008",
+      "type": "find_error",
+      "subtopic": "bledy-w-wypracowaniu",
+      "prompt": "W zdaniu z uczniowskiego wypracowania są trzy błędy ortograficzne lub językowe. Zaznacz błędnie zapisane fragmenty.",
+      "text": "Bohaterowie „[[Kamieni na Szaniec|Kamieni na szaniec]]” [[napewno|na pewno]] nie chcieli ginąć, ale uważali, że muszą [[wziąść|wziąć]] udział w walce o wolność.",
+      "explanation": "W tytułach utworów wielką literą piszemy tylko pierwszy wyraz (i nazwy własne), dlatego *Kamienie na szaniec*. *Na pewno* to wyrażenie przyimkowe pisane rozdzielnie. Poprawny bezokolicznik to *wziąć* – forma *wziąść* jest częstym błędem.",
+      "difficulty": 2,
+      "tags": ["wielka-litera-w-tytulach", "wyrazenia-przyimkowe", "blad-fleksyjny"],
+      "lektury": ["kamienie-na-szaniec"]
+    },
+    {
+      "id": "fixture-modul-009",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-w-zdaniu-zlozonym",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Kupując bilet przez internet{,} możesz zaoszczędzić czas{,} który zwykle tracisz w kolejce. Nie wiem jednak{,} czy wszyscy o tym pamiętają.",
+      "explanation": "Imiesłowowy równoważnik zdania (*Kupując bilet przez internet*) zawsze oddzielamy przecinkiem. Przecinek stawiamy też przed zdaniem podrzędnym zaczynającym się od *który* oraz przed zdaniem podrzędnym wprowadzonym przez *czy*. Uwaga na miejsce trzeciego przecinka: stoi on przed *czy*, a nie przed *jednak*.",
+      "difficulty": 2,
+      "tags": ["przecinek", "imieslowowy-rownowaznik-zdania", "zdanie-podrzedne"],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "fixture-modul-010",
+      "type": "sentence_analysis",
+      "subtopic": "czesci-zdania",
+      "prompt": "Określ, jaką funkcję składniową pełni każda część wypowiedzenia.",
+      "labels": ["podmiot", "orzeczenie", "przydawka", "dopełnienie", "okolicznik"],
+      "segments": [
+        { "text": "Kształt", "label": "podmiot" },
+        { "text": "przyszłości", "label": "przydawka" },
+        { "text": "zależy", "label": "orzeczenie" },
+        { "text": "od was.", "label": "dopełnienie" }
+      ],
+      "explanation": "Orzeczeniem jest czasownik *zależy*. Podmiot odpowiada na pytanie *co zależy?* – *kształt*. Wyraz *przyszłości* określa rzeczownik (*kształt czego?*), więc jest przydawką, choć stoi w dopełniaczu – to typowa pułapka. *Od was* odpowiada na pytanie przypadka zależnego (*od kogo?*) i określa czasownik, jest więc dopełnieniem.",
+      "difficulty": 3,
+      "tags": ["przydawka-rzeczowna", "dopelnienie"],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 16"
+    },
+    {
+      "id": "fixture-modul-011",
+      "type": "reading",
+      "subtopic": "temat-i-glowna-mysl",
+      "prompt": "Przeczytaj tekst i wykonaj zadania.",
+      "passage": {
+        "kind": "nieliteracki",
+        "title": "Po co nam sen?",
+        "source": "Tekst autorski przygotowany na potrzeby aplikacji",
+        "numberParagraphs": true,
+        "text": "Jeszcze sto lat temu sądzono, że śpiący mózg po prostu się wyłącza. Dziś wiemy, że nocą pracuje on niemal tak intensywnie jak w dzień, tylko zajmuje się czymś innym: porządkuje to, czego nauczyliśmy się w ciągu dnia.\n\nBadacze porównują ten proces do pracy bibliotekarza, który po zamknięciu czytelni odkłada książki na właściwe półki. Informacje ważne trafiają do pamięci trwałej, a nieistotne są usuwane. Dlatego uczeń, który zarwał noc przed sprawdzianem, często pamięta mniej niż ten, który uczył się krócej, ale się wyspał.\n\nNajwięcej porządkowania odbywa się w fazie snu głębokiego, która przypada głównie na pierwszą połowę nocy. Z kolei w fazie snu z szybkimi ruchami gałek ocznych mózg łączy nowe wiadomości z tym, co już wie, i dlatego rano czasem nagle rozumiemy problem, z którym wieczorem nie mogliśmy sobie poradzić.\n\nMoim zdaniem szkoła powinna mówić o tym znacznie częściej. Uczymy młodych ludzi, jak rozwiązywać równania, a nie uczymy ich, jak dbać o narząd, którym te równania rozwiązują."
+      },
+      "questions": [
+        {
+          "id": "fixture-modul-011-q1",
+          "type": "true_false",
+          "subtopic": "fakt-i-opinia",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            { "text": "Akapit 2. zawiera wyłącznie opinie autora.", "answer": false },
+            { "text": "W akapicie 4. autor formułuje opinię i ją uzasadnia.", "answer": true }
+          ],
+          "explanation": "Akapit 2. przedstawia ustalenia badaczy, czyli informacje o faktach, zilustrowane porównaniem. W akapicie 4. sygnałem opinii jest zwrot *moim zdaniem*, a drugie zdanie akapitu stanowi jej uzasadnienie.",
+          "difficulty": 2,
+          "tags": ["fakt-i-opinia"]
+        },
+        {
+          "id": "fixture-modul-011-q2",
+          "type": "open_answer",
+          "subtopic": "relacje-miedzy-akapitami",
+          "prompt": "Wyjaśnij, jaki związek zachodzi między treścią akapitów 1. i 2.",
+          "modelAnswer": "W akapicie 1. autor stwierdza, że mózg podczas snu porządkuje zdobytą wiedzę, a w akapicie 2. wyjaśnia, na czym to porządkowanie polega, i podaje przykład jego skutków.",
+          "rubric": [
+            { "text": "Wskazałam, co łączy oba akapity (akapit 2. rozwija, wyjaśnia lub ilustruje myśl z akapitu 1.), a nie tylko streściłam każdy z nich osobno.", "points": 1 }
+          ],
+          "explanation": "W zadaniach o związku między akapitami trzeba nazwać relację: rozwinięcie, wyjaśnienie, przykład, przeciwstawienie, wniosek. Samo streszczenie obu akapitów nie jest odpowiedzią na pytanie.",
+          "difficulty": 2,
+          "tags": ["zwiazek-akapitow"],
+          "source": "na podstawie arkusza CKE, maj 2026, zad. 14"
+        },
+        {
+          "id": "fixture-modul-011-q3",
+          "type": "single_choice",
+          "subtopic": "srodki-jezykowe-w-tekscie",
+          "prompt": "Porównanie pracy mózgu do pracy bibliotekarza służy w tekście przede wszystkim",
+          "options": [
+            { "id": "A", "text": "ośmieszeniu dawnych poglądów na temat snu." },
+            { "id": "B", "text": "przystępnemu wyjaśnieniu złożonego zjawiska." },
+            { "id": "C", "text": "zachęceniu czytelników do korzystania z bibliotek." },
+            { "id": "D", "text": "wyrażeniu osobistych emocji autora." }
+          ],
+          "answer": "B",
+          "explanation": "Tekst popularnonaukowy tłumaczy trudne zagadnienia w sposób zrozumiały dla niespecjalisty – obrazowe porównanie do czynności znanej z codzienności temu właśnie służy.",
+          "difficulty": 1,
+          "tags": ["funkcja-porownania", "styl-popularnonaukowy"]
+        }
+      ],
+      "explanation": "Tekst wyjaśnia, że sen służy utrwalaniu wiedzy, i kończy się opinią autora, że szkoła powinna o tym uczyć.",
+      "difficulty": 2,
+      "tags": ["tekst-popularnonaukowy"]
+    },
+    {
+      "id": "fixture-modul-012",
+      "type": "open_answer",
+      "subtopic": "ogloszenie",
+      "prompt": "Zredaguj ogłoszenie o spotkaniu szkolnego klubu dyskusyjnego, którego tematem będzie *Czy lektury szkolne są nadal aktualne?*. Zachęć do udziału w spotkaniu, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do tematyki spotkania.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "**OGŁOSZENIE**\n\nUczniowie klas siódmych i ósmych!\n\nW czwartek 14 stycznia o godz. 15.00 w bibliotece szkolnej odbędzie się spotkanie klubu dyskusyjnego. Porozmawiamy o tym, czy lektury szkolne są nadal aktualne.\n\nWarto przyjść, ponieważ wspólnie sprawdzimy, czy problemy bohaterów *Balladyny* albo *Kamieni na szaniec* dotyczą także nas – a to przyda się każdemu przed egzaminem. Poza tym udział w dyskusji to świetna okazja, aby nauczyć się przekonującego argumentowania.\n\nSamorząd Uczniowski",
+      "rubric": [
+        { "text": "Moje ogłoszenie zawiera wszystkie pięć elementów: kto ogłasza, do kogo się zwraca, co ogłasza, kiedy i gdzie odbędzie się wydarzenie.", "points": 1 },
+        { "text": "Użyłam dwóch różnych argumentów zachęcających do udziału, a co najmniej jeden z nich nawiązuje do tematu spotkania (aktualność lektur).", "points": 1 },
+        { "text": "W całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne (sprawdziłam m.in. przecinki przed *że*, *który*, *ponieważ*, *aby*).", "points": 1 }
+      ],
+      "explanation": "W arkuszu CKE ogłoszenie jest warte 3 punkty: 2 za treść i formę (pięć elementów oraz dwa argumenty) i 1 za poprawność. Najczęstsze straty to brak nadawcy lub adresata, tylko jeden argument oraz więcej niż dwa błędy – w 2026 roku punkt za poprawność zdobyło zaledwie 29% zdających.",
+      "difficulty": 2,
+      "tags": ["ogloszenie", "argumentowanie"],
+      "minWords": 40,
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 17"
+    },
+    {
+      "id": "fixture-modul-013",
+      "type": "flashcard",
+      "subtopic": "gatunki-liryczne",
+      "prompt": "Tren – co to za gatunek i z którą lekturą obowiązkową się wiąże?",
+      "back": "Utwór liryczny o charakterze żałobnym: wyraża żal po zmarłym, wspomina go i chwali jego zalety.\n\n> Jan Kochanowski, *Treny* – cykl napisany po śmierci córki Urszulki; na egzaminie obowiązują **treny VII i VIII**.",
+      "difficulty": 1,
+      "tags": ["tren", "gatunki"],
+      "lektury": ["kochanowski-treny"]
+    }
+  ],
+  "lektury": [
+    {
+      "id": "balladyna",
+      "title": "Balladyna",
+      "author": "Juliusz Słowacki",
+      "status": "obowiazkowa-calosc",
+      "rodzaj": "dramat",
+      "gatunek": "tragedia (dramat romantyczny)",
+      "kontekst": "Dramat napisany w 1834 roku na emigracji. Łączy elementy baśni ludowej z historią o żądzy władzy.",
+      "czasAkcji": "legendarne czasy Polski przedchrześcijańskiej",
+      "miejsceAkcji": "okolice Gopła: chata Wdowy, las, zamek Kirkora",
+      "bohaterowie": [
+        { "name": "Balladyna", "description": "Starsza córka Wdowy, ambitna i bezwzględna; dla władzy popełnia kolejne zbrodnie." },
+        { "name": "Alina", "description": "Młodsza siostra, dobra i łagodna; zostaje zamordowana przy zbieraniu malin." },
+        { "name": "Kirkor", "description": "Szlachetny rycerz, który szuka żony według rady Pustelnika." }
+      ],
+      "planWydarzen": [
+        "Kirkor prosi Pustelnika o radę w sprawie wyboru żony.",
+        "Kirkor trafia do chaty Wdowy i poznaje jej córki.",
+        "Wdowa ogłasza, że Kirkora poślubi ta córka, która nazbiera więcej malin.",
+        "Balladyna zabija Alinę w lesie.",
+        "Balladyna poślubia Kirkora i zostaje panią zamku.",
+        "W czasie uczty Balladyna wypiera się własnej matki.",
+        "Balladyna zostaje królową po kolejnych zbrodniach.",
+        "Balladyna ginie od uderzenia pioruna."
+      ],
+      "problematyka": [
+        "Wina i kara – zbrodnia nie pozostaje bez odpowiedzi.",
+        "Żądza władzy niszczy człowieka.",
+        "Świat baśniowy przenika się z realistycznym."
+      ],
+      "motifs": [
+        { "motif": "wina-i-kara", "argument": "Zło wyrządzone innym prędzej czy później obraca się przeciwko sprawcy.", "example": "Balladyna, która dla władzy zabiła siostrę, jako królowa sama wydaje wyrok na siebie i ginie od pioruna." },
+        { "motif": "wladza-i-ambicja", "argument": "Nieograniczona ambicja prowadzi do moralnego upadku.", "example": "Balladyna, by zdobyć tron, popełnia kolejne zbrodnie i wypiera się matki." },
+        { "motif": "rodzina", "argument": "Zerwanie więzi rodzinnych świadczy o upadku człowieka.", "example": "W czasie uczty Balladyna nie przyznaje się do matki i każe ją wypędzić w burzę." },
+        { "motif": "dobro-i-zlo", "argument": "Dobro bywa bezbronne wobec zła, ale zło nie zwycięża ostatecznie.", "example": "Dobra Alina ginie, lecz zbrodnia siostry zostaje w końcu ukarana." }
+      ],
+      "pulapki": [
+        "To Balladyna zabija Alinę, a nie odwrotnie.",
+        "Balladyna ginie od pioruna, a nie z rąk ludzi."
+      ]
+    }
+  ]
+}

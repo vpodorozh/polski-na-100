@@ -1,0 +1,2214 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "tworzenie-wypowiedzi",
+  "title": "Argumentacja i formy wypowiedzi",
+  "description": "Teza, argument i przykład, wnioskowanie, perswazja, spójność i styl tekstu oraz ogłoszenie, zaproszenie i krótkie odpowiedzi z uzasadnieniem – wszystko, co daje punkty za tworzenie wypowiedzi.",
+  "area": "tworzenie",
+  "order": 7,
+  "subtopics": [
+    {
+      "id": "teza-hipoteza-argument-przyklad",
+      "title": "Teza, hipoteza, argument, przykład"
+    },
+    {
+      "id": "rodzaje-argumentow-i-kontrargument",
+      "title": "Rodzaje argumentów, kontrargument"
+    },
+    {
+      "id": "wnioskowanie",
+      "title": "Wnioskowanie"
+    },
+    {
+      "id": "srodki-retoryczne-i-perswazja",
+      "title": "Środki retoryczne, perswazja, manipulacja"
+    },
+    {
+      "id": "akapit-i-spojnosc",
+      "title": "Akapit i spójność tekstu"
+    },
+    {
+      "id": "styl-i-stosownosc",
+      "title": "Styl i stosowność"
+    },
+    {
+      "id": "bledy-jezykowe-w-tekscie",
+      "title": "Błędy językowe w wypracowaniach"
+    },
+    {
+      "id": "ogloszenie",
+      "title": "Ogłoszenie"
+    },
+    {
+      "id": "zaproszenie",
+      "title": "Zaproszenie"
+    },
+    {
+      "id": "krotka-odpowiedz-z-uzasadnieniem",
+      "title": "Krótka odpowiedź z uzasadnieniem"
+    },
+    {
+      "id": "elementy-opowiadania",
+      "title": "Elementy opowiadania"
+    }
+  ],
+  "theory": [
+    {
+      "id": "tworzenie-wypowiedzi-t01",
+      "subtopic": "teza-hipoteza-argument-przyklad",
+      "title": "Teza, hipoteza, argument, przykład",
+      "body": "## Cztery pojęcia, które trzeba odróżniać\n\n- **Teza** – stanowisko, które udowadniasz, np. *Warto pomagać innym.* W temacie przemówienia lub rozprawki na egzaminie teza jest zwykle podana w poleceniu („przekonasz ich, że…”) – nie zmieniaj jej, tylko ją uzasadnij.\n- **Hipoteza** – przypuszczenie, które dopiero sprawdzasz. Rozstrzygasz je w zakończeniu: potwierdzasz albo odrzucasz.\n- **Argument** – ogólne zdanie, które odpowiada na pytanie *dlaczego teza jest słuszna?*, np. *Pomagając innym, budujemy zaufanie, na którym opiera się każda wspólnota.*\n- **Przykład** – konkretna sytuacja z lektury, historii lub życia, która ilustruje argument, np. Samarytanin z przypowieści opatruje rany pobitego człowieka.\n\n## Szybki test\n\nZapytaj: czy to zdanie pozostaje prawdziwe, gdy usuniesz z niego imiona bohaterów? Jeśli tak – to najpewniej argument. Jeśli opowiada, co zrobiła konkretna postać – to przykład.\n\n> Argument: *Prawdziwa przyjaźń wymaga poświęceń.*\n> Przykład: *Zośka i Alek ryzykowali życie, by odbić Rudego.*",
+      "pitfalls": [
+        "Najczęstszy błąd: wyliczanie przykładów bez argumentów. Za „próbę argumentowania” i wyliczenie powierzchownie omówionych przykładów CKE przyznaje tylko 1 z 5 punktów za elementy retoryczne.",
+        "Zdanie *Uważam, że warto czytać* nie jest argumentem – to powtórzenie tezy. Argument musi podawać rację."
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-t02",
+      "subtopic": "rodzaje-argumentow-i-kontrargument",
+      "title": "Rodzaje argumentów i kontrargument",
+      "body": "## Rodzaje argumentów\n\n- **Rzeczowe** – odwołują się do faktów, wiedzy, wyników badań, doświadczenia: *Osoby, które dużo czytają, mają zwykle bogatsze słownictwo.*\n- **Logiczne** – opierają się na rozumowaniu, najczęściej przyczynowo-skutkowym: *Skoro czytanie wymaga skupienia, to regularna lektura ćwiczy koncentrację.*\n- **Emocjonalne** – odwołują się do uczuć odbiorcy: *Wyobraź sobie świat, w którym nikt już nie opowiada historii.*\n\n## Hierarchia argumentów\n\nArgumenty porządkujemy według ważności – najczęściej od najsłabszego do najmocniejszego, aby na końcu zostawić słuchacza z najsilniejszą racją. Kryterium CKE na 5 punktów wymaga argumentów uporządkowanych, np. zhierarchizowanych.\n\n## Kontrargument\n\nTo racja strony przeciwnej. Przywołujesz go po to, by go **odeprzeć**:\n\n1. przytaczasz go uczciwie (*Ktoś mógłby powiedzieć, że…*),\n2. możesz przyznać mu część racji (*Rzeczywiście…*),\n3. pokazujesz, dlaczego nie podważa tezy (*Jednak…*).",
+      "pitfalls": [
+        "Kontrargument bez odparcia osłabia tekst – wygląda jak argument za stanowiskiem przeciwnym.",
+        "Argument emocjonalny nie jest gorszy od rzeczowego, jeśli jest uczciwy. Nie myl go z manipulacją."
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-t03",
+      "subtopic": "wnioskowanie",
+      "title": "Wniosek cząstkowy i wniosek końcowy",
+      "body": "## Wniosek cząstkowy\n\nZamyka akapit z argumentem i przykładem. Pokazuje, **co przykład dowodzi** w odniesieniu do tezy. Bez niego czytelnik sam musi się domyślać, po co przywołałaś bohatera.\n\n> Przykład Scrooge’a pokazuje, że nawet człowiek zatwardziały w egoizmie może się zmienić, jeśli zobaczy skutki swojego postępowania. Nigdy więc nie jest za późno na przemianę.\n\n## Wniosek końcowy\n\nZnajduje się w zakończeniu: zbiera argumenty i potwierdza tezę (lub rozstrzyga hipotezę). Nie wprowadzaj w nim nowych argumentów.\n\n## Czy wniosek wynika z przesłanek?\n\n- *Każdy, kto…* + *X jest…* → można wnioskować o X.\n- *Wielu…* / *Niektórzy…* → **nie** można wnioskować o konkretnej osobie.\n- Jeden przykład nie upoważnia do twierdzenia o *wszystkich ludziach*; ostrożniej: *pokazuje, że…*, *dowodzi, że bywa…*\n\n## Wyrażenia wprowadzające wniosek\n\n*zatem, a więc, dlatego, wynika z tego, że…, przykład ten dowodzi, że…, podsumowując…*",
+      "pitfalls": [
+        "Wniosek, który tylko powtarza treść przykładu (*Scrooge się zmienił*), niczego nie dowodzi – musi łączyć przykład z tezą.",
+        "Uogólnienie z jednego przypadku (*wszyscy ludzie są…*) to błąd logiczny."
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-t04",
+      "subtopic": "srodki-retoryczne-i-perswazja",
+      "title": "Środki retoryczne, perswazja i manipulacja",
+      "body": "## Środki retoryczne w przemówieniu\n\n- **pytanie retoryczne** – nie oczekuje odpowiedzi, skłania do refleksji: *Czy naprawdę chcemy być obojętni?*\n- **apostrofa** – bezpośredni zwrot do osoby, rzeczy lub idei: *O, książki, wierni towarzysze!*\n- **powtórzenie** – podkreśla myśl: *Odwaga, by mówić prawdę. Odwaga, by przyznać się do błędu.*\n- **wyliczenie** – nagromadzenie racji lub przykładów,\n- **wykrzyknienie**, **zwroty do słuchaczy** (*Drodzy Koledzy!*),\n- **formy 1. os. l.mn.** (*my, pamiętamy*) – budują wspólnotę mówcy i słuchaczy; **formy 2. os. l.mn.** (*wy, pomyślcie*) – angażują adresatów.\n\n## Perswazja a manipulacja\n\n**Perswazja** to uczciwe przekonywanie: nadawca podaje prawdziwe racje i jawnie mówi, do czego zachęca. **Manipulacja** ukrywa prawdziwe intencje albo wykorzystuje nieuczciwe chwyty:\n\n- fałszywa alternatywa (*albo…, albo…*, choć są inne możliwości),\n- presja czasu (*tylko dziś!*),\n- presja grupy (*wszyscy już to mają*),\n- atak na osobę zamiast na jej poglądy,\n- fałszywy autorytet (znana osoba wypowiada się o tym, na czym się nie zna),\n- nieuprawnione uogólnienie (*wszyscy nastolatkowie…*).",
+      "pitfalls": [
+        "Odwołanie do emocji samo w sobie nie jest manipulacją – staje się nią, gdy zastępuje prawdziwe racje albo wprowadza w błąd."
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-t05",
+      "subtopic": "akapit-i-spojnosc",
+      "title": "Akapit i spójność tekstu",
+      "body": "## Budowa akapitu argumentacyjnego\n\n1. **Argument** – zdanie ogólne, które otwiera akapit.\n2. **Przykład** – konkretna sytuacja z lektury.\n3. **Omówienie przykładu** – co z niego wynika, dlaczego pasuje.\n4. **Wniosek cząstkowy** – powiązanie z tezą.\n\nJeden akapit = jedna myśl. Graficznie zaznaczasz go wcięciem lub odstępem; kompozycja z wyodrębnionymi akapitami to warunek 2 punktów za kompozycję.\n\n## Wskaźniki spójności\n\n- wyrazy porządkujące: *po pierwsze, po drugie, ponadto, wreszcie*,\n- spójniki i wyrażenia wskazujące relacje: *dlatego, zatem* (skutek), *jednak, natomiast* (przeciwstawienie), *na przykład* (ilustracja),\n- zaimki i synonimy odsyłające do wcześniejszych zdań: *ten bohater, jego decyzja, to*.\n\n## Zdanie nie na temat\n\nKażde zdanie akapitu musi służyć jego myśli. Informacja prawdziwa, ale niezwiązana z argumentem (np. ciekawostka o autorze), narusza spójność i jest liczona jako usterka kompozycyjna.",
+      "pitfalls": [
+        "Zaimek bez jasnego odniesienia (*on to zrobił, bo tamten…*) rozbija spójność – czytelnik nie wie, o kogo chodzi."
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-t06",
+      "subtopic": "akapit-i-spojnosc",
+      "title": "Kompozycja rozprawki i przemówienia",
+      "body": "## Rozprawka\n\n1. **Wstęp** – wprowadzenie w problem i teza (albo hipoteza).\n2. **Rozwinięcie** – 2–3 akapity: argument, przykład, omówienie, wniosek cząstkowy; może się w nim pojawić kontrargument z odparciem.\n3. **Zakończenie** – wniosek końcowy potwierdzający tezę.\n\n## Przemówienie\n\nMa budowę rozprawki, ale jest skierowane do słuchaczy, więc:\n\n1. zaczyna się od **zwrotu do adresatów** (*Drogie Koleżanki, Drodzy Koledzy!*),\n2. we wstępie nawiązuje kontakt (pytanie, anegdota) i stawia tezę,\n3. w rozwinięciu zawiera bezpośrednie zwroty do słuchaczy i środki retoryczne,\n4. kończy się **apelem** (*Nie bójcie się…*) i zwykle podziękowaniem za uwagę.\n\n## Opowiadanie\n\nZawiązanie akcji → rozwój akcji → punkt kulminacyjny → rozwiązanie akcji → puenta. Kolejność opowiadania może różnić się od kolejności zdarzeń, jeśli stosujesz retrospekcję.\n\nPamiętaj: całość musi mieć co najmniej 200 wyrazów; praca, która ma 180 wyrazów lub mniej, jest oceniana tylko w trzech pierwszych kryteriach.",
+      "pitfalls": [
+        "Przemówienie bez zwrotów do słuchaczy w tekście (tylko z nagłówkiem *Drodzy!*) to w praktyce rozprawka – ryzykujesz punkty za realizację tematu."
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-t07",
+      "subtopic": "styl-i-stosownosc",
+      "title": "Styl i stosowność wypowiedzi",
+      "body": "Wypracowanie egzaminacyjne piszesz w **odmianie oficjalnej** polszczyzny – tak, jakbyś przemawiała na apelu, a nie pisała do kolegi.\n\n## Czego unikać\n\n- **Kolokwializmów**: *ogarnąć, olać, spoko, mega, kumpel, masakra*. Zastąp je: *zrozumieć, zlekceważyć, życzliwy, bardzo, kolega, coś strasznego*.\n- **Powtórzeń**: ten sam wyraz w sąsiednich zdaniach. Pomagają zaimki (*on, jego*), synonimy (*bohater, młodzieniec, chłopak*) i łączenie zdań.\n- **Pustosłowia**: *Od zarania dziejów ludzie…*, *W dzisiejszych czasach w dzisiejszym świecie…* – zdania, które nic nie wnoszą.\n- **Mieszania stylów**: patos i żargon w jednym akapicie (*Ojczyzna to wartość święta i nie ma co tego olewać*).\n- **Komentarzy o pisaniu**: *Teraz napiszę rozprawkę…*\n\n## Czego szukać\n\nPrecyzyjne słownictwo (*poświęcenie, lojalność, wyrzuty sumienia*), frazeologia użyta poprawnie, zróżnicowana składnia – to właśnie podnosi ocenę za język (szeroki zakres środków).\n\nStyl jest jednolity, gdy od pierwszego do ostatniego zdania utrzymujesz ten sam ton: rzeczowy w rozprawce, bardziej emocjonalny, ale wciąż kulturalny w przemówieniu.",
+      "pitfalls": [
+        "Przemówienie może zawierać emocje i zwroty do słuchaczy, ale nie język potoczny – *Ziomki!* to nie jest zwrot do adresatów."
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-t08",
+      "subtopic": "bledy-jezykowe-w-tekscie",
+      "title": "Najczęstsze błędy językowe w wypracowaniach",
+      "body": "W 2026 roku za język w wypracowaniu zdający uzyskali średnio tylko 36% punktów. Oto błędy, które CKE wymienia najczęściej.\n\n## Składniowe\n\n- **Imiesłowowy równoważnik z innym wykonawcą czynności**: błędnie: *Oglądając film, rozbolała mnie głowa*; poprawnie: *Kiedy oglądałam film, rozbolała mnie głowa.* Wykonawca czynności z równoważnika musi być podmiotem zdania.\n- **Związek zgody**: *Każdy z bohaterów miał* (nie *mieli*).\n- **Związek rządu**: *opisywać coś* (nie *o czymś*), *dziękować komuś*, *przyglądać się czemuś*.\n\n## Fleksyjne\n\n*poszedłem* (nie *poszłem*), *wziąć* (nie *wziąść*), *półtora roku* (nie *półtorej*), *tę książkę* (w tekście pisanym).\n\n## Leksykalne i frazeologiczne\n\n- *dzięki* tylko o skutkach dobrych; o złych: *z powodu, przez*,\n- pomieszanie frazeologizmów: *odgrywać rolę* + *mieć znaczenie* – błędne połączenie to *odgrywać znaczenie*,\n- pleonazmy: *cofnąć się do tyłu, spaść w dół*.",
+      "pitfalls": [
+        "Błąd powtórzony w tym samym wyrazie liczy się raz tylko w ortografii; błędy językowe w różnych zdaniach sumują się."
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-t09",
+      "subtopic": "ogloszenie",
+      "title": "Ogłoszenie – za co są 3 punkty",
+      "body": "## Punktacja CKE (zadanie za 3 pkt)\n\n**Treść i forma (0–2)**\n\n- 2 pkt: treść zgodna z poleceniem, **dwa argumenty** zachęcające (co najmniej jeden **nawiązuje do tematyki** wydarzenia) i **pięć elementów formy**: kto ogłasza? (podpis), komu? (adresat, np. *Uczniowie klas siódmych!*), co?, kiedy? (data, najlepiej z godziną), gdzie?\n- 1 pkt: jak wyżej, ale tylko cztery elementy formy; także wtedy, gdy przy pięciu elementach jest tylko jeden argument albo żaden z dwóch nie nawiązuje do tematyki.\n- 0 pkt: trzy elementy lub mniej albo treść niezgodna z poleceniem.\n\n**Poprawność (0–1)**: łącznie najwyżej **dwa** błędy językowe, ortograficzne i interpunkcyjne.\n\n## Typowe straty\n\n- brak podpisu albo adresata,\n- *Serdecznie zapraszamy!* zamiast argumentu – to formuła, nie racja,\n- argumenty niezwiązane z tematem (*będzie poczęstunek*) – jeden taki wolno dać, ale drugi musi dotyczyć tematyki,\n- trzeci błąd interpunkcyjny (w 2026 r. punkt za poprawność zdobyło tylko 29% zdających).\n\nPisz krótko i sprawdź przecinki przed *że, który, aby, ponieważ, gdzie*.",
+      "pitfalls": [
+        "Ogłoszenie to nie reklama: musi zawierać konkretne informacje, a nie same hasła.",
+        "Sformułowanie *w przyszłym tygodniu* zamiast daty to ryzyko utraty elementu *kiedy?*."
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-t10",
+      "subtopic": "zaproszenie",
+      "title": "Zaproszenie",
+      "body": "Zaproszenie, tak jak ogłoszenie, musi odpowiadać na pięć pytań:\n\n1. **kto zaprasza?** (podpis),\n2. **kogo zaprasza?** (adresat – zwykle konkretna osoba lub grupa),\n3. **na co?** (wydarzenie),\n4. **kiedy?** (data i godzina),\n5. **gdzie?**\n\nJeśli polecenie tego wymaga, dodajesz **argumenty zachęcające** – przynajmniej jeden powinien dotyczyć tematyki wydarzenia.\n\n## Czym różni się od ogłoszenia?\n\n- Kierujesz je do określonego adresata, często w formie grzecznościowej: *Szanowna Pani Dyrektor, …zapraszamy Panią…*\n- Używasz **zwrotów grzecznościowych**: *serdecznie zapraszamy, będzie nam niezmiernie miło, uprzejmie prosimy o potwierdzenie przybycia*.\n- Zaimki i formy odnoszące się do adresata (*Pan, Pani, Państwo, Ciebie*) możesz zapisać wielką literą – to wyraz szacunku.\n\n## Ton\n\nZaproszenie do dyrektora, rodziców czy pisarza – oficjalny i uprzejmy. Zaproszenie do rówieśników – życzliwy, ale wciąż poprawny (bez *Siema!*).",
+      "pitfalls": [
+        "Sam zwrot *Serdecznie zapraszamy* nie mówi, KOGO zapraszasz – adresat musi być nazwany.",
+        "Zwrot do adresata na początku zaproszenia kończy się wykrzyknikiem albo przecinkiem; po przecinku następny wiersz zaczynasz małą literą."
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-t11",
+      "subtopic": "krotka-odpowiedz-z-uzasadnieniem",
+      "title": "Krótka odpowiedź z uzasadnieniem",
+      "body": "## Typ 1: stanowisko + uzasadnienie\n\nPolecenie: *Czy…? Zajmij stanowisko i uzasadnij je.*\n\n- **Stanowisko** – jednoznaczne: *Tak.* / *Nie.* / *Uważam, że…*\n- **Uzasadnienie** – racja odwołująca się do konkretu z tekstu lub lektury, a nie ocena powtórzona innymi słowami (*bo był zły* to nie uzasadnienie).\n- Zwykle oba stanowiska mogą być poprawne – liczy się trafne uzasadnienie.\n\n## Typ 2: lektura + bohater + sytuacja\n\nPolecenie: *Podaj tytuł lektury obowiązkowej, w której bohater…; opisz sytuację, która to potwierdza.*\n\n- Tytuł i imię bohatera muszą spełniać warunek z polecenia.\n- **Sytuacja** to konkretne zdarzenie (kto, co zrobił, w jakich okolicznościach), a nie lista cech.\n- Błąd rzeczowy (zmyślone zdarzenie, pomylone imiona) zwykle odbiera punkt.\n\n## Jak pisać\n\nPełnymi zdaniami, krótko, bez wstępów. Nie przepisuj polecenia.\n\n> Polecenie: bohater, który zmienił się pod wpływem innej postaci.\n> Odpowiedź: *Opowieść wigilijna*, Ebenezer Scrooge. Po wizytach duchów zrozumiał, jak samotne jest jego życie, i w Boże Narodzenie posłał rodzinie Cratchitów ogromnego indyka.",
+      "pitfalls": [
+        "Odpowiedź *Alek był odważny* nie opisuje sytuacji – podaje cechę. Za sytuację trzeba wskazać zdarzenie."
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-t12",
+      "subtopic": "elementy-opowiadania",
+      "title": "Dziesięć elementów opowiadania twórczego",
+      "body": "Za elementy twórcze (0–5 pkt) CKE sprawdza, ile z poniższych elementów **funkcjonalnie** wykorzystałaś:\n\n| Element | Na czym polega |\n|---|---|\n| opis | przedstawienie miejsca, przedmiotu, postaci lub przeżyć |\n| charakterystyka bohatera | cechy pokazane i nazwane |\n| czas akcji / miejsce akcji | kiedy i gdzie dzieje się historia |\n| zwrot akcji | nagła zmiana biegu zdarzeń |\n| punkt kulminacyjny | moment największego napięcia |\n| puenta | zaskakujące lub skłaniające do refleksji zakończenie |\n| dialog / monolog | rozmowa postaci / wypowiedź jednej postaci |\n| retrospekcja | powrót do zdarzeń wcześniejszych |\n\n- **5 pkt**: urozmaicona fabuła, co najmniej **6 z 10** elementów, twórcze wykorzystanie lektury.\n- **3 pkt**: prosta fabuła, co najmniej 4 elementy.\n\n**Twórczo** = bohater lektury działa w nowej sytuacji zgodnie z tym, jaki jest w utworze. **Odtwórczo** = streszczasz jego przygody – to obniża ocenę.",
+      "pitfalls": [
+        "Element użyty dla ozdoby (dialog z jednym zdaniem, który nic nie zmienia) nie jest funkcjonalny.",
+        "Puenta to nie morał dopisany na siłę: wynika z całej historii."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tworzenie-wypowiedzi-001",
+      "type": "single_choice",
+      "subtopic": "teza-hipoteza-argument-przyklad",
+      "prompt": "Które z podanych zdań może pełnić funkcję **argumentu** (a nie przykładu) w przemówieniu, w którym przekonujesz, że warto pomagać innym? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pomagając innym, budujemy wokół siebie wspólnotę, na którą sami możemy liczyć w trudnej chwili."
+        },
+        {
+          "id": "B",
+          "text": "Bilbo Baggins wielokrotnie ratował krasnoludy z opresji, choć sam był najmniejszy w drużynie."
+        },
+        {
+          "id": "C",
+          "text": "Przemieniony Scrooge w świąteczny poranek posłał rodzinie Cratchitów ogromnego indyka."
+        },
+        {
+          "id": "D",
+          "text": "Samarytanin z przypowieści opatrzył rany pobitego człowieka i zapłacił za jego pobyt w gospodzie."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Argument to ogólne zdanie, które podaje rację przemawiającą za tezą – zdanie A pozostaje prawdziwe bez odwołania do jakiejkolwiek postaci. Odpowiedzi B, C i D opisują konkretne zachowania konkretnych bohaterów, czyli są przykładami. Mogą ten argument zilustrować, ale same go nie formułują.",
+      "difficulty": 1,
+      "tags": [
+        "argument-a-przyklad"
+      ],
+      "lektury": [
+        "hobbit",
+        "opowiesc-wigilijna",
+        "biblia"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-002",
+      "type": "true_false",
+      "subtopic": "teza-hipoteza-argument-przyklad",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Zdanie *Przypuszczam, że prawdziwa przyjaźń wymaga poświęceń, ale sprawdzę to, analizując losy bohaterów lektur* wprowadza hipotezę.",
+          "answer": true
+        },
+        {
+          "text": "Teza to przypuszczenie, które dopiero w zakończeniu wypracowania okazuje się prawdziwe albo fałszywe.",
+          "answer": false
+        },
+        {
+          "text": "W temacie *Napisz przemówienie, w którym przekonasz rówieśników, że warto przyznawać się do błędów* teza jest już podana i piszący ma ją uzasadnić.",
+          "answer": true
+        }
+      ],
+      "explanation": "Hipoteza to przypuszczenie, które sprawdzamy – sygnałem jest tu słowo *przypuszczam* i zapowiedź weryfikacji. Drugie stwierdzenie opisuje właśnie hipotezę, a nie tezę: teza to stanowisko, którego bronimy od początku. W tematach egzaminacyjnych sformułowanie *przekonasz ich, że…* podaje gotową tezę – zmiana stanowiska oznaczałaby pracę niezgodną z tematem.",
+      "difficulty": 3,
+      "tags": [
+        "teza",
+        "hipoteza"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-003",
+      "type": "matching",
+      "subtopic": "teza-hipoteza-argument-przyklad",
+      "prompt": "Każdemu fragmentowi akapitu rozprawki przyporządkuj funkcję, jaką pełni w wywodzie. Jedna funkcja nie pasuje do żadnego fragmentu.",
+      "leftTitle": "Fragment",
+      "rightTitle": "Funkcja",
+      "left": [
+        {
+          "id": "1",
+          "text": "Odwaga nie oznacza braku strachu, lecz działanie mimo niego."
+        },
+        {
+          "id": "2",
+          "text": "Kto pokonuje własny lęk, aby ocalić innych, wykazuje się większym męstwem niż ktoś, kto niczego się nie boi."
+        },
+        {
+          "id": "3",
+          "text": "Zośka i Alek z *Kamieni na szaniec* wzięli udział w akcji pod Arsenałem, aby odbić aresztowanego Rudego, choć zdawali sobie sprawę z ogromnego ryzyka."
+        },
+        {
+          "id": "4",
+          "text": "Zatem prawdziwą odwagą jest przezwyciężanie lęku w imię ważnych wartości."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "argument"
+        },
+        {
+          "id": "B",
+          "text": "przykład"
+        },
+        {
+          "id": "C",
+          "text": "teza"
+        },
+        {
+          "id": "D",
+          "text": "wniosek"
+        },
+        {
+          "id": "E",
+          "text": "kontrargument"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B",
+        "4": "D"
+      },
+      "explanation": "Fragment 1. formułuje stanowisko, którego autor broni – to teza. Fragment 2. podaje ogólną rację (dlaczego pokonanie lęku jest męstwem), więc jest argumentem. Fragment 3. opisuje konkretne zdarzenie z lektury – to przykład. Słowo *zatem* sygnalizuje wniosek. Kontrargumentu, czyli racji strony przeciwnej, tu nie ma.",
+      "difficulty": 2,
+      "tags": [
+        "teza",
+        "argument-a-przyklad",
+        "wniosek"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-004",
+      "type": "open_answer",
+      "subtopic": "teza-hipoteza-argument-przyklad",
+      "prompt": "Sformułuj argument potwierdzający tezę: *Empatia pomaga rozwiązywać konflikty.* W argumentacji wykorzystaj informacje z hasła słownikowego.",
+      "stimulus": {
+        "kind": "haslo_slownikowe",
+        "title": "Hasło słownikowe",
+        "text": "**empatia** – umiejętność wczuwania się w sytuację i uczucia innej osoby oraz rozumienia jej sposobu myślenia"
+      },
+      "modelAnswer": "Osoba empatyczna potrafi wczuć się w sytuację drugiej strony sporu i zrozumieć jej uczucia, dlatego łatwiej jej znaleźć rozwiązanie, które uwzględni potrzeby obu stron.",
+      "rubric": [
+        {
+          "text": "Napisałam ogólne zdanie (argument, a nie przykład z życia czy lektury), które wyjaśnia, DLACZEGO empatia pomaga rozwiązywać konflikty, i wykorzystałam w nim informację z hasła (wczuwanie się w uczucia lub rozumienie sposobu myślenia drugiej osoby).",
+          "points": 1
+        }
+      ],
+      "explanation": "Argument musi być racją, a nie powtórzeniem tezy (*empatia jest ważna w konfliktach*) ani przykładem (*moja siostra…*). Hasło słownikowe podsuwa mechanizm: kto rozumie uczucia drugiej strony, ten widzi, czego ona potrzebuje – a to otwiera drogę do porozumienia.",
+      "difficulty": 2,
+      "tags": [
+        "formulowanie-argumentu",
+        "haslo-slownikowe"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 4"
+    },
+    {
+      "id": "tworzenie-wypowiedzi-005",
+      "type": "ordering",
+      "subtopic": "teza-hipoteza-argument-przyklad",
+      "prompt": "Uporządkuj zdania tak, aby powstał spójny akapit argumentacyjny rozprawki na temat przyjaźni.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Widać więc, że prawdziwego przyjaciela poznaje się w biedzie."
+        },
+        {
+          "id": "b",
+          "text": "Przyjaciel to ktoś, kto zostaje przy nas także wtedy, gdy grozi mu niebezpieczeństwo."
+        },
+        {
+          "id": "c",
+          "text": "Gdy Rudy został aresztowany przez gestapo, Zośka i Alek zrobili wszystko, aby doprowadzić do jego odbicia."
+        },
+        {
+          "id": "d",
+          "text": "Ryzykowali własnym życiem, bo przyjaźń była dla nich ważniejsza niż bezpieczeństwo."
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d",
+        "a"
+      ],
+      "explanation": "Akapit otwiera argument – zdanie ogólne (b). Potem następuje przykład z *Kamieni na szaniec* (c) i jego omówienie (d) – zdanie d musi stać po c, bo podmiot domyślny *ryzykowali* odsyła do Zośki i Alka. Wyrażenie *widać więc* sygnalizuje wniosek cząstkowy, który zamyka akapit.",
+      "difficulty": 2,
+      "tags": [
+        "budowa-akapitu",
+        "argument-a-przyklad"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-006",
+      "type": "flashcard",
+      "subtopic": "teza-hipoteza-argument-przyklad",
+      "prompt": "Argument a przykład – jak je odróżnić?",
+      "back": "**Argument** – ogólna racja uzasadniająca tezę (*Przyjaźń wymaga poświęceń.*). **Przykład** – konkretna sytuacja, która tę rację ilustruje (*Zośka ryzykuje życie, by odbić Rudego.*).\n\n> Test: jeśli zdanie da się wypowiedzieć bez imienia bohatera – to argument.",
+      "difficulty": 1,
+      "tags": [
+        "argument-a-przyklad"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-007",
+      "type": "matching",
+      "subtopic": "rodzaje-argumentow-i-kontrargument",
+      "prompt": "Przeczytaj fragmenty przemówienia zachęcającego do czytania książek. Każdemu fragmentowi przyporządkuj właściwe określenie. Jedno określenie nie pasuje do żadnego fragmentu.",
+      "leftTitle": "Fragment",
+      "rightTitle": "Rodzaj",
+      "left": [
+        {
+          "id": "1",
+          "text": "Badania czytelnictwa pokazują, że osoby regularnie czytające mają zwykle bogatsze słownictwo."
+        },
+        {
+          "id": "2",
+          "text": "Skoro czytanie wymaga skupienia, to regularna lektura ćwiczy umiejętność koncentracji."
+        },
+        {
+          "id": "3",
+          "text": "Pomyślcie, jak smutny byłby świat, w którym nikt już nie zna przygód Bilba ani Małego Księcia!"
+        },
+        {
+          "id": "4",
+          "text": "Ktoś powie, że film szybciej opowie tę samą historię. Owszem, ale tylko książka pozwala wam samodzielnie wyobrazić sobie bohaterów."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "argument emocjonalny"
+        },
+        {
+          "id": "B",
+          "text": "argument rzeczowy"
+        },
+        {
+          "id": "C",
+          "text": "argument logiczny"
+        },
+        {
+          "id": "D",
+          "text": "kontrargument wraz z odparciem"
+        },
+        {
+          "id": "E",
+          "text": "przykład"
+        }
+      ],
+      "answer": {
+        "1": "B",
+        "2": "C",
+        "3": "A",
+        "4": "D"
+      },
+      "explanation": "Fragment 1. odwołuje się do faktów (wyników badań), więc jest argumentem rzeczowym. Fragment 2. to rozumowanie przyczynowo-skutkowe (*skoro…, to…*) – argument logiczny. Fragment 3. wzbudza uczucia słuchaczy (smutek, żal) – argument emocjonalny. W 4. mówca przytacza rację przeciwną i ją odpiera. Żaden fragment nie jest przykładem – nie opisuje konkretnej sytuacji.",
+      "difficulty": 2,
+      "tags": [
+        "rodzaje-argumentow",
+        "kontrargument"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-008",
+      "type": "single_choice",
+      "subtopic": "rodzaje-argumentow-i-kontrargument",
+      "prompt": "Teza rozprawki brzmi: *Warto pomagać innym.* Kontrargument: *Pomaganie innym zabiera czas, który można by poświęcić sobie.* Które zdanie **poprawnie odpiera** ten kontrargument? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ci, którzy tak mówią, są po prostu egoistami, więc nie warto ich słuchać."
+        },
+        {
+          "id": "B",
+          "text": "Każdy ma prawo do własnego zdania, dlatego nie będę z tym dyskutować."
+        },
+        {
+          "id": "C",
+          "text": "To prawda, że pomaganie zabiera czas, ale w zamian zyskujemy coś cenniejszego: zaufanie innych i poczucie, że nasze życie ma sens."
+        },
+        {
+          "id": "D",
+          "text": "Pomaganie rzeczywiście zabiera czas, dlatego przed każdą pomocą trzeba się dobrze zastanowić."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Skuteczne odparcie przyznaje kontrargumentowi część racji, a potem pokazuje, dlaczego nie podważa on tezy – tak jest w odpowiedzi C. Odpowiedź A atakuje osoby zamiast ich racji (chwyt manipulacyjny), B unika dyskusji, a D w gruncie rzeczy przyznaje rację stronie przeciwnej i osłabia tezę.",
+      "difficulty": 2,
+      "tags": [
+        "kontrargument",
+        "odpieranie-kontrargumentu"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-009",
+      "type": "ordering",
+      "subtopic": "rodzaje-argumentow-i-kontrargument",
+      "prompt": "Uporządkuj zdania tak, aby powstał akapit, w którym autor przytacza kontrargument i go odpiera. Teza rozprawki: *Warto przyznawać się do błędów.*",
+      "items": [
+        {
+          "id": "a",
+          "text": "Jednak kto ukrywa błąd, musi potem kłamać dalej, a kłamstwo prędzej czy później wychodzi na jaw."
+        },
+        {
+          "id": "b",
+          "text": "Niektórzy twierdzą, że przyznanie się do błędu to oznaka słabości."
+        },
+        {
+          "id": "c",
+          "text": "Dlatego przyznanie się do winy świadczy o odwadze, a nie o słabości."
+        },
+        {
+          "id": "d",
+          "text": "Rzeczywiście, łatwiej jest milczeć, niż mówić o własnej porażce."
+        }
+      ],
+      "answer": [
+        "b",
+        "d",
+        "a",
+        "c"
+      ],
+      "explanation": "Najpierw trzeba przytoczyć kontrargument (b), potem uczciwie przyznać mu część racji – sygnałem jest *rzeczywiście* (d). Spójnik *jednak* wprowadza odparcie (a), a *dlatego* – wniosek, który wraca do tezy (c). Zamiana kolejności d i a byłaby nielogiczna: ustępstwo musi poprzedzać przeciwstawienie.",
+      "difficulty": 2,
+      "tags": [
+        "kontrargument",
+        "wskazniki-spojnosci"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-010",
+      "type": "open_answer",
+      "subtopic": "rodzaje-argumentow-i-kontrargument",
+      "prompt": "Teza rozprawki brzmi: *Lektury szkolne wciąż mogą nas czegoś nauczyć.* Sformułuj jeden kontrargument wobec tej tezy, a następnie go odeprzyj (2–3 zdania).",
+      "modelAnswer": "Ktoś mógłby powiedzieć, że lektury pisano dawno temu, więc opisują świat, który już nie istnieje. To prawda, że zmieniły się realia, ale problemy bohaterów – zazdrość, ambicja, przyjaźń czy samotność – są wciąż takie same. Dlatego z losów Balladyny czy Scrooge’a nadal możemy wyciągać wnioski dla siebie.",
+      "rubric": [
+        {
+          "text": "Sformułowałam kontrargument, czyli rzeczową rację przeciwną tezie (a nie tylko *Lektury są nudne*).",
+          "points": 1
+        },
+        {
+          "text": "Odparłam kontrargument, wyjaśniając, dlaczego nie podważa tezy (np. przyznałam mu część racji i użyłam przeciwstawienia *ale*, *jednak*).",
+          "points": 1
+        }
+      ],
+      "explanation": "Kontrargument musi być rozsądną racją strony przeciwnej – zbyt słaby (*lektury są nudne*) niczego nie wnosi. Odparcie nie polega na zaprzeczeniu (*to nieprawda*), tylko na pokazaniu, że mimo tej racji teza pozostaje słuszna.",
+      "difficulty": 3,
+      "tags": [
+        "kontrargument",
+        "odpieranie-kontrargumentu"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-011",
+      "type": "single_choice",
+      "subtopic": "wnioskowanie",
+      "prompt": "Uczeń pisze rozprawkę z tezą *Tęsknota za ojczyzną nigdy nie wygasa.* Jako przykład podał historię Skawińskiego z *Latarnika*, który po latach tułaczki dostał paczkę polskich książek, zaczytał się w *Panu Tadeuszu* i zapomniał zapalić latarni. Które zdanie jest trafnym **wnioskiem cząstkowym** do tego przykładu? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Skawiński zaniedbał obowiązki, dlatego słusznie stracił posadę."
+        },
+        {
+          "id": "B",
+          "text": "Z historii Skawińskiego wynika, że nie należy czytać w pracy."
+        },
+        {
+          "id": "C",
+          "text": "Skawiński bardzo lubił czytać książki po polsku."
+        },
+        {
+          "id": "D",
+          "text": "Przykład Skawińskiego dowodzi, że nawet po latach tułaczki jedna książka może obudzić tęsknotę za krajem."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Wniosek cząstkowy musi łączyć przykład z tezą rozprawki – tylko odpowiedź D mówi o tęsknocie za ojczyzną. Wnioski A i B wynikają z tej historii, ale dotyczą innego problemu (obowiązków), więc w tej rozprawce byłyby nie na temat. C nie jest wnioskiem, tylko stwierdzeniem faktu z utworu.",
+      "difficulty": 2,
+      "tags": [
+        "wniosek-czastkowy"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-012",
+      "type": "open_answer",
+      "subtopic": "wnioskowanie",
+      "prompt": "Teza rozprawki brzmi: *Nigdy nie jest za późno na zmianę.* Przytoczony akapit jest tylko streszczeniem. Dopisz do niego argument (zdanie otwierające akapit) oraz wniosek cząstkowy (zdanie zamykające), który powiąże przykład z tezą.",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Akapit z uczniowskiej rozprawki",
+        "text": "Na przykład w *Opowieści wigilijnej* Scrooge spotyka trzy duchy. Pierwszy pokazuje mu przeszłość, drugi teraźniejszość, a trzeci przyszłość. Na końcu Scrooge się zmienia."
+      },
+      "modelAnswer": "Argument: *Nawet człowiek, który przez całe życie postępował źle, może się zmienić, jeśli zobaczy skutki swoich czynów.*\n\nWniosek: *Przemiana starego, zatwardziałego skąpca dowodzi, że na zmianę nigdy nie jest za późno – potrzeba tylko odwagi, by spojrzeć prawdzie w oczy.*",
+      "rubric": [
+        {
+          "text": "Napisałam argument: ogólne zdanie bez imienia bohatera, które uzasadnia tezę.",
+          "points": 1
+        },
+        {
+          "text": "Napisałam wniosek, który łączy historię Scrooge’a z tezą (mówi o tym, że na zmianę nie jest za późno), a nie tylko powtarza, że Scrooge się zmienił.",
+          "points": 1
+        }
+      ],
+      "explanation": "Akapit złożony z samego przykładu to streszczenie – CKE ocenia taką argumentację jako powierzchowną. Argument mówi, dlaczego teza jest słuszna, a wniosek pokazuje, czego dowodzi przykład. Kluczowe w historii Scrooge’a jest to, że zmienia się człowiek stary – to właśnie łączy ją z tezą.",
+      "difficulty": 3,
+      "tags": [
+        "wniosek-czastkowy",
+        "argument-a-przyklad"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-013",
+      "type": "true_false",
+      "subtopic": "wnioskowanie",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Z przesłanek *Każdy, kto trenuje regularnie, poprawia kondycję* oraz *Ola trenuje regularnie* wynika wniosek *Ola poprawia kondycję*.",
+          "answer": true
+        },
+        {
+          "text": "Z przesłanek *Wielu bohaterów lektur jest odważnych* oraz *Rudy jest bohaterem lektury* wynika wniosek *Rudy jest odważny*.",
+          "answer": false
+        },
+        {
+          "text": "Zdanie *Przykład Balladyny dowodzi, że wszyscy ambitni ludzie są zbrodniarzami* jest poprawnym wnioskiem cząstkowym.",
+          "answer": false
+        }
+      ],
+      "explanation": "Pierwszy wniosek wynika z przesłanek, bo pierwsza z nich dotyczy *każdego*. W drugim słowo *wielu* nie obejmuje wszystkich, więc o konkretnym bohaterze nic nie wiadomo – to, że Rudy rzeczywiście był odważny, wiemy z lektury, a nie z tych przesłanek. Trzeci wniosek to nieuprawnione uogólnienie: jeden przykład nie pozwala orzekać o *wszystkich* ludziach.",
+      "difficulty": 3,
+      "tags": [
+        "poprawnosc-wnioskowania",
+        "uogolnienie"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-014",
+      "type": "multiple_choice",
+      "subtopic": "wnioskowanie",
+      "prompt": "Które zdania mogą pełnić funkcję **wniosku końcowego** w rozprawce z tezą *Warto pomagać innym*? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Podsumowując, pomoc przynosi korzyści nie tylko potrzebującym, lecz także pomagającym, dlatego warto jej udzielać."
+        },
+        {
+          "id": "B",
+          "text": "Po drugie, pomaganie innym uczy nas empatii."
+        },
+        {
+          "id": "C",
+          "text": "Wszystkie przywołane przykłady potwierdzają, że pomaganie ma sens, nawet jeśli wymaga wyrzeczeń."
+        },
+        {
+          "id": "D",
+          "text": "Na przykład Samarytanin z przypowieści opatrzył rany pobitego człowieka."
+        },
+        {
+          "id": "E",
+          "text": "Ktoś mógłby powiedzieć, że pomaganie bywa ryzykowne."
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "explanation": "Wniosek końcowy zbiera wcześniejsze racje i potwierdza tezę – robią to zdania A i C (sygnały: *podsumowując*, *wszystkie przywołane przykłady*). Zdanie B wprowadza kolejny argument, D – przykład, a E – kontrargument; żadne z nich nie zamyka wywodu.",
+      "difficulty": 2,
+      "tags": [
+        "wniosek-koncowy"
+      ],
+      "lektury": [
+        "biblia"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-015",
+      "type": "matching",
+      "subtopic": "srodki-retoryczne-i-perswazja",
+      "prompt": "Każdemu fragmentowi przemówienia przyporządkuj środek retoryczny, który w nim dominuje. Jeden środek nie pasuje do żadnego fragmentu.",
+      "leftTitle": "Fragment",
+      "rightTitle": "Środek retoryczny",
+      "left": [
+        {
+          "id": "1",
+          "text": "Czy naprawdę chcemy, żeby o naszej szkole mówiono tylko przy okazji wyników egzaminów?"
+        },
+        {
+          "id": "2",
+          "text": "O, książki, wierni towarzysze samotnych wieczorów!"
+        },
+        {
+          "id": "3",
+          "text": "Potrzebna jest odwaga. Odwaga, by powiedzieć prawdę. Odwaga, by przyznać się do błędu."
+        },
+        {
+          "id": "4",
+          "text": "Książka uczy cierpliwości, rozwija wyobraźnię, wzbogaca słownictwo i pozwala odpocząć."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "wyliczenie"
+        },
+        {
+          "id": "B",
+          "text": "pytanie retoryczne"
+        },
+        {
+          "id": "C",
+          "text": "powtórzenie"
+        },
+        {
+          "id": "D",
+          "text": "apostrofa"
+        },
+        {
+          "id": "E",
+          "text": "porównanie"
+        }
+      ],
+      "answer": {
+        "1": "B",
+        "2": "D",
+        "3": "C",
+        "4": "A"
+      },
+      "explanation": "Fragment 1. to pytanie, na które mówca nie oczekuje odpowiedzi – pytanie retoryczne. W 2. mówca zwraca się bezpośrednio do książek – to apostrofa. W 3. wraca ten sam wyraz *odwaga* na początku kolejnych zdań – powtórzenie, które wzmacnia myśl. W 4. nagromadzone są korzyści z czytania – wyliczenie. W żadnym fragmencie nie ma porównania (brak *jak*, *niczym*).",
+      "difficulty": 2,
+      "tags": [
+        "srodki-retoryczne",
+        "przemowienie"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-016",
+      "type": "true_false",
+      "subtopic": "srodki-retoryczne-i-perswazja",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Perswazja tym różni się od manipulacji, że nadawca jawnie przedstawia swoje racje i nie wprowadza odbiorcy w błąd.",
+          "answer": true
+        },
+        {
+          "text": "Każde odwołanie się do emocji słuchaczy jest manipulacją.",
+          "answer": false
+        },
+        {
+          "text": "Zdanie *Wszyscy w twojej klasie już się zapisali – chcesz zostać sam?* wykorzystuje presję grupy, czyli chwyt manipulacyjny.",
+          "answer": true
+        }
+      ],
+      "explanation": "Perswazja jest uczciwa: nadawca podaje prawdziwe racje i otwarcie mówi, do czego przekonuje. Emocje są w niej dozwolone – argument emocjonalny to pełnoprawny rodzaj argumentu, a manipulacją staje się dopiero wtedy, gdy zastępuje racje lub wprowadza w błąd. Trzecie zdanie nie podaje żadnej racji, tylko straszy wykluczeniem z grupy.",
+      "difficulty": 3,
+      "tags": [
+        "perswazja",
+        "manipulacja"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-017",
+      "type": "matching",
+      "subtopic": "srodki-retoryczne-i-perswazja",
+      "prompt": "Każdemu hasłu przyporządkuj chwyt, który w nim zastosowano. Jedno określenie nie pasuje do żadnego hasła.",
+      "leftTitle": "Hasło",
+      "rightTitle": "Chwyt",
+      "left": [
+        {
+          "id": "1",
+          "text": "Albo zapiszesz się na nasze zajęcia, albo zmarnujesz całe wakacje."
+        },
+        {
+          "id": "2",
+          "text": "Oferta ważna tylko do północy – potem będzie za późno!"
+        },
+        {
+          "id": "3",
+          "text": "Nie słuchajcie Kuby: nie umie nawet grać w piłkę, więc co może wiedzieć o organizacji turnieju?"
+        },
+        {
+          "id": "4",
+          "text": "Znany piosenkarz poleca ten słownik – to najlepszy słownik dla uczniów!"
+        },
+        {
+          "id": "5",
+          "text": "Wszyscy nastolatkowie nienawidzą czytać."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "presja czasu"
+        },
+        {
+          "id": "B",
+          "text": "nieuprawnione uogólnienie"
+        },
+        {
+          "id": "C",
+          "text": "fałszywa alternatywa"
+        },
+        {
+          "id": "D",
+          "text": "argument rzeczowy"
+        },
+        {
+          "id": "E",
+          "text": "atak na osobę"
+        },
+        {
+          "id": "F",
+          "text": "fałszywy autorytet"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "E",
+        "4": "F",
+        "5": "B"
+      },
+      "explanation": "Hasło 1. przedstawia tylko dwie możliwości, choć istnieje wiele innych – to fałszywa alternatywa. W 2. pośpiech ma zastąpić namysł (presja czasu). W 3. zamiast odnieść się do pomysłów Kuby, dyskredytuje się jego osobę. W 4. piosenkarz nie jest ekspertem od słowników, więc jego autorytet jest tu fałszywy. W 5. cechę niektórych przypisano wszystkim. Żadne hasło nie zawiera argumentu rzeczowego.",
+      "difficulty": 3,
+      "tags": [
+        "manipulacja",
+        "chwyty-erystyczne"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-018",
+      "type": "open_answer",
+      "subtopic": "srodki-retoryczne-i-perswazja",
+      "prompt": "Napisz zakończenie przemówienia (3–4 zdania) skierowanego do rówieśników, w którym przekonujesz, że warto uczyć się na własnych błędach. Zakończenie ma zawierać apel do słuchaczy oraz dwa różne środki retoryczne. Nazwij użyte środki.",
+      "modelAnswer": "Koleżanki i Koledzy, czy ktokolwiek z nas nauczył się jeździć na rowerze, ani razu się nie przewracając? Każdy upadek czegoś nas uczy. Dlatego nie bójcie się pomyłek, nie ukrywajcie ich i nie poddawajcie się po pierwszej porażce! Dziękuję za uwagę.\n\nŚrodki: pytanie retoryczne (*czy ktokolwiek z nas…?*), powtórzenie konstrukcji z *nie* w apelu (*nie bójcie się, nie ukrywajcie, nie poddawajcie się*).",
+      "rubric": [
+        {
+          "text": "Moje zakończenie zawiera apel – bezpośrednie wezwanie słuchaczy do działania (forma 2. os. l.mn., np. *nie bójcie się*, *pamiętajcie*).",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych środków retorycznych (np. pytanie retoryczne, powtórzenie, wyliczenie, apostrofa) i poprawnie je nazwałam.",
+          "points": 1
+        }
+      ],
+      "explanation": "Apel to typowy element zakończenia przemówienia – odróżnia je od rozprawki. Środki retoryczne mają funkcję: pytanie retoryczne angażuje słuchaczy, a powtórzenie wzmacnia przesłanie. Jeśli nazwa środka nie pasuje do przykładu (np. wykrzyknienie nazwane apostrofą), warunek nie jest spełniony.",
+      "difficulty": 2,
+      "tags": [
+        "przemowienie",
+        "apel",
+        "srodki-retoryczne"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-019",
+      "type": "ordering",
+      "subtopic": "akapit-i-spojnosc",
+      "prompt": "Uporządkuj elementy przemówienia w kolejności, w jakiej powinny wystąpić w tekście.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Podziękowanie za uwagę."
+        },
+        {
+          "id": "b",
+          "text": "Zwrot do adresatów, np. *Drogie Koleżanki, Drodzy Koledzy!*"
+        },
+        {
+          "id": "c",
+          "text": "Apel do słuchaczy."
+        },
+        {
+          "id": "d",
+          "text": "Wstęp: nawiązanie kontaktu ze słuchaczami i sformułowanie tezy."
+        },
+        {
+          "id": "e",
+          "text": "Argumenty zilustrowane przykładami, zakończone wnioskami cząstkowymi."
+        }
+      ],
+      "answer": [
+        "b",
+        "d",
+        "e",
+        "c",
+        "a"
+      ],
+      "explanation": "Przemówienie otwiera zwrot do adresatów – to wyróżnik formy. Po nim następuje wstęp z tezą, rozwinięcie z argumentami i przykładami, a w zakończeniu apel. Podziękowanie za uwagę to formuła grzecznościowa zamykająca wystąpienie, dlatego stoi na samym końcu, po apelu.",
+      "difficulty": 1,
+      "tags": [
+        "kompozycja-przemowienia"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-020",
+      "type": "ordering",
+      "subtopic": "akapit-i-spojnosc",
+      "prompt": "Uporządkuj zdania tak, aby powstał spójny akapit rozprawki.",
+      "items": [
+        {
+          "id": "a",
+          "text": "To on wyjaśnia chłopcu, że oswoić znaczy stworzyć więzy."
+        },
+        {
+          "id": "b",
+          "text": "Prawdziwa przyjaźń wymaga czasu i cierpliwości."
+        },
+        {
+          "id": "c",
+          "text": "Przekonuje się o tym Mały Książę, który na Ziemi spotyka Lisa."
+        },
+        {
+          "id": "d",
+          "text": "Dzięki tej nauce bohater rozumie, że jego róża jest jedyna na świecie, bo poświęcił jej swój czas."
+        },
+        {
+          "id": "e",
+          "text": "Przyjaźni nie da się więc kupić ani przyspieszyć."
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "O kolejności decydują wskaźniki spójności. Zdanie b to argument otwierający akapit; wyrażenie *o tym* w zdaniu c odsyła do niego. Zaimek *on* w zdaniu a odnosi się do Lisa, więc a musi stać po c. *Dzięki tej nauce* nawiązuje do słów Lisa, a *więc* w zdaniu e sygnalizuje wniosek zamykający akapit.",
+      "difficulty": 2,
+      "tags": [
+        "wskazniki-spojnosci",
+        "budowa-akapitu"
+      ],
+      "lektury": [
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-021",
+      "type": "ordering",
+      "subtopic": "akapit-i-spojnosc",
+      "prompt": "Uporządkuj zdania tak, aby powstał spójny wstęp do rozprawki.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Czy jednak pomoc, która nic nas nie kosztuje, zasługuje na to miano?"
+        },
+        {
+          "id": "b",
+          "text": "Słowo *pomoc* słyszymy codziennie i używamy go w wielu sytuacjach."
+        },
+        {
+          "id": "c",
+          "text": "Uważam, że prawdziwa pomoc zawsze wymaga od nas jakiegoś wyrzeczenia, co postaram się udowodnić, odwołując się do lektur."
+        },
+        {
+          "id": "d",
+          "text": "Nazywamy tak zarówno podanie komuś długopisu, jak i uratowanie życia."
+        }
+      ],
+      "answer": [
+        "b",
+        "d",
+        "a",
+        "c"
+      ],
+      "explanation": "Wstęp zaczyna się od wprowadzenia w problem (b), które zdanie d rozwija – *tak* odsyła do słowa *pomoc*. Pytanie ze spójnikiem *jednak* (a) przeciwstawia się wcześniejszym obserwacjom i stawia problem. Na końcu wstępu pada teza (c) – odpowiedź na postawione pytanie.",
+      "difficulty": 2,
+      "tags": [
+        "wstep",
+        "kompozycja-rozprawki"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-022",
+      "type": "single_choice",
+      "subtopic": "akapit-i-spojnosc",
+      "prompt": "Które zdanie narusza spójność akapitu i powinno zostać usunięte? Wybierz właściwą odpowiedź spośród podanych.",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Akapit z rozprawki",
+        "text": "(1) Ebenezer Scrooge przez większość życia myślał wyłącznie o pieniądzach. (2) Wizyty duchów pozwoliły mu jednak zobaczyć, jak bardzo skrzywdził innych i samego siebie. (3) Charles Dickens napisał wiele powieści, które do dziś cieszą się popularnością. (4) Dzięki temu w świąteczny poranek Scrooge stał się hojnym i życzliwym człowiekiem."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Zdanie 1."
+        },
+        {
+          "id": "B",
+          "text": "Zdanie 2."
+        },
+        {
+          "id": "C",
+          "text": "Zdanie 3."
+        },
+        {
+          "id": "D",
+          "text": "Zdanie 4."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Akapit dotyczy przemiany Scrooge’a. Zdanie 3. jest prawdziwe, ale mówi o twórczości autora, a nie o bohaterze – to informacja nie na temat. Po jego usunięciu wyrażenie *dzięki temu* ze zdania 4. bezpośrednio nawiązuje do wizyt duchów ze zdania 2., co pokazuje, że właśnie zdanie 3. rozrywało tok myśli.",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-nie-na-temat",
+        "spojnosc"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-023",
+      "type": "sentence_analysis",
+      "subtopic": "akapit-i-spojnosc",
+      "prompt": "Przeczytaj akapit z rozprawki o *Balladynie*. Określ funkcję, jaką pełni w nim każde zdanie.",
+      "labels": [
+        "argument",
+        "przykład",
+        "omówienie przykładu",
+        "wniosek cząstkowy",
+        "kontrargument"
+      ],
+      "segments": [
+        {
+          "text": "Władza zdobyta podstępem nie daje szczęścia.",
+          "label": "argument"
+        },
+        {
+          "text": "Balladyna, aby zostać żoną Kirkora, zabiła siostrę, a później popełniała kolejne zbrodnie, by utrzymać się przy władzy.",
+          "label": "przykład"
+        },
+        {
+          "text": "Choć w końcu zdobyła koronę, nie zaznała spokoju, bo przez cały czas dręczył ją lęk, że prawda wyjdzie na jaw.",
+          "label": "omówienie przykładu"
+        },
+        {
+          "text": "Ambicja, która nie liczy się z innymi, prowadzi więc do zguby.",
+          "label": "wniosek cząstkowy"
+        }
+      ],
+      "explanation": "Pierwsze zdanie jest ogólne – to argument. Drugie opisuje konkretne czyny bohaterki, więc jest przykładem. Trzecie nie przytacza nowego zdarzenia, tylko wyjaśnia, co wynika z jej losu – to omówienie. Ostatnie, z wyrazem *więc*, wraca do poziomu ogólnego i zamyka akapit wnioskiem. W akapicie nie ma racji strony przeciwnej, więc etykieta *kontrargument* nie pasuje do żadnego zdania.",
+      "difficulty": 3,
+      "tags": [
+        "budowa-akapitu",
+        "argument-a-przyklad"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-024",
+      "type": "find_error",
+      "subtopic": "styl-i-stosownosc",
+      "prompt": "We fragmencie rozprawki są trzy wyrażenia potoczne, niestosowne w tekście pisanym w odmianie oficjalnej. Zaznacz je.",
+      "text": "Na początku utworu Scrooge jest [[mega|niezwykle]] skąpy i [[olewa|lekceważy]] potrzeby innych. Po wizytach duchów staje się [[spoko gościem|życzliwym człowiekiem]], który chętnie pomaga ubogim.",
+      "explanation": "Wypracowanie piszemy w odmianie oficjalnej, więc wyrazy z mowy potocznej i młodzieżowej (*mega*, *olewać*, *spoko gość*) obniżają ocenę za styl. Neutralne odpowiedniki to *niezwykle*, *lekceważyć*, *życzliwy człowiek*. Pozostałe sformułowania (*skąpy*, *pomaga ubogim*) są stylistycznie neutralne.",
+      "difficulty": 1,
+      "tags": [
+        "kolokwializmy",
+        "styl-oficjalny"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-025",
+      "type": "single_choice",
+      "subtopic": "styl-i-stosownosc",
+      "prompt": "Który początek rozprawki na temat przyjaźni jest najlepszy pod względem stylu? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Od zarania dziejów ludzie zastanawiali się nad wieloma sprawami, w tym również nad przyjaźnią."
+        },
+        {
+          "id": "B",
+          "text": "Słowo *przyjaciel* pada dziś bardzo często – nazywamy tak nawet osoby, które znamy tylko z internetu. Czy jednak prawdziwa przyjaźń nie wymaga czegoś więcej?"
+        },
+        {
+          "id": "C",
+          "text": "W dzisiejszych czasach w dzisiejszym świecie przyjaźń jest bardzo ważna i istotna."
+        },
+        {
+          "id": "D",
+          "text": "Teraz napiszę rozprawkę o przyjaźni, bo taki jest temat."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Odpowiedź B od razu wprowadza w problem konkretną obserwacją i stawia pytanie, które poprowadzi wywód. A to pustosłowie – ogólnik, który nic nie wnosi. C zawiera powtórzenie i pleonazm (*ważna i istotna* znaczą to samo). D to komentarz o samym pisaniu, niestosowny w tekście argumentacyjnym.",
+      "difficulty": 2,
+      "tags": [
+        "pustoslowie",
+        "wstep"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-026",
+      "type": "open_answer",
+      "subtopic": "styl-i-stosownosc",
+      "prompt": "Przeredaguj fragment tak, aby usunąć powtórzenia i wyrażenie potoczne. Zachowaj sens wypowiedzi.",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Fragment wypracowania",
+        "text": "Bohater był bardzo odważny. Bohater nie bał się niebezpieczeństw. Bohater był też fajnym kolegą."
+      },
+      "modelAnswer": "Bohater był bardzo odważny i nie bał się niebezpieczeństw. Ponadto okazał się lojalnym, życzliwym kolegą.",
+      "rubric": [
+        {
+          "text": "Usunęłam powtórzenia wyrazu *bohater* (połączyłam zdania, użyłam zaimka, synonimu lub podmiotu domyślnego).",
+          "points": 1
+        },
+        {
+          "text": "Zastąpiłam potoczne *fajnym* wyrazem neutralnym (np. *życzliwym*, *lojalnym*, *koleżeńskim*), a sens fragmentu się nie zmienił.",
+          "points": 1
+        }
+      ],
+      "explanation": "Powtórzenia usuwa się na kilka sposobów: łącząc zdania, używając podmiotu domyślnego, zaimka lub synonimu. Wyraz *fajny* należy do polszczyzny potocznej i jest zbyt ogólny – precyzyjny przymiotnik mówi więcej o bohaterze i podnosi ocenę za język.",
+      "difficulty": 2,
+      "tags": [
+        "powtorzenia",
+        "kolokwializmy",
+        "redagowanie"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-027",
+      "type": "find_error",
+      "subtopic": "bledy-jezykowe-w-tekscie",
+      "prompt": "W zdaniu są trzy błędy fleksyjne (niepoprawne formy wyrazów). Zaznacz je.",
+      "text": "Kiedy [[poszłem|poszedłem]] do biblioteki, chciałem [[wziąść|wziąć]] książkę, na którą czekałem prawie [[półtorej|półtora]] roku.",
+      "explanation": "Poprawna forma czasu przeszłego od *pójść* to *poszedłem* (tak jak *wszedłem*, *wyszedłem*). Bezokolicznik brzmi *wziąć* – forma *wziąść* powstaje przez fałszywą analogię do bezokoliczników typu *siąść*, *prząść*. Liczebnik *półtora* łączy się z rzeczownikami rodzaju męskiego i nijakiego (*półtora roku*), a *półtorej* – z żeńskimi (*półtorej godziny*).",
+      "difficulty": 2,
+      "tags": [
+        "bledy-fleksyjne",
+        "liczebnik-poltora"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-028",
+      "type": "single_choice",
+      "subtopic": "bledy-jezykowe-w-tekscie",
+      "prompt": "W którym zdaniu **niepoprawnie** użyto imiesłowowego równoważnika zdania? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oglądając przedstawienie, rozbolała mnie głowa."
+        },
+        {
+          "id": "B",
+          "text": "Czytając *Opowieść wigilijną*, zastanawiałam się nad własnym stosunkiem do pieniędzy."
+        },
+        {
+          "id": "C",
+          "text": "Wracając z wyprawy, Bilbo był już zupełnie innym hobbitem."
+        },
+        {
+          "id": "D",
+          "text": "Przeczytawszy list, bohater natychmiast wyruszył w drogę."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Imiesłowowy równoważnik zdania jest poprawny tylko wtedy, gdy wykonawca czynności z równoważnika jest zarazem podmiotem zdania. W zdaniu A podmiotem jest *głowa* – wychodzi na to, że to głowa oglądała przedstawienie. Poprawnie: *Kiedy oglądałam przedstawienie, rozbolała mnie głowa.* W B, C i D ta sama osoba czyta, wraca i przeczytała list, a potem wykonuje czynność główną.",
+      "difficulty": 3,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "bledy-skladniowe"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-029",
+      "type": "fill_blank",
+      "subtopic": "bledy-jezykowe-w-tekscie",
+      "prompt": "Uzupełnij związki frazeologiczne. W każdą lukę wpisz jeden czasownik w odpowiedniej formie.",
+      "text": "Przyjaźń z Lisem {{1}} w życiu Małego Księcia ogromną rolę.\n\nPod koniec opowieści Scrooge wreszcie {{2}} uwagę na los rodziny Cratchitów.\n\nZośka i Alek {{3}} udział w akcji pod Arsenałem.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "odgrywa",
+            "odegrała",
+            "odgrywała",
+            "gra",
+            "grała"
+          ],
+          "placeholder": "czasownik"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "zwrócił",
+            "zwraca"
+          ],
+          "placeholder": "czasownik"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "wzięli",
+            "brali",
+            "biorą"
+          ],
+          "placeholder": "czasownik"
+        }
+      ],
+      "explanation": "Poprawne związki to *odgrywać* (*grać*) *rolę*, *zwrócić uwagę* i *wziąć* (*brać*) *udział*. W wypracowaniach często pojawiają się ich pomieszane wersje, np. *odgrywać znaczenie* (skrzyżowanie *odgrywać rolę* i *mieć znaczenie*) albo *zwrócić na coś wagę* (zamiast *zwrócić uwagę* lub *przywiązywać wagę*) – to błędy frazeologiczne.",
+      "difficulty": 2,
+      "tags": [
+        "frazeologia",
+        "kontaminacja"
+      ],
+      "lektury": [
+        "maly-ksiaze",
+        "opowiesc-wigilijna",
+        "kamienie-na-szaniec"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-030",
+      "type": "find_error",
+      "subtopic": "bledy-jezykowe-w-tekscie",
+      "prompt": "We fragmencie wypracowania są trzy błędy językowe: składniowe i leksykalne. Zaznacz błędne sformułowania.",
+      "text": "W lekturze autor [[opisuje o przyjaźni|opisuje przyjaźń]] dwóch chłopców. Każdy z nich [[mieli|miał]] swoje marzenia, ale [[dzięki wojnie|z powodu wojny]] nie mogli ich spełnić.",
+      "explanation": "Czasownik *opisywać* łączy się z biernikiem bez przyimka: *opisuje przyjaźń* (przyimek *o* pasuje do *opowiadać*, *pisać*) – to błąd w związku rządu. Podmiot *każdy* wymaga orzeczenia w liczbie pojedynczej: *każdy miał* (błąd w związku zgody). Wyrażenie *dzięki* stosujemy tylko wtedy, gdy przyczyna przynosi dobry skutek; o skutkach złych piszemy *z powodu*, *przez*.",
+      "difficulty": 3,
+      "tags": [
+        "zwiazek-rzadu",
+        "zwiazek-zgody",
+        "bledy-leksykalne"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-031",
+      "type": "open_answer",
+      "subtopic": "bledy-jezykowe-w-tekscie",
+      "prompt": "Popraw błędy językowe w każdym zdaniu. Zachowaj sens wypowiedzi.",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Zdania z wypracowań",
+        "text": "1. Patrząc przez okno, zaczął padać śnieg.\n2. Bohater poświęcił się dla ojczyzny, który był dla niego najważniejszy.\n3. Ten problem odgrywa w powieści duże znaczenie."
+      },
+      "modelAnswer": "1. Kiedy patrzyłam przez okno, zaczął padać śnieg.\n2. Bohater poświęcił się dla ojczyzny, która była dla niego najważniejsza.\n3. Ten problem ma w powieści duże znaczenie. (albo: Ten problem odgrywa w powieści dużą rolę.)",
+      "rubric": [
+        {
+          "text": "W zdaniu 1. zamieniłam równoważnik na zdanie podrzędne (albo zmieniłam podmiot zdania tak, by to on patrzył przez okno).",
+          "points": 1
+        },
+        {
+          "text": "W zdaniu 2. uzgodniłam zaimek i orzeczenie z wyrazem *ojczyzna*: *która była… najważniejsza*.",
+          "points": 1
+        },
+        {
+          "text": "W zdaniu 3. użyłam poprawnego związku: *ma znaczenie* albo *odgrywa rolę*.",
+          "points": 1
+        }
+      ],
+      "explanation": "Zdanie 1.: śnieg nie może patrzeć przez okno – równoważnik ma innego wykonawcę czynności niż podmiot zdania. Zdanie 2.: zaimek *który* musi się zgadzać w rodzaju z rzeczownikiem, do którego się odnosi (*ojczyzna* – rodzaj żeński). Zdanie 3. zawiera kontaminację, czyli pomieszanie dwóch związków frazeologicznych.",
+      "difficulty": 3,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "zwiazek-zgody",
+        "kontaminacja"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-032",
+      "type": "multiple_choice",
+      "subtopic": "ogloszenie",
+      "prompt": "Samorząd uczniowski redaguje ogłoszenie o spotkaniu z pszczelarzem, który opowie o życiu pszczół. Które zdania są argumentami zachęcającymi do udziału **i jednocześnie nawiązują do tematyki spotkania**? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dowiecie się, dlaczego bez pszczół zabrakłoby na naszych stołach wielu owoców i warzyw."
+        },
+        {
+          "id": "B",
+          "text": "Spotkanie odbędzie się w auli o godz. 12.00."
+        },
+        {
+          "id": "C",
+          "text": "Po spotkaniu na wszystkich uczestników czeka poczęstunek."
+        },
+        {
+          "id": "D",
+          "text": "Gość przyniesie prawdziwy ul i pokaże, jak bezpiecznie obserwować pszczoły."
+        },
+        {
+          "id": "E",
+          "text": "Serdecznie zapraszamy wszystkich uczniów!"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Zdania A i D zachęcają, podając korzyści związane z tematem spotkania (rola pszczół, obserwacja ula). C też jest argumentem, ale ogólnym – mógłby dotyczyć każdego wydarzenia; w ogłoszeniu wolno go użyć jako drugiego argumentu, jeśli pierwszy dotyczy tematyki. B to informacja (kiedy, gdzie), a E – formuła grzecznościowa, a nie racja.",
+      "difficulty": 2,
+      "tags": [
+        "ogloszenie",
+        "argumenty-w-ogloszeniu"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-033",
+      "type": "single_choice",
+      "subtopic": "ogloszenie",
+      "prompt": "Którego z elementów wymaganych w ogłoszeniu brakuje w tym tekście? Wybierz właściwą odpowiedź spośród podanych.",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Ogłoszenie",
+        "text": "**OGŁOSZENIE**\n\nUczniowie klas szóstych, siódmych i ósmych!\n\n18 marca o godz. 14.30 w sali gimnastycznej odbędzie się turniej szachowy. Jeśli lubisz łamigłówki, to świetna okazja, aby sprawdzić swoje umiejętności w pojedynkach z rówieśnikami. Na zwycięzców czekają dyplomy i nagrody książkowe.\n\nZapisy do 15 marca u wychowawców."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Miejsca wydarzenia."
+        },
+        {
+          "id": "B",
+          "text": "Daty i godziny."
+        },
+        {
+          "id": "C",
+          "text": "Określenia adresatów."
+        },
+        {
+          "id": "D",
+          "text": "Informacji, kto ogłasza."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ogłoszenie ma adresata (*Uczniowie klas…*), datę i godzinę, miejsce (sala gimnastyczna) i informację o wydarzeniu, ale nie ma podpisu nadawcy. Wzmianka o zapisach u wychowawców nie mówi, kto ogłasza turniej. Przy czterech z pięciu elementów formy można otrzymać za treść i formę tylko 1 punkt zamiast 2 – brak podpisu to jedna z najczęstszych strat na egzaminie.",
+      "difficulty": 2,
+      "tags": [
+        "ogloszenie",
+        "elementy-formy"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-034",
+      "type": "find_error",
+      "subtopic": "ogloszenie",
+      "prompt": "We fragmencie ogłoszenia są trzy błędy ortograficzne. Zaznacz je.",
+      "text": "Zapraszamy wszystkich uczniów, którzy interesują się historią, na spotkanie z rekonstruktorem średniowiecznego rycerstwa. Gość pokaże [[przedewszystkim|przede wszystkim]] prawdziwą zbroję i opowie, czy rycerz w pełnym uzbrojeniu mógł się [[wogóle|w ogóle]] podnieść po upadku. To [[napewno|na pewno]] będzie niezapomniane popołudnie!",
+      "explanation": "Wyrażenia przyimkowe *przede wszystkim*, *w ogóle* i *na pewno* zawsze piszemy rozdzielnie (podobnie *od razu*, *na razie*, *po prostu*). Właśnie takie błędy najczęściej odbierają punkt za poprawność: przy trzech błędach w ogłoszeniu ten punkt przepada, bo dopuszczalne są łącznie najwyżej dwa.",
+      "difficulty": 2,
+      "tags": [
+        "ogloszenie",
+        "wyrazenia-przyimkowe",
+        "poprawnosc"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-035",
+      "type": "true_false",
+      "subtopic": "ogloszenie",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Ogłoszenie, w którym są wszystkie elementy formy i dwa właściwe argumenty, ale także cztery błędy ortograficzne, może otrzymać 2 z 3 punktów.",
+          "answer": true
+        },
+        {
+          "text": "Zdanie *Serdecznie zapraszamy!* może być jednym z dwóch wymaganych argumentów zachęcających.",
+          "answer": false
+        },
+        {
+          "text": "Jeśli w ogłoszeniu brakuje informacji o miejscu wydarzenia, nie można otrzymać pełnej liczby punktów za treść i formę.",
+          "answer": true
+        }
+      ],
+      "explanation": "Punkty za treść i formę (0–2) oraz za poprawność (0–1) przyznaje się niezależnie, więc błędy odbierają tylko punkt za poprawność. Formuła grzecznościowa nie podaje żadnej racji, dlatego nie jest argumentem. Miejsce to jeden z pięciu obowiązkowych elementów (kto, komu, co, kiedy, gdzie); przy czterech elementach można dostać za treść i formę najwyżej 1 punkt.",
+      "difficulty": 2,
+      "tags": [
+        "ogloszenie",
+        "kryteria-oceny"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-036",
+      "type": "open_answer",
+      "subtopic": "ogloszenie",
+      "prompt": "Zredaguj ogłoszenie o wieczornym spotkaniu z miłośnikiem astronomii, który opowie o obserwacjach nieba i pokaże, jak korzystać z teleskopu. Zachęć do udziału w wydarzeniu, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do jego tematyki.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "**OGŁOSZENIE**\n\nUczniowie klas siódmych i ósmych!\n\n15 października o godz. 19.00 na boisku szkolnym odbędzie się spotkanie z miłośnikiem astronomii, który od dwudziestu lat obserwuje niebo. Gość opowie o swoich obserwacjach i pokaże, jak korzystać z teleskopu.\n\nWarto przyjść, ponieważ zobaczycie przez teleskop kratery na Księżycu, a nie tylko ich zdjęcia w podręczniku. Poza tym spotkanie jest bezpłatne, a każdy uczestnik dostanie mapę nieba, którą zabierze do domu.\n\nSamorząd Uczniowski",
+      "rubric": [
+        {
+          "text": "Moje ogłoszenie zawiera wszystkie pięć elementów: kto ogłasza (podpis), do kogo się zwraca, co ogłasza, kiedy (data i godzina) i gdzie odbędzie się wydarzenie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (obserwacje nieba, teleskop). Formuła *Serdecznie zapraszamy* nie jest argumentem.",
+          "points": 1
+        },
+        {
+          "text": "W całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne (sprawdziłam m.in. przecinki przed *że*, *który*, *aby*, *ponieważ*, *gdzie*).",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "Najczęstsze straty w ogłoszeniu to brak podpisu lub adresata, argument niezwiązany z tematem jako jedyny argument oraz ponad dwa błędy. Argument tematyczny powinien obiecywać korzyść płynącą z treści spotkania (tu: obserwacja Księżyca), a nie tylko opisywać, co się wydarzy.",
+      "difficulty": 2,
+      "tags": [
+        "ogloszenie",
+        "forma-uzytkowa"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 17"
+    },
+    {
+      "id": "tworzenie-wypowiedzi-037",
+      "type": "open_answer",
+      "subtopic": "ogloszenie",
+      "prompt": "Zredaguj ogłoszenie o szkolnym kiermaszu używanych książek, z którego dochód zostanie przekazany schronisku dla zwierząt. Zachęć do udziału w wydarzeniu, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do jego tematyki.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "**OGŁOSZENIE**\n\nUczniowie i rodzice!\n\n22 listopada w godz. 10.00–14.00 w holu szkoły odbędzie się kiermasz używanych książek. Cały dochód przekażemy schronisku dla zwierząt w naszym mieście.\n\nPrzyjdźcie koniecznie! Za kilka złotych kupicie powieść, która czeka na nowego czytelnika, a jednocześnie pomożecie psom i kotom przetrwać zimę. Możecie też przynieść własne książki – każda przeczytana historia zasługuje na drugie życie.\n\nSzkolny Klub Wolontariusza",
+      "rubric": [
+        {
+          "text": "Moje ogłoszenie zawiera wszystkie pięć elementów: kto ogłasza (podpis), do kogo się zwraca, co ogłasza, kiedy (data i godzina) i gdzie odbędzie się wydarzenie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (książki, pomoc zwierzętom). Formuła *Serdecznie zapraszamy* nie jest argumentem.",
+          "points": 1
+        },
+        {
+          "text": "W całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne (sprawdziłam m.in. przecinki przed *że*, *który*, *aby*, *ponieważ*, *gdzie*).",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "W tym ogłoszeniu argument tematyczny dotyczy książek (tania lektura), a drugi – celu kiermaszu (pomoc zwierzętom). Godzinę rozpoczęcia i zakończenia zapisujemy z półpauzą bez spacji: *10.00–14.00*. Pamiętaj o przecinkach wokół zdania wtrąconego *która czeka na nowego czytelnika*.",
+      "difficulty": 2,
+      "tags": [
+        "ogloszenie",
+        "forma-uzytkowa"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 17"
+    },
+    {
+      "id": "tworzenie-wypowiedzi-038",
+      "type": "open_answer",
+      "subtopic": "ogloszenie",
+      "prompt": "Zredaguj ogłoszenie o akcji sprzątania lasu w okolicy szkoły. Zachęć do udziału w wydarzeniu, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do jego tematyki.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "**OGŁOSZENIE**\n\nUczniowie naszej szkoły!\n\n21 kwietnia o godz. 9.00 rozpoczynamy akcję sprzątania lasu przy szkole. Zbiórka na parkingu przed budynkiem szkoły. Worki i rękawice zapewniamy.\n\nDołączcie do nas! Każda zebrana butelka to jedno zagrożenie mniej dla zwierząt, które mogą się w niej zaklinować lub zranić. Poza tym wspólna praca na świeżym powietrzu to świetny sposób, aby lepiej poznać kolegów z innych klas.\n\nSamorząd Uczniowski",
+      "rubric": [
+        {
+          "text": "Moje ogłoszenie zawiera wszystkie pięć elementów: kto ogłasza (podpis), do kogo się zwraca, co ogłasza, kiedy (data i godzina) i gdzie odbędzie się wydarzenie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (ochrona lasu i zwierząt). Formuła *Serdecznie zapraszamy* nie jest argumentem.",
+          "points": 1
+        },
+        {
+          "text": "W całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne (sprawdziłam m.in. przecinki przed *że*, *który*, *aby*, *ponieważ*, *gdzie*).",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "Element *gdzie?* to tu miejsce zbiórki – w ogłoszeniu o akcji poza budynkiem trzeba go podać bardzo precyzyjnie. Argument tematyczny pokazuje sens sprzątania (bezpieczeństwo zwierząt), drugi – korzyść towarzyską. Zwróć uwagę na przecinki przed *które* i *aby*.",
+      "difficulty": 2,
+      "tags": [
+        "ogloszenie",
+        "forma-uzytkowa"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 17"
+    },
+    {
+      "id": "tworzenie-wypowiedzi-039",
+      "type": "open_answer",
+      "subtopic": "ogloszenie",
+      "prompt": "Zredaguj ogłoszenie o szkolnym turnieju wiedzy o lekturach obowiązkowych dla uczniów klas ósmych. Zachęć do udziału w wydarzeniu, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do jego tematyki.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "**OGŁOSZENIE**\n\nUczniowie klas ósmych!\n\n10 lutego o godz. 13.00 w bibliotece szkolnej odbędzie się turniej wiedzy o lekturach obowiązkowych. Drużyny trzyosobowe można zgłaszać do 5 lutego u nauczycieli języka polskiego.\n\nWarto wziąć udział, ponieważ turniej to doskonała powtórka przed egzaminem ósmoklasisty: przypomnicie sobie przygody Bilba, losy Balladyny i przemianę Scrooge’a. Ponadto zwycięska drużyna otrzyma bony do księgarni.\n\nBibliotekarze i poloniści",
+      "rubric": [
+        {
+          "text": "Moje ogłoszenie zawiera wszystkie pięć elementów: kto ogłasza (podpis), do kogo się zwraca, co ogłasza, kiedy (data i godzina) i gdzie odbędzie się wydarzenie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (lektury obowiązkowe). Formuła *Serdecznie zapraszamy* nie jest argumentem.",
+          "points": 1
+        },
+        {
+          "text": "W całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne (sprawdziłam m.in. przecinki przed *że*, *który*, *aby*, *ponieważ*, *gdzie*).",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "Argument tematyczny może odwoływać się do konkretnych lektur – to od razu pokazuje, czego dotyczy turniej. Uważaj, aby wymieniane fakty były prawdziwe. Podpis może wskazywać grupę osób (*Bibliotekarze i poloniści*) – ważne, by było wiadomo, kto ogłasza.",
+      "difficulty": 2,
+      "tags": [
+        "ogloszenie",
+        "forma-uzytkowa"
+      ],
+      "lektury": [
+        "hobbit",
+        "balladyna",
+        "opowiesc-wigilijna"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 17"
+    },
+    {
+      "id": "tworzenie-wypowiedzi-040",
+      "type": "open_answer",
+      "subtopic": "ogloszenie",
+      "prompt": "Jesteś członkinią szkolnego koła teatralnego. Zredaguj ogłoszenie o przesłuchaniach do spektaklu na podstawie *Zemsty* Aleksandra Fredry. Zachęć do udziału w przesłuchaniach, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do treści komedii.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "**OGŁOSZENIE**\n\nUczniowie klas szóstych, siódmych i ósmych!\n\n3 marca o godz. 15.00 w auli odbędą się przesłuchania do spektaklu na podstawie *Zemsty* Aleksandra Fredry. Szukamy kandydatów do ról Cześnika, Rejenta, Papkina, Klary i Wacława.\n\nWarto spróbować, ponieważ role w tej komedii to prawdziwe aktorskie wyzwanie. Możesz na przykład zagrać Papkina, który przechwala się odwagą, a w rzeczywistości drży ze strachu – trudno o wdzięczniejszą rolę komiczną! Poza tym praca nad spektaklem uczy pewności siebie, która przyda się podczas każdej prezentacji.\n\nSzkolne koło teatralne",
+      "rubric": [
+        {
+          "text": "Moje ogłoszenie zawiera wszystkie pięć elementów: kto ogłasza (podpis), do kogo się zwraca, co ogłasza, kiedy (data i godzina) i gdzie odbędzie się wydarzenie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (treść *Zemsty*, np. postacie, konflikt o mur). Formuła *Serdecznie zapraszamy* nie jest argumentem.",
+          "points": 1
+        },
+        {
+          "text": "W całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne (sprawdziłam m.in. przecinki przed *że*, *który*, *aby*, *ponieważ*, *gdzie*).",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "Argument nawiązujący do treści komedii wymaga znajomości lektury: Papkin to samochwała i tchórz, a konflikt Cześnika z Rejentem toczy się o mur graniczny. Ogólnik w rodzaju *to znana komedia* nie wystarczy, bo nie mówi nic o jej treści. Tytuł utworu w ogłoszeniu zapisujemy kursywą lub – pisząc odręcznie – w cudzysłowie.",
+      "difficulty": 3,
+      "tags": [
+        "ogloszenie",
+        "forma-uzytkowa"
+      ],
+      "lektury": [
+        "zemsta"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 17"
+    },
+    {
+      "id": "tworzenie-wypowiedzi-041",
+      "type": "open_answer",
+      "subtopic": "ogloszenie",
+      "prompt": "Ogłoszenie ucznia nie otrzymałoby żadnego punktu za treść i formę. Zredaguj poprawioną wersję tego ogłoszenia: uzupełnij brakujące informacje (możesz je wymyślić) i dodaj dwa argumenty, z których co najmniej jeden będzie nawiązywał do tematyki wycieczki.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Ogłoszenie napisane przez ucznia",
+        "text": "Ogłoszenie\n\nW przyszłym tygodniu będzie wycieczka do muzeum techniki. Wszyscy, którzy chcą jechać niech się zapiszą. Napewno będzie fajnie."
+      },
+      "modelAnswer": "**OGŁOSZENIE**\n\nUczniowie klas siódmych!\n\n12 maja wybieramy się na wycieczkę do muzeum techniki. Zbiórka o godz. 8.00 przed głównym wejściem do szkoły, powrót około godz. 16.00. Zapisy do 5 maja u wychowawców.\n\nWarto pojechać, ponieważ w muzeum zobaczycie z bliska dawne maszyny parowe i samodzielnie przeprowadzicie doświadczenia z elektrycznością. To także okazja, aby spędzić cały dzień z klasą poza szkolnymi ławkami.\n\nSamorząd Uczniowski",
+      "rubric": [
+        {
+          "text": "Moje ogłoszenie zawiera wszystkie pięć elementów: kto ogłasza (podpis), do kogo się zwraca, co ogłasza, kiedy (data i godzina) i gdzie odbędzie się wydarzenie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (technika, eksponaty muzeum). Formuła *Serdecznie zapraszamy* nie jest argumentem.",
+          "points": 1
+        },
+        {
+          "text": "W całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne (sprawdziłam m.in. przecinki przed *że*, *który*, *aby*, *ponieważ*, *gdzie*).",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "Tekst ucznia nie ma podpisu, wyraźnego adresata, daty ani godziny (*w przyszłym tygodniu* to za mało), a jedyne zdanie zachęcające (*będzie fajnie*) jest potoczne i nie wiąże się z tematem. Do tego brakuje przecinka przed *niech*, a *na pewno* zapisano łącznie. Przy trzech lub mniej elementach formy za treść i formę przyznaje się 0 punktów.",
+      "difficulty": 3,
+      "tags": [
+        "ogloszenie",
+        "redagowanie",
+        "forma-uzytkowa"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-042",
+      "type": "open_answer",
+      "subtopic": "ogloszenie",
+      "prompt": "Zredaguj ogłoszenie o spotkaniu organizacyjnym nowej redakcji gazetki szkolnej. Zachęć do udziału w wydarzeniu, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do jego tematyki.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "**OGŁOSZENIE**\n\nUczniowie klas piątych–ósmych!\n\n26 września o godz. 14.00 w sali nr 12 odbędzie się spotkanie organizacyjne nowej redakcji gazetki szkolnej.\n\nDołączcie do nas! Nauczycie się przeprowadzać wywiady i pisać reportaże, a to umiejętności, które przydadzą się nie tylko na lekcjach polskiego. Poza tym wasze teksty przeczyta cała szkoła – to najlepsza okazja, aby powiedzieć głośno o sprawach, które są dla was ważne.\n\nOpiekunka gazetki szkolnej",
+      "rubric": [
+        {
+          "text": "Moje ogłoszenie zawiera wszystkie pięć elementów: kto ogłasza (podpis), do kogo się zwraca, co ogłasza, kiedy (data i godzina) i gdzie odbędzie się wydarzenie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (pisanie, praca dziennikarska). Formuła *Serdecznie zapraszamy* nie jest argumentem.",
+          "points": 1
+        },
+        {
+          "text": "W całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne (sprawdziłam m.in. przecinki przed *że*, *który*, *aby*, *ponieważ*, *gdzie*).",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "Argument tematyczny dotyczy pracy w gazetce (wywiad, reportaż), drugi – satysfakcji z publikacji. Zakres klas zapisujemy z półpauzą bez spacji (*piątych–ósmych*). Pamiętaj o przecinku przed *a* łączącym zdania i przed *które*, *aby*.",
+      "difficulty": 2,
+      "tags": [
+        "ogloszenie",
+        "forma-uzytkowa"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 17"
+    },
+    {
+      "id": "tworzenie-wypowiedzi-043",
+      "type": "single_choice",
+      "subtopic": "zaproszenie",
+      "prompt": "Którego z elementów wymaganych w zaproszeniu brakuje w tym tekście? Wybierz właściwą odpowiedź spośród podanych.",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Zaproszenie",
+        "text": "Szanowna Pani Dyrektor!\n\nUczniowie klasy 8b serdecznie zapraszają Panią na premierę przedstawienia przygotowanego na podstawie ballad Adama Mickiewicza, która odbędzie się w auli szkolnej. Będzie nam niezmiernie miło, jeśli zechce Pani obejrzeć efekt naszej pracy.\n\nZ wyrazami szacunku\nUczniowie klasy 8b"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Określenia, kogo się zaprasza."
+        },
+        {
+          "id": "B",
+          "text": "Informacji, kiedy odbędzie się wydarzenie."
+        },
+        {
+          "id": "C",
+          "text": "Informacji, gdzie odbędzie się wydarzenie."
+        },
+        {
+          "id": "D",
+          "text": "Informacji, kto zaprasza."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Zaproszenie ma adresata (*Pani Dyrektor*), nadawcę (*Uczniowie klasy 8b*), określa wydarzenie (premiera przedstawienia) i miejsce (aula), ale nie podaje daty ani godziny. Bez tego adresat nie wie, kiedy ma przyjść – a w ocenie formy użytkowej to utrata jednego z pięciu elementów.",
+      "difficulty": 1,
+      "tags": [
+        "zaproszenie",
+        "elementy-formy"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-044",
+      "type": "true_false",
+      "subtopic": "zaproszenie",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Zaproszenie kierujemy zwykle do określonej osoby lub grupy, dlatego często zaczyna się ono od zwrotu do adresata.",
+          "answer": true
+        },
+        {
+          "text": "W zaproszeniu skierowanym do dyrektorki szkoły można użyć zwrotu *Cześć, Pani Dyrektor!*.",
+          "answer": false
+        },
+        {
+          "text": "Formy odnoszące się do adresata zaproszenia, np. *Pana*, *Panią*, *Państwa*, można zapisać wielką literą jako wyraz szacunku.",
+          "answer": true
+        }
+      ],
+      "explanation": "Zaproszenie, w odróżnieniu od ogłoszenia, ma zwykle wskazanego adresata, do którego zwracamy się bezpośrednio. Powitanie *Cześć* należy do odmiany nieoficjalnej i nie pasuje do zwrotu *Pani Dyrektor* – stosowne są np. *Szanowna Pani Dyrektor!*. Wielka litera w formach grzecznościowych jest dopuszczalna i wyraża szacunek wobec adresata.",
+      "difficulty": 3,
+      "tags": [
+        "zaproszenie",
+        "formy-grzecznosciowe"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-045",
+      "type": "ordering",
+      "subtopic": "zaproszenie",
+      "prompt": "Uporządkuj elementy zaproszenia w poprawnej kolejności.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Z wyrazami szacunku"
+        },
+        {
+          "id": "b",
+          "text": "Szanowny Panie Dyrektorze!"
+        },
+        {
+          "id": "c",
+          "text": "Dlatego będzie nam niezmiernie miło, jeśli zechce Pan zobaczyć efekt naszej pracy."
+        },
+        {
+          "id": "d",
+          "text": "Uczniowie klasy 8a"
+        },
+        {
+          "id": "e",
+          "text": "Uczniowie klasy 8a serdecznie zapraszają Pana na premierę spektaklu *Zemsta*, która odbędzie się 12 maja o godz. 17.00 w auli szkolnej."
+        },
+        {
+          "id": "f",
+          "text": "Przygotowując przedstawienie, przekonaliśmy się, że kłótnia Cześnika z Rejentem wciąż potrafi bawić do łez."
+        }
+      ],
+      "answer": [
+        "b",
+        "e",
+        "f",
+        "c",
+        "a",
+        "d"
+      ],
+      "explanation": "Zaproszenie otwiera zwrot do adresata (b), potem następuje właściwe zaproszenie z informacją, na co, kiedy i gdzie (e). Dalej pada argument (f), a zdanie c, rozpoczęte od *dlatego*, wynika z niego. Formuła pożegnalna (a) poprzedza podpis (d), który zamyka tekst.",
+      "difficulty": 1,
+      "tags": [
+        "zaproszenie",
+        "kompozycja"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-046",
+      "type": "open_answer",
+      "subtopic": "zaproszenie",
+      "prompt": "Zredaguj zaproszenie skierowane do rodziców uczniów Twojej klasy na wieczór ballad Adama Mickiewicza. Zachęć do przyjścia, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do tematyki wieczoru.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "Drodzy Rodzice!\n\nSerdecznie zapraszamy Państwa na wieczór ballad Adama Mickiewicza, który odbędzie się 20 listopada o godz. 18.00 w auli szkolnej.\n\nUsłyszą Państwo między innymi *Świteziankę* w naszej inscenizacji z muzyką na żywo i przekonają się, dlaczego historia o złamanej przysiędze i zemście tajemniczej dziewczyny wciąż przyprawia o dreszcz. Będzie to także okazja, aby zobaczyć, jak wiele pracy włożyliśmy w przygotowanie tego występu.\n\nUczniowie klasy 7c",
+      "rubric": [
+        {
+          "text": "Moje zaproszenie zawiera wszystkie pięć elementów: kto zaprasza (podpis), kogo zaprasza (zwrot do adresata), na co, kiedy (data i godzina) i gdzie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (ballady Mickiewicza).",
+          "points": 1
+        },
+        {
+          "text": "Użyłam form grzecznościowych odpowiednich do adresata, a w całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne.",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "W zaproszeniu do rodziców właściwa jest forma *Państwo* (*zapraszamy Państwa*, *usłyszą Państwo*). Argument tematyczny może przywołać treść ballady: w *Świteziance* młodzieniec łamie przysięgę wierności i zostaje ukarany. Zwrot do adresata zakończony wykrzyknikiem, a po nim tekst od nowego akapitu wielką literą.",
+      "difficulty": 2,
+      "tags": [
+        "zaproszenie",
+        "forma-uzytkowa"
+      ],
+      "lektury": [
+        "switezianka"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-047",
+      "type": "open_answer",
+      "subtopic": "zaproszenie",
+      "prompt": "Zredaguj zaproszenie skierowane do autorki powieści dla młodzieży na spotkanie autorskie w Twojej szkole. Zachęć do przyjazdu, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do tematyki spotkania.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "Szanowna Pani!\n\nW imieniu uczniów i nauczycieli naszej szkoły serdecznie zapraszamy Panią na spotkanie autorskie, które odbędzie się 14 kwietnia o godz. 11.00 w bibliotece szkolnej.\n\nPani powieść czytaliśmy w tym roku na zajęciach koła czytelniczego i przygotowaliśmy wiele pytań o losy bohaterów oraz o to, jak powstaje książka. Dla wielu z nas będzie to pierwsze spotkanie z prawdziwą pisarką, dlatego Pani wizyta stanie się dla nas wyjątkowym wydarzeniem.\n\nZ wyrazami szacunku\nSamorząd Uczniowski i bibliotekarze",
+      "rubric": [
+        {
+          "text": "Moje zaproszenie zawiera wszystkie pięć elementów: kto zaprasza (podpis), kogo zaprasza (zwrot do adresata), na co, kiedy (data i godzina) i gdzie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (twórczość pisarki, czytanie).",
+          "points": 1
+        },
+        {
+          "text": "Użyłam form grzecznościowych odpowiednich do adresata, a w całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne.",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "Do dorosłej osoby spoza szkoły piszemy w stylu oficjalnym: *Szanowna Pani!*, *zapraszamy Panią*, *Z wyrazami szacunku*. Argumenty pokazują, że spotkanie ma sens dla obu stron – uczniowie znają książkę i mają pytania. Pamiętaj, że nadawca musi być podpisany, nawet jeśli wspomniałaś o nim w treści.",
+      "difficulty": 2,
+      "tags": [
+        "zaproszenie",
+        "styl-oficjalny",
+        "forma-uzytkowa"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-048",
+      "type": "open_answer",
+      "subtopic": "zaproszenie",
+      "prompt": "Zredaguj zaproszenie skierowane do uczniów zaprzyjaźnionej szkoły na wspólny piknik naukowy. Zachęć do udziału, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do tematyki pikniku.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "Drodzy Koledzy i Koleżanki ze Szkoły Podstawowej nr 5!\n\nSerdecznie zapraszamy Was na piknik naukowy, który odbędzie się 6 czerwca w godz. 10.00–14.00 na boisku naszej szkoły.\n\nCzekają na Was stanowiska z doświadczeniami: zbudujecie wulkan z sody, sprawdzicie, jak działa elektromagnes, i obejrzycie preparaty pod mikroskopem. Poza tym wspólna zabawa to świetna okazja, aby poznać nowych przyjaciół przed wakacjami.\n\nUczniowie Szkoły Podstawowej nr 2",
+      "rubric": [
+        {
+          "text": "Moje zaproszenie zawiera wszystkie pięć elementów: kto zaprasza (podpis), kogo zaprasza (zwrot do adresata), na co, kiedy (data i godzina) i gdzie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (nauka, doświadczenia).",
+          "points": 1
+        },
+        {
+          "text": "Użyłam form grzecznościowych odpowiednich do adresata, a w całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne.",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "W zaproszeniu do rówieśników ton może być cieplejszy, ale wciąż poprawny: *Drodzy Koledzy*, *zapraszamy Was*. Argument tematyczny powinien być konkretny (jakie doświadczenia), a nie ogólny (*będzie ciekawie*). Pamiętaj o przecinku przed *i* zamykającym wtrącenie (*sprawdzicie, jak działa elektromagnes, i obejrzycie*).",
+      "difficulty": 2,
+      "tags": [
+        "zaproszenie",
+        "forma-uzytkowa"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-049",
+      "type": "open_answer",
+      "subtopic": "zaproszenie",
+      "prompt": "Wciel się we Freda, siostrzeńca Ebenezera Scrooge’a z *Opowieści wigilijnej* Charlesa Dickensa. Zredaguj zaproszenie skierowane do wuja na świąteczny obiad. Zachęć go do przyjścia, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do sytuacji, w jakiej znajduje się Scrooge na początku utworu.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "Drogi Wuju!\n\nSerdecznie zapraszam Cię na obiad bożonarodzeniowy, który odbędzie się 25 grudnia o godz. 17.00 w moim domu.\n\nWiem, że od lat spędzasz święta samotnie, a wieczory w pustym mieszkaniu muszą być bardzo długie. Przy naszym stole nikt nie będzie liczył pieniędzy, za to wszyscy będą się cieszyć z Twojej obecności. Pamiętam też, jak bardzo kochałeś moją matkę – jestem pewien, że chciałaby, abyśmy spędzili te święta razem.\n\nTwój siostrzeniec\nFred",
+      "rubric": [
+        {
+          "text": "Moje zaproszenie zawiera wszystkie pięć elementów: kto zaprasza (podpis), kogo zaprasza (zwrot do adresata), na co, kiedy (data i godzina) i gdzie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (samotność i skąpstwo Scrooge’a, więzy rodzinne).",
+          "points": 1
+        },
+        {
+          "text": "Użyłam form grzecznościowych odpowiednich do adresata, a w całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne.",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "Argumenty muszą odpowiadać temu, co wiemy z lektury: na początku utworu Scrooge jest samotnym skąpcem i odrzuca zaproszenie siostrzeńca, a matka Freda, Fan, była jego ukochaną siostrą. Zmyślanie faktów (np. że Scrooge ma dzieci) byłoby błędem rzeczowym. Formy *Cię*, *Twój* w liście do bliskiej osoby można zapisać wielką literą jako wyraz szacunku.",
+      "difficulty": 3,
+      "tags": [
+        "zaproszenie",
+        "stylizacja",
+        "forma-uzytkowa"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-050",
+      "type": "open_answer",
+      "subtopic": "zaproszenie",
+      "prompt": "Zredaguj zaproszenie skierowane do uczniów klas czwartych na wystawę prac plastycznych inspirowanych *Hobbitem* J.R.R. Tolkiena. Zachęć do obejrzenia wystawy, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do tematyki wystawy.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "Drodzy Czwartoklasiści!\n\nSerdecznie zapraszamy Was na wystawę prac plastycznych inspirowanych *Hobbitem*, którą można oglądać od 3 do 14 marca w godz. 8.00–15.00 w holu na pierwszym piętrze.\n\nZobaczycie, jak nasi uczniowie wyobrazili sobie smoka Smauga, Samotną Górę i przytulną norkę Bilba Bagginsa. Może po tej wystawie sami sięgniecie po książkę, którą wkrótce będziecie czytać na lekcjach? Dodatkowo w każdy piątek o godz. 12.00 autorzy prac opowiedzą, jak powstawały.\n\nKoło plastyczne klas siódmych",
+      "rubric": [
+        {
+          "text": "Moje zaproszenie zawiera wszystkie pięć elementów: kto zaprasza (podpis), kogo zaprasza (zwrot do adresata), na co, kiedy (data i godzina) i gdzie.",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dwóch różnych argumentów zachęcających, a co najmniej jeden z nich nawiązuje do tematyki wydarzenia (świat przedstawiony *Hobbita*).",
+          "points": 1
+        },
+        {
+          "text": "Użyłam form grzecznościowych odpowiednich do adresata, a w całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne.",
+          "points": 1
+        }
+      ],
+      "minWords": 40,
+      "explanation": "Argument tematyczny odwołuje się do świata przedstawionego powieści – smok Smaug, Samotna Góra i norka Bilba to elementy, które czwartoklasista rozpozna lub zapamięta. Przy wystawie trwającej kilka dni element *kiedy?* to zakres dat i godzin otwarcia. Tytuł *Hobbit* zapisujemy kursywą (odręcznie: w cudzysłowie).",
+      "difficulty": 2,
+      "tags": [
+        "zaproszenie",
+        "forma-uzytkowa"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-051",
+      "type": "open_answer",
+      "subtopic": "krotka-odpowiedz-z-uzasadnieniem",
+      "prompt": "Podaj tytuł lektury obowiązkowej, w której bohater zmienia swoje postępowanie pod wpływem spotkania z inną postacią. Podaj imię tego bohatera i opisz sytuację, która to potwierdza.",
+      "modelAnswer": "*Opowieść wigilijna* Charlesa Dickensa, Ebenezer Scrooge. Po wizycie ducha Marleya i trzech duchów świąt Scrooge zobaczył, jak samotne i puste jest jego życie. W bożonarodzeniowy poranek posłał rodzinie Cratchitów ogromnego indyka, a potem poszedł na obiad do siostrzeńca, którego zaproszenie wcześniej odrzucił.",
+      "altAnswers": [
+        "*Mały Książę* Antoine’a de Saint-Exupéry’ego, Mały Książę. Dzięki rozmowie z Lisem zrozumiał, że jego róża jest jedyna na świecie, bo poświęcił jej swój czas, i postanowił do niej wrócić, by się nią opiekować.",
+        "*Hobbit* J.R.R. Tolkiena, Bilbo Baggins. Pod wpływem Gandalfa i krasnoludów porzucił wygodne życie w norce i wyruszył na wyprawę do Samotnej Góry, w czasie której stał się odważny i zaradny."
+      ],
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury obowiązkowej i imię bohatera, który rzeczywiście zmienia się pod wpływem innej postaci.",
+          "points": 1
+        },
+        {
+          "text": "Opisałam konkretną sytuację (kto, co zrobił, pod czyim wpływem), zgodną z treścią lektury – a nie tylko cechy bohatera.",
+          "points": 1
+        }
+      ],
+      "explanation": "W tego typu zadaniach jeden punkt dotyczy wyboru lektury i bohatera, a drugi – opisu sytuacji. Sytuacja musi pokazywać obie strony: wpływ innej postaci i zmianę w postępowaniu. Ogólnik *Scrooge stał się dobry* nie wystarczy; trzeba wskazać, co konkretnie zrobił inaczej.",
+      "difficulty": 2,
+      "tags": [
+        "lektura-bohater-sytuacja",
+        "przemiana-bohatera"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna",
+        "maly-ksiaze",
+        "hobbit"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 15"
+    },
+    {
+      "id": "tworzenie-wypowiedzi-052",
+      "type": "single_choice",
+      "subtopic": "krotka-odpowiedz-z-uzasadnieniem",
+      "prompt": "Ile punktów otrzyma ta odpowiedź? Wybierz właściwą odpowiedź spośród podanych.",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Polecenie i odpowiedź ucznia",
+        "text": "Polecenie (0–2 pkt): *Podaj tytuł lektury obowiązkowej, w której bohater poświęca się dla innych. Podaj imię bohatera i opisz sytuację, która to potwierdza.*\n\nOdpowiedź ucznia: „*Kamienie na szaniec*, Alek. Alek był bardzo odważny i kochał ojczyznę, dlatego wszyscy go podziwiali”."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0 pkt – odpowiedź jest zbyt krótka."
+        },
+        {
+          "id": "B",
+          "text": "1 pkt – tytuł i bohater są poprawni, ale zamiast sytuacji podano cechy bohatera."
+        },
+        {
+          "id": "C",
+          "text": "2 pkt – podano tytuł, bohatera i uzasadnienie."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Wybór lektury i bohatera jest trafny: Alek został śmiertelnie ranny w akcji pod Arsenałem, w której odbijano Rudego. Uczeń jednak nie opisał żadnego zdarzenia – odwaga i miłość do ojczyzny to cechy, a nie sytuacja potwierdzająca poświęcenie. Długość odpowiedzi nie ma znaczenia; liczy się spełnienie warunków polecenia.",
+      "difficulty": 3,
+      "tags": [
+        "ocenianie-odpowiedzi",
+        "lektura-bohater-sytuacja"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-053",
+      "type": "multiple_choice",
+      "subtopic": "krotka-odpowiedz-z-uzasadnieniem",
+      "prompt": "Które odpowiedzi uczniów spełniają warunki polecenia? Zaznacz wszystkie poprawne odpowiedzi.",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Polecenie",
+        "text": "*Czy Skawiński, bohater* Latarnika *Henryka Sienkiewicza, zasłużył na utratę posady? Zajmij stanowisko i uzasadnij je, odwołując się do utworu.*"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tak, ponieważ latarnik odpowiada za bezpieczeństwo statków, a Skawiński, zaczytany w *Panu Tadeuszu*, nie zapalił wieczorem światła."
+        },
+        {
+          "id": "B",
+          "text": "Nie zasłużył, bo jego zwolnienie było niesprawiedliwe."
+        },
+        {
+          "id": "C",
+          "text": "Nie, ponieważ wcześniej bardzo sumiennie wykonywał swoje obowiązki, a zapomniał o nich tylko raz – gdy lektura obudziła w nim tęsknotę za ojczyzną."
+        },
+        {
+          "id": "D",
+          "text": "Skawiński był starym człowiekiem, który przez całe życie tułał się po świecie."
+        },
+        {
+          "id": "E",
+          "text": "Tak, bo w czasie sztormu sam zgasił latarnię i uciekł z wyspy."
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "explanation": "Obie strony sporu mogą zostać uznane, jeśli uzasadnienie odwołuje się do utworu i jest zgodne z jego treścią – tak jest w A i C. B tylko powtarza stanowisko innymi słowami (*nie zasłużył, bo niesprawiedliwe*), więc nie ma uzasadnienia. D nie zawiera stanowiska. E zawiera błąd rzeczowy: Skawiński nie zgasił latarni, lecz zapomniał ją zapalić, bo zaczytał się w książce.",
+      "difficulty": 3,
+      "tags": [
+        "stanowisko-i-uzasadnienie",
+        "ocenianie-odpowiedzi"
+      ],
+      "lektury": [
+        "latarnik"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 10"
+    },
+    {
+      "id": "tworzenie-wypowiedzi-054",
+      "type": "open_answer",
+      "subtopic": "krotka-odpowiedz-z-uzasadnieniem",
+      "prompt": "Podaj tytuł lektury obowiązkowej, w której występuje postać ponosząca po śmierci konsekwencje swojego postępowania za życia. Podaj imię lub określenie tej postaci i opisz, na czym polegają te konsekwencje i z jakiego powodu ją spotykają.",
+      "modelAnswer": "*Dziady cz. II* Adama Mickiewicza, pasterka Zosia. Jej duch nie może ani dotknąć ziemi, ani wznieść się do nieba, ponieważ za życia nikogo nie pokochała i lekceważyła uczucia zakochanych w niej chłopców.",
+      "altAnswers": [
+        "*Opowieść wigilijna* Charlesa Dickensa, Jakub Marley. Jego duch dźwiga ciężki łańcuch, który – jak sam mówi – wykuł za życia, troszcząc się wyłącznie o interesy i pieniądze, a nie o ludzi.",
+        "*Dziady cz. II* Adama Mickiewicza, Widmo Złego Pana. Cierpi nieustanny głód i pragnienie, a drapieżne ptaki wydzierają mu każdy kęs, bo za życia był okrutny dla swoich poddanych i odmawiał pomocy głodującym."
+      ],
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury obowiązkowej oraz imię lub określenie postaci, która ponosi konsekwencje swoich czynów po śmierci.",
+          "points": 1
+        },
+        {
+          "text": "Opisałam, na czym polega kara, i wskazałam jej przyczynę – postępowanie postaci za życia – zgodnie z treścią utworu.",
+          "points": 1
+        }
+      ],
+      "explanation": "Zadanie wymaga powiązania kary z winą. W *Dziadach cz. II* każda grupa duchów cierpi z innego powodu: Józio i Rózia nie zaznali goryczy, Zły Pan był okrutny, a Zosia nie pokochała nikogo. Marley z *Opowieści wigilijnej* nosi łańcuch symbolizujący jego chciwość. Pomylenie przyczyn (np. że Zosia cierpi głód) to błąd rzeczowy, który odbiera punkt.",
+      "difficulty": 3,
+      "tags": [
+        "lektura-bohater-sytuacja",
+        "wina-i-kara"
+      ],
+      "lektury": [
+        "dziady-cz-2",
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-055",
+      "type": "matching",
+      "subtopic": "elementy-opowiadania",
+      "prompt": "Każdemu fragmentowi opowiadania przyporządkuj element, którego jest on przykładem. Jeden element nie pasuje do żadnego fragmentu.",
+      "leftTitle": "Fragment",
+      "rightTitle": "Element opowiadania",
+      "left": [
+        {
+          "id": "1",
+          "text": "Trzy lata wcześniej, w tej samej bibliotece, znalazłam list bez podpisu. Wtedy jeszcze nie wiedziałam, że ktoś na mnie czeka."
+        },
+        {
+          "id": "2",
+          "text": "– Słyszysz to? – szepnęła Ola.\n– To tylko wiatr – odpowiedziałem, choć wcale nie byłem pewien."
+        },
+        {
+          "id": "3",
+          "text": "Nagle zrozumiałam, że nieznajomy, któremu przez cały dzień ufałam, od początku nas okłamywał."
+        },
+        {
+          "id": "4",
+          "text": "I wtedy pojęłam, że najcenniejszym skarbem z tej wyprawy nie było złoto, lecz przyjaźń, której wcale nie szukałam."
+        },
+        {
+          "id": "5",
+          "text": "Komnata była niska i duszna, a po kamiennych ścianach spływały strużki wody, które w świetle pochodni lśniły jak srebro."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "puenta"
+        },
+        {
+          "id": "B",
+          "text": "opis"
+        },
+        {
+          "id": "C",
+          "text": "dialog"
+        },
+        {
+          "id": "D",
+          "text": "retrospekcja"
+        },
+        {
+          "id": "E",
+          "text": "zwrot akcji"
+        },
+        {
+          "id": "F",
+          "text": "monolog"
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "C",
+        "3": "E",
+        "4": "A",
+        "5": "B"
+      },
+      "explanation": "Fragment 1. przenosi akcję w przeszłość (*trzy lata wcześniej*) – to retrospekcja. W 2. rozmawiają dwie postacie – dialog. W 3. nagłe odkrycie odwraca bieg zdarzeń – zwrot akcji. Fragment 4. zamyka historię refleksją, która nadaje jej sens – puenta. W 5. przedstawiono wygląd miejsca – opis. Monologu, czyli dłuższej wypowiedzi jednej postaci, tu nie ma.",
+      "difficulty": 2,
+      "tags": [
+        "elementy-tworcze",
+        "opowiadanie"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-056",
+      "type": "true_false",
+      "subtopic": "elementy-opowiadania",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Aby otrzymać 5 punktów za elementy twórcze, trzeba funkcjonalnie wykorzystać co najmniej 6 z 10 elementów opowiadania.",
+          "answer": true
+        },
+        {
+          "text": "Szczegółowe streszczenie przygód bohatera lektury to twórcze wykorzystanie jej treści.",
+          "answer": false
+        },
+        {
+          "text": "Dialog w opowiadaniu jest funkcjonalny, gdy posuwa akcję naprzód lub charakteryzuje postacie.",
+          "answer": true
+        }
+      ],
+      "explanation": "Kryterium CKE na 5 punktów wymaga urozmaiconej fabuły i co najmniej sześciu funkcjonalnie użytych elementów. Streszczenie to wykorzystanie odtwórcze; twórcze polega na tym, że bohater lektury działa w nowej sytuacji zgodnie ze swoim charakterem. Element jest funkcjonalny, gdy coś w historii robi – samo wstawienie dwóch kwestii dialogu nie wystarczy.",
+      "difficulty": 1,
+      "tags": [
+        "kryteria-oceny",
+        "opowiadanie"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-057",
+      "type": "ordering",
+      "subtopic": "elementy-opowiadania",
+      "prompt": "Uporządkuj wydarzenia opowiadania o spotkaniu z bohaterem *Hobbita* tak, aby tworzyły kompozycję: zawiązanie akcji, rozwój akcji, punkt kulminacyjny, rozwiązanie akcji, puenta.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Kasia wpada na pomysł, by – jak niegdyś Bilbo w rozmowie z Gollumem – zaproponować stworowi konkurs zagadek."
+        },
+        {
+          "id": "b",
+          "text": "Gdy wraca do biblioteki, w kieszeni wciąż ma mapę – tym razem z dopiskiem *Dziękuję, B.B.*"
+        },
+        {
+          "id": "c",
+          "text": "W szkolnej bibliotece Kasia znajduje starą mapę z podpisem *B. Baggins* i nagle przenosi się do Śródziemia."
+        },
+        {
+          "id": "d",
+          "text": "W jaskini, w której zgubili drogę, gaśnie ostatnia pochodnia, a w ciemności rozlega się syk."
+        },
+        {
+          "id": "e",
+          "text": "Razem z Bilbem wędruje przez góry, szukając drogi powrotnej do jego norki."
+        }
+      ],
+      "answer": [
+        "c",
+        "e",
+        "d",
+        "a",
+        "b"
+      ],
+      "explanation": "Zawiązanie akcji to znalezienie mapy (c), rozwój – wspólna wędrówka (e), punkt kulminacyjny – moment największego napięcia w ciemnej jaskini (d). Rozwiązanie przynosi pomysł Kasi (a), który twórczo wykorzystuje znajomość lektury: w *Hobbicie* Bilbo rzeczywiście wygrywa z Gollumem konkurs zagadek. Puenta (b) zamyka historię zaskakującym szczegółem.",
+      "difficulty": 2,
+      "tags": [
+        "kompozycja-opowiadania",
+        "tworcze-wykorzystanie-lektury"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-058",
+      "type": "ordering",
+      "subtopic": "elementy-opowiadania",
+      "prompt": "Narrator nie opowiada zdarzeń w kolejności, w jakiej się wydarzyły. Uporządkuj zdarzenia **chronologicznie** – od najwcześniejszego do najpóźniejszego.",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Fragment opowiadania",
+        "text": "Gdy Ola otworzyła drzwi strychu, od razu poznała zapach dziadkowej fajki. Przypomniała sobie, jak przed laty dziadek pokazał jej tu stary kufer i powiedział, że kiedyś odkryje jego tajemnicę. Teraz wreszcie odważyła się podnieść wieko. Na dnie leżał zeszyt, a w nim mapa okolicy – ta sama, którą dziadek narysował, gdy był w jej wieku."
+      },
+      "items": [
+        {
+          "id": "a",
+          "text": "Ola podnosi wieko kufra."
+        },
+        {
+          "id": "b",
+          "text": "Dziadek jako nastolatek rysuje mapę okolicy."
+        },
+        {
+          "id": "c",
+          "text": "Dziadek pokazuje Oli kufer na strychu."
+        },
+        {
+          "id": "d",
+          "text": "Ola znajduje w zeszycie mapę."
+        },
+        {
+          "id": "e",
+          "text": "Ola wchodzi na strych i czuje zapach fajki."
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "e",
+        "a",
+        "d"
+      ],
+      "explanation": "Najwcześniejsze jest zdarzenie, o którym dowiadujemy się na końcu: dziadek narysował mapę, gdy był w wieku Oli. Później, *przed laty*, pokazał wnuczce kufer – to retrospekcja, czyli przywołanie przeszłości w środku opowieści. Teraźniejsza akcja toczy się w kolejności: wejście na strych, podniesienie wieka, znalezienie mapy. Retrospekcja pozwala budować napięcie i odsłaniać tajemnice stopniowo.",
+      "difficulty": 3,
+      "tags": [
+        "retrospekcja",
+        "chronologia"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-059",
+      "type": "open_answer",
+      "subtopic": "elementy-opowiadania",
+      "prompt": "Napisz fragment opowiadania (5–7 zdań), w którym Mały Książę pojawia się w Twojej szkole. Sytuacja ma być nowa (nie może powtarzać zdarzeń z utworu), ale zachowanie i słowa bohatera muszą być zgodne z tym, co wiesz o nim z lektury. Użyj dialogu.",
+      "modelAnswer": "Na lekcji matematyki drzwi skrzypnęły i do klasy wszedł jasnowłosy chłopiec w długim płaszczu. Przez chwilę przyglądał się tablicy pełnej liczb, a potem podszedł prosto do mnie.\n\n– Po co dorośli liczą tyle rzeczy? – zapytał.\n– Żeby wiedzieć, ile czego mają – odpowiedziałam szeptem.\n– A czy wiedzą, które z nich są najważniejsze?\n\nNie umiałam odpowiedzieć, a on czekał cierpliwie, bo nigdy nie rezygnował z pytania, które raz zadał. Dopiero po dzwonku zrozumiałam, że pytał o coś, czego nie da się policzyć.",
+      "rubric": [
+        {
+          "text": "Bohater działa w nowej sytuacji, której nie ma w lekturze – nie streściłam zdarzeń z utworu.",
+          "points": 1
+        },
+        {
+          "text": "Zachowanie lub słowa bohatera są zgodne z jego cechami z lektury (np. dociekliwość, niezrozumienie dorosłych, przywiązanie do róży, patrzenie sercem).",
+          "points": 1
+        },
+        {
+          "text": "Użyłam dialogu, który coś wnosi do historii (charakteryzuje bohatera lub posuwa akcję), i zapisałam go poprawnie – każda kwestia od nowego wiersza, z półpauzą.",
+          "points": 1
+        }
+      ],
+      "minWords": 60,
+      "explanation": "Twórcze wykorzystanie lektury polega na przeniesieniu bohatera w nowe okoliczności przy zachowaniu jego charakteru. W *Małym Księciu* narrator podkreśla, że chłopiec nigdy nie rezygnował z zadanego pytania, a dorośli w jego oczach zbyt mocno przywiązują wagę do liczb. Wystarczy jedna trafna cecha pokazana w działaniu – to cenniejsze niż wyliczanie przygód z książki.",
+      "difficulty": 3,
+      "tags": [
+        "tworcze-wykorzystanie-lektury",
+        "dialog"
+      ],
+      "lektury": [
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "tworzenie-wypowiedzi-060",
+      "type": "flashcard",
+      "subtopic": "elementy-opowiadania",
+      "prompt": "Jakie są elementy opowiadania twórczego brane pod uwagę w kryterium elementów twórczych?",
+      "back": "opis, charakterystyka bohatera, czas akcji, miejsce akcji, zwrot akcji, puenta, punkt kulminacyjny, dialog, monolog, retrospekcja.\n\n> 5 pkt: co najmniej **6 z 10**, użytych funkcjonalnie, urozmaicona fabuła i twórcze wykorzystanie lektury.",
+      "difficulty": 1,
+      "tags": [
+        "elementy-tworcze"
+      ]
+    }
+  ]
+}

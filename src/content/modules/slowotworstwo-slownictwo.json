@@ -1,0 +1,2833 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "slowotworstwo-slownictwo",
+  "title": "Słowotwórstwo, słownictwo i style",
+  "description": "Budowa i pochodzenie wyrazów, frazeologia, znaczenie i zróżnicowanie słownictwa, style, kultura języka, fonetyka i słowniki – z naciskiem na zadania w formacie CKE.",
+  "area": "jezykowe",
+  "order": 4,
+  "subtopics": [
+    {
+      "id": "wyraz-podstawowy-i-pochodny",
+      "title": "Wyraz podstawowy i pochodny"
+    },
+    {
+      "id": "rodzaje-i-funkcje-formantow",
+      "title": "Formanty i ich funkcje"
+    },
+    {
+      "id": "rodzina-wyrazow",
+      "title": "Rodzina wyrazów"
+    },
+    {
+      "id": "wyrazy-zlozone",
+      "title": "Wyrazy złożone"
+    },
+    {
+      "id": "frazeologizmy",
+      "title": "Związki frazeologiczne i przysłowia"
+    },
+    {
+      "id": "znaczenie-wyrazow",
+      "title": "Znaczenie wyrazów"
+    },
+    {
+      "id": "zroznicowanie-slownictwa",
+      "title": "Zróżnicowanie słownictwa"
+    },
+    {
+      "id": "style-jezykowe",
+      "title": "Style i odmiany języka"
+    },
+    {
+      "id": "kultura-jezyka",
+      "title": "Norma, błąd, grzeczność językowa"
+    },
+    {
+      "id": "fonetyka-i-akcent",
+      "title": "Głoska, sylaba, akcent"
+    },
+    {
+      "id": "slowniki",
+      "title": "Słowniki"
+    }
+  ],
+  "theory": [
+    {
+      "id": "slowotworstwo-slownictwo-t01",
+      "subtopic": "wyraz-podstawowy-i-pochodny",
+      "title": "Wyraz podstawowy, pochodny i definicja słowotwórcza",
+      "body": "**Wyraz pochodny** powstał od innego wyrazu – **podstawowego** – i da się go objaśnić za jego pomocą. Takie objaśnienie to **definicja słowotwórcza**: *kotek* – „mały kot”, *śpiewak* – „ten, kto śpiewa”, *bezdomny* – „taki, który jest bez domu”.\n\n## Budowa wyrazu pochodnego\n- **temat słowotwórczy** – część wspólna z wyrazem podstawowym: *kot-ek*, *śpiew-ak*;\n- **formant** – cząstka, która tworzy nowy wyraz i nadaje mu znaczenie: *-ek*, *-ak*, *bez-…-ny*.\n\nW temacie często zachodzą **oboczności**, czyli wymiany głosek: *ogród → ogrodnik* (ó : o), *ręka → ręczny* (k : cz), *noga → nóżka* (o : ó, g : ż).\n\n## Łańcuch słowotwórczy\nWyraz pochodny może być podstawą kolejnego: *zły → złość → złościć się → rozzłościć się*. Każde ogniwo tworzymy od **poprzedniego**, a nie od pierwszego wyrazu łańcucha.\n\n> Kierunek ustalamy według znaczenia: podstawowy jest ten wyraz, za pomocą którego objaśnimy drugi – nie ten, który jest krótszy (*biegać → bieg*).",
+      "pitfalls": [
+        "Definicja słowotwórcza musi zawierać wyraz podstawowy: *nauczycielka* – „kobieta, która jest nauczycielem”, a nie „pani, która uczy dzieci”.",
+        "Temat słowotwórczy zapisujemy w postaci, jaką ma w wyrazie pochodnym: w wyrazie *ogrodnik* to *ogrod-*, nie *ogród-*.",
+        "Krótszy wyraz nie zawsze jest podstawowy: *bieg* pochodzi od *biegać*, a *wywóz* od *wywozić*."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t02",
+      "subtopic": "rodzaje-i-funkcje-formantow",
+      "title": "Rodzaje formantów",
+      "body": "Formant to cząstka (albo jej brak), dzięki której z wyrazu podstawowego powstaje nowy wyraz. Wyróżniamy:\n\n- **formant przedrostkowy** (przedrostek) – przed tematem: *prze-pisać*, *pra-dziadek*, *wy-nieść*;\n- **formant przyrostkowy** (przyrostek) – po temacie: *pis-arz*, *dom-ek*, *czyt-elnia*;\n- **formant przedrostkowo-przyrostkowy** – dwie cząstki naraz: *bez-dom-ny* („bez domu”), *bez-sen-ny* („bez snu”), *pod-ziem-ie* („to, co pod ziemią”);\n- **formant zerowy** – nie dodajemy żadnej cząstki, zmienia się tylko zakończenie, zwykle przy rzeczownikach od czasowników: *bieg* (← *biegać*), *wywóz* (← *wywozić*), *przewóz* (← *przewozić*);\n- **wrostek** – cząstka łącząca człony wyrazu złożonego: *gwiazd-o-zbiór*, *wod-o-spad*, *zlew-o-zmywak*.\n\n> Jak rozpoznać formant przedrostkowo-przyrostkowy? Sprawdź, czy istnieje wyraz z samym przedrostkiem albo z samym przyrostkiem. Nie ma wyrazów *domny* ani *bezdom*, więc w wyrazie *bezdomny* obie cząstki działają razem.",
+      "pitfalls": [
+        "Końcówka fleksyjna nie jest formantem: *kotka* (dopełniacz od *kotek*) to ta sama forma wyrazu, a *kotka* („samica kota”) to inny wyraz pochodny.",
+        "Formant zerowy nie znaczy „brak słowotwórstwa” – *bieg* jest wyrazem pochodnym."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t03",
+      "subtopic": "rodzaje-i-funkcje-formantow",
+      "title": "Funkcje formantów",
+      "body": "Formant nadaje wyrazowi pochodnemu określone znaczenie, czyli pełni **funkcję**.\n\n| Funkcja | Przykłady |\n|---|---|\n| wykonawca czynności | *piekarz, kopacz, sprzedawca, śpiewak, nauczyciel* |\n| narzędzie, urządzenie | *pisak, otwieracz, kosiarka* |\n| miejsce | *czytelnia, pływalnia, ognisko* |\n| cecha | *mądrość, głupota, męstwo* |\n| czynność | *czytanie, pływanie, picie* |\n| zdrobnienie | *domek, nożyk, rączka* |\n| zgrubienie | *psisko, domisko, chłopisko* |\n| nazwa żeńska | *sąsiadka, mistrzyni, nauczycielka* |\n| mieszkaniec regionu | *Mazowszanin, Podhalanin* |\n\n## Ta sama czy inna funkcja?\nTo samo brzmienie formantu nie gwarantuje tej samej funkcji: *-ak* w wyrazie *śpiewak* tworzy nazwę wykonawcy, a w wyrazie *pisak* – nazwę narzędzia. Podobnie *-isko*: *ognisko* (miejsce) i *psisko* (zgrubienie). Odwrotnie: różne formanty mogą pełnić tę samą funkcję – *domek* i *kwiatuszek* to zdrobnienia.\n\n> Funkcję ustalisz najpewniej, układając definicję słowotwórczą: „ten, kto…”, „to, czym się…”, „miejsce, gdzie…”, „mały…”, „duży, brzydki…”.",
+      "pitfalls": [
+        "Na egzaminie CKE (2026) pytano, czy formanty w dwóch wyrazach pełnią tę samą funkcję. Porównuj znaczenia, a nie wygląd cząstek.",
+        "Zgrubienie często wyraża też lekceważenie lub niechęć, a zdrobnienie – czułość: funkcja formantu wiąże się z nacechowaniem wyrazu."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t04",
+      "subtopic": "rodzina-wyrazow",
+      "title": "Rodzina wyrazów i rdzeń",
+      "body": "**Rodzina wyrazów** to wszystkie wyrazy pochodzące od wspólnego przodka, połączone **znaczeniem** i wspólnym **rdzeniem**. Rdzeń to cząstka powtarzająca się we wszystkich wyrazach rodziny. Członkowie rodziny to **wyrazy pokrewne**; mogą być różnymi częściami mowy.\n\n> *las, lasek, leśny, leśnik, leśniczówka, zalesić* – rdzeń *las-* / *leś-* / *les-*\n\n## Oboczności w rdzeniu\nRdzeń może mieć różne postacie: *ręka – rączka – ręczny* (ę : ą, k : cz), *wieźć – wiozę – wozić – wóz* (e : o : ó), *pies – psa – psina* (e : brak e). Różny wygląd nie przekreśla pokrewieństwa.\n\n## Pozorne pokrewieństwo\nPodobny kształt nie wystarczy. Wyrazy pokrewne muszą być powiązane znaczeniem i pochodzeniem:\n- *woda* i *wódz* – *wódz* pochodzi od *wodzić* („prowadzić”), więc należy do rodziny *dowodzić*, *przewodnik*;\n- *góra* i *ogórek* – *ogórek* to wyraz zapożyczony, z górą nie ma nic wspólnego;\n- *kot* i *kotlina* – *kotlina* („dolina w kształcie kotła”) pochodzi od *kocioł*;\n- *las* i *lis* – zupełnie inne wyrazy.\n\nZ kolei *powódź* (dawniej: „wylew wód”) należy do rodziny wyrazu *woda*, choć na pierwszy rzut oka bardziej przypomina *wódz*.",
+      "pitfalls": [
+        "Sprawdzaj pokrewieństwo przez znaczenie: jeśli nie da się objaśnić jednego wyrazu za pomocą drugiego (lub wspólnego przodka), wyrazy nie są pokrewne.",
+        "Wyrazy pokrewne nie muszą być tą samą częścią mowy: *ręka*, *ręczny*, *ręcznie* to jedna rodzina."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t05",
+      "subtopic": "wyrazy-zlozone",
+      "title": "Wyrazy złożone i ich pisownia",
+      "body": "Wyraz złożony powstaje z co najmniej dwóch wyrazów podstawowych.\n\n- **Złożenie** – człony połączone wrostkiem (najczęściej *-o-*, także *-i-*, *-y-*): *gwiazdozbiór, wodospad, językoznawca, długopis*.\n- **Zrost** – człony zrośnięte bez wrostka, zachowujące swoją postać: *Wielkanoc, dobranoc, Białystok*.\n- **Zestawienie** – kilka osobno pisanych wyrazów o jednym, stałym znaczeniu: *maszyna do szycia, kolej linowa, wieczne pióro*.\n\n## Przymiotniki złożone: łącznie czy z łącznikiem?\n- **Z łącznikiem**, gdy człony są **równorzędne** (można je połączyć spójnikiem *i*): *biało-czerwony* (biały i czerwony), *polsko-niemiecki*, *naukowo-techniczny*, *fizyczno-chemiczny*.\n- **Łącznie**, gdy pierwszy człon **określa** drugi: *jasnoniebieski* (niebieski w jasnym odcieniu), *ciemnozielony*, *staropolski*, a także przymiotniki od nazw dwuwyrazowych: *wschodnioeuropejski* (← Europa Wschodnia), *środkowoeuropejski*.\n\n> Test: czy da się powiedzieć „i taki, i taki”? Flaga biało-czerwona jest i biała, i czerwona – łącznik. Sweter jasnoniebieski nie jest „jasny i niebieski”, tylko niebieski w jasnym odcieniu – pisownia łączna.",
+      "pitfalls": [
+        "Zestawienie zapisujemy w kilku słowach, ale traktujemy je jako jedną jednostkę słownikową.",
+        "Pierwszy człon przymiotnika złożonego z łącznikiem ma zwykle zakończenie *-o*: *polsko-*, *biało-*, *naukowo-*."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t06",
+      "subtopic": "frazeologizmy",
+      "title": "Związki frazeologiczne, przysłowia i błędy frazeologiczne",
+      "body": "**Związek frazeologiczny** to utrwalone połączenie wyrazów, którego znaczenie zwykle nie wynika ze znaczeń jego składników: *mieć muchy w nosie* to „być w złym humorze”, a nie mieć owady w nosie.\n\n## Rodzaje\n- **wyrażenie** – ośrodkiem jest rzeczownik lub przymiotnik, brak czasownika: *biały kruk, kość niezgody*;\n- **zwrot** – ośrodkiem jest czasownik: *wziąć nogi za pas, owijać w bawełnę*;\n- **fraza** – ma postać zdania: *Klamka zapadła*, *Kamień spadł mi z serca*.\n\n**Przysłowie** to krótkie zdanie wyrażające ogólną prawdę lub radę: *Mądry Polak po szkodzie*, *Kto pod kim dołki kopie, ten sam w nie wpada*.\n\n## Błędy frazeologiczne\n- **wymiana składnika**: *łączyć koniec z końcem* zamiast *wiązać koniec z końcem*, *dolewać oleju do ognia* zamiast *oliwy*;\n- **kontaminacja**, czyli skrzyżowanie dwóch związków: *odnieść porażkę* (z *odnieść sukces* + *ponieść porażkę*), *w każdym bądź razie* (z *w każdym razie* + *bądź co bądź*);\n- **użycie w niewłaściwym znaczeniu**: *Był piętą Achillesa drużyny* o najlepszym zawodniku.",
+      "pitfalls": [
+        "Poprawnie: *odnieść sukces, zwycięstwo*, ale *ponieść porażkę, klęskę*.",
+        "Frazeologizm w wypracowaniu poszerza zakres środków językowych (kryterium „język”), ale tylko wtedy, gdy jest użyty bezbłędnie."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t07",
+      "subtopic": "frazeologizmy",
+      "title": "Frazeologizmy mitologiczne i biblijne",
+      "body": "Wiele frazeologizmów pochodzi z mitologii greckiej i Biblii. Warto znać ich źródło – na egzaminie mogą łączyć zadanie językowe z kontekstem kulturowym.\n\n| Frazeologizm | Znaczenie | Źródło |\n|---|---|---|\n| *syzyfowa praca* | praca ciężka i daremna | mit o Syzyfie |\n| *puszka Pandory* | źródło wielu nieszczęść | mit o Pandorze |\n| *nić Ariadny* | sposób wyjścia z trudnej sytuacji | mit o Tezeuszu |\n| *pięta Achillesa* | czyjś słaby punkt | mit o Achillesie |\n| *stajnia Augiasza* | miejsce bardzo zaniedbane | prace Heraklesa |\n| *syn marnotrawny* | ktoś, kto wraca skruszony po latach | przypowieść |\n| *wieża Babel* | zamęt, pomieszanie języków | Księga Rodzaju |\n| *hiobowe wieści* | tragiczne wiadomości | Księga Hioba |\n| *salomonowy wyrok* | mądre, sprawiedliwe rozstrzygnięcie | historia króla Salomona |\n| *niewierny Tomasz* | ktoś, kto uwierzy dopiero, gdy zobaczy | Ewangelia |\n\n> *Syzyfowe prace* Stefana Żeromskiego to tytuł nawiązujący do mitu: rusyfikacja polskiej młodzieży okazuje się wysiłkiem daremnym.",
+      "pitfalls": [
+        "*Hiobowe wieści* to zawsze wiadomości złe – nie można cieszyć się z hiobowej wieści.",
+        "*Stajnia Augiasza* oznacza nieporządek, nie lśniącą czystość (Herakles musiał ją dopiero wysprzątać)."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t08",
+      "subtopic": "znaczenie-wyrazow",
+      "title": "Synonimy, antonimy, homonimy, wyrazy wieloznaczne",
+      "body": "- **Synonimy** (wyrazy bliskoznaczne) mają podobne znaczenie, ale często różnią się odcieniem lub nacechowaniem: *oszczędny* (pochwała) – *skąpy* (nagana), *wytrwały* (zaleta) – *uparty* (zwykle wada).\n- **Antonimy** mają znaczenie przeciwne: *hojny – skąpy*, *odważny – tchórzliwy*, *przyjaciel – wróg*.\n- **Wyraz wieloznaczny** ma kilka znaczeń, które łączy jakieś podobieństwo: *zebra* (zwierzę i przejście dla pieszych – podobne pasy), *korona* (drzewa, króla), *ucho* (człowieka, igły, dzbanka).\n- **Homonimy** brzmią (i zwykle wyglądają) tak samo, ale ich znaczenia nic nie łączy, bo mają różne pochodzenie: *bal* („zabawa taneczna” i „gruby kloc drewna”), *lama* („zwierzę” i „mnich buddyjski”).\n\n## Znaczenie dosłowne i przenośne\nWyraz użyty **dosłownie** nazywa to, co zwykle: *korzenie drzewa*. Użyty **przenośnie** przenosi znaczenie na inną dziedzinę na zasadzie podobieństwa: *rodzinne korzenie* („pochodzenie”).\n\n> Test na homonimię: czy umiesz wskazać, co łączy oba znaczenia? Jeśli tak – to raczej jeden wyraz wieloznaczny.",
+      "pitfalls": [
+        "Najczęstszy błąd: uznanie wyrazu wieloznacznego (np. *zebra*, *ucho*) za homonim.",
+        "Synonimy rzadko są całkowicie wymienne – w wypracowaniu wybieraj ten, który ma odpowiednie nacechowanie."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t09",
+      "subtopic": "znaczenie-wyrazow",
+      "title": "Treść i zakres znaczeniowy wyrazu",
+      "body": "**Treść** wyrazu to zbiór cech, które musi mieć desygnat (rzecz, osoba, zjawisko), żeby można go było tym wyrazem nazwać. **Zakres** to zbiór wszystkich desygnatów, które dany wyraz obejmuje.\n\n## Zależność odwrotna\nIm **bogatsza treść**, tym **węższy zakres** – i odwrotnie.\n\n| Wyraz | Treść | Zakres |\n|---|---|---|\n| *pojazd* | najuboższa (służy do przewożenia) | najszerszy |\n| *samochód* | + ma silnik, porusza się po drogach | węższy |\n| *samochód osobowy* | + przewozi niewiele osób | jeszcze węższy |\n| *kabriolet* | + ma składany dach | najwęższy |\n\nKażdy kabriolet jest samochodem osobowym, ale nie każdy samochód osobowy jest kabrioletem.\n\n> Zastosowanie w wypracowaniu: wyraz o szerokim zakresie (*pojazd*, *utwór*) pozwala uniknąć powtórzeń, a wyraz o bogatej treści (*tren*, *ballada*) sprawia, że wypowiedź jest precyzyjna.",
+      "pitfalls": [
+        "Nie myl zakresu z długością wyrazu ani z liczbą jego znaczeń – chodzi o liczbę obiektów, które wyraz obejmuje."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t10",
+      "subtopic": "zroznicowanie-slownictwa",
+      "title": "Archaizmy, neologizmy, kolokwializmy, terminy",
+      "body": "Słownictwo **ogólnonarodowe** rozumie każdy użytkownik polszczyzny. Obok niego istnieje słownictwo o **ograniczonym zasięgu**.\n\n- **Archaizmy** – wyrazy lub formy dawne, dziś nieużywane. Rodzaje: **leksykalne** (cały wyraz: *azali* – „czy”, *waszmość* – skrót od „wasza miłość”, częste w *Zemście*), **fonetyczne** (inne brzmienie: *wszytko* – „wszystko”), **fleksyjne** (dawna odmiana), **znaczeniowe** (wyraz istnieje, ale znaczy dziś coś innego). **Historyzmy** to nazwy rzeczy, które zniknęły: *kontusz, karabela* (*Pan Tadeusz*).\n- **Neologizmy** – wyrazy nowe: **słowotwórcze** (utworzone z polskich cząstek), **znaczeniowe** (stary wyraz, nowe znaczenie: *mysz* komputerowa), zapożyczenia, a także **artystyczne** – tworzone przez pisarzy.\n- **Kolokwializmy** – wyrazy potoczne: *kasa, spoko, ogarnąć, fajny*. Na miejscu w rozmowie z kolegą, błędem w rozprawce.\n- **Terminy** – wyrazy specjalistyczne o ścisłym znaczeniu: *fotosynteza, orzeczenie, epopeja*.\n\n## Funkcje w tekście\nArchaizmy i historyzmy budują **koloryt epoki** (stylizacja), neologizmy artystyczne zaskakują i kreują świat, kolokwializmy oddają swobodę mowy lub charakteryzują postać.",
+      "pitfalls": [
+        "Archaizm to nie to samo co historyzm: *waszmość* ma współczesny odpowiednik (*pan*), a *kontusz* nie – bo nie ma już takiego stroju."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t11",
+      "subtopic": "zroznicowanie-slownictwa",
+      "title": "Wyrazy rodzime i zapożyczone, słownictwo wartościujące",
+      "body": "**Wyrazy rodzime** należą do polszczyzny od najdawniejszych czasów (*matka, dom, woda*). **Zapożyczenia** przyszły z innych języków:\n\n| Język | Przykłady |\n|---|---|\n| łacina | *szkoła, kolega, dyrektor* |\n| niemiecki | *dach, ratusz, szlafrok, kartofel* |\n| francuski | *plaża, fotel, parasol, szofer* |\n| włoski | *pomidor, kalafior* |\n| angielski | *weekend, komputer, lider* |\n\nZapożyczenia są potrzebne, gdy nazywają coś nowego. Zbędne są wtedy, gdy wypierają dobre polskie słowa tylko dla mody.\n\n## Słownictwo neutralne i wartościujące\nWyrazy **neutralne** tylko nazywają (*dom, dziennikarz*). Wyrazy **wartościujące** wyrażają ocenę: **pozytywną** (*domek, przytulny, bohater*) lub **negatywną** (*rudera, pismak, tchórz*). Nacechowanie bywa wyrażane formantem (zdrobnienie, zgrubienie) albo samym znaczeniem wyrazu.\n\n> W tekście publicystycznym i w przemówieniu słownictwo wartościujące służy perswazji – zauważ je, gdy pytanie dotyczy postawy autora.",
+      "pitfalls": [
+        "Wyrazy wartościujące w rozprawce są dopuszczalne, ale ocena musi wynikać z argumentów, a nie z samych epitetów."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t12",
+      "subtopic": "style-jezykowe",
+      "title": "Style funkcjonalne i odmiany polszczyzny",
+      "body": "| Styl | Gdzie? | Cechy |\n|---|---|---|\n| potoczny | rozmowy, wiadomości do znajomych | swoboda, kolokwializmy, emocje, skróty |\n| urzędowy | podanie, ogłoszenie, regulamin | schematyczne formuły, bezosobowość, precyzja |\n| naukowy | podręcznik, artykuł naukowy | terminy, definicje, logiczny wywód, brak emocji |\n| publicystyczny | felieton, artykuł, reportaż | informacja + ocena, perswazja, pytania retoryczne |\n| artystyczny | literatura piękna | obrazowość, środki stylistyczne, różne style wplecione w tekst |\n\n## Odmiany\n- **mówiona i pisana**: mowa zawiera powtórzenia, niedokończone zdania, wsparcie gestem i intonacją; pismo jest staranniej uporządkowane;\n- **oficjalna i nieoficjalna**: o wyborze decyduje sytuacja i relacja z odbiorcą, a nie to, czy mówimy, czy piszemy. Przemówienie jest wypowiedzią ustną, ale oficjalną.\n\n## Przeredagowanie na styl oficjalny\n1. Zastąp kolokwializmy wyrazami neutralnymi.\n2. Dodaj formuły grzecznościowe (*Szanowna Pani*, *Z wyrazami szacunku*).\n3. Prośbę wyraź trybem przypuszczającym (*Czy mogłaby Pani…*).\n4. Zachowaj jednolitość – jeden kolokwializm psuje cały tekst.",
+      "pitfalls": [
+        "Błąd stylistyczny to mieszanie stylów, np. kolokwializm w podaniu albo w rozprawce."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t13",
+      "subtopic": "kultura-jezyka",
+      "title": "Norma językowa, błędy i grzeczność",
+      "body": "**Norma wzorcowa** obowiązuje w tekstach starannych i oficjalnych (wypracowanie!). **Norma użytkowa** dopuszcza niektóre formy w swobodnej rozmowie, np. *tą książkę* zamiast wzorcowego *tę książkę*.\n\n## Typy błędów językowych\n- **fleksyjny** – zła forma wyrazu: *poszłem* (→ *poszedłem*), *wziąść* (→ *wziąć*), *bardziej lepszy*;\n- **składniowy** – zła budowa zdania lub związku: *przyglądać się na obraz* (→ *obrazowi*), błędny imiesłowowy równoważnik zdania;\n- **leksykalny** – zły dobór wyrazu: *Dzięki chorobie nie pojechałam* (→ *z powodu*), *bynajmniej* w znaczeniu *przynajmniej*; także **pleonazm**, czyli powtórzenie treści: *cofnąć się do tyłu, w miesiącu maju, kontynuować dalej*;\n- **frazeologiczny** – zniekształcony związek: *odnieść porażkę*;\n- **stylistyczny** – wyraz niepasujący do stylu: *Szanowny Panie Dyrektorze, sorry za spóźnienie*.\n\n## Etykieta językowa\nW wiadomości do nauczyciela zaczynamy od *Dzień dobry* lub *Szanowna Pani*, nie od *Witam* (wita gospodarz gościa), a kończymy *Z wyrazami szacunku* i podpisem. Formy *Pan, Pani* w listach piszemy wielką literą.\n\n## Komunikacja niewerbalna\nGesty, mimika, postawa ciała, kontakt wzrokowy, ton głosu – mogą wzmacniać słowa albo im przeczyć.",
+      "pitfalls": [
+        "*Bynajmniej* znaczy „wcale nie” i wzmacnia przeczenie: *Nie jest to bynajmniej łatwe*.",
+        "W wypracowaniu za język możesz stracić najwięcej punktów: przy 5 i więcej błędach maksimum spada."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t14",
+      "subtopic": "fonetyka-i-akcent",
+      "title": "Głoska, litera, sylaba, upodobnienia, akcent",
+      "body": "**Głoska** to dźwięk, **litera** – znak pisma. Ich liczba bywa różna: dwuznaki (*ch, cz, dz, dź, dż, rz, sz*) oznaczają jedną głoskę, a *i* przed samogłoską często tylko zmiękcza: *chrząszcz* – 9 liter, 5 głosek; *ziarno* – 6 liter, 5 głosek.\n\n**Sylaba** tworzy się wokół samogłoski; ile samogłosek (nie licząc *i* zmiękczającego), tyle sylab: *na-u-czy-ciel* (4).\n\n## Upodobnienia\n- **ubezdźwięcznienie**: *łódka* [łutka], *babka* [bapka], *krzak* [kszak], na końcu wyrazu *chleb* [chlep];\n- **udźwięcznienie**: *prośba* [proźba], *liczba* [lidżba], *także* [tagże].\n\n## Akcent\nReguła: akcent pada na **przedostatnią** sylabę (*kom-PU-ter*).\nWyjątki – trzecia sylaba od końca:\n- 1. i 2. os. l.mn. czasu przeszłego: *zro-BI-li-śmy*;\n- formy trybu przypuszczającego w l.poj. i 3. os. l.mn.: *zro-BI-ła-by*;\n- wyrazy na *-yka, -ika* pochodzenia greckiego i łacińskiego: *ma-te-MA-ty-ka, MU-zy-ka*;\n- liczebniki na *-sta, -set*: *CZTE-ry-sta, SIE-dem-set*.\n\nCzwarta od końca: 1. i 2. os. l.mn. trybu przypuszczającego: *zro-BI-li-by-śmy*.",
+      "pitfalls": [
+        "W normie użytkowej akceptuje się akcent na przedostatniej sylabie w wyrazach typu *matematyka*, ale w zadaniach egzaminacyjnych chodzi o normę wzorcową.",
+        "Litera *i* przed samogłoską zwykle nie tworzy osobnej sylaby: *dziew-czy-na*, nie *dzi-ew-czy-na*."
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-t15",
+      "subtopic": "slowniki",
+      "title": "Który słownik do czego?",
+      "body": "| Słownik | Do czego służy? |\n|---|---|\n| języka polskiego | znaczenia wyrazów, przykłady użycia, kwalifikatory |\n| ortograficzny | pisownia (łączna, rozdzielna, wielka litera) |\n| poprawnej polszczyzny | poprawne formy i połączenia: *w cudzysłowie*, *tę książkę* |\n| frazeologiczny | znaczenie i użycie związków frazeologicznych |\n| wyrazów obcych | znaczenie i pochodzenie zapożyczeń |\n| wyrazów bliskoznacznych | synonimy – pomoc w unikaniu powtórzeń |\n| terminów literackich | pojęcia z nauki o literaturze: *tren*, *epopeja* |\n\n## Jak czytać hasło?\nHasło zawiera wyraz hasłowy, informacje gramatyczne, **kwalifikatory** (*pot.* – potoczny, *przestarz.* – przestarzały, *książk.* – książkowy, *przen.* – przenośny), definicję i przykłady.\n\n## Definicja jako argument\nNa egzaminie CKE (2026) trzeba było sformułować argument z wykorzystaniem definicji słownikowej. Wybierz z definicji cechę, która wspiera tezę, i powiąż ją z tezą słowami *ponieważ*, *skoro*, *dzięki temu*.\n\n> Teza: *Wytrwałość prowadzi do sukcesu.* Definicja: „dążenie do celu mimo trudności”. Argument: Wytrwały człowiek nie rezygnuje po porażce, dlatego ma szansę osiągnąć cel, który inni porzucili.",
+      "pitfalls": [
+        "Argument nie może tylko powtarzać tezy innymi słowami – musi podawać powód."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "slowotworstwo-slownictwo-001",
+      "type": "single_choice",
+      "subtopic": "wyraz-podstawowy-i-pochodny",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPoprawną definicję słowotwórczą wyrazu *nauczycielka* podano w odpowiedzi",
+      "options": [
+        {
+          "id": "A",
+          "text": "„osoba, która uczy dzieci w szkole”."
+        },
+        {
+          "id": "B",
+          "text": "„kobieta, która uczy”."
+        },
+        {
+          "id": "C",
+          "text": "„kobieta, która jest nauczycielem”."
+        },
+        {
+          "id": "D",
+          "text": "„ta, która naucza”."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Wyrazem podstawowym dla *nauczycielki* jest *nauczyciel*, a formant *-ka* tworzy nazwę żeńską – dlatego definicja słowotwórcza musi zawierać wyraz *nauczyciel*. Odpowiedzi B i D objaśniają wyraz za pomocą czasownika, czyli tak, jakby *nauczycielka* pochodziła bezpośrednio od *uczyć* – tak objaśnia się *nauczyciela*. Odpowiedź A to definicja opisowa (słownikowa), a nie słowotwórcza.",
+      "difficulty": 2,
+      "tags": [
+        "definicja-slowotworcza",
+        "nazwy-zenskie"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-002",
+      "type": "fill_blank",
+      "subtopic": "wyraz-podstawowy-i-pochodny",
+      "prompt": "Wpisz wyraz podstawowy dla każdego z podanych wyrazów pochodnych.",
+      "text": "*ogrodnik* ← {{1}}\n*mroźny* ← {{2}}\n*przedszkolak* ← {{3}}\n*rączka* ← {{4}}",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "ogród"
+          ],
+          "placeholder": "wyraz podstawowy"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "mróz"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "przedszkole"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "ręka"
+          ]
+        }
+      ],
+      "explanation": "*Ogrodnik* to „ten, kto zajmuje się ogrodem” (oboczność ó : o), *mroźny* – „taki, w którym jest mróz” (ó : o, z : ź), *rączka* – „mała ręka” (ę : ą, k : cz). Pułapką jest *przedszkolak*: to „dziecko chodzące do przedszkola”, więc jego wyrazem podstawowym jest *przedszkole*, a nie *szkoła* – *szkoła* to podstawa dopiero dla *przedszkola*.",
+      "difficulty": 2,
+      "tags": [
+        "wyraz-podstawowy",
+        "obocznosci"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-003",
+      "type": "fill_blank",
+      "subtopic": "wyraz-podstawowy-i-pochodny",
+      "prompt": "Podziel wyrazy na temat słowotwórczy i formant. W każdą lukę wpisz jedną cząstkę.",
+      "text": "*ogrodnik*: temat słowotwórczy {{1}}, formant {{2}}\n*bezdomny*: temat słowotwórczy {{3}}, formant przedrostkowo-przyrostkowy {{4}} + {{5}}",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "ogrod-",
+            "ogrod"
+          ],
+          "placeholder": "temat"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "-nik",
+            "nik"
+          ],
+          "placeholder": "formant"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "dom-",
+            "dom"
+          ],
+          "placeholder": "temat"
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "bez-",
+            "bez"
+          ],
+          "placeholder": "przedrostek"
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "-ny",
+            "ny"
+          ],
+          "placeholder": "przyrostek"
+        }
+      ],
+      "explanation": "Temat słowotwórczy zapisujemy w takiej postaci, jaką ma w wyrazie pochodnym: *ogrod-nik*, a nie *ogród-* – w temacie zaszła oboczność ó : o. *Bezdomny* znaczy „taki, który jest bez domu”; nie istnieje ani przymiotnik *domny*, ani wyraz *bezdom*, dlatego formantem są obie cząstki działające razem: *bez-…-ny*.",
+      "difficulty": 3,
+      "tags": [
+        "temat-slowotworczy",
+        "formant-przedrostkowo-przyrostkowy"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-004",
+      "type": "ordering",
+      "subtopic": "wyraz-podstawowy-i-pochodny",
+      "prompt": "Uporządkuj wyrazy tak, aby powstał łańcuch słowotwórczy: od wyrazu podstawowego dla całego ciągu do wyrazu utworzonego jako ostatni.",
+      "answer": [
+        "c",
+        "b",
+        "d",
+        "a"
+      ],
+      "items": [
+        {
+          "id": "a",
+          "text": "*rozzłościć się*"
+        },
+        {
+          "id": "b",
+          "text": "*złość*"
+        },
+        {
+          "id": "c",
+          "text": "*zły*"
+        },
+        {
+          "id": "d",
+          "text": "*złościć się*"
+        }
+      ],
+      "explanation": "Każde ogniwo objaśniamy za pomocą poprzedniego: *złość* to „cecha kogoś, kto jest zły”, *złościć się* – „odczuwać złość”, *rozzłościć się* – „zacząć się złościć, wpaść w złość” (przedrostek *roz-*). Nie można objaśnić *złości* za pomocą *złościć się* – to czasownik powstał od rzeczownika, a nie odwrotnie.",
+      "difficulty": 3,
+      "tags": [
+        "lancuch-slowotworczy"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-005",
+      "type": "true_false",
+      "subtopic": "wyraz-podstawowy-i-pochodny",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Wyraz *bieg* jest wyrazem pochodnym, choć jest krótszy od swojego wyrazu podstawowego *biegać*.",
+          "answer": true
+        },
+        {
+          "text": "W wyrazie *kotek* formantem jest cząstka *-tek*.",
+          "answer": false
+        },
+        {
+          "text": "W wyrazach *noga* i *nóżka* zachodzą oboczności o : ó oraz g : ż.",
+          "answer": true
+        }
+      ],
+      "explanation": "*Bieg* to „czynność biegania” – objaśniamy go za pomocą czasownika, więc to on jest pochodny (formant zerowy). W wyrazie *kotek* temat słowotwórczy to *kot-* (cała część wspólna z wyrazem *kot*), a formant to *-ek*. W parze *noga – nóżka* wymieniają się zarówno samogłoski (o : ó), jak i spółgłoski (g : ż).",
+      "difficulty": 2,
+      "tags": [
+        "formant-zerowy",
+        "obocznosci"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-006",
+      "type": "open_answer",
+      "subtopic": "wyraz-podstawowy-i-pochodny",
+      "prompt": "Kolega twierdzi, że wyrazem podstawowym w parze *bieg – biegać* jest *bieg*, bo jest krótszy. Wyjaśnij, dlaczego nie ma racji. W odpowiedzi podaj definicję słowotwórczą wyrazu pochodnego i nazwij rodzaj formantu, który go utworzył.",
+      "modelAnswer": "Kolega się myli, ponieważ o kierunku pochodzenia decyduje znaczenie, a nie długość wyrazu. *Bieg* to „czynność biegania” – objaśniamy go za pomocą czasownika *biegać*, więc *biegać* jest wyrazem podstawowym, a *bieg* – pochodnym. Wyraz *bieg* utworzono za pomocą formantu zerowego: nie dodano żadnej cząstki, odpadło tylko zakończenie czasownika.",
+      "rubric": [
+        {
+          "text": "Wskazałam, że wyrazem podstawowym jest *biegać*, i podałam definicję słowotwórczą *biegu* z użyciem tego czasownika (np. „czynność biegania”).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, że kierunek pochodzenia ustala się na podstawie znaczenia, i nazwałam formant zerowy.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Inna poprawna definicja: *bieg* – „to, że ktoś biegnie” lub „poruszanie się biegiem”."
+      ],
+      "explanation": "Rzeczowniki nazywające czynności często powstają od czasowników bez dodawania cząstki – to formant zerowy (*bieg, wywóz, przewóz*). Zasada „krótszy znaczy podstawowy” zawodzi właśnie w tych przypadkach, dlatego na egzaminie zawsze układaj definicję słowotwórczą.",
+      "difficulty": 3,
+      "tags": [
+        "formant-zerowy",
+        "definicja-slowotworcza"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-007",
+      "type": "multiple_choice",
+      "subtopic": "wyraz-podstawowy-i-pochodny",
+      "prompt": "W których parach pierwszy wyraz jest wyrazem podstawowym dla drugiego? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*pisać – pisarz*"
+        },
+        {
+          "id": "B",
+          "text": "*rybak – ryba*"
+        },
+        {
+          "id": "C",
+          "text": "*zielony – zieleń*"
+        },
+        {
+          "id": "D",
+          "text": "*nauczyciel – uczyć*"
+        },
+        {
+          "id": "E",
+          "text": "*wybierać – wybór*"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explanation": "*Pisarz* to „ten, kto pisze”, *zieleń* – „to, co zielone; kolor zielony”, *wybór* – „to, że się wybiera” (formant zerowy). W parach B i D kierunek jest odwrotny: *rybak* pochodzi od *ryby* („ten, kto łowi ryby”), a *nauczyciel* od czasownika (*nauczać, uczyć*), więc to drugi wyraz pary jest podstawowy.",
+      "difficulty": 2,
+      "tags": [
+        "wyraz-podstawowy",
+        "kierunek-derywacji"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-008",
+      "type": "true_false",
+      "subtopic": "rodzaje-i-funkcje-formantow",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W wyrazach *pisak* i *śpiewak* formant *-ak* pełni tę samą funkcję.",
+          "answer": false
+        },
+        {
+          "text": "W wyrazach *ognisko* i *psisko* występuje formant *-isko*, ale pełni on w nich różne funkcje.",
+          "answer": true
+        }
+      ],
+      "explanation": "*Pisak* to „to, czym się pisze” – nazwa narzędzia, a *śpiewak* to „ten, kto śpiewa” – nazwa wykonawcy czynności, więc funkcje są różne mimo identycznego formantu. Tak samo jest z *-isko*: *ognisko* to „miejsce, w którym pali się ogień” (nazwa miejsca), a *psisko* – „duży pies” (zgrubienie). Funkcję ustala się na podstawie znaczenia wyrazu, a nie wyglądu formantu.",
+      "difficulty": 2,
+      "tags": [
+        "funkcja-formantu",
+        "ta-sama-funkcja"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 6"
+    },
+    {
+      "id": "slowotworstwo-slownictwo-009",
+      "type": "matching",
+      "subtopic": "rodzaje-i-funkcje-formantow",
+      "prompt": "Każdemu wyrazowi przyporządkuj funkcję, jaką pełni w nim formant. Jedna funkcja nie pasuje do żadnego wyrazu.",
+      "answer": {
+        "1": "B",
+        "2": "F",
+        "3": "D",
+        "4": "A",
+        "5": "C",
+        "6": "E"
+      },
+      "leftTitle": "Wyraz",
+      "rightTitle": "Funkcja formantu",
+      "left": [
+        {
+          "id": "1",
+          "text": "*nożyk*"
+        },
+        {
+          "id": "2",
+          "text": "*chłopisko*"
+        },
+        {
+          "id": "3",
+          "text": "*kosiarka*"
+        },
+        {
+          "id": "4",
+          "text": "*pływalnia*"
+        },
+        {
+          "id": "5",
+          "text": "*mądrość*"
+        },
+        {
+          "id": "6",
+          "text": "*sąsiadka*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "nazwa miejsca"
+        },
+        {
+          "id": "B",
+          "text": "zdrobnienie"
+        },
+        {
+          "id": "C",
+          "text": "nazwa cechy"
+        },
+        {
+          "id": "D",
+          "text": "nazwa narzędzia (urządzenia)"
+        },
+        {
+          "id": "E",
+          "text": "nazwa osoby płci żeńskiej"
+        },
+        {
+          "id": "F",
+          "text": "zgrubienie"
+        },
+        {
+          "id": "G",
+          "text": "nazwa wykonawcy czynności"
+        }
+      ],
+      "explanation": "*Nożyk* – „mały nóż” (zdrobnienie), *chłopisko* – „duży, silny chłop” (zgrubienie), *kosiarka* – „urządzenie, którym się kosi” (narzędzie), *pływalnia* – „miejsce, gdzie się pływa”, *mądrość* – „cecha kogoś mądrego”, *sąsiadka* – „kobieta, która jest sąsiadem”. Nazwa wykonawcy czynności kusi przy *kosiarce*, ale współcześnie to nazwa maszyny, nie osoby.",
+      "difficulty": 2,
+      "tags": [
+        "funkcja-formantu",
+        "kategorie-slowotworcze"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-010",
+      "type": "multiple_choice",
+      "subtopic": "rodzaje-i-funkcje-formantow",
+      "prompt": "Które wyrazy utworzono wyłącznie za pomocą formantu przedrostkowego? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*przepisać*"
+        },
+        {
+          "id": "B",
+          "text": "*bezsenny*"
+        },
+        {
+          "id": "C",
+          "text": "*pradziadek*"
+        },
+        {
+          "id": "D",
+          "text": "*bezdomny*"
+        },
+        {
+          "id": "E",
+          "text": "*wynieść*"
+        },
+        {
+          "id": "F",
+          "text": "*czytelnik*"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explanation": "*Prze-pisać*, *pra-dziadek* i *wy-nieść* powstały przez dodanie samego przedrostka do istniejącego wyrazu (*pisać, dziadek, nieść*). *Bezsenny* („bez snu”) i *bezdomny* („bez domu”) mają formanty przedrostkowo-przyrostkowe *bez-…-ny* – przedrostek i przyrostek dodano jednocześnie, bo nie istnieją wyrazy *senny* w znaczeniu „bez snu” ani *domny*. *Czytelnik* ma formant przyrostkowy *-elnik*.",
+      "difficulty": 2,
+      "tags": [
+        "rodzaje-formantow",
+        "przedrostek"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-011",
+      "type": "single_choice",
+      "subtopic": "rodzaje-i-funkcje-formantow",
+      "prompt": "W którym szeregu wszystkie wyrazy są nazwami wykonawców czynności?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*pisak, kopacz, nadawca, piekarz*"
+        },
+        {
+          "id": "B",
+          "text": "*pływak, sprzedawca, nauczyciel, kosiarz*"
+        },
+        {
+          "id": "C",
+          "text": "*czytelnia, obrońca, kierowca, malarz*"
+        },
+        {
+          "id": "D",
+          "text": "*otwieracz, śpiewak, badacz, tancerz*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "W szeregu B każdy wyraz można objaśnić formułą „ten, kto…”: pływa, sprzedaje, uczy, kosi. W pozostałych szeregach ukryto po jednym wyrazie o innej funkcji: *pisak* i *otwieracz* to nazwy narzędzi (choć mają te same formanty co *śpiewak* i *kopacz*), a *czytelnia* to nazwa miejsca.",
+      "difficulty": 2,
+      "tags": [
+        "nazwy-wykonawcow",
+        "funkcja-formantu"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-012",
+      "type": "fill_blank",
+      "subtopic": "rodzaje-i-funkcje-formantow",
+      "prompt": "Od podanych wyrazów utwórz wyrazy pochodne o wskazanej funkcji. W każdą lukę wpisz jeden wyraz.",
+      "text": "*mistrz* → nazwa osoby płci żeńskiej: {{1}}\n*Podhale* → nazwa mieszkańca regionu (mężczyzny): {{2}}\n*czytać* → nazwa miejsca: {{3}}\n*szczery* → nazwa cechy: {{4}}",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "mistrzyni"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "Podhalanin"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "czytelnia"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "szczerość"
+          ]
+        }
+      ],
+      "explanation": "Nazwy żeńskie tworzą formanty *-ka*, *-ini*, *-yni*: od *mistrza* – *mistrzyni*. Nazwy mieszkańców regionów często mają formant *-anin* (*Podhalanin*, *Mazowszanin*) i zawsze pisze się je wielką literą. Formanty *-alnia/-elnia* tworzą nazwy miejsc (*czytelnia* – „miejsce, gdzie się czyta”), a *-ość* – nazwy cech (*szczerość*).",
+      "difficulty": 2,
+      "tags": [
+        "tworzenie-wyrazow",
+        "funkcja-formantu"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-013",
+      "type": "single_choice",
+      "subtopic": "rodzaje-i-funkcje-formantow",
+      "prompt": "W którym wyrazie formant pełni inną funkcję niż w pozostałych?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*kopacz*"
+        },
+        {
+          "id": "B",
+          "text": "*badacz*"
+        },
+        {
+          "id": "C",
+          "text": "*słuchacz*"
+        },
+        {
+          "id": "D",
+          "text": "*otwieracz*"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Wszystkie wyrazy mają ten sam formant *-acz*, ale *otwieracz* to „to, czym się otwiera” – nazwa narzędzia. *Kopacz*, *badacz* i *słuchacz* to „ten, kto kopie / bada / słucha”, czyli nazwy wykonawców czynności. To typowa pułapka: identyczny formant nie oznacza identycznej funkcji.",
+      "difficulty": 2,
+      "tags": [
+        "funkcja-formantu",
+        "ta-sama-funkcja"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-014",
+      "type": "single_choice",
+      "subtopic": "rodzaje-i-funkcje-formantow",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nZa pomocą formantu zerowego utworzono wyraz",
+      "options": [
+        {
+          "id": "A",
+          "text": "*wywóz*."
+        },
+        {
+          "id": "B",
+          "text": "*wózek*."
+        },
+        {
+          "id": "C",
+          "text": "*przewoźnik*."
+        },
+        {
+          "id": "D",
+          "text": "*wozownia*."
+        }
+      ],
+      "answer": "A",
+      "explanation": "*Wywóz* to „czynność wywożenia” – powstał od czasownika *wywozić* bez dodania żadnej cząstki, odpadło tylko zakończenie czasownika (formant zerowy). Pozostałe wyrazy mają widoczne przyrostki: *wóz-ek* (zdrobnienie), *przewoź-nik* (wykonawca czynności), *woz-ownia* (miejsce). Przedrostek *wy-* w *wywozie* nie jest formantem tego rzeczownika – był już w czasowniku *wywozić*.",
+      "difficulty": 3,
+      "tags": [
+        "formant-zerowy"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-015",
+      "type": "open_answer",
+      "subtopic": "rodzaje-i-funkcje-formantow",
+      "prompt": "Przeczytaj zdania.\n\n*Mieszkali w przytulnym domku na skraju lasu.*\n*Wynajęli jakieś ponure, zimne domisko.*\n\nNazwij funkcje formantów w wyrazach *domek* i *domisko*. Następnie wyjaśnij, jak te wyrazy wpływają na emocjonalne zabarwienie zdań.",
+      "modelAnswer": "W wyrazie *domek* formant *-ek* tworzy zdrobnienie, a w wyrazie *domisko* formant *-isko* tworzy zgrubienie. Zdrobnienie wyraża sympatię i ciepło – razem z epitetem *przytulny* buduje obraz miłego miejsca. Zgrubienie podkreśla, że dom jest duży i nieprzyjazny, wyraża niechęć mówiącego, co wzmacniają epitety *ponure* i *zimne*.",
+      "rubric": [
+        {
+          "text": "Nazwałam funkcje: *domek* – zdrobnienie, *domisko* – zgrubienie.",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, że zdrobnienie nadaje wypowiedzi zabarwienie pozytywne (czułość, sympatia), a zgrubienie – negatywne (niechęć, lekceważenie).",
+          "points": 1
+        }
+      ],
+      "explanation": "Zdrobnienia i zgrubienia nie tylko informują o wielkości – są środkami nacechowania emocjonalnego. W zadaniach o funkcji formantu w tekście warto wskazać zarówno funkcję słowotwórczą, jak i jej efekt (ocenę, emocję mówiącego).",
+      "difficulty": 2,
+      "tags": [
+        "zdrobnienie",
+        "zgrubienie",
+        "nacechowanie"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-016",
+      "type": "multiple_choice",
+      "subtopic": "rodzina-wyrazow",
+      "prompt": "Które wyrazy należą do rodziny wyrazu *woda*? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*wodny*"
+        },
+        {
+          "id": "B",
+          "text": "*wódz*"
+        },
+        {
+          "id": "C",
+          "text": "*wodospad*"
+        },
+        {
+          "id": "D",
+          "text": "*powódź*"
+        },
+        {
+          "id": "E",
+          "text": "*dowodzić*"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "*Wodny* („związany z wodą”), *wodospad* („spadająca woda”) i *powódź* („wylanie wód z koryta”) łączy z wodą znaczenie i wspólny rdzeń (*wod-*, *wód-* z obocznością d : dź). *Wódz* i *dowodzić* tylko przypominają *wodę* – pochodzą od czasownika *wodzić* („prowadzić”) i tworzą osobną rodzinę (*przewodnik*, *dowódca*). Najtrudniejsza jest *powódź*, która brzmi jak *wódz*, ale znaczeniowo należy do *wody*.",
+      "difficulty": 3,
+      "tags": [
+        "rodzina-wyrazow",
+        "pozorne-pokrewienstwo"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-017",
+      "type": "true_false",
+      "subtopic": "rodzina-wyrazow",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Wyrazy *górnik* i *podgórze* należą do rodziny wyrazu *góra*.",
+          "answer": true
+        },
+        {
+          "text": "Wyraz *ogórek* należy do rodziny wyrazu *góra*, ponieważ zawiera cząstkę *gór-*.",
+          "answer": false
+        }
+      ],
+      "explanation": "*Górnik* (dawniej „ten, kto pracuje w górach, w kopalni”) i *podgórze* („teren pod górami”) są powiązane z *górą* znaczeniowo. *Ogórek* to wyraz zapożyczony, a podobieństwo brzmienia jest przypadkowe. Do rodziny wyrazów nie wystarcza wspólny ciąg liter – potrzebny jest też związek znaczeniowy.",
+      "difficulty": 1,
+      "tags": [
+        "pozorne-pokrewienstwo"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-018",
+      "type": "single_choice",
+      "subtopic": "rodzina-wyrazow",
+      "prompt": "W którym szeregu wszystkie wyrazy należą do jednej rodziny wyrazów?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*wóz, przewoźnik, wieźć, wozownia*"
+        },
+        {
+          "id": "B",
+          "text": "*mrok, mroczny, mróz, zmrok*"
+        },
+        {
+          "id": "C",
+          "text": "*las, leśnik, lis, lasek*"
+        },
+        {
+          "id": "D",
+          "text": "*kot, kotlina, kotek, kocur*"
+        }
+      ],
+      "answer": "A",
+      "explanation": "W szeregu A występuje jeden rdzeń w kilku postaciach (*wóz-*, *woź-*, *wieź-*, *woz-*), a wszystkie wyrazy wiążą się z przewożeniem. W pozostałych szeregach ukryto intruza: *mróz* nie jest spokrewniony z *mrokiem*, *lis* – z *lasem*, a *kotlina* pochodzi od *kotła*, nie od *kota*.",
+      "difficulty": 2,
+      "tags": [
+        "rodzina-wyrazow",
+        "obocznosci"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-019",
+      "type": "open_answer",
+      "subtopic": "rodzina-wyrazow",
+      "prompt": "Do wyrazu *ręka* dopisz trzy wyrazy pokrewne: rzeczownik, przymiotnik i przysłówek. Następnie wskaż rdzeń i nazwij oboczności, które w nim zachodzą.",
+      "modelAnswer": "Rzeczownik: *rączka*, przymiotnik: *ręczny*, przysłówek: *ręcznie*. Rdzeń występuje w postaciach *ręk-*, *rąk-*, *ręcz-*, *rącz-* – zachodzą oboczności ę : ą oraz k : cz.",
+      "rubric": [
+        {
+          "text": "Podałam trzy wyrazy pokrewne, które są kolejno rzeczownikiem, przymiotnikiem i przysłówkiem.",
+          "points": 1
+        },
+        {
+          "text": "Wskazałam rdzeń w co najmniej dwóch postaciach i nazwałam co najmniej jedną oboczność (ę : ą lub k : cz).",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Inne poprawne rzeczowniki: *ręcznik*, *rękaw*, *rękawiczka*; przymiotnik: *dwuręczny*."
+      ],
+      "explanation": "Wyrazy pokrewne mogą należeć do różnych części mowy, a ich rdzeń zmienia postać wskutek oboczności. Umiejętność wskazania oboczności przydaje się także w ortografii: *ręka – rąk – rączka* uzasadnia pisownię ę i ą.",
+      "difficulty": 2,
+      "tags": [
+        "wyrazy-pokrewne",
+        "rdzen",
+        "obocznosci"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-020",
+      "type": "inline_choice",
+      "subtopic": "rodzina-wyrazow",
+      "prompt": "W każdym wierszu wybierz wyraz, który należy do tej samej rodziny co wyrazy podane na początku.",
+      "text": "*pisać, pisarz* – {{1}}\n*mróz, mroźny* – {{2}}\n*wódz, dowodzić* – {{3}}\n*kot, kotek* – {{4}}",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "pisk",
+            "pismo",
+            "piskorz"
+          ],
+          "answer": "pismo"
+        },
+        {
+          "id": "2",
+          "options": [
+            "mrok",
+            "zmierzch",
+            "zamrażarka"
+          ],
+          "answer": "zamrażarka"
+        },
+        {
+          "id": "3",
+          "options": [
+            "przewodnik",
+            "woda",
+            "powódź"
+          ],
+          "answer": "przewodnik"
+        },
+        {
+          "id": "4",
+          "options": [
+            "kotlina",
+            "kotara",
+            "kocię"
+          ],
+          "answer": "kocię"
+        }
+      ],
+      "explanation": "*Pismo* to „to, co napisane” (rdzeń *pis-*), a *pisk* to dźwięk – podobieństwo liter jest przypadkowe. *Zamrażarka* („urządzenie do zamrażania”) ma rdzeń *mraż-*, oboczny wobec *mróz-*; *mrok* do tej rodziny nie należy. *Przewodnik* („ten, kto prowadzi”) pochodzi od *wodzić*, tak jak *wódz*, a *woda* i *powódź* to inna rodzina. *Kocię* to „młody kot”, natomiast *kotlina* wiąże się z *kotłem*.",
+      "difficulty": 3,
+      "tags": [
+        "rodzina-wyrazow",
+        "pozorne-pokrewienstwo"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-021",
+      "type": "true_false",
+      "subtopic": "rodzina-wyrazow",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W rodzinie wyrazu *wieźć* rdzeń występuje m.in. w postaciach *wiez-*, *wioz-*, *woz-*, *wóz-*.",
+          "answer": true
+        },
+        {
+          "text": "Wyrazy *pies* i *psina* nie mogą być pokrewne, ponieważ w drugim z nich brakuje samogłoski *e*.",
+          "answer": false
+        },
+        {
+          "text": "Wyrazy pokrewne muszą należeć do tej samej części mowy.",
+          "answer": false
+        }
+      ],
+      "explanation": "*Wiezie, wiozę, wozić, wóz* – to jeden rdzeń w różnych postaciach. W parze *pies – psina* zachodzi oboczność e : brak e (tzw. e ruchome, jak w *pies – psa*), więc wyrazy są pokrewne. Rodzinę tworzą wyrazy różnych części mowy, np. *pies* (rzeczownik), *psi* (przymiotnik), *po psiemu* (wyrażenie przysłówkowe).",
+      "difficulty": 2,
+      "tags": [
+        "obocznosci",
+        "wyrazy-pokrewne"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-022",
+      "type": "sentence_analysis",
+      "subtopic": "wyrazy-zlozone",
+      "prompt": "Określ, jakim rodzajem wyrazu złożonego jest każdy z aktywnych fragmentów zdania.",
+      "labels": [
+        "złożenie",
+        "zrost",
+        "zestawienie"
+      ],
+      "segments": [
+        {
+          "text": "Na",
+          "label": null
+        },
+        {
+          "text": "Wielkanoc",
+          "label": "zrost"
+        },
+        {
+          "text": "wujek",
+          "label": null
+        },
+        {
+          "text": "językoznawca",
+          "label": "złożenie"
+        },
+        {
+          "text": "podarował",
+          "label": null
+        },
+        {
+          "text": "mi",
+          "label": null
+        },
+        {
+          "text": "długopis,",
+          "label": "złożenie"
+        },
+        {
+          "text": "a",
+          "label": null
+        },
+        {
+          "text": "babci –",
+          "label": null
+        },
+        {
+          "text": "maszynę do szycia.",
+          "label": "zestawienie"
+        }
+      ],
+      "explanation": "*Wielkanoc* to zrost: dwa wyrazy (*wielka noc*) zrosły się bez wrostka. *Językoznawca* (*język-o-znawca*) i *długopis* to złożenia – człony łączy cząstka *-o-*. *Maszyna do szycia* to zestawienie: kilka osobno pisanych wyrazów, które razem nazywają jeden przedmiot.",
+      "difficulty": 2,
+      "tags": [
+        "zlozenie",
+        "zrost",
+        "zestawienie"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-023",
+      "type": "inline_choice",
+      "subtopic": "wyrazy-zlozone",
+      "prompt": "Wybierz poprawny zapis przymiotników złożonych.",
+      "text": "Na maszcie powiewała {{1}} flaga. Chłopiec miał na sobie {{2}} kurtkę. Ministrowie podpisali umowę {{3}}. Na lekcji czytaliśmy teksty {{4}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "biało-czerwona",
+            "białoczerwona"
+          ],
+          "answer": "biało-czerwona"
+        },
+        {
+          "id": "2",
+          "options": [
+            "jasno-niebieską",
+            "jasnoniebieską"
+          ],
+          "answer": "jasnoniebieską"
+        },
+        {
+          "id": "3",
+          "options": [
+            "polsko-niemiecką",
+            "polskoniemiecką"
+          ],
+          "answer": "polsko-niemiecką"
+        },
+        {
+          "id": "4",
+          "options": [
+            "staro-polskie",
+            "staropolskie"
+          ],
+          "answer": "staropolskie"
+        }
+      ],
+      "explanation": "Łącznik stawiamy, gdy człony są równorzędne: flaga jest biała **i** czerwona, umowa jest polska **i** niemiecka (zawarta między dwoma państwami). Piszemy łącznie, gdy pierwszy człon określa drugi: kurtka jest niebieska w jasnym odcieniu, a teksty pochodzą z dawnej polszczyzny (*staropolskie* – „pochodzące z dawnej Polski”), nie są „stare i polskie”.",
+      "difficulty": 2,
+      "tags": [
+        "przymiotniki-zlozone",
+        "lacznik"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-024",
+      "type": "single_choice",
+      "subtopic": "wyrazy-zlozone",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nZrostem jest wyraz",
+      "options": [
+        {
+          "id": "A",
+          "text": "*gwiazdozbiór*."
+        },
+        {
+          "id": "B",
+          "text": "*kolej linowa*."
+        },
+        {
+          "id": "C",
+          "text": "*dobranoc*."
+        },
+        {
+          "id": "D",
+          "text": "*wodospad*."
+        }
+      ],
+      "answer": "C",
+      "explanation": "*Dobranoc* powstało ze zrośnięcia wyrażenia *dobra noc* – człony zachowały swoją postać i nie łączy ich wrostek. *Gwiazdozbiór* i *wodospad* to złożenia z wrostkiem *-o-* (*gwiazd-o-zbiór*, *wod-o-spad*), a *kolej linowa* to zestawienie, bo jego człony zapisujemy osobno.",
+      "difficulty": 1,
+      "tags": [
+        "zrost",
+        "zlozenie"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-025",
+      "type": "true_false",
+      "subtopic": "wyrazy-zlozone",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Wyraz *językoznawca* jest złożeniem, ponieważ jego człony łączy wrostek *-o-*.",
+          "answer": true
+        },
+        {
+          "text": "Zestawienie *maszyna do szycia* uznajemy za wyraz złożony, mimo że zapisujemy je w kilku słowach.",
+          "answer": true
+        },
+        {
+          "text": "Przymiotnik *wschodnioeuropejski* zapisujemy z łącznikiem, ponieważ powstał z dwóch wyrazów.",
+          "answer": false
+        }
+      ],
+      "explanation": "*Język-o-znawca* to typowe złożenie z wrostkiem. Zestawienia, choć pisane osobno, mają jedno stałe znaczenie i należą do wyrazów złożonych. *Wschodnioeuropejski* pochodzi od nazwy *Europa Wschodnia*, w której pierwszy wyraz określa drugi – takie przymiotniki piszemy łącznie. Łącznik nie zależy od samej liczby członów, lecz od tego, czy są równorzędne.",
+      "difficulty": 3,
+      "tags": [
+        "zlozenie",
+        "zestawienie",
+        "przymiotniki-zlozone"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-026",
+      "type": "fill_blank",
+      "subtopic": "wyrazy-zlozone",
+      "prompt": "Utwórz przymiotniki złożone na podstawie opisów w nawiasach i zapisz je poprawnie (łącznie albo z łącznikiem). W każdą lukę wpisz jeden wyraz w odpowiedniej formie.",
+      "text": "zajęcia {{1}} (dotyczące fizyki i chemii)\nsweter {{2}} (zielony w ciemnym odcieniu)\nkraje {{3}} (leżące w Europie Środkowej)\nsłownik {{4}} (polski i angielski)",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "fizyczno-chemiczne",
+            "chemiczno-fizyczne"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "ciemnozielony"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "środkowoeuropejskie"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "polsko-angielski",
+            "angielsko-polski"
+          ]
+        }
+      ],
+      "explanation": "Z łącznikiem zapisujemy przymiotniki o członach równorzędnych: zajęcia dotyczą fizyki **i** chemii, słownik jest polsko-angielski (dwa języki). Łącznie zapisujemy przymiotniki, w których pierwszy człon określa drugi (*ciemnozielony*), oraz utworzone od nazw dwuwyrazowych typu *Europa Środkowa* (*środkowoeuropejskie*).",
+      "difficulty": 3,
+      "tags": [
+        "przymiotniki-zlozone",
+        "lacznik"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-027",
+      "type": "matching",
+      "subtopic": "frazeologizmy",
+      "prompt": "Każdemu frazeologizmowi przyporządkuj jego znaczenie. Jedno znaczenie nie pasuje do żadnego frazeologizmu.",
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "A",
+        "4": "D",
+        "5": "B"
+      },
+      "leftTitle": "Frazeologizm",
+      "rightTitle": "Znaczenie",
+      "left": [
+        {
+          "id": "1",
+          "text": "*syzyfowa praca*"
+        },
+        {
+          "id": "2",
+          "text": "*nić Ariadny*"
+        },
+        {
+          "id": "3",
+          "text": "*pięta Achillesa*"
+        },
+        {
+          "id": "4",
+          "text": "*hiobowe wieści*"
+        },
+        {
+          "id": "5",
+          "text": "*salomonowy wyrok*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "czyjś słaby punkt"
+        },
+        {
+          "id": "B",
+          "text": "mądre i sprawiedliwe rozstrzygnięcie"
+        },
+        {
+          "id": "C",
+          "text": "ciężka praca, która nie przynosi efektów"
+        },
+        {
+          "id": "D",
+          "text": "tragiczne, złe wiadomości"
+        },
+        {
+          "id": "E",
+          "text": "coś, co pomaga wyjść z zawikłanej sytuacji"
+        },
+        {
+          "id": "F",
+          "text": "źródło wielu nieszczęść"
+        }
+      ],
+      "explanation": "Syzyf w kółko wtaczał głaz, który staczał się ze szczytu – stąd praca daremna. Nić od Ariadny pozwoliła Tezeuszowi wyjść z labiryntu. Achilles był nietykalny poza piętą. Hiob otrzymywał kolejne wieści o nieszczęściach. Król Salomon słynął z mądrych wyroków. Znaczenie F („źródło nieszczęść”) to *puszka Pandory*.",
+      "difficulty": 1,
+      "tags": [
+        "frazeologizmy-mitologiczne",
+        "frazeologizmy-biblijne"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-028",
+      "type": "single_choice",
+      "subtopic": "frazeologizmy",
+      "prompt": "Który frazeologizm najlepiej określa bohatera opisanej sytuacji?\n\n*Przez kilka lat Marek nie odzywał się do rodziców i wydał wszystkie oszczędności na nieudane pomysły. W końcu wrócił do domu, przeprosił, a rodzice przyjęli go z otwartymi ramionami.*",
+      "options": [
+        {
+          "id": "A",
+          "text": "*niewierny Tomasz*"
+        },
+        {
+          "id": "B",
+          "text": "*syn marnotrawny*"
+        },
+        {
+          "id": "C",
+          "text": "*koń trojański*"
+        },
+        {
+          "id": "D",
+          "text": "*kozioł ofiarny*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "*Syn marnotrawny* pochodzi z biblijnej przypowieści o synu, który roztrwonił majątek, a potem skruszony wrócił do ojca i został przyjęty z radością. *Niewierny Tomasz* to ktoś, kto wierzy dopiero, gdy zobaczy, *koń trojański* – podstęp ukryty w podarunku, a *kozioł ofiarny* – ktoś obarczany cudzą winą.",
+      "difficulty": 1,
+      "tags": [
+        "frazeologizmy-biblijne"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-029",
+      "type": "find_error",
+      "subtopic": "frazeologizmy",
+      "prompt": "W tekście są trzy błędy frazeologiczne. Zaznacz błędne fragmenty.",
+      "text": "Nasza drużyna [[odniosła|poniosła]] porażkę, ale trener nie robił nam wyrzutów. [[W każdym bądź razie|W każdym razie]] nikt nie chciał dolewać [[oleju|oliwy]] do ognia, więc po meczu rozmawialiśmy spokojnie.",
+      "explanation": "*Odnieść porażkę* to kontaminacja dwóch związków: *odnieść sukces* i *ponieść porażkę*. Podobnie *w każdym bądź razie* powstało ze skrzyżowania *w każdym razie* i *bądź co bądź*. W zwrocie *dolewać oliwy do ognia* nie wolno wymieniać składnika – *olej* zamiast *oliwy* to błąd, choć znaczenie wydaje się bliskie.",
+      "difficulty": 3,
+      "tags": [
+        "bledy-frazeologiczne",
+        "kontaminacja"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-030",
+      "type": "single_choice",
+      "subtopic": "frazeologizmy",
+      "prompt": "Przeczytaj tekst. Które przysłowie najlepiej oddaje jego myśl?\n\n*Kuba przez cały semestr odkładał naukę, przekonany, że zdąży nadrobić zaległości w ostatnim tygodniu. Kiedy przyszedł czas sprawdzianów, okazało się, że materiału jest za dużo. Dopiero po otrzymaniu ocen zrozumiał, że powinien był zabrać się do pracy znacznie wcześniej.*",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Gdzie kucharek sześć, tam nie ma co jeść.*"
+        },
+        {
+          "id": "B",
+          "text": "*Apetyt rośnie w miarę jedzenia.*"
+        },
+        {
+          "id": "C",
+          "text": "*Kto pod kim dołki kopie, ten sam w nie wpada.*"
+        },
+        {
+          "id": "D",
+          "text": "*Mądry Polak po szkodzie.*"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Przysłowie *Mądry Polak po szkodzie* mówi o kimś, kto rozumie swój błąd dopiero wtedy, gdy poniósł jego skutki – dokładnie tak jak Kuba. Przysłowie C dotyczy kogoś, kto szkodzi innym i sam pada ofiarą własnej intrygi, a w tekście nikt nikomu nie szkodzi. A mówi o złej współpracy wielu osób, B – o rosnących wymaganiach.",
+      "difficulty": 2,
+      "tags": [
+        "przyslowia",
+        "mysl-tekstu"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2025"
+    },
+    {
+      "id": "slowotworstwo-slownictwo-031",
+      "type": "inline_choice",
+      "subtopic": "frazeologizmy",
+      "prompt": "Uzupełnij związki frazeologiczne. Wybierz właściwy wyraz w każdym miejscu.",
+      "text": "Nie owijaj w {{1}}, tylko powiedz, co się stało. Na widok groźnego psa chłopcy wzięli nogi za {{2}}. Tłumaczenie mu tego to rzucanie {{3}} o ścianę. W tej grupie to Zosia gra pierwsze {{4}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "watę",
+            "bawełnę",
+            "jedwab"
+          ],
+          "answer": "bawełnę"
+        },
+        {
+          "id": "2",
+          "options": [
+            "plecy",
+            "pas",
+            "siebie"
+          ],
+          "answer": "pas"
+        },
+        {
+          "id": "3",
+          "options": [
+            "kamieniem",
+            "grochem",
+            "fasolą"
+          ],
+          "answer": "grochem"
+        },
+        {
+          "id": "4",
+          "options": [
+            "skrzypce",
+            "trąbki",
+            "bębny"
+          ],
+          "answer": "skrzypce"
+        }
+      ],
+      "explanation": "Frazeologizmy mają ustalony skład: *owijać w bawełnę* („mówić nie wprost”), *wziąć nogi za pas* („uciec”), *rzucać grochem o ścianę* („mówić na próżno”), *grać pierwsze skrzypce* („odgrywać najważniejszą rolę”). Wymiana choćby jednego składnika na wyraz o podobnym znaczeniu to błąd frazeologiczny.",
+      "difficulty": 1,
+      "tags": [
+        "sklad-frazeologizmu"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-032",
+      "type": "open_answer",
+      "subtopic": "frazeologizmy",
+      "prompt": "Wyjaśnij znaczenie frazeologizmu *otworzyć puszkę Pandory* i wskaż jego źródło. Następnie ułóż zdanie, w którym użyjesz tego frazeologizmu zgodnie z jego znaczeniem.",
+      "modelAnswer": "*Otworzyć puszkę Pandory* znaczy „zapoczątkować coś, co wywoła falę nieszczęść i kłopotów, których nie da się już powstrzymać”. Frazeologizm pochodzi z mitologii greckiej: Pandora z ciekawości otworzyła naczynie, z którego wydostały się na świat wszystkie nieszczęścia.\n\nPrzykład: *Kiedy Tomek wyciągnął na forum klasy dawną kłótnię, otworzył puszkę Pandory – przez tydzień wszyscy wypominali sobie stare urazy.*",
+      "rubric": [
+        {
+          "text": "Poprawnie wyjaśniłam znaczenie (wywołanie lawiny nieszczęść lub kłopotów) i wskazałam źródło – mit o Pandorze.",
+          "points": 1
+        },
+        {
+          "text": "Ułożyłam zdanie, w którym frazeologizm ma właściwe znaczenie i poprawną formę.",
+          "points": 1
+        }
+      ],
+      "explanation": "Frazeologizmy mitologiczne warto znać razem z mitem – wtedy łatwiej odtworzyć ich znaczenie. W zdaniu przykładowym musi być widoczny skutek: kłopoty, które pojawiły się po jednym nierozważnym działaniu.",
+      "difficulty": 2,
+      "tags": [
+        "frazeologizmy-mitologiczne",
+        "uzycie-w-kontekscie"
+      ],
+      "lektury": [
+        "mity-greckie"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-033",
+      "type": "true_false",
+      "subtopic": "frazeologizmy",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "*Biały kruk* to wyrażenie frazeologiczne, ponieważ jego ośrodkiem jest rzeczownik.",
+          "answer": true
+        },
+        {
+          "text": "*Klamka zapadła* to zwrot frazeologiczny, ponieważ zawiera czasownik.",
+          "answer": false
+        },
+        {
+          "text": "*Wziąć nogi za pas* to zwrot frazeologiczny.",
+          "answer": true
+        }
+      ],
+      "explanation": "Wyrażenie nie zawiera czasownika, a jego ośrodkiem jest rzeczownik lub przymiotnik (*biały kruk*). Zwrot ma ośrodek czasownikowy, zwykle w bezokoliczniku (*wziąć nogi za pas*). *Klamka zapadła* ma postać pełnego zdania z podmiotem i orzeczeniem, więc jest frazą – sama obecność czasownika nie wystarczy, by uznać ją za zwrot.",
+      "difficulty": 2,
+      "tags": [
+        "rodzaje-frazeologizmow"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-034",
+      "type": "single_choice",
+      "subtopic": "frazeologizmy",
+      "prompt": "W którym zdaniu frazeologizm użyto zgodnie z jego znaczeniem?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zawodnik był w świetnej formie, a jego piętą Achillesa była niezwykła szybkość."
+        },
+        {
+          "id": "B",
+          "text": "Po generalnym sprzątaniu sala gimnastyczna lśniła jak stajnia Augiasza."
+        },
+        {
+          "id": "C",
+          "text": "Przez kilka dni szukaliśmy błędu w programie, aż nicią Ariadny okazała się stara notatka nauczyciela."
+        },
+        {
+          "id": "D",
+          "text": "Ola ucieszyła się z hiobowych wieści o swoim wyniku z egzaminu."
+        }
+      ],
+      "answer": "C",
+      "explanation": "*Nić Ariadny* to wskazówka, która pozwala wyjść z trudnej, zawikłanej sytuacji – notatka pomogła znaleźć błąd. W pozostałych zdaniach znaczenie jest odwrócone: *pięta Achillesa* to słaby punkt, a nie zaleta; *stajnia Augiasza* to miejsce skrajnie zaniedbane, a nie lśniące; *hiobowe wieści* to wiadomości tragiczne, z których nikt się nie cieszy.",
+      "difficulty": 3,
+      "tags": [
+        "uzycie-w-kontekscie",
+        "frazeologizmy-mitologiczne"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-035",
+      "type": "flashcard",
+      "subtopic": "frazeologizmy",
+      "prompt": "Kontaminacja frazeologiczna – na czym polega ten błąd? Podaj dwa przykłady.",
+      "back": "Skrzyżowanie dwóch różnych związków frazeologicznych w jeden.\n\n- *odnieść porażkę* ← *odnieść sukces* + *ponieść porażkę*\n- *w każdym bądź razie* ← *w każdym razie* + *bądź co bądź*",
+      "difficulty": 2,
+      "tags": [
+        "kontaminacja",
+        "bledy-frazeologiczne"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-036",
+      "type": "true_false",
+      "subtopic": "znaczenie-wyrazow",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Wyrazy *bal* („zabawa taneczna”) i *bal* („gruby kloc drewna”) to homonimy.",
+          "answer": true
+        },
+        {
+          "text": "Wyraz *zebra* („zwierzę” i „przejście dla pieszych”) jest homonimem, ponieważ oba znaczenia dotyczą zupełnie innych rzeczy.",
+          "answer": false
+        },
+        {
+          "text": "Antonimem wyrazu *hojny* jest wyraz *skąpy*.",
+          "answer": true
+        }
+      ],
+      "explanation": "Oba *bale* mają różne pochodzenie i nic nie łączy ich znaczeń – to homonimy. *Zebra* to wyraz wieloznaczny: przejście dla pieszych nazwano tak z powodu podobieństwa pasów do umaszczenia zwierzęcia, a związek znaczeń wyklucza homonimię. *Hojny* i *skąpy* mają znaczenia przeciwne, czyli są antonimami.",
+      "difficulty": 3,
+      "tags": [
+        "homonimy",
+        "wieloznacznosc",
+        "antonimy"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-037",
+      "type": "single_choice",
+      "subtopic": "znaczenie-wyrazow",
+      "prompt": "W którym szeregu wyrazy uporządkowano od wyrazu o najszerszym zakresie znaczeniowym do wyrazu o najbogatszej treści?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*pojazd – samochód – kabriolet – samochód osobowy*"
+        },
+        {
+          "id": "B",
+          "text": "*kabriolet – samochód osobowy – samochód – pojazd*"
+        },
+        {
+          "id": "C",
+          "text": "*pojazd – samochód – samochód osobowy – kabriolet*"
+        },
+        {
+          "id": "D",
+          "text": "*samochód – pojazd – samochód osobowy – kabriolet*"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Treść i zakres są w zależności odwrotnej: im więcej cech zawiera znaczenie wyrazu, tym mniej obiektów obejmuje. *Pojazd* ma najszerszy zakres, a każdy kolejny wyraz dodaje cechę (silnik, przewóz niewielu osób, składany dach), więc *kabriolet* ma najbogatszą treść. Szereg B jest odwrócony, w A i D zamieniono miejscami dwa wyrazy.",
+      "difficulty": 3,
+      "tags": [
+        "tresc-i-zakres"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-038",
+      "type": "flashcard",
+      "subtopic": "znaczenie-wyrazow",
+      "prompt": "Treść i zakres znaczeniowy wyrazu – czym są i jaka jest między nimi zależność?",
+      "back": "**Treść** – cechy, które musi mieć desygnat, by go tak nazwać. **Zakres** – wszystkie desygnaty objęte nazwą.\n\nIm bogatsza treść, tym węższy zakres: *pojazd → samochód → kabriolet*.",
+      "difficulty": 1,
+      "tags": [
+        "tresc-i-zakres"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-039",
+      "type": "inline_choice",
+      "subtopic": "znaczenie-wyrazow",
+      "prompt": "Wybierz wyraz, którego nacechowanie (pozytywne lub negatywne) pasuje do kontekstu zdania.",
+      "text": "Babcia chwali Anię, że jest {{1}} i nie wydaje pieniędzy na byle co. Kuzyn krytykuje wujka, że jest {{2}} i pożałował nawet drobnego prezentu dla wnuka. Strażak zachował się {{3}}, wynosząc dziecko z płonącego domu. Kierowca jechał {{4}}, wyprzedzając na zakręcie.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "skąpa",
+            "oszczędna"
+          ],
+          "answer": "oszczędna"
+        },
+        {
+          "id": "2",
+          "options": [
+            "skąpy",
+            "oszczędny"
+          ],
+          "answer": "skąpy"
+        },
+        {
+          "id": "3",
+          "options": [
+            "lekkomyślnie",
+            "odważnie"
+          ],
+          "answer": "odważnie"
+        },
+        {
+          "id": "4",
+          "options": [
+            "lekkomyślnie",
+            "odważnie"
+          ],
+          "answer": "lekkomyślnie"
+        }
+      ],
+      "explanation": "*Oszczędny* i *skąpy* opisują podobne zachowanie, ale pierwszy wyraz zawiera pochwałę, a drugi – naganę; wybór zależy od tego, czy mówiący chwali, czy krytykuje. Podobnie podjęcie ryzyka, by kogoś ratować, nazywamy odwagą, a niepotrzebne narażanie siebie i innych – lekkomyślnością.",
+      "difficulty": 2,
+      "tags": [
+        "synonimy",
+        "nacechowanie"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-040",
+      "type": "single_choice",
+      "subtopic": "znaczenie-wyrazow",
+      "prompt": "W którym zdaniu wyraz *korzenie* został użyty w znaczeniu przenośnym?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ogrodnik przyciął zbyt długie korzenie sadzonki."
+        },
+        {
+          "id": "B",
+          "text": "Burza wyrwała starą lipę razem z korzeniami."
+        },
+        {
+          "id": "C",
+          "text": "Korzenie tej rośliny sięgają głęboko w ziemię."
+        },
+        {
+          "id": "D",
+          "text": "Babcia często opowiadała nam o rodzinnych korzeniach."
+        }
+      ],
+      "answer": "D",
+      "explanation": "W zdaniu D *korzenie* oznaczają pochodzenie rodziny – znaczenie przeniesiono z rośliny na człowieka na zasadzie podobieństwa (korzeń łączy roślinę z ziemią, z której wyrasta). W zdaniach A–C chodzi o dosłowne korzenie roślin.",
+      "difficulty": 1,
+      "tags": [
+        "znaczenie-przenosne"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-041",
+      "type": "matching",
+      "subtopic": "znaczenie-wyrazow",
+      "prompt": "Każdemu wyrazowi przyporządkuj jego antonim. Jeden wyraz nie pasuje do żadnego z podanych.",
+      "answer": {
+        "1": "C",
+        "2": "D",
+        "3": "B",
+        "4": "A"
+      },
+      "leftTitle": "Wyraz",
+      "rightTitle": "Antonim",
+      "left": [
+        {
+          "id": "1",
+          "text": "*hojny*"
+        },
+        {
+          "id": "2",
+          "text": "*pracowity*"
+        },
+        {
+          "id": "3",
+          "text": "*odważny*"
+        },
+        {
+          "id": "4",
+          "text": "*przyjaciel*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "*wróg*"
+        },
+        {
+          "id": "B",
+          "text": "*tchórzliwy*"
+        },
+        {
+          "id": "C",
+          "text": "*skąpy*"
+        },
+        {
+          "id": "D",
+          "text": "*leniwy*"
+        },
+        {
+          "id": "E",
+          "text": "*wierny*"
+        }
+      ],
+      "explanation": "Antonimy to wyrazy o znaczeniach przeciwstawnych: *hojny – skąpy*, *pracowity – leniwy*, *odważny – tchórzliwy*, *przyjaciel – wróg*. *Wierny* nie jest antonimem żadnego z wyrazów – to raczej cecha, którą łączymy z przyjacielem, a więc wyraz z nim powiązany znaczeniowo, ale nie przeciwstawny.",
+      "difficulty": 1,
+      "tags": [
+        "antonimy"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-042",
+      "type": "open_answer",
+      "subtopic": "znaczenie-wyrazow",
+      "prompt": "Wyrazy *wytrwały* i *uparty* bywają uznawane za bliskoznaczne. Wyjaśnij, czym różnią się ich znaczenia, zwracając uwagę na nacechowanie (ocenę). Następnie ułóż z każdym z tych wyrazów zdanie, które pokaże tę różnicę.",
+      "modelAnswer": "Oba wyrazy opisują kogoś, kto nie rezygnuje ze swojego. *Wytrwały* ma jednak zabarwienie pozytywne – to ktoś, kto mimo trudności konsekwentnie dąży do wartościowego celu. *Uparty* jest zwykle nacechowany negatywnie – to ktoś, kto obstaje przy swoim nawet wtedy, gdy nie ma racji, i nie słucha argumentów.\n\n*Wytrwała biegaczka trenowała codziennie, aż w końcu ukończyła maraton.*\n*Uparty brat nie chciał przyznać, że pomylił drogę, i prowadził nas coraz dalej w las.*",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam różnicę: *wytrwały* – ocena pozytywna (dążenie do celu mimo trudności), *uparty* – zwykle ocena negatywna (trwanie przy swoim wbrew rozsądkowi).",
+          "points": 1
+        },
+        {
+          "text": "Ułożyłam dwa zdania, z których wyraźnie wynika pozytywna ocena wytrwałości i negatywna ocena uporu.",
+          "points": 1
+        }
+      ],
+      "explanation": "Synonimy rzadko są w pełni wymienne – często różnią się wartościowaniem. W wypracowaniu dobór takiego wyrazu jest sygnałem oceny: *wytrwały Syzyf* to co innego niż *uparty Syzyf*.",
+      "difficulty": 3,
+      "tags": [
+        "synonimy",
+        "nacechowanie"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-043",
+      "type": "matching",
+      "subtopic": "zroznicowanie-slownictwa",
+      "prompt": "Każdemu wyrazowi przyporządkuj określenie, które najtrafniej go charakteryzuje. Jedno określenie nie pasuje do żadnego wyrazu.",
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "E",
+        "4": "B",
+        "5": "D"
+      },
+      "leftTitle": "Wyraz",
+      "rightTitle": "Rodzaj słownictwa",
+      "left": [
+        {
+          "id": "1",
+          "text": "*waszmość*"
+        },
+        {
+          "id": "2",
+          "text": "*kasa* („pieniądze”)"
+        },
+        {
+          "id": "3",
+          "text": "*fotosynteza*"
+        },
+        {
+          "id": "4",
+          "text": "*weekend*"
+        },
+        {
+          "id": "5",
+          "text": "*pismak*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "kolokwializm"
+        },
+        {
+          "id": "B",
+          "text": "zapożyczenie z języka angielskiego"
+        },
+        {
+          "id": "C",
+          "text": "archaizm"
+        },
+        {
+          "id": "D",
+          "text": "wyraz nacechowany negatywnie"
+        },
+        {
+          "id": "E",
+          "text": "termin naukowy"
+        },
+        {
+          "id": "F",
+          "text": "neologizm artystyczny"
+        }
+      ],
+      "explanation": "*Waszmość* (skrócone „wasza miłość”) to dawna forma grzecznościowa, którą zwracają się do siebie bohaterowie *Zemsty*. *Kasa* w znaczeniu „pieniądze” należy do języka potocznego. *Fotosynteza* to termin z biologii. *Weekend* zapożyczyliśmy z angielskiego. *Pismak* to lekceważąca nazwa dziennikarza – wyraz wartościujący negatywnie. Żaden z wyrazów nie jest neologizmem artystycznym.",
+      "difficulty": 2,
+      "tags": [
+        "archaizmy",
+        "kolokwializmy",
+        "zapozyczenia"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-044",
+      "type": "single_choice",
+      "subtopic": "zroznicowanie-slownictwa",
+      "prompt": "W którym szeregu wszystkie wyrazy są zapożyczeniami z języka niemieckiego?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*plaża, fotel, parasol, dach*"
+        },
+        {
+          "id": "B",
+          "text": "*dach, ratusz, szlafrok, kartofel*"
+        },
+        {
+          "id": "C",
+          "text": "*weekend, komputer, plaża, ratusz*"
+        },
+        {
+          "id": "D",
+          "text": "*pomidor, kalafior, szofer, kartofel*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "*Dach* (niem. *Dach*), *ratusz* (*Rathaus* – „dom rady”), *szlafrok* (*Schlafrock* – „suknia do spania”) i *kartofel* (*Kartoffel*) przyszły z niemieckiego. W szeregu A są głównie zapożyczenia francuskie (*plaża, fotel, parasol*), w C – angielskie i francuskie, w D – włoskie (*pomidor, kalafior*) i francuskie (*szofer*). Niemieckie wyrazy często zdradza budowa: *ratusz* i *szlafrok* to spolszczone złożenia.",
+      "difficulty": 3,
+      "tags": [
+        "zapozyczenia",
+        "germanizmy"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-045",
+      "type": "true_false",
+      "subtopic": "zroznicowanie-slownictwa",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Forma *wszytko* zamiast *wszystko* (spotykana w tekstach staropolskich) to przykład archaizmu fonetycznego.",
+          "answer": true
+        },
+        {
+          "text": "*Kontusz* i *karabela* to historyzmy – nazwy przedmiotów, które wyszły z użycia.",
+          "answer": true
+        },
+        {
+          "text": "Każdy wyraz zapożyczony jest neologizmem.",
+          "answer": false
+        }
+      ],
+      "explanation": "Archaizm fonetyczny różni się od dzisiejszego wyrazu tylko brzmieniem (*wszytko – wszystko*). *Kontusz* (szlachecka szata) i *karabela* (szabla) to historyzmy – nie mają współczesnych odpowiedników, bo zniknęły same przedmioty. Wiele zapożyczeń jest w polszczyźnie od wieków (*szkoła*, *dach*), więc nie są one nowe – neologizmem bywa tylko świeże zapożyczenie.",
+      "difficulty": 2,
+      "tags": [
+        "archaizmy",
+        "historyzmy",
+        "neologizmy"
+      ],
+      "lektury": [
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-046",
+      "type": "find_error",
+      "subtopic": "zroznicowanie-slownictwa",
+      "prompt": "We fragmencie rozprawki uczeń użył trzech kolokwializmów, które są błędami stylistycznymi. Zaznacz je.",
+      "text": "Moim zdaniem Scrooge na początku był [[totalnie|całkowicie]] obojętny na cudzą biedę. Myślał wyłącznie o [[kasie,|pieniądzach,]] a ludzi traktował jak przedmioty. Dopiero wizyty duchów sprawiły, że [[ogarnął,|zrozumiał,]] jak bardzo się mylił.",
+      "explanation": "Rozprawka wymaga stylu starannego, a *totalnie*, *kasa* i *ogarnąć* (w znaczeniu „zrozumieć”) to wyrazy potoczne. Należy je zastąpić neutralnymi odpowiednikami: *całkowicie*, *pieniądze*, *zrozumiał*. Mieszanie stylów obniża ocenę w kryteriach „styl” i „język”.",
+      "difficulty": 2,
+      "tags": [
+        "kolokwializmy",
+        "blad-stylistyczny"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-047",
+      "type": "reading",
+      "subtopic": "zroznicowanie-slownictwa",
+      "prompt": "Przeczytaj tekst i wykonaj zadania.",
+      "passage": {
+        "kind": "nieliteracki",
+        "title": "Skąd się biorą nowe słowa?",
+        "source": "Tekst autorski przygotowany na potrzeby aplikacji",
+        "numberParagraphs": true,
+        "text": "Każdego roku do polszczyzny trafiają setki nowych wyrazów. Większość z nich szybko znika, ale niektóre zostają na dłużej i po kilku latach nikt już nie pamięta, że kiedyś brzmiały dziwnie. Takie nowe słowa językoznawcy nazywają neologizmami.\n\nNowe wyrazy powstają na kilka sposobów. Najczęściej tworzymy je z polskich cząstek, tak jak kiedyś utworzono *odkurzacz* od czasownika *odkurzać*. Czasem stary wyraz dostaje nowe znaczenie: *mysz* oznaczała tylko gryzonia, dopóki nie pojawiły się komputery. Wiele słów zapożyczamy też z innych języków – dziś głównie z angielskiego, dawniej z łaciny, francuskiego czy niemieckiego.\n\nZapożyczenia budzą najwięcej emocji. Jedni uważają je za zagrożenie dla polszczyzny, inni przypominają, że *dach*, *plaża* czy *pomidor* też były kiedyś obce, a dziś trudno bez nich wyobrazić sobie codzienną rozmowę. Język, który nie przyjmuje nowych słów, przestaje nadążać za światem.\n\nNie oznacza to jednak, że każde modne słówko jest potrzebne. Jeśli mamy dobre polskie słowo, a obce wybieramy tylko po to, by brzmieć „światowo”, nie wzbogacamy języka, lecz go zaśmiecamy. Najlepszym sprawdzianem jest pytanie: czy nowy wyraz nazywa coś, czego dotąd nie umieliśmy nazwać?"
+      },
+      "questions": [
+        {
+          "id": "slowotworstwo-slownictwo-047-q1",
+          "type": "single_choice",
+          "subtopic": "zroznicowanie-slownictwa",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWyraz *mysz* w znaczeniu „urządzenie do sterowania kursorem”, o którym mowa w akapicie 2., jest przykładem",
+          "options": [
+            {
+              "id": "A",
+              "text": "neologizmu słowotwórczego."
+            },
+            {
+              "id": "B",
+              "text": "neologizmu znaczeniowego."
+            },
+            {
+              "id": "C",
+              "text": "archaizmu znaczeniowego."
+            },
+            {
+              "id": "D",
+              "text": "kolokwializmu."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Wyraz *mysz* istniał od dawna – nowe jest tylko jego znaczenie, nadane na zasadzie podobieństwa kształtu. To neologizm znaczeniowy. Neologizm słowotwórczy to nowy wyraz utworzony z cząstek (jak *odkurzacz*), a archaizm znaczeniowy to wyraz, który stracił dawne znaczenie – sytuacja odwrotna.",
+          "difficulty": 2,
+          "tags": [
+            "neologizmy"
+          ]
+        },
+        {
+          "id": "slowotworstwo-slownictwo-047-q2",
+          "type": "true_false",
+          "subtopic": "zroznicowanie-slownictwa",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń dotyczących tekstu. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "W akapicie 3. autor przedstawia dwa przeciwstawne poglądy na zapożyczenia.",
+              "answer": true
+            },
+            {
+              "text": "Autor uważa, że należy unikać wszystkich zapożyczeń.",
+              "answer": false
+            }
+          ],
+          "explanation": "W akapicie 3. zestawiono opinię, że zapożyczenia zagrażają polszczyźnie, z opinią, że są naturalnym sposobem jej wzbogacania. Autor nie odrzuca wszystkich zapożyczeń – krytykuje tylko te zbędne, które wypierają dobre polskie słowa, a pozostałe uznaje za potrzebne.",
+          "difficulty": 2,
+          "tags": [
+            "stanowisko-autora"
+          ]
+        },
+        {
+          "id": "slowotworstwo-slownictwo-047-q3",
+          "type": "single_choice",
+          "subtopic": "zroznicowanie-slownictwa",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nCudzysłów w wyrazie „światowo” (akapit 4.) sygnalizuje przede wszystkim",
+          "options": [
+            {
+              "id": "A",
+              "text": "to, że jest to cytat z wypowiedzi językoznawcy."
+            },
+            {
+              "id": "B",
+              "text": "to, że wyraz jest terminem naukowym."
+            },
+            {
+              "id": "C",
+              "text": "ironiczny dystans autora do opisanej postawy."
+            },
+            {
+              "id": "D",
+              "text": "to, że wyraz został zapożyczony z języka obcego."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Autor nie cytuje nikogo, a *światowo* nie jest ani terminem, ani zapożyczeniem. Cudzysłów pokazuje, że autor przytacza cudze przekonanie, w które sam nie wierzy: według niego mówienie modnymi obcymi słowami wcale nie czyni nikogo „światowym”. To cudzysłów ironiczny, wyrażający ocenę.",
+          "difficulty": 3,
+          "tags": [
+            "cudzyslow-ironiczny",
+            "slownictwo-wartosciujace"
+          ]
+        },
+        {
+          "id": "slowotworstwo-slownictwo-047-q4",
+          "type": "open_answer",
+          "subtopic": "zroznicowanie-slownictwa",
+          "prompt": "Na podstawie akapitu 4. sformułuj kryterium, według którego autor ocenia, czy nowy wyraz jest potrzebny. Podaj przykład zapożyczenia, które spełnia to kryterium, i uzasadnij swój wybór.",
+          "modelAnswer": "Według autora nowy wyraz jest potrzebny wtedy, gdy nazywa coś, czego wcześniej nie umieliśmy nazwać. To kryterium spełnia np. wyraz *komputer* – pojawił się razem z nowym urządzeniem, dla którego polszczyzna nie miała wcześniej nazwy.",
+          "rubric": [
+            {
+              "text": "Sformułowałam kryterium: wyraz jest potrzebny, jeśli nazywa coś nowego, czego wcześniej nie potrafiliśmy nazwać.",
+              "points": 1
+            },
+            {
+              "text": "Podałam zapożyczenie i uzasadniłam, że nazywa nową rzecz lub zjawisko, dla którego nie było polskiej nazwy.",
+              "points": 1
+            }
+          ],
+          "altAnswers": [
+            "Inne trafne przykłady: *internet*, *smartfon*, *laser*, *weekend* (z uzasadnieniem, że nie było jednowyrazowej polskiej nazwy)."
+          ],
+          "explanation": "Kryterium jest zapisane w ostatnim zdaniu tekstu w formie pytania – trzeba je przekształcić w zdanie oznajmujące. Przykład musi pasować do kryterium: zapożyczenie, które ma dobry polski odpowiednik (np. *sorry* zamiast *przepraszam*), byłoby przykładem zbędnym.",
+          "difficulty": 3,
+          "tags": [
+            "zapozyczenia",
+            "wnioskowanie"
+          ]
+        }
+      ],
+      "explanation": "Tekst wyjaśnia, jak powstają neologizmy, i przekonuje, że zapożyczenia są potrzebne, gdy nazywają coś nowego, a zbędne, gdy służą tylko modzie.",
+      "difficulty": 3,
+      "tags": [
+        "neologizmy",
+        "zapozyczenia",
+        "tekst-publicystyczny"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-048",
+      "type": "single_choice",
+      "subtopic": "zroznicowanie-slownictwa",
+      "prompt": "Który wyraz nazywa dom w sposób nacechowany negatywnie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*rezydencja*"
+        },
+        {
+          "id": "B",
+          "text": "*domostwo*"
+        },
+        {
+          "id": "C",
+          "text": "*rudera*"
+        },
+        {
+          "id": "D",
+          "text": "*chatka*"
+        }
+      ],
+      "answer": "C",
+      "explanation": "*Rudera* to „zniszczony, zaniedbany dom” – samo słowo zawiera negatywną ocenę. *Rezydencja* nazywa okazały dom (raczej pozytywnie), *domostwo* jest wyrazem neutralnym o lekko książkowym zabarwieniu, a zdrobnienie *chatka* wyraża sympatię.",
+      "difficulty": 1,
+      "tags": [
+        "slownictwo-wartosciujace"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-049",
+      "type": "matching",
+      "subtopic": "style-jezykowe",
+      "prompt": "Każdemu fragmentowi przyporządkuj styl, w którym został napisany.",
+      "answer": {
+        "1": "D",
+        "2": "A",
+        "3": "B",
+        "4": "E",
+        "5": "C"
+      },
+      "leftTitle": "Fragment",
+      "rightTitle": "Styl",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Uprzejmie informuję, że w związku z remontem sali gimnastycznej zajęcia wychowania fizycznego w dniach 3–7 marca odbędą się na boisku szkolnym.*"
+        },
+        {
+          "id": "2",
+          "text": "*Słuchaj, nie dam rady jutro, sorki. Może pogadamy w piątek?*"
+        },
+        {
+          "id": "3",
+          "text": "*Fotosynteza jest procesem, w którym rośliny zielone przekształcają energię świetlną w energię wiązań chemicznych.*"
+        },
+        {
+          "id": "4",
+          "text": "*Czy naprawdę chcemy szkoły, w której liczy się tylko wynik testu? Pora powiedzieć głośno: dość!*"
+        },
+        {
+          "id": "5",
+          "text": "*Mgła snuła się nad stawem jak siwy dym, a stare wierzby pochylały się nad wodą, jakby czegoś w niej szukały.*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "potoczny"
+        },
+        {
+          "id": "B",
+          "text": "naukowy"
+        },
+        {
+          "id": "C",
+          "text": "artystyczny"
+        },
+        {
+          "id": "D",
+          "text": "urzędowy"
+        },
+        {
+          "id": "E",
+          "text": "publicystyczny"
+        }
+      ],
+      "explanation": "Formuła *uprzejmie informuję* i precyzyjne dane to cechy stylu urzędowego. Swobodne *sorki* i *pogadamy* wskazują na styl potoczny. Definicja z terminami to styl naukowy. Pytanie retoryczne i apel wyrażający ocenę należą do stylu publicystycznego. Porównanie (*jak siwy dym*) i uosobienie wierzb tworzą obraz poetycki – to styl artystyczny.",
+      "difficulty": 1,
+      "tags": [
+        "rozpoznawanie-stylu"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-050",
+      "type": "open_answer",
+      "subtopic": "style-jezykowe",
+      "prompt": "Przeredaguj wiadomość tak, aby można ją było wysłać do wychowawczyni. Zastosuj styl oficjalny i zasady grzeczności językowej.\n\n*Hej, nie było mnie w piątek, bo byłam chora. Prześle mi pani te zadania? Dzięki!*\n\nUwaga: w ocenie będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+      "modelAnswer": "Szanowna Pani,\n\nw piątek nie było mnie w szkole z powodu choroby. Czy mogłaby Pani przesłać mi zadania, które zostały wtedy zadane? Z góry dziękuję za pomoc.\n\nZ wyrazami szacunku\nAnna Kowalska, kl. 8b",
+      "rubric": [
+        {
+          "text": "Zaczęłam od oficjalnego zwrotu (np. *Szanowna Pani* lub *Dzień dobry*), zakończyłam formułą grzecznościową i podpisem z imieniem i nazwiskiem.",
+          "points": 1
+        },
+        {
+          "text": "Usunęłam kolokwializmy (*hej*, *dzięki*), prośbę wyraziłam grzecznie (np. trybem przypuszczającym), a formy *Pani* zapisałam wielką literą; nie mam błędów językowych ani interpunkcyjnych.",
+          "points": 1
+        }
+      ],
+      "explanation": "Przeredagowanie na styl oficjalny to nie tylko wymiana słów: trzeba dodać zwrot do adresata, formułę końcową i podpis, a prośbę złagodzić trybem przypuszczającym. W listach i e-mailach formy *Pani, Pan* piszemy wielką literą z szacunku dla odbiorcy. Nie zaczynaj od *Witam* – tak wita gospodarz gościa.",
+      "difficulty": 3,
+      "tags": [
+        "przeredagowanie",
+        "styl-oficjalny",
+        "etykieta-jezykowa"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-051",
+      "type": "single_choice",
+      "subtopic": "style-jezykowe",
+      "prompt": "Która cecha NIE jest typowa dla stylu naukowego?",
+      "options": [
+        {
+          "id": "A",
+          "text": "nagromadzenie zdrobnień i wykrzyknień"
+        },
+        {
+          "id": "B",
+          "text": "precyzyjne terminy i definicje"
+        },
+        {
+          "id": "C",
+          "text": "konstrukcje bezosobowe, np. *przeprowadzono badanie*"
+        },
+        {
+          "id": "D",
+          "text": "logiczny, uporządkowany tok wywodu"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Styl naukowy ma być ścisły i obiektywny, dlatego unika środków wyrażających emocje, takich jak zdrobnienia czy wykrzyknienia – typowe są one dla stylu potocznego. Terminy, konstrukcje bezosobowe i logiczny wywód to właśnie wyróżniki stylu naukowego.",
+      "difficulty": 1,
+      "tags": [
+        "styl-naukowy"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-052",
+      "type": "true_false",
+      "subtopic": "style-jezykowe",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W tekstach mówionych częściej niż w pisanych występują powtórzenia i niedokończone zdania.",
+          "answer": true
+        },
+        {
+          "text": "Odmiana oficjalna polszczyzny jest zawsze odmianą pisaną.",
+          "answer": false
+        },
+        {
+          "text": "Styl publicystyczny łączy informację z oceną i często ma przekonać odbiorcę.",
+          "answer": true
+        }
+      ],
+      "explanation": "Mowa powstaje na bieżąco, więc zdarzają się w niej powtórzenia i urwane zdania, a brakujące znaczenia uzupełniają intonacja i gest. O oficjalności decyduje sytuacja, nie kanał: przemówienie czy odpowiedź ustna na egzaminie są wypowiedziami oficjalnymi. Publicystyka komentuje rzeczywistość i perswaduje.",
+      "difficulty": 2,
+      "tags": [
+        "odmiany-jezyka",
+        "styl-publicystyczny"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-053",
+      "type": "single_choice",
+      "subtopic": "style-jezykowe",
+      "prompt": "W którym fragmencie zachowano jednolity styl oficjalny?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Szanowni Państwo, z przyjemnością zapraszamy na galę, która na pewno będzie czadowa."
+        },
+        {
+          "id": "B",
+          "text": "Dyrekcja szkoły informuje, że zebranie z rodzicami odbędzie się 12 lutego o godz. 17.00 w sali nr 14."
+        },
+        {
+          "id": "C",
+          "text": "Uprzejmie prosimy o niewyrzucanie śmieci na boisko, bo serio robi się tu bałagan."
+        },
+        {
+          "id": "D",
+          "text": "W nawiązaniu do Pani pisma odpowiadam, że spoko, możemy się spotkać w czwartek."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fragment B jest w całości utrzymany w stylu urzędowym: bezosobowa formuła informacyjna i precyzyjne dane. W pozostałych oficjalny początek zderza się z kolokwializmem (*czadowa*, *serio*, *spoko*) – to błąd stylistyczny polegający na mieszaniu stylów, często spotykany w ogłoszeniach pisanych na egzaminie.",
+      "difficulty": 2,
+      "tags": [
+        "jednolitosc-stylu",
+        "blad-stylistyczny"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-054",
+      "type": "inline_choice",
+      "subtopic": "style-jezykowe",
+      "prompt": "Uzupełnij podanie wyrazami odpowiednimi dla stylu urzędowego.",
+      "text": "{{1}} Dyrektorze,\n\nzwracam się z uprzejmą {{2}} o wyrażenie zgody na zorganizowanie w szkole kiermaszu książek. Dochód z kiermaszu {{3}} na zakup nowych lektur do biblioteki szkolnej.\n\nZ {{4}}\nZuzanna Wiśniewska",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "Szanowny Panie",
+            "Kochany Panie"
+          ],
+          "answer": "Szanowny Panie"
+        },
+        {
+          "id": "2",
+          "options": [
+            "propozycją",
+            "prośbą",
+            "sprawą"
+          ],
+          "answer": "prośbą"
+        },
+        {
+          "id": "3",
+          "options": [
+            "przepuścimy",
+            "przeznaczymy"
+          ],
+          "answer": "przeznaczymy"
+        },
+        {
+          "id": "4",
+          "options": [
+            "pozdrówkami",
+            "wyrazami szacunku"
+          ],
+          "answer": "wyrazami szacunku"
+        }
+      ],
+      "explanation": "W podaniu obowiązuje utrwalona formuła *Szanowny Panie Dyrektorze*. Stałe połączenie to *zwracam się z prośbą o…* – *propozycja* nie łączy się z przyimkiem *o* w tym znaczeniu, a *sprawa* wymagałaby innej konstrukcji. *Przepuścić pieniądze* to kolokwializm o znaczeniu „roztrwonić”, a *pozdrówki* – zdrobnienie z języka potocznego.",
+      "difficulty": 2,
+      "tags": [
+        "styl-urzedowy",
+        "podanie"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-055",
+      "type": "matching",
+      "subtopic": "kultura-jezyka",
+      "prompt": "Każdemu zdaniu przyporządkuj rodzaj błędu, który w nim popełniono. Jeden rodzaj błędu nie pasuje do żadnego zdania.",
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "D",
+        "4": "A",
+        "5": "B"
+      },
+      "leftTitle": "Zdanie",
+      "rightTitle": "Rodzaj błędu",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Wczoraj poszłem do biblioteki.*"
+        },
+        {
+          "id": "2",
+          "text": "*Musisz cofnąć się do tyłu o dwa kroki.*"
+        },
+        {
+          "id": "3",
+          "text": "*Nasza klasa odniosła porażkę w turnieju.*"
+        },
+        {
+          "id": "4",
+          "text": "*Długo przyglądałam się na ten obraz.*"
+        },
+        {
+          "id": "5",
+          "text": "*Szanowny Panie Dyrektorze, sorry za spóźnienie.*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "składniowy"
+        },
+        {
+          "id": "B",
+          "text": "stylistyczny"
+        },
+        {
+          "id": "C",
+          "text": "fleksyjny"
+        },
+        {
+          "id": "D",
+          "text": "frazeologiczny"
+        },
+        {
+          "id": "E",
+          "text": "leksykalny (pleonazm)"
+        },
+        {
+          "id": "F",
+          "text": "ortograficzny"
+        }
+      ],
+      "explanation": "*Poszłem* to zła forma czasownika (poprawnie *poszedłem*) – błąd fleksyjny. *Cofnąć się do tyłu* powtarza tę samą treść – pleonazm. *Odnieść porażkę* to kontaminacja frazeologiczna. *Przyglądać się* wymaga celownika (*obrazowi*), więc błąd dotyczy związku rządu – składniowy. *Sorry* w oficjalnym zwrocie to błąd stylistyczny. Błędu ortograficznego nie ma w żadnym zdaniu.",
+      "difficulty": 3,
+      "tags": [
+        "typy-bledow"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-056",
+      "type": "find_error",
+      "subtopic": "kultura-jezyka",
+      "prompt": "W tekście są trzy błędy językowe – pleonazmy (połączenia, w których jeden wyraz powtarza treść drugiego). Zaznacz błędne fragmenty.",
+      "text": "[[W miesiącu maju|W maju]] trener postanowił [[kontynuować dalej|kontynuować]] treningi na boisku. Na pierwszych zajęciach kazał nam [[cofnąć się do tyłu|cofnąć się]] o trzy kroki i od nowa ćwiczyć podania.",
+      "explanation": "*Maj* jest nazwą miesiąca, więc wyraz *miesiąc* nic nie dodaje. *Kontynuować* znaczy „robić coś dalej” – *dalej* jest zbędne. *Cofnąć się* to „przesunąć się do tyłu”, więc *do tyłu* powtarza treść czasownika. Pleonazmy to błędy leksykalne – w wypracowaniu każdy z nich liczy się jako błąd językowy.",
+      "difficulty": 2,
+      "tags": [
+        "pleonazmy"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-057",
+      "type": "single_choice",
+      "subtopic": "kultura-jezyka",
+      "prompt": "Uczennica pisze e-mail do wychowawczyni. Który początek wiadomości jest zgodny z zasadami grzeczności językowej?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Witam Panią,*"
+        },
+        {
+          "id": "B",
+          "text": "*Hej, Pani Profesor!*"
+        },
+        {
+          "id": "C",
+          "text": "*Siema, mam pytanie.*"
+        },
+        {
+          "id": "D",
+          "text": "*Dzień dobry,*"
+        }
+      ],
+      "answer": "D",
+      "explanation": "*Dzień dobry* to uniwersalne, uprzejme powitanie, odpowiednie wobec osoby starszej i w sytuacji oficjalnej. *Witam* wydaje się eleganckie, ale językoznawcy odradzają je w takiej sytuacji: wita gospodarz gościa, więc uczennica, która tak zaczyna, stawia się wyżej niż adresatka. *Hej* i *siema* to powitania potoczne, stosowne tylko wobec rówieśników.",
+      "difficulty": 2,
+      "tags": [
+        "etykieta-jezykowa",
+        "formy-adresatywne"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-058",
+      "type": "true_false",
+      "subtopic": "kultura-jezyka",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Połączenie *tą książkę* jest zgodne z normą wzorcową.",
+          "answer": false
+        },
+        {
+          "text": "Norma użytkowa dopuszcza w swobodnych rozmowach niektóre formy, których nie akceptuje się w tekstach oficjalnych.",
+          "answer": true
+        },
+        {
+          "text": "W wypracowaniu egzaminacyjnym należy przestrzegać normy wzorcowej.",
+          "answer": true
+        }
+      ],
+      "explanation": "W bierniku liczby pojedynczej zaimka *ta* norma wzorcowa wymaga formy *tę* (*tę książkę*); forma *tą* jest tolerowana tylko w swobodnej mowie, czyli w normie użytkowej. Wypracowanie to tekst staranny i oficjalny, dlatego obowiązuje w nim norma wzorcowa.",
+      "difficulty": 3,
+      "tags": [
+        "norma-wzorcowa",
+        "norma-uzytkowa"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-059",
+      "type": "single_choice",
+      "subtopic": "kultura-jezyka",
+      "prompt": "Który element NIE należy do komunikacji niewerbalnej?",
+      "options": [
+        {
+          "id": "A",
+          "text": "dobór słów"
+        },
+        {
+          "id": "B",
+          "text": "gestykulacja"
+        },
+        {
+          "id": "C",
+          "text": "mimika twarzy"
+        },
+        {
+          "id": "D",
+          "text": "postawa ciała"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Komunikacja niewerbalna to wszystko, co przekazujemy poza słowami: gesty, mimika, postawa, kontakt wzrokowy, a także ton i tempo głosu. Dobór słów należy do komunikacji werbalnej (językowej). W przemówieniu oba kanały powinny się wspierać.",
+      "difficulty": 1,
+      "tags": [
+        "komunikacja-niewerbalna"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-060",
+      "type": "open_answer",
+      "subtopic": "kultura-jezyka",
+      "prompt": "Każde z poniższych zdań zawiera błąd leksykalny. Popraw zdania i wyjaśnij, na czym polegał błąd.\n\n1. *Dzięki chorobie nie mogłam pojechać na wycieczkę.*\n2. *Bynajmniej ja uważam, że Balladyna zasłużyła na karę.*",
+      "modelAnswer": "1. *Z powodu choroby nie mogłam pojechać na wycieczkę.* Przyimek *dzięki* wskazuje przyczynę czegoś dobrego, a niemożność wyjazdu jest skutkiem niepożądanym.\n2. *Przynajmniej ja uważam, że Balladyna zasłużyła na karę.* Wyraz *bynajmniej* znaczy „wcale nie” i służy do wzmacniania przeczenia (*Nie jest to bynajmniej łatwe*), a w zdaniu chodziło o znaczenie „co najmniej, w każdym razie”.",
+      "rubric": [
+        {
+          "text": "Poprawiłam zdanie 1. (np. *z powodu*, *przez*, *wskutek*) i wyjaśniłam, że *dzięki* łączy się z przyczyną czegoś pozytywnego.",
+          "points": 1
+        },
+        {
+          "text": "Poprawiłam zdanie 2. (*przynajmniej*) i wyjaśniłam, że *bynajmniej* znaczy „wcale nie”.",
+          "points": 1
+        }
+      ],
+      "explanation": "Błąd leksykalny polega na użyciu wyrazu w niewłaściwym znaczeniu. *Dzięki* i *bynajmniej* należą do najczęstszych pułapek w wypracowaniach – warto je sprawdzać podczas końcowej korekty.",
+      "difficulty": 2,
+      "tags": [
+        "blad-leksykalny",
+        "bynajmniej"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-061",
+      "type": "single_choice",
+      "subtopic": "fonetyka-i-akcent",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWyraz *chrząszcz* składa się z",
+      "options": [
+        {
+          "id": "A",
+          "text": "9 głosek."
+        },
+        {
+          "id": "B",
+          "text": "7 głosek."
+        },
+        {
+          "id": "C",
+          "text": "6 głosek."
+        },
+        {
+          "id": "D",
+          "text": "5 głosek."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Wyraz *chrząszcz* ma 9 liter, ale aż cztery pary liter to dwuznaki oznaczające po jednej głosce: *ch*, *rz*, *sz*, *cz*. Razem z samogłoską *ą* daje to 5 głosek. Odpowiedź A to liczba liter – najczęstsza pomyłka polega na liczeniu znaków zamiast dźwięków.",
+      "difficulty": 2,
+      "tags": [
+        "gloska-i-litera",
+        "dwuznaki"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-062",
+      "type": "fill_blank",
+      "subtopic": "fonetyka-i-akcent",
+      "prompt": "Policz litery i głoski w podanych wyrazach. W każdą lukę wpisz liczbę.",
+      "text": "*dziewczyna*: liter {{1}}, głosek {{2}}\n*ziarno*: liter {{3}}, głosek {{4}}",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "10",
+            "dziesięć"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "7",
+            "siedem"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "6",
+            "sześć"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "5",
+            "pięć"
+          ]
+        }
+      ],
+      "explanation": "W wyrazie *dziewczyna* dwuznaki *dz* i *cz* oznaczają po jednej głosce, a litera *i* przed *e* tylko zmiękcza *dz* (wymawiamy *dź*), więc głoski to: dź, e, w, cz, y, n, a – razem 7. W wyrazie *ziarno* litera *i* również tylko zmiękcza *z*: ź, a, r, n, o – 5 głosek przy 6 literach.",
+      "difficulty": 2,
+      "tags": [
+        "gloska-i-litera",
+        "zmiekczenie"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-063",
+      "type": "multiple_choice",
+      "subtopic": "fonetyka-i-akcent",
+      "prompt": "W których wyrazach, zgodnie z normą wzorcową, akcent pada na trzecią sylabę od końca? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*matematyka*"
+        },
+        {
+          "id": "B",
+          "text": "*zrobiliśmy*"
+        },
+        {
+          "id": "C",
+          "text": "*zrobilibyśmy*"
+        },
+        {
+          "id": "D",
+          "text": "*czterysta*"
+        },
+        {
+          "id": "E",
+          "text": "*nauczyciel*"
+        },
+        {
+          "id": "F",
+          "text": "*telewizor*"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Na trzecią sylabę od końca akcent pada w wyrazach na *-yka/-ika* (*ma-te-MA-ty-ka*), w 1. i 2. os. l.mn. czasu przeszłego (*zro-BI-li-śmy*) i w liczebnikach na *-sta* (*CZTE-ry-sta*). *Zrobilibyśmy* to pułapka: w 1. i 2. os. l.mn. trybu przypuszczającego akcent cofa się aż na czwartą sylabę od końca (*zro-BI-li-by-śmy*). *Nauczyciel* i *telewizor* podlegają regule ogólnej.",
+      "difficulty": 3,
+      "tags": [
+        "akcent",
+        "wyjatki-akcentowe"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-064",
+      "type": "true_false",
+      "subtopic": "fonetyka-i-akcent",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W wyrazie *łódka* zachodzi ubezdźwięcznienie: wymawiamy [łutka].",
+          "answer": true
+        },
+        {
+          "text": "W wyrazie *prośba* zachodzi udźwięcznienie: wymawiamy [proźba].",
+          "answer": true
+        },
+        {
+          "text": "W wyrazie *krzak* głoskę zapisaną jako *rz* wymawiamy dźwięcznie, jak w wyrazie *rzeka*.",
+          "answer": false
+        }
+      ],
+      "explanation": "W *łódce* dźwięczne *d* przed bezdźwięcznym *k* traci dźwięczność. W *prośbie* bezdźwięczne *ś* przed dźwięcznym *b* staje się dźwięczne. W *krzaku* *rz* stoi po bezdźwięcznym *k* i dlatego też traci dźwięczność – wymawiamy [kszak]. Upodobnienia wyjaśniają, dlaczego pisownia często różni się od wymowy.",
+      "difficulty": 2,
+      "tags": [
+        "upodobnienia"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-065",
+      "type": "single_choice",
+      "subtopic": "fonetyka-i-akcent",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWyraz *nauczyciel* ma",
+      "options": [
+        {
+          "id": "A",
+          "text": "trzy sylaby."
+        },
+        {
+          "id": "B",
+          "text": "cztery sylaby."
+        },
+        {
+          "id": "C",
+          "text": "pięć sylab."
+        },
+        {
+          "id": "D",
+          "text": "dwie sylaby."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Podział to *na-u-czy-ciel*: cztery samogłoski tworzące sylaby (a, u, y, e). Litera *i* w cząstce *cie* tylko zmiękcza *c*, więc nie tworzy osobnej sylaby (stąd błędna odpowiedź C). Błędna odpowiedź A wynika z potraktowania *au* jako jednej sylaby – tymczasem *na-* to przedrostek, a *u* należy już do rdzenia, więc wymawiamy je osobno.",
+      "difficulty": 2,
+      "tags": [
+        "sylaby"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-066",
+      "type": "single_choice",
+      "subtopic": "fonetyka-i-akcent",
+      "prompt": "W którym szeregu we wszystkich wyrazach akcent pada na przedostatnią sylabę?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*muzyka, telewizor, okno*"
+        },
+        {
+          "id": "B",
+          "text": "*komputer, zeszyt, dziewczyna, przyjaciel*"
+        },
+        {
+          "id": "C",
+          "text": "*uniwersytet, rower, ołówek*"
+        },
+        {
+          "id": "D",
+          "text": "*byliście, gramatyka, sto*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "*Kom-PU-ter, ZE-szyt, dziew-CZY-na, przy-JA-ciel* – wszystkie podlegają regule ogólnej. W pozostałych szeregach ukryto wyjątki: *MU-zy-ka* i *gra-MA-ty-ka* (wyrazy na *-yka*), *u-ni-WER-sy-tet* (wyraz pochodzenia łacińskiego z akcentem na trzeciej sylabie od końca) i *BY-li-ście* (2. os. l.mn. czasu przeszłego). Jednosylabowe *sto* w ogóle nie ma przedostatniej sylaby.",
+      "difficulty": 3,
+      "tags": [
+        "akcent",
+        "wyjatki-akcentowe"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-067",
+      "type": "flashcard",
+      "subtopic": "fonetyka-i-akcent",
+      "prompt": "Akcent w języku polskim – reguła i najważniejsze wyjątki.",
+      "back": "Reguła: przedostatnia sylaba (*kom-PU-ter*).\n\nTrzecia od końca: *zro-BI-li-śmy*, *ma-te-MA-ty-ka*, *CZTE-ry-sta*, *SIE-dem-set*.\n\nCzwarta od końca: *zro-BI-li-by-śmy*.",
+      "difficulty": 1,
+      "tags": [
+        "akcent"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-068",
+      "type": "open_answer",
+      "subtopic": "fonetyka-i-akcent",
+      "prompt": "Wyjaśnij, dlaczego w wyrazie *babka* wymawiamy głoskę [p], a w wyrazie *liczba* – głoskę [dż]. Nazwij zjawiska, które zachodzą w obu wyrazach.",
+      "modelAnswer": "W wyrazie *babka* dźwięczne *b* stoi przed bezdźwięcznym *k* i upodabnia się do niego – traci dźwięczność i brzmi jak [p]. To ubezdźwięcznienie. W wyrazie *liczba* bezdźwięczne *cz* stoi przed dźwięcznym *b* i staje się dźwięczne – brzmi jak [dż]. To udźwięcznienie. W obu przypadkach głoska upodabnia się do głoski następnej.",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam, że w wyrazie *babka* zachodzi ubezdźwięcznienie (b traci dźwięczność przed bezdźwięcznym k).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, że w wyrazie *liczba* zachodzi udźwięcznienie (cz staje się dźwięczne przed dźwięcznym b).",
+          "points": 1
+        }
+      ],
+      "explanation": "Upodobnienia polegają na tym, że sąsiadujące spółgłoski dostosowują się do siebie pod względem dźwięczności. Znajomość tego zjawiska pomaga w ortografii: sprawdzamy pisownię formą pokrewną, w której głoska stoi przed samogłoską (*babcia*, *liczyć*).",
+      "difficulty": 2,
+      "tags": [
+        "upodobnienia",
+        "ubezdzwiecznienie",
+        "udzwiecznienie"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-069",
+      "type": "matching",
+      "subtopic": "slowniki",
+      "prompt": "Do każdej sytuacji dobierz słownik, w którym najłatwiej znajdziesz potrzebną informację. Jeden słownik nie pasuje do żadnej sytuacji.",
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "F",
+        "4": "B",
+        "5": "D",
+        "6": "A"
+      },
+      "leftTitle": "Sytuacja",
+      "rightTitle": "Słownik",
+      "left": [
+        {
+          "id": "1",
+          "text": "Chcę sprawdzić, czy *na pewno* piszemy łącznie, czy rozdzielnie."
+        },
+        {
+          "id": "2",
+          "text": "Szukam innego słowa zamiast powtarzanego w wypracowaniu wyrazu *ważny*."
+        },
+        {
+          "id": "3",
+          "text": "Nie wiem, co znaczy wyraz *empatia* i z jakiego języka do nas trafił."
+        },
+        {
+          "id": "4",
+          "text": "Chcę się dowiedzieć, co znaczy *wyjść z siebie* i jak tego zwrotu używać."
+        },
+        {
+          "id": "5",
+          "text": "Nie jestem pewna, czy mówi się *w cudzysłowie*, czy *w cudzysłowiu*."
+        },
+        {
+          "id": "6",
+          "text": "Chcę poznać wszystkie znaczenia wyrazu *zamek* we współczesnej polszczyźnie."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "słownik języka polskiego"
+        },
+        {
+          "id": "B",
+          "text": "słownik frazeologiczny"
+        },
+        {
+          "id": "C",
+          "text": "słownik ortograficzny"
+        },
+        {
+          "id": "D",
+          "text": "słownik poprawnej polszczyzny"
+        },
+        {
+          "id": "E",
+          "text": "słownik wyrazów bliskoznacznych"
+        },
+        {
+          "id": "F",
+          "text": "słownik wyrazów obcych"
+        },
+        {
+          "id": "G",
+          "text": "słownik terminów literackich"
+        }
+      ],
+      "explanation": "Pisownię sprawdzamy w słowniku ortograficznym, synonimy – w słowniku wyrazów bliskoznacznych, znaczenie i pochodzenie zapożyczenia – w słowniku wyrazów obcych, związki frazeologiczne – we frazeologicznym. Wątpliwości co do formy (*w cudzysłowie* – tak brzmi poprawny miejscownik) rozstrzyga słownik poprawnej polszczyzny, a wszystkie znaczenia wyrazu podaje słownik języka polskiego. Słownik terminów literackich nie pasuje do żadnej sytuacji.",
+      "difficulty": 2,
+      "tags": [
+        "rodzaje-slownikow"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2025"
+    },
+    {
+      "id": "slowotworstwo-slownictwo-070",
+      "type": "open_answer",
+      "subtopic": "slowniki",
+      "prompt": "Na podstawie podanej definicji sformułuj argument, który uzasadni tezę: *Wytrwałość bywa ważniejsza niż talent.*",
+      "stimulus": {
+        "kind": "haslo_slownikowe",
+        "title": "Hasło słownikowe",
+        "text": "**wytrwałość** *rzeczownik, rodzaj żeński* – cecha kogoś, kto mimo trudności, zmęczenia i niepowodzeń konsekwentnie dąży do wyznaczonego celu i nie rezygnuje z rozpoczętej pracy."
+      },
+      "modelAnswer": "Wytrwałość bywa ważniejsza niż talent, ponieważ – jak wynika z definicji – wytrwały człowiek nie rezygnuje mimo niepowodzeń. Utalentowana osoba, która poddaje się po pierwszej porażce, osiągnie mniej niż ktoś mniej zdolny, kto konsekwentnie dąży do celu.",
+      "rubric": [
+        {
+          "text": "Mój argument wykorzystuje co najmniej jeden element definicji (np. dążenie do celu mimo trudności lub niepowodzeń) i podaje powód, dla którego teza jest słuszna, a nie tylko ją powtarza.",
+          "points": 1
+        }
+      ],
+      "explanation": "Argument ma odpowiadać na pytanie „dlaczego teza jest prawdziwa?”. Z definicji wybieramy cechę, która wspiera tezę (tu: niepoddawanie się mimo porażek), i łączymy ją z tezą spójnikiem przyczynowym. Samo przepisanie definicji albo powtórzenie tezy innymi słowami nie jest argumentem.",
+      "difficulty": 2,
+      "tags": [
+        "definicja-a-argument",
+        "haslo-slownikowe"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 4"
+    },
+    {
+      "id": "slowotworstwo-slownictwo-071",
+      "type": "single_choice",
+      "subtopic": "slowniki",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nSkrót *pot.* w podanym haśle informuje, że frazeologizm",
+      "stimulus": {
+        "kind": "haslo_slownikowe",
+        "title": "Hasło ze słownika frazeologicznego",
+        "text": "**mieć muchy w nosie** *pot.* – być w złym humorze, okazywać niezadowolenie, często z błahego powodu. *Od rana miał muchy w nosie i na nikogo nie chciał patrzeć.*"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "należy do języka potocznego."
+        },
+        {
+          "id": "B",
+          "text": "jest przestarzały i dziś się go nie używa."
+        },
+        {
+          "id": "C",
+          "text": "pochodzi z języka obcego."
+        },
+        {
+          "id": "D",
+          "text": "ma wyłącznie znaczenie dosłowne."
+        }
+      ],
+      "answer": "A",
+      "explanation": "*Pot.* to kwalifikator „potoczny”: frazeologizm stosujemy głównie w swobodnych rozmowach i lepiej unikać go w tekstach oficjalnych. Wyrazy przestarzałe oznacza się skrótem *przestarz.*, a znaczenie przenośne – *przen.*; pochodzenie obce podaje się w nawiasie (np. *z łac.*).",
+      "difficulty": 1,
+      "tags": [
+        "kwalifikatory",
+        "haslo-slownikowe"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-072",
+      "type": "true_false",
+      "subtopic": "slowniki",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W słowniku wyrazów bliskoznacznych znajdziemy wyrazy o podobnym znaczeniu.",
+          "answer": true
+        },
+        {
+          "text": "W słownikach frazeologicznych związki są zawsze uporządkowane według pierwszego wyrazu, np. *wziąć nogi za pas* pod literą W.",
+          "answer": false
+        },
+        {
+          "text": "Wyjaśnienie, czym jest *tren*, znajdziemy w słowniku terminów literackich.",
+          "answer": true
+        }
+      ],
+      "explanation": "Słownik wyrazów bliskoznacznych gromadzi synonimy. W słownikach frazeologicznych związki umieszcza się zwykle przy wyrazie kluczowym (najczęściej rzeczowniku, np. *noga*), a nie według pierwszego słowa – dlatego warto szukać pod najważniejszym wyrazem. *Tren* to gatunek literacki, więc jego definicję zawiera słownik terminów literackich.",
+      "difficulty": 2,
+      "tags": [
+        "rodzaje-slownikow"
+      ]
+    },
+    {
+      "id": "slowotworstwo-slownictwo-073",
+      "type": "single_choice",
+      "subtopic": "slowniki",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPodane hasło najprawdopodobniej pochodzi ze słownika",
+      "stimulus": {
+        "kind": "haslo_slownikowe",
+        "title": "Hasło słownikowe",
+        "text": "**piękny** – ładny, śliczny, uroczy, cudny, olśniewający; *książk.* urodziwy; *pot.* odjazdowy"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "języka polskiego."
+        },
+        {
+          "id": "B",
+          "text": "frazeologicznego."
+        },
+        {
+          "id": "C",
+          "text": "wyrazów bliskoznacznych."
+        },
+        {
+          "id": "D",
+          "text": "poprawnej polszczyzny."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hasło nie zawiera definicji ani przykładów użycia, tylko szereg wyrazów o podobnym znaczeniu z kwalifikatorami stylistycznymi (*książk.*, *pot.*) – tak wyglądają hasła w słowniku wyrazów bliskoznacznych. Słownik języka polskiego objaśniłby znaczenie, a słownik poprawnej polszczyzny skupiłby się na poprawnych formach i połączeniach.",
+      "difficulty": 2,
+      "tags": [
+        "rodzaje-slownikow",
+        "synonimy"
+      ]
+    }
+  ]
+}

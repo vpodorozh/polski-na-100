@@ -1,0 +1,2844 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "lektury-motywy",
+  "title": "Motywy i argumenty – lektury przekrojowo",
+  "description": "Motywy wspólne dla wielu lektur, dobór trafnego przykładu do tezy i budowanie argumentu z komentarzem – przygotowanie do wypracowania i zadań otwartych.",
+  "area": "lektury",
+  "order": 13,
+  "subtopics": [
+    {
+      "id": "przyjazn-milosc-rodzina",
+      "title": "Przyjaźń, miłość, rodzina"
+    },
+    {
+      "id": "odwaga-poswiecenie-patriotyzm",
+      "title": "Odwaga, poświęcenie, patriotyzm"
+    },
+    {
+      "id": "wina-kara-przemiana",
+      "title": "Wina, kara i przemiana bohatera"
+    },
+    {
+      "id": "dobro-zlo-wladza",
+      "title": "Dobro i zło, władza, chciwość"
+    },
+    {
+      "id": "dojrzewanie-marzenia-wytrwalosc",
+      "title": "Dojrzewanie, marzenia, wytrwałość"
+    },
+    {
+      "id": "dobor-lektury-do-tezy",
+      "title": "Dobór lektury i bohatera do tezy"
+    },
+    {
+      "id": "bohaterowie-porownania",
+      "title": "Bohaterowie – porównania i pułapki"
+    },
+    {
+      "id": "rozpoznawanie-fragmentow",
+      "title": "Rozpoznaj lekturę"
+    },
+    {
+      "id": "lektura-a-tekst-kultury",
+      "title": "Lektura a obraz, plakat, rekwizyt"
+    }
+  ],
+  "theory": [
+    {
+      "id": "lektury-motywy-t01",
+      "subtopic": "przyjazn-milosc-rodzina",
+      "title": "Przyjaźń, miłość, rodzina – bank przykładów",
+      "body": "## Przyjaźń\n- *Kamienie na szaniec*: Alek, Rudy i Zośka – przyjaźń sprawdzona w konspiracji; w akcji pod Arsenałem przyjaciele ryzykują życie, by odbić Rudego.\n- *Mały Książę*: lis uczy, że przyjaźń wymaga czasu (oswojenia) i rodzi odpowiedzialność.\n- *Chłopcy z Placu Broni*: wierność Nemeczka wobec Boki i wspólnej sprawy.\n- *Hobbit*: przyjaźń Bilba i Thorina wystawiona na próbę przez chciwość; pojednanie przed śmiercią Thorina.\n\n## Miłość\n- *Quo vadis*: Winicjusz zmienia się pod wpływem miłości do Ligii.\n- *Zemsta*: uczucie Wacława i Klary kończy spór Cześnika i Rejenta.\n- *Świtezianka*: złamana przysięga miłosna zostaje ukarana.\n\n## Rodzina\n- *Opowieść wigilijna*: ubodzy Cratchitowie są szczęśliwsi niż bogaty i samotny Scrooge.\n- *Balladyna*: wyparcie się matki – zbrodnia przeciw rodzinie.\n- *Treny* VII i VIII: rozpacz ojca po śmierci córki.\n- *Pan Tadeusz*: Jacek Soplica w ukryciu troszczy się o syna i planuje jego małżeństwo z Zosią, by pojednać zwaśnione rody.",
+      "pitfalls": [
+        "Zdanie „Alek, Rudy i Zośka byli przyjaciółmi” to jeszcze nie przykład. Przykład to konkretna sytuacja – np. akcja pod Arsenałem.",
+        "Klara jest synowicą (bratanicą) Cześnika, a nie jego córką; Wacław jest synem Rejenta.",
+        "Ojcem Tadeusza jest Jacek Soplica, a nie Sędzia – Sędzia to jego stryj."
+      ]
+    },
+    {
+      "id": "lektury-motywy-t02",
+      "subtopic": "odwaga-poswiecenie-patriotyzm",
+      "title": "Odwaga, poświęcenie, patriotyzm",
+      "body": "**Odwaga** to działanie mimo strachu (nie brak strachu i nie brawura). **Poświęcenie** to rezygnacja z czegoś cennego – wygody, zdrowia, życia – dla innych lub dla wartości. **Patriotyzm** można okazywać w czasie wojny i w czasie pokoju.\n\n- *Kamienie na szaniec*: Alek zdejmuje niemiecką tablicę z pomnika Kopernika (mały sabotaż); Rudy nie wydaje kolegów mimo tortur; akcja pod Arsenałem.\n- *Reduta Ordona*: relacja adiutanta z obrony reduty na Woli w powstaniu listopadowym; w wierszu Ordon wysadza redutę, by nie oddać jej wrogowi.\n- *Pan Tadeusz*: Jacek Soplica jako ksiądz Robak – emisariusz przygotowujący powstanie; koncert Jankiela (ks. XII).\n- *Latarnik*: Skawiński – tułacz, który walczył za ojczyznę i w wielu krajach świata.\n- *Syzyfowe prace*: Zygier recytuje *Redutę Ordona* w rusyfikowanej szkole – odwaga cywilna.\n- *Chłopcy z Placu Broni*: chory Nemeczek przychodzi bronić Placu.\n- *Hobbit*: Bilbo samotnie schodzi tunelem do smoka.\n- Kontekst: Prometeusz cierpi za to, że dał ludziom ogień.",
+      "pitfalls": [
+        "Nie myl odwagi z brawurą: Papkin przechwala się męstwem, ale w chwili próby myśli tylko o sobie.",
+        "W wierszu Mickiewicza Ordon ginie; nie dopisuj zdarzeń, których nie ma w utworze."
+      ]
+    },
+    {
+      "id": "lektury-motywy-t03",
+      "subtopic": "wina-kara-przemiana",
+      "title": "Wina, kara i przemiana bohatera",
+      "body": "Bohaterowie lektur albo ponoszą karę, albo dostają szansę na przemianę. Do tezy o karze wybierz przykład z wyraźnym związkiem winy i skutku; do tezy o przemianie – bohatera, który zmienia postępowanie, a nie tylko żałuje.\n\n| Bohater | Wina | Kara lub przemiana |\n|---|---|---|\n| Balladyna | zbrodnie z ambicji | ginie od pioruna po wydaniu wyroku na samą siebie |\n| Widmo Złego Pana (*Dziady cz. II*) | okrucieństwo wobec poddanych | wieczny głód, nikt nie może mu pomóc |\n| strzelec (*Świtezianka*) | złamana przysięga | ginie w jeziorze |\n| Scrooge | skąpstwo, obojętność | po wizycie duchów zmienia życie |\n| Jacek Soplica | zabójstwo Stolnika | pokuta jako ksiądz Robak, przebaczenie |\n| Edmund (*Narnia*) | zdrada rodzeństwa | ratuje go ofiara Aslana; zmienia się |\n| Winicjusz (*Quo vadis*) | pycha, przemoc wobec Ligii | przemiana pod wpływem miłości i wiary |\n\nBilbo to przykład przemiany bez winy: z domatora staje się odważnym uczestnikiem wyprawy.",
+      "pitfalls": [
+        "Scrooge nie zostaje ukarany – duchy dają mu szansę, pokazując skutki jego postępowania.",
+        "Do tezy o skrusze nie pasuje Balladyna: ona nie żałuje, tylko ukrywa kolejne zbrodnie."
+      ]
+    },
+    {
+      "id": "lektury-motywy-t04",
+      "subtopic": "dobro-zlo-wladza",
+      "title": "Dobro i zło, władza, chciwość",
+      "body": "## Władza\n- *Balladyna*: korona zdobyta zbrodnią prowadzi do następnych zbrodni i do kary.\n- *Quo vadis*: Neron – władca próżny i okrutny; obarcza niewinnych chrześcijan winą za pożar Rzymu.\n- *Opowieści z Narnii*: Biała Czarownica rządzi strachem – wieczna zima, przeciwnicy zamieniani w kamienne posągi.\n- *Mały Książę*: król z planety wydaje tylko takie rozkazy, które i tak zostaną wykonane – władza pozorna.\n\n## Chciwość\n- *Hobbit*: Thorin po śmierci Smauga nie chce podzielić się skarbem i omal nie doprowadza do wojny; Smaug strzeże złota, z którego nie korzysta.\n- *Opowieść wigilijna*: pieniądz odebrał Scrooge’owi narzeczoną, rodzinę i przyjaciół.\n\n## Spór i zgoda\n- *Zemsta*: Cześnik i Rejent spierają się o mur graniczny; upór i chęć zemsty kończy dopiero ślub Wacława i Klary.\n\n## Dobro\n- Aslan oddaje życie za Edmunda; dobro zwycięża, ale za cenę ofiary.",
+      "pitfalls": [
+        "Teza o władzy zdobytej zbrodnią to Balladyna, a nie król z *Małego Księcia* – on nikogo nie skrzywdził.",
+        "Rejent Milczek to obłudnik: mówi pokornie, a działa mściwie. Nie opisuj go jako „spokojnego i dobrego”."
+      ]
+    },
+    {
+      "id": "lektury-motywy-t05",
+      "subtopic": "dojrzewanie-marzenia-wytrwalosc",
+      "title": "Dojrzewanie, marzenia, wytrwałość",
+      "body": "- *Syzyfowe prace*: Marcin Borowicz najpierw ulega rusyfikacji, potem świadomie wybiera polskość; Andrzej Radek, syn chłopa, wytrwale zdobywa wykształcenie mimo biedy.\n- *Mały Książę*: podróż po planetach i rozmowa z lisem uczą bohatera, co w życiu najważniejsze; rozumie, że jego róża jest jedyna.\n- *Chłopcy z Placu Broni*: Nemeczek, lekceważony jedyny szeregowiec, okazuje się najbardziej honorowy ze wszystkich.\n- *Hobbit*: Bilbo dojrzewa w podróży – od wygodnego domatora do rozważnego i odważnego uczestnika wyprawy.\n- *Latarnik*: Skawiński po latach tułaczki marzy tylko o spokoju; lektura *Pana Tadeusza* przypomina mu, kim jest.\n\n## Konteksty (mity, Biblia)\n- **Syzyf** – daremny trud; stąd tytuł *Syzyfowe prace* (daremne wysiłki rusyfikatorów).\n- **Prometeusz** – poświęcenie dla ludzi i bunt wobec władzy.\n- **Ikar** – marzenie bez rozwagi kończy się upadkiem.\n- **Przypowieść o talentach** – obowiązek rozwijania zdolności.",
+      "pitfalls": [
+        "Mit o Syzyfie i Biblia to konteksty – mogą być „innym utworem”, ale nie zastąpią lektury obowiązkowej, gdy temat jej wymaga.",
+        "Marcin Borowicz nie od początku jest buntownikiem – jego przemiana to proces."
+      ]
+    },
+    {
+      "id": "lektury-motywy-t06",
+      "subtopic": "dobor-lektury-do-tezy",
+      "title": "Jak dobrać przykład do tezy",
+      "body": "1. Przeczytaj tezę i znajdź jej **warunek** – słowo, które zawęża sens: *w trudnych chwilach*, *zawsze*, *bezinteresownie*, *nawet gdy nikt nie widzi*.\n2. Wybierz sytuację z lektury, w której ten warunek jest spełniony – nie wystarczy, że w lekturze pojawia się temat.\n3. Odrzuć **przykład pozorny**: pasuje „po słowie-kluczu”, ale nie dowodzi tezy. Teza *Przyjaźń sprawdza się w niebezpieczeństwie* – Kajko i Kokosz jako para przyjaciół to przykład pozorny, akcja pod Arsenałem – trafny.\n4. Pamiętaj o **kontrprzykładzie**: bohater, który postąpił odwrotnie i poniósł skutki, też wspiera tezę.\n\n> Teza: *Warto przyznawać się do błędów.* Kontrprzykład: Balladyna ukrywa zbrodnię, a każda kolejna ma zatrzeć poprzednią – aż do kary.\n\nNajmocniejsze przykłady to lektury obowiązkowe czytane w całości. Kontekst (mit, przypowieść) wzmacnia argumentację, ale nie zastąpi lektury.",
+      "pitfalls": [
+        "Dobór „po słowie-kluczu” to najczęstszy błąd: w temacie jest „przyjaźń”, więc uczeń pisze o pierwszej parze przyjaciół, jaka przyjdzie mu do głowy.",
+        "Komiks (*Kajko i Kokosz*) jest lekturą, ale jako główny przykład w wypracowaniu bezpieczniej wybrać inną książkę."
+      ]
+    },
+    {
+      "id": "lektury-motywy-t07",
+      "subtopic": "dobor-lektury-do-tezy",
+      "title": "Argument – przykład – komentarz – wniosek",
+      "body": "Akapit argumentacyjny ma stały układ:\n\n1. **Argument** – zdanie ogólne, bez nazw bohaterów: *Chciwość niszczy więzi między ludźmi.*\n2. **Przykład** – konkretna sytuacja z lektury: kto, co zrobił, w jakich okolicznościach.\n3. **Komentarz** – dlaczego ta sytuacja dowodzi argumentu. To najważniejsze zdanie akapitu i najczęściej go brakuje.\n4. **Wniosek cząstkowy** – powrót do tezy.\n\n> Chciwość niszczy więzi między ludźmi. Dobrze widać to w *Hobbicie*: po śmierci Smauga Thorin nie chce oddać nawet części skarbu i wypędza Bilba, który oddał Arcyklejnot, by zapobiec wojnie. Złoto okazuje się dla Thorina ważniejsze niż przyjaciel, który wielokrotnie ratował mu życie. Chciwość zatem odbiera człowiekowi to, co naprawdę cenne.\n\nCKE nagradza **pogłębioną argumentację** i przykłady w funkcji argumentacyjnej. Samo imię bohatera albo streszczenie fabuły nie jest funkcjonalnym wykorzystaniem lektury.",
+      "pitfalls": [
+        "Streszczenie to nie argumentacja: opowiadanie fabuły bez komentarza nie dowodzi tezy.",
+        "Błąd rzeczowy (pomylone imię, wymyślone zdarzenie) obniża ocenę kompetencji literackich."
+      ]
+    },
+    {
+      "id": "lektury-motywy-t08",
+      "subtopic": "bohaterowie-porownania",
+      "title": "Mylone postaci i tytuły",
+      "body": "- **Zośka** z *Kamieni na szaniec* to pseudonim Tadeusza Zawadzkiego; **Zosia** z *Pana Tadeusza* to wychowanica Telimeny; **Zosia** z *Dziadów cz. II* to pasterka, która za życia nikogo nie pokochała.\n- **Tadeusz Soplica** (*Pan Tadeusz*) ≠ Tadeusz Zawadzki (Zośka).\n- **Rejent Milczek** (*Zemsta*) ≠ Rejent Bolesta z *Pana Tadeusza*, który spiera się z Asesorem o charty.\n- **Skawiński** (*Latarnik*) ≠ latarnik z planety w *Małym Księciu* – łączy ich jednak wierność obowiązkom.\n- **Gerwazy** to klucznik rodu **Horeszków**, nie Sopliców.\n- **Pustelnik** w *Balladynie* to wygnany prawowity król.\n- W *Opowieści wigilijnej* są trzy duchy świąt; Marley to duch dawnego wspólnika, nie jeden z trzech.\n- Tytuł *Kamienie na szaniec* pochodzi z wiersza Juliusza Słowackiego *Testament mój*.\n- **Rudy** zmarł po akcji pod Arsenałem, **Zośka** zginął pod Sieczychami.",
+      "pitfalls": [
+        "Tytuły piszesz wielką literą tylko w pierwszym wyrazie: „Kamienie na szaniec”, „Chłopcy z Placu Broni” (Plac Broni to nazwa własna).",
+        "Nie pisz „Mickiewicz w Balladynie” – autorem *Balladyny* jest Juliusz Słowacki."
+      ]
+    },
+    {
+      "id": "lektury-motywy-t09",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "title": "Jak rozpoznać lekturę",
+      "body": "Szukaj kilku sygnałów naraz: **forma** (wiersz, dramat z didaskaliami, proza), **imiona i miejsca** (Soplicowo, Aspinwall, Kleryków, Rzym Nerona), **język** (archaizmy u Fredry i Mickiewicza) oraz **rekwizyty**.\n\n| Rekwizyt | Lektura |\n|---|---|\n| dzban malin, korona, piorun | *Balladyna* |\n| róża pod szklanym kloszem, baobaby | *Mały Książę* |\n| łańcuch z kasetek i kłódek | *Opowieść wigilijna* |\n| Arcyklejnot, pierścień, Żądło | *Hobbit* |\n| szafa, latarnia w zimowym lesie | *Opowieści z Narnii* |\n| róg Wojskiego, cymbały Jankiela, Scyzoryk | *Pan Tadeusz* |\n| mur graniczny | *Zemsta* |\n| kotwica Polski Walczącej | *Kamienie na szaniec* |\n| ziarnka gorczycy, Guślarz | *Dziady cz. II* |\n| kit, czerwone koszule | *Chłopcy z Placu Broni* |\n\nW zadaniu typu „rozpoznaj lekturę i uzasadnij” podaj tytuł **i** wskaż w tekście element, który na nią wskazuje.",
+      "pitfalls": [
+        "Sam tytuł nie wystarcza, gdy polecenie każe uzasadnić – wskaż konkretny szczegół fragmentu."
+      ]
+    },
+    {
+      "id": "lektury-motywy-t10",
+      "subtopic": "lektura-a-tekst-kultury",
+      "title": "Lektura a obraz, plakat, zdjęcie",
+      "body": "W zadaniach z tekstem ikonicznym (plakat, obraz, zdjęcie, karta do gry) CKE oczekuje **powiązania szczegółu obrazu ze szczegółem lektury**.\n\n1. **Opisz element obrazu** – co dokładnie widać (postać, gest, rekwizyt, kolor, światło).\n2. **Wskaż odpowiadający mu element lektury** – konkretną scenę lub bohatera.\n3. **Nazwij wspólny sens** – motyw albo wartość, którą oba teksty wyrażają.\n\n> Plakat: róża pod szklanym kloszem na maleńkiej planecie. → W *Małym Księciu* bohater osłania różę kloszem przed zimnem nocy. → Wspólny sens: troska i odpowiedzialność za kogoś, kogo się kocha.\n\nJeśli polecenie każe wybrać dwa zdjęcia z trzech, każde omów osobno – każde to osobny punkt. Symbole na obrazie (światło, ciemność, łańcuch, mur) zawsze odnoś do konkretnego zdarzenia z książki.",
+      "pitfalls": [
+        "Ogólnik „obraz pasuje, bo jest smutny jak lektura” nie zdobędzie punktu – brak konkretnego odwołania.",
+        "Nie opisuj samego obrazu bez lektury ani samej lektury bez obrazu – liczy się związek."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lektury-motywy-001",
+      "type": "matching",
+      "subtopic": "przyjazn-milosc-rodzina",
+      "prompt": "Do każdej pary bohaterów dobierz określenie relacji, która ich łączy i którą można wykorzystać jako przykład w wypracowaniu. Jedno określenie nie pasuje do żadnej pary.",
+      "leftTitle": "Para bohaterów",
+      "rightTitle": "Co ich łączy",
+      "left": [
+        {
+          "id": "1",
+          "text": "Alek i Rudy (*Kamienie na szaniec*)"
+        },
+        {
+          "id": "2",
+          "text": "Mały Książę i lis"
+        },
+        {
+          "id": "3",
+          "text": "Wacław i Klara (*Zemsta*)"
+        },
+        {
+          "id": "4",
+          "text": "Nemeczek i Boka (*Chłopcy z Placu Broni*)"
+        },
+        {
+          "id": "5",
+          "text": "Bob Cratchit i jego syn Tim (*Opowieść wigilijna*)"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "uczucie, które kończy spór dwóch zwaśnionych sąsiadów"
+        },
+        {
+          "id": "B",
+          "text": "ojcowska czułość w ubogiej, ale szczęśliwej rodzinie"
+        },
+        {
+          "id": "C",
+          "text": "przyjaźń zrodzona z oswojenia, czyli z czasu poświęconego drugiej istocie"
+        },
+        {
+          "id": "D",
+          "text": "rywalizacja o względy tej samej osoby"
+        },
+        {
+          "id": "E",
+          "text": "braterstwo sprawdzone w konspiracji, w obliczu śmiertelnego zagrożenia"
+        },
+        {
+          "id": "F",
+          "text": "lojalność szeregowca wobec wodza i wspólnej sprawy aż do końca"
+        }
+      ],
+      "answer": {
+        "1": "E",
+        "2": "C",
+        "3": "A",
+        "4": "F",
+        "5": "B"
+      },
+      "explanation": "Alek i Rudy działają razem w Szarych Szeregach, a ich przyjaźń sprawdza się w akcji pod Arsenałem. Lis prosi Małego Księcia o oswojenie – przyjaźń wymaga czasu. Ślub Wacława i Klary godzi Cześnika z Rejentem. Nemeczek, jedyny szeregowiec, do końca pozostaje wierny Boce i Placowi. Bob Cratchit z czułością troszczy się o chorego synka. Rywalizacja (D) nie opisuje żadnej z par – to pułapka dla osób, które kojarzą *Zemstę* tylko ze sporem.",
+      "difficulty": 1,
+      "tags": [
+        "przyjazn",
+        "milosc",
+        "rodzina",
+        "pary-bohaterow"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec",
+        "maly-ksiaze",
+        "zemsta",
+        "chlopcy-z-placu-broni",
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-motywy-002",
+      "type": "single_choice",
+      "subtopic": "przyjazn-milosc-rodzina",
+      "prompt": "Uczeń chce udowodnić tezę: *Prawdziwa przyjaźń sprawdza się w chwilach zagrożenia*. Który przykład najlepiej ją potwierdza?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mały Książę opowiada pilotowi o swojej róży i o tym, jak się o nią troszczył."
+        },
+        {
+          "id": "B",
+          "text": "Lis prosi Małego Księcia, aby go oswoił, i wyjaśnia mu, na czym polega przyjaźń."
+        },
+        {
+          "id": "C",
+          "text": "Koledzy z Szarych Szeregów narażają życie, aby odbić z rąk gestapo aresztowanego Rudego."
+        },
+        {
+          "id": "D",
+          "text": "Kajko i Kokosz to nierozłączni wojowie z Mirmiłowa, którzy zawsze trzymają się razem."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Warunkiem tezy jest **zagrożenie**. Spełnia go tylko akcja pod Arsenałem: przyjaciele ryzykują życie, by uwolnić Rudego. Przykład B dotyczy przyjaźni, ale nie ma w nim żadnego niebezpieczeństwa – to przykład pozorny, dobrany „po słowie-kluczu”. Odpowiedź D tylko stwierdza, że bohaterowie są przyjaciółmi, nie pokazuje próby.",
+      "difficulty": 2,
+      "tags": [
+        "przyjazn",
+        "przyklad-pozorny",
+        "warunek-tezy"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec",
+        "maly-ksiaze",
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-motywy-003",
+      "type": "open_answer",
+      "subtopic": "przyjazn-milosc-rodzina",
+      "prompt": "Podaj tytuł lektury obowiązkowej, w której rodzina daje bohaterom siłę mimo biedy lub trudności. Przedstaw sytuację, która to pokazuje.",
+      "modelAnswer": "*Opowieść wigilijna* Charlesa Dickensa. Rodzina Cratchitów jest bardzo uboga, a najmłodszy syn, Tim, jest chory. Mimo to w święta wszyscy cieszą się skromnym obiadem, a Bob, który wraca z kościoła z Timem na ramieniu, wznosi nawet toast za swojego surowego pracodawcę, Scrooge’a. Ich wzajemna miłość sprawia, że są szczęśliwsi od bogatego, ale samotnego Scrooge’a.",
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury obowiązkowej, w której rzeczywiście występuje rodzina wspierająca się w trudnościach.",
+          "points": 1
+        },
+        {
+          "text": "Opisałam konkretną sytuację (kto, co robi, w jakich okolicznościach) i pokazałam, na czym polega siła rodziny – nie ograniczyłam się do stwierdzenia, że rodzina „była kochająca”.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Opowieści z Narnii. Lew, czarownica i stara szafa* – po uwolnieniu Edmunda rodzeństwo przyjmuje go z powrotem bez wyrzutów, choć wcześniej ich zdradził.",
+        "*Pan Tadeusz* – Jacek Soplica, choć nie może ujawnić, że jest ojcem Tadeusza, w ukryciu troszczy się o jego przyszłość."
+      ],
+      "explanation": "W zadaniach tego typu punkty przyznaje się osobno za trafny wybór lektury i za sytuację. Sytuacja musi dowodzić podanej zasady – tu: rodzina daje siłę **mimo trudności**, dlatego najlepiej sprawdzają się przykłady, w których bieda lub konflikt są wyraźnie widoczne.",
+      "difficulty": 2,
+      "tags": [
+        "rodzina",
+        "bohater-i-sytuacja"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna",
+        "opowiesci-z-narnii",
+        "pan-tadeusz"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 15"
+    },
+    {
+      "id": "lektury-motywy-004",
+      "type": "true_false",
+      "subtopic": "przyjazn-milosc-rodzina",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W *Zemście* Klara jest córką Cześnika.",
+          "answer": false
+        },
+        {
+          "text": "W *Quo vadis* Petroniusz jest wujem Winicjusza.",
+          "answer": true
+        },
+        {
+          "text": "W *Panu Tadeuszu* ojcem Tadeusza jest Sędzia.",
+          "answer": false
+        }
+      ],
+      "explanation": "Klara to synowica (bratanica) Cześnika – jego podopieczna, nie córka. Petroniusz jest wujem Winicjusza i to do niego młodzieniec zwraca się o pomoc w sprawie Ligii. Sędzia jest stryjem Tadeusza; ojcem jest Jacek Soplica, czyli ksiądz Robak. Pomylenie relacji rodzinnych to typowy błąd rzeczowy w wypracowaniach.",
+      "difficulty": 2,
+      "tags": [
+        "relacje-rodzinne",
+        "bledy-rzeczowe"
+      ],
+      "lektury": [
+        "zemsta",
+        "quo-vadis",
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "lektury-motywy-005",
+      "type": "open_answer",
+      "subtopic": "przyjazn-milosc-rodzina",
+      "prompt": "Czy miłość zawsze zmienia człowieka na lepsze? Zajmij stanowisko i uzasadnij je, odwołując się do dwóch lektur obowiązkowych.",
+      "modelAnswer": "Uważam, że miłość nie zawsze zmienia człowieka na lepsze. W *Quo vadis* rzeczywiście tak się dzieje: dumny patrycjusz Winicjusz, który chciał zdobyć Ligię siłą, pod wpływem uczucia do niej poznaje naukę chrześcijan, uczy się pokory i przebaczania. Jednak w *Świteziance* Adama Mickiewicza strzelec przysięga dziewczynie wierność, a mimo to szybko ją łamie, gdy pojawia się pokusa – miłość nie uczyniła go wiernym ani odpowiedzialnym, dlatego ponosi karę.",
+      "rubric": [
+        {
+          "text": "Zajęłam jednoznaczne stanowisko (tak / nie / nie zawsze).",
+          "points": 1
+        },
+        {
+          "text": "Podałam pierwszy przykład z lektury obowiązkowej z konkretną sytuacją, który wspiera moje stanowisko.",
+          "points": 1
+        },
+        {
+          "text": "Podałam drugi przykład z innej lektury obowiązkowej i wyjaśniłam, jak łączy się z moim stanowiskiem.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Tak – Winicjusz (*Quo vadis*) oraz Wacław i Klara (*Zemsta*), których uczucie doprowadza do pojednania zwaśnionych rodów."
+      ],
+      "explanation": "Stanowisko „nie zawsze” wymaga dwóch przykładów o różnym wydźwięku – jeden, w którym miłość zmienia bohatera, i drugi, w którym tak się nie dzieje. To trudniejsze, ale świadczy o pogłębionej argumentacji. Uważaj na przykład Balladyny: jej motywem nie jest miłość do Kirkora, lecz żądza władzy.",
+      "difficulty": 3,
+      "tags": [
+        "milosc",
+        "stanowisko-i-uzasadnienie",
+        "przemiana"
+      ],
+      "lektury": [
+        "quo-vadis",
+        "switezianka",
+        "zemsta"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 10.2"
+    },
+    {
+      "id": "lektury-motywy-006",
+      "type": "multiple_choice",
+      "subtopic": "przyjazn-milosc-rodzina",
+      "prompt": "W których lekturach konflikt między bliskimi ludźmi lub sąsiadami kończy się pojednaniem? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Zemsta* – Cześnik i Rejent"
+        },
+        {
+          "id": "B",
+          "text": "*Pan Tadeusz* – Soplicowie i Horeszkowie"
+        },
+        {
+          "id": "C",
+          "text": "*Balladyna* – Balladyna i jej matka"
+        },
+        {
+          "id": "D",
+          "text": "*Hobbit* – Thorin i Bilbo"
+        },
+        {
+          "id": "E",
+          "text": "*Świtezianka* – strzelec i dziewczyna znad jeziora"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Spór o mur w *Zemście* kończy się zgodą dzięki ślubowi Wacława i Klary. Waśń Sopliców z Horeszkami wygasa dzięki zaręczynom Tadeusza i Zosi (wnuczki Stolnika). Umierający Thorin prosi Bilba o przebaczenie. Balladyna wypiera się matki i do końca nie okazuje skruchy, a w *Świteziance* zdrada kończy się karą, nie pojednaniem.",
+      "difficulty": 3,
+      "tags": [
+        "konflikt-i-zgoda",
+        "pojednanie"
+      ],
+      "lektury": [
+        "zemsta",
+        "pan-tadeusz",
+        "balladyna",
+        "hobbit",
+        "switezianka"
+      ]
+    },
+    {
+      "id": "lektury-motywy-007",
+      "type": "flashcard",
+      "subtopic": "przyjazn-milosc-rodzina",
+      "prompt": "Rodzina Cratchitów (*Opowieść wigilijna*) – do jakich tematów pasuje?",
+      "back": "**Rodzina, szczęście mimo biedy, wdzięczność, empatia.** Ubodzy Cratchitowie radośnie zasiadają do skromnego świątecznego obiadu i troszczą się o chorego Tima. Widok ich domu porusza Scrooge’a – dowód, że szczęście nie zależy od pieniędzy.",
+      "difficulty": 1,
+      "tags": [
+        "fiszka-bohater",
+        "rodzina"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-motywy-008",
+      "type": "matching",
+      "subtopic": "odwaga-poswiecenie-patriotyzm",
+      "prompt": "Przyporządkuj każdemu bohaterowi czyn, który świadczy o jego odwadze. Jeden czyn nie pasuje do żadnego z wymienionych bohaterów.",
+      "leftTitle": "Bohater",
+      "rightTitle": "Czyn",
+      "left": [
+        {
+          "id": "1",
+          "text": "Alek (*Kamienie na szaniec*)"
+        },
+        {
+          "id": "2",
+          "text": "Ordon (*Reduta Ordona*)"
+        },
+        {
+          "id": "3",
+          "text": "Bernard Zygier (*Syzyfowe prace*)"
+        },
+        {
+          "id": "4",
+          "text": "Nemeczek (*Chłopcy z Placu Broni*)"
+        },
+        {
+          "id": "5",
+          "text": "Bilbo (*Hobbit*)"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "samotnie schodzi tunelem do legowiska smoka"
+        },
+        {
+          "id": "B",
+          "text": "zabija niedźwiedzia, ratując życie dwóm młodym myśliwym"
+        },
+        {
+          "id": "C",
+          "text": "zdejmuje niemiecką tablicę z pomnika Mikołaja Kopernika"
+        },
+        {
+          "id": "D",
+          "text": "mimo choroby przychodzi na bitwę w obronie Placu"
+        },
+        {
+          "id": "E",
+          "text": "wysadza redutę, aby nie dostała się w ręce wroga"
+        },
+        {
+          "id": "F",
+          "text": "w rusyfikowanej szkole recytuje z przejęciem polski wiersz"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "F",
+        "4": "D",
+        "5": "A"
+      },
+      "explanation": "Alek dokonuje jednej z najbardziej znanych akcji małego sabotażu. Ordon w wierszu Mickiewicza wysadza redutę. Zygier recytuje *Redutę Ordona* – to odwaga cywilna w szkole, gdzie polskość była tępiona. Nemeczek wstaje z łóżka mimo gorączki. Bilbo sam idzie do Smauga. Czyn B należy do księdza Robaka z *Pana Tadeusza* (ks. IV), którego nie ma na liście.",
+      "difficulty": 1,
+      "tags": [
+        "odwaga",
+        "czyny-bohaterow"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec",
+        "reduta-ordona",
+        "syzyfowe-prace",
+        "chlopcy-z-placu-broni",
+        "hobbit",
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "lektury-motywy-009",
+      "type": "single_choice",
+      "subtopic": "odwaga-poswiecenie-patriotyzm",
+      "prompt": "Który przykład najlepiej potwierdza tezę: *Patriotyzm można okazywać nie tylko na polu bitwy*?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ordon wysadza redutę, gdy wróg wdziera się do jej wnętrza."
+        },
+        {
+          "id": "B",
+          "text": "Żołnierze polscy w 1812 roku wkraczają na Litwę, witani przez mieszkańców Soplicowa."
+        },
+        {
+          "id": "C",
+          "text": "Uczestnicy akcji pod Arsenałem atakują więźniarkę, aby uwolnić przyjaciela."
+        },
+        {
+          "id": "D",
+          "text": "Bernard Zygier recytuje *Redutę Ordona* na lekcji w szkole, w której polskość była tępiona."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Teza mówi o patriotyzmie **bez walki zbrojnej**. Zygier nie walczy z bronią w ręku – jego odwaga polega na tym, że w rusyfikowanym gimnazjum publicznie wyraża przywiązanie do polskiej kultury. Przykłady A, B i C opisują działania zbrojne, więc potwierdzałyby raczej tezę o bohaterstwie żołnierskim.",
+      "difficulty": 1,
+      "tags": [
+        "patriotyzm",
+        "warunek-tezy"
+      ],
+      "lektury": [
+        "syzyfowe-prace",
+        "reduta-ordona",
+        "pan-tadeusz",
+        "kamienie-na-szaniec"
+      ]
+    },
+    {
+      "id": "lektury-motywy-010",
+      "type": "open_answer",
+      "subtopic": "odwaga-poswiecenie-patriotyzm",
+      "prompt": "Podaj tytuł lektury obowiązkowej oraz imię bohatera, który kierował się zasadą: *Dla innych warto poświęcić to, co najcenniejsze*. Przedstaw sytuację, w której bohater postąpił zgodnie z tą zasadą.",
+      "modelAnswer": "*Opowieści z Narnii. Lew, czarownica i stara szafa*, Aslan. Biała Czarownica, powołując się na prawo Głębokiej Magii, żąda życia Edmunda, który zdradził rodzeństwo. Aslan potajemnie oddaje się w jej ręce i pozwala się zabić na Kamiennym Stole zamiast chłopca. Poświęca więc własne życie, aby ocalić winowajcę.",
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury obowiązkowej i imię bohatera, który rzeczywiście coś dla innych poświęcił.",
+          "points": 1
+        },
+        {
+          "text": "Opisałam sytuację, w której widać, co bohater poświęcił i dla kogo – bez błędów rzeczowych.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Chłopcy z Placu Broni*, Nemeczek – chory, wstaje z łóżka, by bronić Placu; przypłaca to życiem.",
+        "*Reduta Ordona*, Ordon – wysadza redutę razem z sobą, by nie oddać jej wrogowi.",
+        "*Kamienie na szaniec*, Alek – bierze udział w akcji pod Arsenałem, by uwolnić Rudego; zostaje śmiertelnie ranny."
+      ],
+      "explanation": "Najwyżej oceniane są odpowiedzi, w których widać, **co** bohater poświęca (życie, zdrowie, bezpieczeństwo) i **dla kogo**. Prometeusz również pasuje do zasady, ale mity są kontekstem, a nie lekturą obowiązkową – polecenie wymaga lektury obowiązkowej.",
+      "difficulty": 2,
+      "tags": [
+        "poswiecenie",
+        "bohater-i-sytuacja"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii",
+        "chlopcy-z-placu-broni",
+        "reduta-ordona",
+        "kamienie-na-szaniec"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 15"
+    },
+    {
+      "id": "lektury-motywy-011",
+      "type": "true_false",
+      "subtopic": "odwaga-poswiecenie-patriotyzm",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Narratorem *Reduty Ordona* jest adiutant, który relacjonuje przebieg obrony reduty.",
+          "answer": true
+        },
+        {
+          "text": "Celem akcji pod Arsenałem było odbicie z rąk gestapo Zośki.",
+          "answer": false
+        },
+        {
+          "text": "Skawiński, zanim został latarnikiem, przez wiele lat tułał się po świecie i walczył w różnych krajach.",
+          "answer": true
+        }
+      ],
+      "explanation": "Podtytuł wiersza Mickiewicza to *Opowiadanie adiutanta* – relacja naocznego świadka. Pod Arsenałem odbito Rudego, nie Zośkę; Zośka brał udział w tej akcji, a zginął kilka miesięcy później pod Sieczychami. Skawiński to wieczny tułacz – walczył m.in. w powstaniu i w wielu wojnach na obczyźnie, zanim znalazł spokój na latarni.",
+      "difficulty": 2,
+      "tags": [
+        "bohaterstwo",
+        "bledy-rzeczowe"
+      ],
+      "lektury": [
+        "reduta-ordona",
+        "kamienie-na-szaniec",
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-motywy-012",
+      "type": "open_answer",
+      "subtopic": "odwaga-poswiecenie-patriotyzm",
+      "prompt": "Sformułuj argument do tezy *Odwaga nie polega na braku strachu*, a następnie zilustruj go przykładem z lektury obowiązkowej i skomentuj ten przykład.",
+      "modelAnswer": "Prawdziwie odważny jest ten, kto czuje lęk, ale mimo to robi to, co trzeba. Dobrze pokazuje to Bilbo z *Hobbita* J.R.R. Tolkiena. Gdy krasnoludy wysyłają go tunelem do legowiska Smauga, hobbit drży ze strachu i zatrzymuje się, słysząc oddech smoka, a jednak idzie dalej. Narrator podkreśla, że był to najodważniejszy czyn w jego życiu – właśnie dlatego, że Bilbo musiał pokonać własny lęk. Odwaga to więc zwycięstwo nad strachem, a nie jego brak.",
+      "rubric": [
+        {
+          "text": "Mój argument to zdanie ogólne, które rozwija tezę (bez imion bohaterów).",
+          "points": 1
+        },
+        {
+          "text": "Podałam sytuację z lektury, w której bohater czuje strach, i skomentowałam, dlaczego mimo to jego postawa jest odważna.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Opowieści z Narnii* – Piotr przed walką z wilkiem atakującym Zuzannę czuje strach i słabość, a jednak rzuca się do walki."
+      ],
+      "explanation": "W tej tezie kluczowy jest warunek **strach**. Przykład bohatera, który niczego się nie boi, byłby pozorny. Najlepsze przykłady to te, w których tekst lektury wprost mówi o lęku bohatera. Pamiętaj o komentarzu – to on zamienia opis sceny w argument.",
+      "difficulty": 3,
+      "tags": [
+        "odwaga",
+        "argument-przyklad-komentarz"
+      ],
+      "lektury": [
+        "hobbit",
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-motywy-013",
+      "type": "single_choice",
+      "subtopic": "odwaga-poswiecenie-patriotyzm",
+      "prompt": "Który przykład najlepiej potwierdza tezę: *Prawdziwy patriota służy ojczyźnie także wtedy, gdy nikt tego nie widzi i nie nagradza*?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jacek Soplica przez lata, ukryty pod habitem księdza Robaka, działa dla ojczyzny jako emisariusz, nie ujawniając nawet synowi, kim jest."
+        },
+        {
+          "id": "B",
+          "text": "Ordon ginie na oczach adiutanta, który potem opowiada o jego czynie."
+        },
+        {
+          "id": "C",
+          "text": "Zygier recytuje patriotyczny wiersz przed całą klasą."
+        },
+        {
+          "id": "D",
+          "text": "Żołnierze z ks. XI *Pana Tadeusza* są z radością witani przez mieszkańców Soplicowa."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Teza ma dwa warunki: służba ojczyźnie i **brak świadków oraz nagrody**. Spełnia je Jacek Soplica – działa w ukryciu, nie zabiega o uznanie, a Gerwazy poznaje prawdę o nim dopiero z jego przedśmiertnej spowiedzi. Pozostałe przykłady pokazują patriotyzm jawny, oglądany przez innych (B, C) lub nagradzany wdzięcznością (D) – pasują do tematu, ale nie do tego warunku.",
+      "difficulty": 3,
+      "tags": [
+        "patriotyzm",
+        "warunek-tezy",
+        "przyklad-pozorny"
+      ],
+      "lektury": [
+        "pan-tadeusz",
+        "reduta-ordona",
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-motywy-014",
+      "type": "ordering",
+      "subtopic": "odwaga-poswiecenie-patriotyzm",
+      "prompt": "Uporządkuj zdania tak, aby powstał spójny akapit argumentacyjny: argument – przykład – komentarz – wniosek.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Przykładem jest postawa Alka z *Kamieni na szaniec* Aleksandra Kamińskiego."
+        },
+        {
+          "id": "b",
+          "text": "Ten gest nie zmieniał sytuacji militarnej, ale dodawał otuchy mieszkańcom okupowanej Warszawy i pokazywał, że Polacy się nie poddają."
+        },
+        {
+          "id": "c",
+          "text": "Patriotyzm nie zawsze wymaga walki z bronią w ręku."
+        },
+        {
+          "id": "d",
+          "text": "Widać zatem, że o miłości do ojczyzny świadczą także drobne, ale odważne czyny."
+        },
+        {
+          "id": "e",
+          "text": "W ramach małego sabotażu chłopak zdjął niemiecką tablicę z pomnika Mikołaja Kopernika."
+        }
+      ],
+      "answer": [
+        "c",
+        "a",
+        "e",
+        "b",
+        "d"
+      ],
+      "explanation": "Akapit zaczyna się od argumentu – zdania ogólnego bez nazw bohaterów (c). Następnie wprowadzamy przykład (a) i opisujemy konkretną sytuację (e). Zdanie b to komentarz: wyjaśnia, dlaczego czyn Alka dowodzi argumentu (wskazuje na nie zaimek *ten gest*). Wniosek zaczynający się od *Widać zatem* zamyka akapit.",
+      "difficulty": 2,
+      "tags": [
+        "akapit-argumentacyjny",
+        "patriotyzm"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec"
+      ]
+    },
+    {
+      "id": "lektury-motywy-015",
+      "type": "flashcard",
+      "subtopic": "odwaga-poswiecenie-patriotyzm",
+      "prompt": "Jacek Soplica / ksiądz Robak (*Pan Tadeusz*) – do jakich tematów pasuje?",
+      "back": "**Wina i pokuta, przemiana, patriotyzm, poświęcenie, rodzina.** W gniewie zabił Stolnika Horeszkę. Potem jako ksiądz Robak latami służył ojczyźnie jako emisariusz. Przed śmiercią wyznaje winę Gerwazemu (ks. X), a ten wyjawia, że umierający Stolnik mu przebaczył.",
+      "difficulty": 1,
+      "tags": [
+        "fiszka-bohater",
+        "przemiana"
+      ],
+      "lektury": [
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "lektury-motywy-016",
+      "type": "matching",
+      "subtopic": "wina-kara-przemiana",
+      "prompt": "Przyporządkuj każdemu bohaterowi skutek, jaki przyniosła mu jego wina. Jeden skutek nie dotyczy żadnego z bohaterów.",
+      "leftTitle": "Bohater",
+      "rightTitle": "Skutek winy",
+      "left": [
+        {
+          "id": "1",
+          "text": "Balladyna"
+        },
+        {
+          "id": "2",
+          "text": "Widmo Złego Pana (*Dziady cz. II*)"
+        },
+        {
+          "id": "3",
+          "text": "strzelec (*Świtezianka*)"
+        },
+        {
+          "id": "4",
+          "text": "Edmund (*Opowieści z Narnii*)"
+        },
+        {
+          "id": "5",
+          "text": "Ebenezer Scrooge"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "zostaje zamieniony w kamienny posąg"
+        },
+        {
+          "id": "B",
+          "text": "cierpi wieczny głód, bo za życia nie okazał ludziom litości"
+        },
+        {
+          "id": "C",
+          "text": "ogląda wizję własnej samotnej śmierci i postanawia zmienić życie"
+        },
+        {
+          "id": "D",
+          "text": "ginie od pioruna po wydaniu wyroku śmierci na samą siebie"
+        },
+        {
+          "id": "E",
+          "text": "ocala go cudza ofiara, a on sam staje się innym człowiekiem"
+        },
+        {
+          "id": "F",
+          "text": "ginie w odmętach jeziora za złamanie przysięgi"
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "B",
+        "3": "F",
+        "4": "E",
+        "5": "C"
+      },
+      "explanation": "Balladyna jako królowa skazuje na śmierć zabójcę siostry, czyli samą siebie, i ginie od pioruna. Złemu Panu ptaki – dawni krzywdzeni poddani – wydzierają pokarm. Strzelec zostaje ukarany za wiarołomstwo. Edmunda ratuje śmierć Aslana. Scrooge zmienia się po wizji Ducha przyszłych świąt. W kamienne posągi Biała Czarownica zamieniała swoich przeciwników, a nie Edmunda.",
+      "difficulty": 2,
+      "tags": [
+        "wina-i-kara",
+        "przemiana"
+      ],
+      "lektury": [
+        "balladyna",
+        "dziady-cz-2",
+        "switezianka",
+        "opowiesci-z-narnii",
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-motywy-017",
+      "type": "ordering",
+      "subtopic": "wina-kara-przemiana",
+      "prompt": "Uporządkuj etapy przemiany Ebenezera Scrooge’a w kolejności, w jakiej następują w *Opowieści wigilijnej*.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Duch obecnych świąt pokazuje świąteczny obiad w ubogim domu Cratchitów."
+        },
+        {
+          "id": "b",
+          "text": "Duch Marleya ostrzega Scrooge’a, że ciężki łańcuch czeka także jego."
+        },
+        {
+          "id": "c",
+          "text": "Scrooge odrzuca zaproszenie siostrzeńca na świąteczny obiad."
+        },
+        {
+          "id": "d",
+          "text": "Duch wigilijnej przeszłości pokazuje samotne dzieciństwo i utraconą narzeczoną."
+        },
+        {
+          "id": "e",
+          "text": "Duch przyszłych świąt prowadzi Scrooge’a do zaniedbanego grobu z jego nazwiskiem."
+        },
+        {
+          "id": "f",
+          "text": "Scrooge posyła Cratchitom ogromnego indyka."
+        }
+      ],
+      "answer": [
+        "c",
+        "b",
+        "d",
+        "a",
+        "e",
+        "f"
+      ],
+      "explanation": "Najpierw poznajemy Scrooge’a w dawnej postaci – odprawia siostrzeńca. Wieczorem pojawia się Marley, zapowiadając trzy duchy, które przychodzą w kolejności: przeszłość, teraźniejszość, przyszłość. Indyk dla Cratchitów to pierwszy dobry uczynek rankiem w Boże Narodzenie. Ta kolejność ma znaczenie w wypracowaniu: przemiana jest stopniowa, a punktem zwrotnym jest wizja własnej śmierci.",
+      "difficulty": 2,
+      "tags": [
+        "przemiana",
+        "kolejnosc-zdarzen"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-motywy-018",
+      "type": "open_answer",
+      "subtopic": "wina-kara-przemiana",
+      "prompt": "Czy kara jest najlepszym sposobem na to, by człowiek się zmienił? Zajmij stanowisko i uzasadnij je, odwołując się do jednej lektury obowiązkowej.",
+      "modelAnswer": "Moim zdaniem nie. Ebenezer Scrooge z *Opowieści wigilijnej* nie zmienia się dlatego, że ktoś go ukarał. Duchy pokazują mu jego samotne dzieciństwo, biedę i ciepło rodziny Cratchitów oraz przyszłość, w której nikt nie żałuje jego śmierci. Scrooge sam zaczyna rozumieć skutki swojego skąpstwa i dlatego zmienia się szczerze – nie ze strachu przed karą, lecz z poczucia, że zmarnował życie.",
+      "rubric": [
+        {
+          "text": "Zajęłam jednoznaczne stanowisko i uzasadniłam je ogólnym argumentem.",
+          "points": 1
+        },
+        {
+          "text": "Przywołałam sytuację z lektury obowiązkowej, która wspiera moje stanowisko, bez błędów rzeczowych.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Nie – Edmund zmienia się dzięki przebaczeniu i ofierze Aslana, a nie dzięki karze.",
+        "Tak, czasem kara (lub przestroga) jest konieczna – duchy z *Dziadów cz. II* mówią o swoich mękach, aby żywi uczyli się na ich losie."
+      ],
+      "explanation": "Zadanie sprawdza, czy umiesz uzasadnić stanowisko znajomością **całej** lektury, a nie jednej sceny. W przypadku Scrooge’a łatwo o błąd: duchy nie są karą, lecz szansą – Scrooge nie ponosi żadnej konsekwencji, tylko ogląda skutki swojego postępowania.",
+      "difficulty": 3,
+      "tags": [
+        "wina-i-kara",
+        "stanowisko-i-uzasadnienie"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna",
+        "opowiesci-z-narnii",
+        "dziady-cz-2"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 10.2"
+    },
+    {
+      "id": "lektury-motywy-019",
+      "type": "single_choice",
+      "subtopic": "wina-kara-przemiana",
+      "prompt": "Który bohater **nie** jest dobrym przykładem do tezy: *Szczera skrucha może prowadzić do przebaczenia*?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jacek Soplica"
+        },
+        {
+          "id": "B",
+          "text": "Balladyna"
+        },
+        {
+          "id": "C",
+          "text": "Ebenezer Scrooge"
+        },
+        {
+          "id": "D",
+          "text": "Edmund"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Balladyna nigdy nie żałuje swoich czynów – kolejne zbrodnie popełnia po to, by ukryć poprzednie, a wyrok na samą siebie wydaje nieświadomie, sądząc innych. Może być co najwyżej kontrprzykładem. Jacek Soplica wyznaje winę Gerwazemu i otrzymuje przebaczenie, Scrooge zostaje serdecznie przyjęty przez siostrzeńca, a Edmund – przez Aslana i rodzeństwo.",
+      "difficulty": 2,
+      "tags": [
+        "wina-i-kara",
+        "skrucha",
+        "kontrprzyklad"
+      ],
+      "lektury": [
+        "pan-tadeusz",
+        "balladyna",
+        "opowiesc-wigilijna",
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-motywy-020",
+      "type": "true_false",
+      "subtopic": "wina-kara-przemiana",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Józio i Rózia z *Dziadów cz. II* nie mogą dostać się do nieba, ponieważ za życia nie zaznali goryczy.",
+          "answer": true
+        },
+        {
+          "text": "Widmo Złego Pana prosi Guślarza o dwa ziarnka gorczycy i otrzymuje je.",
+          "answer": false
+        },
+        {
+          "text": "Pasterka Zosia cierpi, ponieważ za życia nikogo nie pokochała.",
+          "answer": true
+        }
+      ],
+      "explanation": "Duchy lekkie (dzieci) przekazują naukę, że kto nie doznał goryczy, nie dozna słodyczy w niebie – i to one proszą o ziarnka gorczycy. Złemu Panu nikt nie może pomóc, bo za życia nie był człowiekiem dla innych. Zosia odrzucała wszystkich zalotników, dlatego jej duch błąka się między niebem a ziemią. Każdy duch to inna przestroga – świetny materiał do tez o odpowiedzialności za własne życie.",
+      "difficulty": 2,
+      "tags": [
+        "dziady",
+        "nauki-moralne"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-motywy-021",
+      "type": "open_answer",
+      "subtopic": "wina-kara-przemiana",
+      "prompt": "Uczeń napisał akapit do tezy *Przemiana jest możliwa w każdym wieku*:\n\n> Bilbo Baggins jest hobbitem, który mieszka w wygodnej norce. Pewnego dnia Gandalf przyprowadza do niego trzynastu krasnoludów. Potem wszyscy razem wyruszają do Samotnej Góry, w której mieszka smok Smaug.\n\nWskaż, dlaczego ten akapit nie dowodzi tezy, i napisz poprawioną wersję przykładu z komentarzem.",
+      "modelAnswer": "Akapit tylko streszcza początek *Hobbita*: nie pokazuje, że Bilbo się zmienił, ani nie wiąże przykładu z tezą (brak komentarza).\n\nPoprawiona wersja: Bilbo na początku powieści jest blisko pięćdziesięcioletnim, statecznym hobbitem, który ceni spokój i wygodę. W czasie wyprawy staje się kimś innym: sam ratuje krasnoludów z sieci pająków, uwalnia ich z lochów króla elfów i samotnie idzie do smoka. Skoro dojrzały hobbit potrafił porzucić dawne przyzwyczajenia, to przemiana nie zależy od wieku, lecz od gotowości do zmierzenia się z nowym.",
+      "rubric": [
+        {
+          "text": "Wskazałam, że akapit jest streszczeniem fabuły bez komentarza i nie pokazuje przemiany bohatera.",
+          "points": 1
+        },
+        {
+          "text": "Dopisałam konkretne sytuacje pokazujące przemianę Bilba oraz komentarz łączący je z warunkiem tezy (wiek).",
+          "points": 1
+        }
+      ],
+      "explanation": "Według kryteriów CKE wyliczenie lub streszczenie zdarzeń to tylko „próba argumentowania”. Dobry przykład pokazuje stan **przed** i **po** przemianie, a komentarz odnosi się do słowa, które zawęża tezę – tu: *w każdym wieku*. Wiek Bilba (około pięćdziesiąt lat) staje się wtedy atutem argumentu.",
+      "difficulty": 3,
+      "tags": [
+        "przemiana",
+        "streszczenie-zamiast-argumentu",
+        "poprawa-akapitu"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-motywy-022",
+      "type": "flashcard",
+      "subtopic": "wina-kara-przemiana",
+      "prompt": "Edmund (*Opowieści z Narnii*) – do jakich tematów pasuje?",
+      "back": "**Zdrada, wina i przebaczenie, przemiana, rodzina.** Skuszony przez Białą Czarownicę zdradza rodzeństwo. Aslan oddaje za niego życie na Kamiennym Stole. Odmieniony Edmund w bitwie odważnie niszczy różdżkę Czarownicy.",
+      "difficulty": 1,
+      "tags": [
+        "fiszka-bohater",
+        "przemiana"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-motywy-023",
+      "type": "matching",
+      "subtopic": "dobro-zlo-wladza",
+      "prompt": "Przyporządkuj każdemu bohaterowi opis jego postawy wobec władzy lub bogactwa. Jeden opis nie pasuje do żadnego bohatera.",
+      "leftTitle": "Bohater",
+      "rightTitle": "Postawa",
+      "left": [
+        {
+          "id": "1",
+          "text": "Balladyna"
+        },
+        {
+          "id": "2",
+          "text": "Neron (*Quo vadis*)"
+        },
+        {
+          "id": "3",
+          "text": "Biała Czarownica"
+        },
+        {
+          "id": "4",
+          "text": "Thorin Dębowa Tarcza"
+        },
+        {
+          "id": "5",
+          "text": "król z planety (*Mały Książę*)"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "utrzymuje władzę strachem, zamieniając przeciwników w kamienne posągi"
+        },
+        {
+          "id": "B",
+          "text": "wydaje tylko te rozkazy, które i tak zostaną wykonane"
+        },
+        {
+          "id": "C",
+          "text": "z własnej woli oddaje władzę, aby zachować pokój"
+        },
+        {
+          "id": "D",
+          "text": "zdobywa koronę, usuwając kolejnych rywali i świadków"
+        },
+        {
+          "id": "E",
+          "text": "ogarnięty chęcią posiadania skarbu nie chce się nim podzielić i szykuje się do walki"
+        },
+        {
+          "id": "F",
+          "text": "próżny władca obarcza niewinnych winą za pożar stolicy"
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "F",
+        "3": "A",
+        "4": "E",
+        "5": "B"
+      },
+      "explanation": "Balladyna dochodzi do tronu przez kolejne zbrodnie. Neron oskarża chrześcijan o podpalenie Rzymu. Biała Czarownica rządzi Narnią przez strach i wieczną zimę. Thorin, opętany skarbem, odrzuca żądania Barda i elfów. Król z planety ma władzę pozorną – dlatego jest raczej przykładem do tezy o próżności niż o okrucieństwie. Opisu C nie spełnia żaden z bohaterów.",
+      "difficulty": 2,
+      "tags": [
+        "wladza",
+        "chciwosc"
+      ],
+      "lektury": [
+        "balladyna",
+        "quo-vadis",
+        "opowiesci-z-narnii",
+        "hobbit",
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "lektury-motywy-024",
+      "type": "single_choice",
+      "subtopic": "dobro-zlo-wladza",
+      "prompt": "Który przykład najlepiej potwierdza tezę: *Chciwość niszczy relacje z innymi ludźmi*?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Smaug od lat śpi na stosie złota w Samotnej Górze."
+        },
+        {
+          "id": "B",
+          "text": "Thorin, nie chcąc oddać części skarbu, wypędza Bilba, który oddał Arcyklejnot oblegającym Górę."
+        },
+        {
+          "id": "C",
+          "text": "Bilbo zabiera z groty trolli miecz, który później nazwie Żądłem."
+        },
+        {
+          "id": "D",
+          "text": "Rejent Milczek powtarza: *Niech się dzieje wola nieba*."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Teza łączy chciwość z **relacjami**. Thorin przez żądzę skarbu zrywa przyjaźń z Bilbem, który wielokrotnie ratował krasnoludów. Smaug (A) jest symbolem chciwości, ale nie ma żadnych relacji, które mogłyby ucierpieć – to przykład pozorny. C i D w ogóle nie dotyczą chciwości.",
+      "difficulty": 2,
+      "tags": [
+        "chciwosc",
+        "przyklad-pozorny"
+      ],
+      "lektury": [
+        "hobbit",
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-motywy-025",
+      "type": "open_answer",
+      "subtopic": "dobro-zlo-wladza",
+      "prompt": "Napisz argument do tezy *Władza zdobyta zbrodnią nie daje szczęścia* i zilustruj go przykładem z *Balladyny* Juliusza Słowackiego. Pamiętaj o komentarzu.",
+      "modelAnswer": "Kto sięga po władzę przez zbrodnię, ten musi popełniać kolejne, by ją utrzymać, i nigdy nie zazna spokoju. Balladyna zabija siostrę, by poślubić Kirkora, a potem usuwa następnych rywali i wspólników, aż zdobywa koronę. Na jej czole pozostaje krwawa plama, której nie da się zmyć – znak, że zbrodnia ciągle o sobie przypomina. Zamiast szczęścia przynosi jej to samotność, lęk przed zdemaskowaniem i w końcu śmierć od pioruna. Władza zdobyta zbrodnią staje się więc przekleństwem, a nie nagrodą.",
+      "rubric": [
+        {
+          "text": "Mój argument jest zdaniem ogólnym, które rozwija tezę, a nie streszcza lektury.",
+          "points": 1
+        },
+        {
+          "text": "Przywołałam konkretne zdarzenia z *Balladyny* bez błędów rzeczowych.",
+          "points": 1
+        },
+        {
+          "text": "Skomentowałam, dlaczego te zdarzenia pokazują, że władza nie przyniosła bohaterce szczęścia.",
+          "points": 1
+        }
+      ],
+      "explanation": "Najczęstszy błąd w tym temacie to wyliczenie zbrodni Balladyny bez wyjaśnienia, co z nich wynika dla tezy. Słowo *szczęście* wymaga komentarza o stanie bohaterki: lęku, samotności, wyrzutach sumienia (symbol plamy) i karze.",
+      "difficulty": 2,
+      "tags": [
+        "wladza",
+        "argument-przyklad-komentarz"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-motywy-026",
+      "type": "true_false",
+      "subtopic": "dobro-zlo-wladza",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W *Zemście* Cześnik i Rejent spierają się o mur graniczny dzielący ich części zamku.",
+          "answer": true
+        },
+        {
+          "text": "Za panowania Białej Czarownicy w Narnii trwa wieczna zima, ale nigdy nie przychodzi Boże Narodzenie.",
+          "answer": true
+        },
+        {
+          "text": "Neron w *Quo vadis* nawraca się pod wpływem nauk apostoła Piotra.",
+          "answer": false
+        }
+      ],
+      "explanation": "Mur graniczny to oś konfliktu w *Zemście*. Formuła „zawsze zima, nigdy Boże Narodzenie” opisuje zło rządów Czarownicy – świat bez radości i nadziei. Neron nigdy się nie nawraca: prześladuje chrześcijan, a w zakończeniu powieści ginie opuszczony przez wszystkich. Nawraca się natomiast Winicjusz – nie myl tych postaci.",
+      "difficulty": 2,
+      "tags": [
+        "dobro-i-zlo",
+        "bledy-rzeczowe"
+      ],
+      "lektury": [
+        "zemsta",
+        "opowiesci-z-narnii",
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-motywy-027",
+      "type": "open_answer",
+      "subtopic": "dobro-zlo-wladza",
+      "prompt": "Czy w lekturach dobro zawsze zwycięża zło? Zajmij stanowisko i uzasadnij je, odwołując się do dwóch lektur obowiązkowych.",
+      "modelAnswer": "Moim zdaniem dobro w lekturach zwycięża, ale zwykle nie od razu i za wysoką cenę. W *Opowieściach z Narnii* Aslan pokonuje Białą Czarownicę, lecz wcześniej sam oddaje życie za Edmunda – zwycięstwo dobra wymaga ofiary. W *Quo vadis* chrześcijanie giną na arenach i w ogrodach Nerona, a jednak to nie oni, lecz Neron przegrywa: umiera opuszczony, a wiara, którą prześladował, przetrwała. Dobro zwycięża więc na dłuższą metę, choć jego wyznawcy często cierpią.",
+      "rubric": [
+        {
+          "text": "Zajęłam jasne stanowisko w sprawie zwycięstwa dobra.",
+          "points": 1
+        },
+        {
+          "text": "Podałam pierwszy trafny przykład z lektury obowiązkowej i powiązałam go ze stanowiskiem.",
+          "points": 1
+        },
+        {
+          "text": "Podałam drugi trafny przykład z innej lektury obowiązkowej i powiązałam go ze stanowiskiem.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Nie zawsze – w *Kamieniach na szaniec* Alek, Rudy i Zośka giną, choć walczą w słusznej sprawie; ich zwycięstwo jest moralne, nie fizyczne.",
+        "Tak – w *Balladynie* zbrodniarka zostaje ukarana piorunem, a w *Dziadach cz. II* Zły Pan cierpi po śmierci za swoje okrucieństwo."
+      ],
+      "explanation": "Stanowisko zniuansowane („tak, ale…”) daje szansę na pogłębioną argumentację. Każdy przykład musi jednak jasno pokazywać, **kto** reprezentuje dobro, **kto** zło i jaki jest wynik ich starcia.",
+      "difficulty": 3,
+      "tags": [
+        "dobro-i-zlo",
+        "stanowisko-i-uzasadnienie"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii",
+        "quo-vadis",
+        "kamienie-na-szaniec",
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-motywy-028",
+      "type": "multiple_choice",
+      "subtopic": "dobro-zlo-wladza",
+      "prompt": "Którzy bohaterowie dobrze ilustrują tezę: *Władza sprawowana dla własnej korzyści przynosi cierpienie innym*? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neron"
+        },
+        {
+          "id": "B",
+          "text": "Balladyna"
+        },
+        {
+          "id": "C",
+          "text": "Aslan"
+        },
+        {
+          "id": "D",
+          "text": "Biała Czarownica"
+        },
+        {
+          "id": "E",
+          "text": "król z planety w *Małym Księciu*"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Neron, Balladyna i Biała Czarownica rządzą dla siebie, a ich władza oznacza cierpienie innych: prześladowania chrześcijan, zbrodnie i wyroki, wieczną zimę i kamienne posągi. Aslan to władca, który poświęca się za poddanych. Król z planety Małego Księcia też myśli o sobie, ale jego władza jest pozorna i nikogo nie krzywdzi – nie spełnia drugiej części tezy.",
+      "difficulty": 3,
+      "tags": [
+        "wladza",
+        "warunek-tezy"
+      ],
+      "lektury": [
+        "quo-vadis",
+        "balladyna",
+        "opowiesci-z-narnii",
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "lektury-motywy-029",
+      "type": "flashcard",
+      "subtopic": "dobro-zlo-wladza",
+      "prompt": "Thorin Dębowa Tarcza (*Hobbit*) – do jakich tematów pasuje?",
+      "back": "**Chciwość, duma, władza, przyjaźń i pojednanie.** Po śmierci Smauga nie chce podzielić się skarbem i wpada w gniew na Bilba za oddanie Arcyklejnotu. Śmiertelnie ranny w Bitwie Pięciu Armii żałuje swojej postawy i godzi się z hobbitem.",
+      "difficulty": 1,
+      "tags": [
+        "fiszka-bohater",
+        "chciwosc"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-motywy-030",
+      "type": "matching",
+      "subtopic": "dojrzewanie-marzenia-wytrwalosc",
+      "prompt": "Przyporządkuj każdemu bohaterowi opis drogi, jaką przechodzi w utworze. Jeden opis nie pasuje do żadnego bohatera.",
+      "leftTitle": "Bohater",
+      "rightTitle": "Droga bohatera",
+      "left": [
+        {
+          "id": "1",
+          "text": "Marcin Borowicz"
+        },
+        {
+          "id": "2",
+          "text": "Mały Książę"
+        },
+        {
+          "id": "3",
+          "text": "Bilbo Baggins"
+        },
+        {
+          "id": "4",
+          "text": "Andrzej Radek"
+        },
+        {
+          "id": "5",
+          "text": "Nemeczek"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "z wygodnego domatora staje się odważnym i rozważnym uczestnikiem wyprawy"
+        },
+        {
+          "id": "B",
+          "text": "lekceważony jedyny szeregowiec zdobywa szacunek przyjaciół i wrogów dzięki honorowi"
+        },
+        {
+          "id": "C",
+          "text": "z odważnego wojownika zmienia się w samotnego skąpca"
+        },
+        {
+          "id": "D",
+          "text": "od ulegania rusyfikacji dochodzi do świadomej polskości"
+        },
+        {
+          "id": "E",
+          "text": "syn chłopa wytrwale zdobywa wykształcenie mimo biedy"
+        },
+        {
+          "id": "F",
+          "text": "dzięki podróży i rozmowie z lisem rozumie, że jego róża jest jedyna na świecie"
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "F",
+        "3": "A",
+        "4": "E",
+        "5": "B"
+      },
+      "explanation": "Marcin w gimnazjum w Klerykowie początkowo ulega rusyfikacji, a z czasem świadomie wybiera polskość. Mały Książę dojrzewa w podróży – lis uczy go, że to czas poświęcony róży czyni ją wyjątkową. Bilbo zmienia się w czasie wyprawy. Andrzej Radek to przykład wytrwałości ubogiego chłopca. Nemeczek zdobywa szacunek nawet Czerwonych Koszul. Opis C nie dotyczy żadnej z tych postaci.",
+      "difficulty": 2,
+      "tags": [
+        "dojrzewanie",
+        "przemiana",
+        "wytrwalosc"
+      ],
+      "lektury": [
+        "syzyfowe-prace",
+        "maly-ksiaze",
+        "hobbit",
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-motywy-031",
+      "type": "matching",
+      "subtopic": "dojrzewanie-marzenia-wytrwalosc",
+      "prompt": "Mity i przypowieści biblijne są cennym kontekstem w wypracowaniu. Przyporządkuj każdemu utworowi motyw, do którego najlepiej pasuje. Jeden motyw nie pasuje do żadnego utworu.",
+      "leftTitle": "Mit lub przypowieść",
+      "rightTitle": "Motyw",
+      "left": [
+        {
+          "id": "1",
+          "text": "mit o Syzyfie"
+        },
+        {
+          "id": "2",
+          "text": "mit o Prometeuszu"
+        },
+        {
+          "id": "3",
+          "text": "mit o Dedalu i Ikarze"
+        },
+        {
+          "id": "4",
+          "text": "przypowieść o talentach"
+        },
+        {
+          "id": "5",
+          "text": "przypowieść o miłosiernym Samarytaninie"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "marzenie, które bez rozwagi kończy się upadkiem"
+        },
+        {
+          "id": "B",
+          "text": "bezinteresowna pomoc obcemu człowiekowi"
+        },
+        {
+          "id": "C",
+          "text": "daremny, niekończący się trud"
+        },
+        {
+          "id": "D",
+          "text": "obowiązek rozwijania otrzymanych zdolności"
+        },
+        {
+          "id": "E",
+          "text": "zemsta, która prowadzi do zgody"
+        },
+        {
+          "id": "F",
+          "text": "poświęcenie dla ludzi i bunt wobec władzy bogów"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "F",
+        "3": "A",
+        "4": "D",
+        "5": "B"
+      },
+      "explanation": "Syzyf w nieskończoność wtacza głaz, który zawsze się stacza – stąd tytuł *Syzyfowe prace*. Prometeusz wykrada ogień dla ludzi i ponosi karę. Ikar nie słucha ojca i zbliża się do słońca. Sługa, który zakopał talent, zostaje zganiony – zdolności trzeba pomnażać. Samarytanin pomaga pobitemu, choć jest dla niego obcy. Motyw E pasuje raczej do *Zemsty* Fredry.",
+      "difficulty": 1,
+      "tags": [
+        "mity",
+        "biblia",
+        "konteksty"
+      ],
+      "lektury": [
+        "mity-greckie",
+        "biblia"
+      ]
+    },
+    {
+      "id": "lektury-motywy-032",
+      "type": "open_answer",
+      "subtopic": "dojrzewanie-marzenia-wytrwalosc",
+      "prompt": "Podaj tytuł lektury obowiązkowej oraz imię bohatera, który kierował się zasadą *Nie poddawaj się, nawet gdy inni w ciebie nie wierzą*. Przedstaw sytuację, w której bohater postąpił zgodnie z tą zasadą.",
+      "modelAnswer": "*Chłopcy z Placu Broni* Ferenca Molnára, Nemeczek. Najmniejszy i najsłabszy z chłopców, jedyny szeregowiec, był przez innych lekceważony – koledzy ze Związku Kitowców wpisali nawet jego nazwisko małymi literami. Mimo to wielokrotnie udowadniał swoją wierność – a w dniu bitwy o Plac, choć był ciężko chory, wymknął się z domu, przyszedł na Plac i powalił samego Feriego Acza, wodza Czerwonych Koszul.",
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury obowiązkowej i imię bohatera, który pasuje do zasady.",
+          "points": 1
+        },
+        {
+          "text": "Opisałam sytuację, w której widać, że inni w bohatera nie wierzyli, a on mimo to się nie poddał.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Hobbit*, Bilbo – krasnoludy na początku uważają go za nieprzydatnego „kupca”, a on ratuje ich z sieci pająków i z lochów króla elfów.",
+        "*Syzyfowe prace*, Andrzej Radek – ubogi syn chłopa, któremu nikt nie wróżył kariery, wytrwale uczy się i utrzymuje z korepetycji."
+      ],
+      "explanation": "Zasada ma dwa elementy: **nie poddawać się** oraz **inni w ciebie nie wierzą**. Sytuacja musi pokazać oba – inaczej odpowiedź jest tylko częściowo trafna. Nemeczek i Bilbo spełniają je wyjątkowo wyraźnie.",
+      "difficulty": 2,
+      "tags": [
+        "wytrwalosc",
+        "bohater-i-sytuacja"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni",
+        "hobbit",
+        "syzyfowe-prace"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 15"
+    },
+    {
+      "id": "lektury-motywy-033",
+      "type": "true_false",
+      "subtopic": "dojrzewanie-marzenia-wytrwalosc",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Marcin Borowicz od pierwszych dni nauki w gimnazjum świadomie przeciwstawia się rusyfikacji.",
+          "answer": false
+        },
+        {
+          "text": "Bilbo w czasie wyprawy zdobywa szacunek krasnoludów, choć początkowo uważali go za nieprzydatnego.",
+          "answer": true
+        },
+        {
+          "text": "Mały Książę opuszcza swoją planetę między innymi dlatego, że nie potrafi porozumieć się z różą.",
+          "answer": true
+        }
+      ],
+      "explanation": "Przemiana Marcina jest stopniowa: na początku chłopiec ulega szkole i rusyfikatorom, dopiero później – m.in. pod wpływem kolegów i polskiej literatury – świadomie wybiera polskość. Bilbo dzięki swoim czynom staje się dla krasnoludów kimś, na kim polegają. Mały Książę wyrusza w podróż po nieporozumieniach z różą, a jej wartość rozumie dopiero z dala od niej.",
+      "difficulty": 2,
+      "tags": [
+        "dojrzewanie",
+        "przemiana"
+      ],
+      "lektury": [
+        "syzyfowe-prace",
+        "hobbit",
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "lektury-motywy-034",
+      "type": "open_answer",
+      "subtopic": "dojrzewanie-marzenia-wytrwalosc",
+      "prompt": "Wyjaśnij, jaką rolę w życiu Skawińskiego, bohatera *Latarnika*, odgrywa lektura *Pana Tadeusza*. Zaproponuj tezę wypracowania, w którym ta scena byłaby trafnym przykładem.",
+      "modelAnswer": "Skawiński po wielu latach tułaczki znalazł na latarni upragniony spokój i niemal zapomniał o ojczyźnie. Gdy dostaje paczkę polskich książek i zaczyna czytać *Pana Tadeusza*, ojczysta mowa i obrazy Litwy budzą w nim wspomnienia i tęsknotę – starzec płacze nad książką, a gdy zapada zmrok, zasypia i śni o rodzinnych stronach. Lektura przywraca mu poczucie, kim jest, choć przez nią zapomina zapalić latarnię i traci posadę. Teza: *Książki mogą przywrócić człowiekowi poczucie tożsamości* albo *Tęsknota za ojczyzną nigdy nie mija*.",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam, że lektura budzi w Skawińskim tęsknotę i przywraca mu więź z ojczyzną (a nie tylko że „czytał książkę”).",
+          "points": 1
+        },
+        {
+          "text": "Zaproponowałam tezę, którą ta scena rzeczywiście dowodzi.",
+          "points": 1
+        }
+      ],
+      "explanation": "Scena z *Latarnika* pasuje do kilku tematów: siła książek, tęsknota za ojczyzną, samotność, konflikt marzenia (spokój) z tożsamością. Ważne, by pamiętać o skutku – utracie posady – bo pokazuje, jak silne jest to przeżycie.",
+      "difficulty": 2,
+      "tags": [
+        "sila-ksiazek",
+        "tesknota-za-ojczyzna"
+      ],
+      "lektury": [
+        "latarnik",
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "lektury-motywy-035",
+      "type": "single_choice",
+      "subtopic": "dojrzewanie-marzenia-wytrwalosc",
+      "prompt": "Który przykład najlepiej potwierdza tezę: *Marzenia trzeba realizować z rozwagą*?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pilot z *Małego Księcia* w dzieciństwie porzuca rysowanie, bo dorośli nie rozumieją jego rysunku węża boa."
+        },
+        {
+          "id": "B",
+          "text": "Skawiński marzy o spokojnym miejscu i znajduje je na latarni w Aspinwall."
+        },
+        {
+          "id": "C",
+          "text": "Ikar, zachwycony lotem, wbrew przestrogom ojca wznosi się zbyt blisko słońca i spada do morza."
+        },
+        {
+          "id": "D",
+          "text": "Mały Książę wyrusza w podróż po planetach, by poznać świat."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Teza zakłada, że brak rozwagi grozi klęską. Mit o Ikarze pokazuje to wprost: marzenie o lataniu się spełnia, ale lekkomyślność kończy się śmiercią. Przykład A dotyczy porzuconego marzenia, B – marzenia spełnionego, D – podróży; żaden nie mówi o rozwadze. To dobry przykład, że kontekst (mit) bywa najtrafniejszy, ale w wypracowaniu musi mu towarzyszyć lektura obowiązkowa.",
+      "difficulty": 2,
+      "tags": [
+        "marzenia",
+        "konteksty",
+        "warunek-tezy"
+      ],
+      "lektury": [
+        "mity-greckie",
+        "maly-ksiaze",
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-motywy-036",
+      "type": "ordering",
+      "subtopic": "dojrzewanie-marzenia-wytrwalosc",
+      "prompt": "Uporządkuj zdania tak, aby powstał spójny akapit argumentacyjny: argument – przykład – komentarz – wniosek.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Jego upór nie wynika z chęci zdobycia nagrody, lecz z poczucia honoru, dlatego zyskuje szacunek nawet przeciwników."
+        },
+        {
+          "id": "b",
+          "text": "Dobrze pokazuje to historia Nemeczka z *Chłopców z Placu Broni*."
+        },
+        {
+          "id": "c",
+          "text": "Wynika z tego, że o wartości człowieka świadczy nie siła, lecz wytrwałość w dążeniu do celu."
+        },
+        {
+          "id": "d",
+          "text": "Po pierwsze, wytrwałość pozwala osiągnąć cel nawet wtedy, gdy inni w nas nie wierzą."
+        },
+        {
+          "id": "e",
+          "text": "Chłopiec, lekceważony jako jedyny szeregowiec, mimo choroby przychodzi na bitwę i powala samego Feriego Acza."
+        }
+      ],
+      "answer": [
+        "d",
+        "b",
+        "e",
+        "a",
+        "c"
+      ],
+      "explanation": "Akapit otwiera argument z wyrażeniem *Po pierwsze* (d). Zaimek *to* w zdaniu b odsyła do argumentu i wprowadza przykład, a zdanie e podaje konkretną sytuację. Zdanie a zaczyna się od *Jego upór* – komentuje zachowanie opisane wcześniej. Wniosek *Wynika z tego…* (c) wraca do tezy.",
+      "difficulty": 2,
+      "tags": [
+        "akapit-argumentacyjny",
+        "wytrwalosc",
+        "spojnosc"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-motywy-037",
+      "type": "flashcard",
+      "subtopic": "dojrzewanie-marzenia-wytrwalosc",
+      "prompt": "Mały Książę – do jakich tematów pasuje?",
+      "back": "**Przyjaźń, miłość i odpowiedzialność, dojrzewanie, podróż, samotność.** Opuszcza planetę i różę, spotyka dziwnych dorosłych na kolejnych planetach, a od lisa dowiaduje się, że jest odpowiedzialny za to, co oswoił. Rozumie, że jego róża jest jedyna na świecie.",
+      "difficulty": 1,
+      "tags": [
+        "fiszka-bohater",
+        "dojrzewanie"
+      ],
+      "lektury": [
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "lektury-motywy-038",
+      "type": "single_choice",
+      "subtopic": "dobor-lektury-do-tezy",
+      "prompt": "Uczennica zebrała przykłady do tezy *Przyjaźń wymaga poświęcenia*. Który z nich jest przykładem pozornym – pasuje „po słowie-kluczu”, ale nie dowodzi tezy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uczestnicy akcji pod Arsenałem narażają życie, aby uwolnić Rudego."
+        },
+        {
+          "id": "B",
+          "text": "Mały Książę poświęca lisowi czas, przychodząc codziennie o tej samej porze, by go oswoić."
+        },
+        {
+          "id": "C",
+          "text": "Bilbo ryzykuje, aby wydostać krasnoludów z lochów króla elfów."
+        },
+        {
+          "id": "D",
+          "text": "Kajko i Kokosz to para nierozłącznych przyjaciół z Mirmiłowa."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Przykłady A, B i C pokazują, z czego bohater rezygnuje dla przyjaciela: z bezpieczeństwa albo z czasu. Odpowiedź D jedynie stwierdza, że bohaterowie są przyjaciółmi – nie ma w niej śladu poświęcenia, więc nie dowodzi tezy. Na egzaminie taki dobór przykładu oceniany jest jako powierzchowny.",
+      "difficulty": 2,
+      "tags": [
+        "przyklad-pozorny",
+        "przyjazn"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec",
+        "maly-ksiaze",
+        "hobbit",
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-motywy-039",
+      "type": "open_answer",
+      "subtopic": "dobor-lektury-do-tezy",
+      "prompt": "Uczeń chce udowodnić tezę: *Przyznanie się do winy wymaga odwagi*. Jako główny przykład wybrał Balladynę. Oceń ten wybór, a następnie zaproponuj trafniejszy przykład z innej lektury obowiązkowej i krótko go omów.",
+      "modelAnswer": "Wybór jest nietrafny, bo Balladyna nigdy nie przyznaje się do winy – przeciwnie, ukrywa zbrodnie kolejnymi zbrodniami. Mogłaby posłużyć najwyżej jako kontrprzykład. Lepszy jest Jacek Soplica z *Pana Tadeusza*. Umierając, wyjawia Gerwazemu, że jest Jackiem Soplicą, zabójcą Stolnika Horeszki, i opowiada o swojej winie – choć Gerwazy przez lata pragnął zemsty na zabójcy swojego pana. Wyznanie winy przed największym wrogiem wymagało prawdziwej odwagi.",
+      "rubric": [
+        {
+          "text": "Oceniłam wybór i uzasadniłam ocenę (Balladyna nie przyznaje się do winy, najwyżej kontrprzykład).",
+          "points": 1
+        },
+        {
+          "text": "Zaproponowałam trafny przykład z innej lektury obowiązkowej i pokazałam, na czym polegała odwaga przyznania się.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Hobbit* – umierający Thorin, dumny król, przyznaje przed Bilbem, że postąpił źle, i prosi go o przebaczenie."
+      ],
+      "explanation": "Zadanie uczy odróżniać przykład od kontrprzykładu. Kontrprzykład jest wartościowy, ale tylko jako uzupełnienie i tylko z komentarzem (*Balladyna nie miała tej odwagi, dlatego…*). Główny przykład powinien pokazywać postawę z tezy.",
+      "difficulty": 2,
+      "tags": [
+        "kontrprzyklad",
+        "ocena-przykladu",
+        "wina-i-kara"
+      ],
+      "lektury": [
+        "balladyna",
+        "pan-tadeusz",
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-motywy-040",
+      "type": "matching",
+      "subtopic": "dobor-lektury-do-tezy",
+      "prompt": "Do każdej tezy dobierz przykład, który najlepiej ją dowodzi. Jeden przykład nie pasuje do żadnej tezy.",
+      "leftTitle": "Teza",
+      "rightTitle": "Przykład",
+      "left": [
+        {
+          "id": "1",
+          "text": "Prawdziwy przyjaciel nie zostawia nas w potrzebie."
+        },
+        {
+          "id": "2",
+          "text": "Pieniądze nie dają szczęścia."
+        },
+        {
+          "id": "3",
+          "text": "Każdy człowiek może się zmienić na lepsze."
+        },
+        {
+          "id": "4",
+          "text": "Zło popełnione dla władzy obraca się przeciwko sprawcy."
+        },
+        {
+          "id": "5",
+          "text": "Ojczyzna pozostaje w sercu nawet na obczyźnie."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "Balladyna ginie od pioruna, gdy wydaje wyrok na zabójcę siostry."
+        },
+        {
+          "id": "B",
+          "text": "Skawiński płacze nad *Panem Tadeuszem* po latach tułaczki."
+        },
+        {
+          "id": "C",
+          "text": "Koledzy odbijają Rudego w akcji pod Arsenałem."
+        },
+        {
+          "id": "D",
+          "text": "Porywczy zabójca Stolnika staje się pokornym księdzem Robakiem, służącym ojczyźnie."
+        },
+        {
+          "id": "E",
+          "text": "Ubodzy Cratchitowie radośnie zasiadają do skromnego świątecznego obiadu."
+        },
+        {
+          "id": "F",
+          "text": "Wojski gra na rogu po polowaniu na niedźwiedzia."
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "D",
+        "4": "A",
+        "5": "B"
+      },
+      "explanation": "Każdy przykład dowodzi tezy tylko wtedy, gdy spełnia jej warunek: przyjaciel w potrzebie (Arsenał), szczęście bez pieniędzy (Cratchitowie), zmiana na lepsze (Jacek Soplica), zło obracające się przeciw sprawcy (Balladyna), ojczyzna w sercu tułacza (Skawiński). Koncert Wojskiego to piękna scena, ale nie dowodzi żadnej z tych tez – to przykład pozorny.",
+      "difficulty": 3,
+      "tags": [
+        "teza-i-przyklad",
+        "dobor-przykladu"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec",
+        "opowiesc-wigilijna",
+        "pan-tadeusz",
+        "balladyna",
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-motywy-041",
+      "type": "open_answer",
+      "subtopic": "dobor-lektury-do-tezy",
+      "prompt": "Napisz akapit argumentacyjny (argument, przykład z lektury obowiązkowej, komentarz, wniosek) do tezy: *Warto pomagać innym, nie oczekując nic w zamian*.",
+      "modelAnswer": "Bezinteresowna pomoc daje radość obu stronom – temu, kto ją otrzymuje, i temu, kto jej udziela. Przekonuje o tym przemiana Ebenezera Scrooge’a z *Opowieści wigilijnej* Charlesa Dickensa. W świąteczny poranek dawny skąpiec posyła ubogiej rodzinie swojego pracownika, Boba Cratchita, ogromnego indyka i robi to anonimowo, więc nie może liczyć nawet na podziękowanie. Mimo to czuje się szczęśliwszy niż przez wszystkie lata gromadzenia pieniędzy. Bezinteresowne dobro okazuje się więc nagrodą samo w sobie.",
+      "rubric": [
+        {
+          "text": "Rozpoczęłam od argumentu – zdania ogólnego, które rozwija tezę.",
+          "points": 1
+        },
+        {
+          "text": "Przywołałam konkretną sytuację z lektury obowiązkowej, bez błędów rzeczowych, w której pomoc jest bezinteresowna.",
+          "points": 1
+        },
+        {
+          "text": "Napisałam komentarz i wniosek, które łączą przykład z tezą (zwłaszcza z warunkiem „nie oczekując nic w zamian”).",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Hobbit* – Bilbo oddaje Bardowi i królowi elfów Arcyklejnot, wiedząc, że narazi się Thorinowi, byle tylko zapobiec wojnie.",
+        "*Opowieści z Narnii* – Aslan oddaje życie za Edmunda, który go zdradził, niczego w zamian nie żądając."
+      ],
+      "explanation": "Warunkiem tezy jest **bezinteresowność**. Dlatego w przykładzie ze Scrooge’em kluczowy jest szczegół, że indyk zostaje wysłany anonimowo – to on zamienia opis sceny w dowód. Akapit bez takiego szczegółu byłby poprawny, ale płytszy.",
+      "difficulty": 3,
+      "tags": [
+        "pomoc-innym",
+        "akapit-argumentacyjny"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna",
+        "hobbit",
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-motywy-042",
+      "type": "single_choice",
+      "subtopic": "dobor-lektury-do-tezy",
+      "prompt": "Który przykład najlepiej sprawdzi się w przemówieniu na temat: *Książki mogą zmienić życie człowieka*?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bilbo po powrocie do domu spisuje wspomnienia z wyprawy."
+        },
+        {
+          "id": "B",
+          "text": "Adaś Niezgódka uczy się w Akademii Pana Kleksa."
+        },
+        {
+          "id": "C",
+          "text": "Pilot z *Małego Księcia* rysuje baranka na prośbę chłopca."
+        },
+        {
+          "id": "D",
+          "text": "Skawiński pod wpływem lektury *Pana Tadeusza* odzyskuje więź z ojczyzną, a jego życie zmienia bieg."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tylko w przykładzie D książka wpływa na losy bohatera: budzi tęsknotę, przywraca tożsamość i prowadzi do utraty posady. Bilbo (A) książkę pisze, a nie czyta, więc to ona nie zmienia jego życia. Nauka w Akademii (B) to nie lektura. Przykład C nie dotyczy książek – kojarzy się z twórczością tylko „po słowie-kluczu”.",
+      "difficulty": 2,
+      "tags": [
+        "sila-ksiazek",
+        "przyklad-pozorny"
+      ],
+      "lektury": [
+        "latarnik",
+        "hobbit",
+        "akademia-pana-kleksa",
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "lektury-motywy-043",
+      "type": "true_false",
+      "subtopic": "dobor-lektury-do-tezy",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń dotyczących wykorzystania lektury w wypracowaniu argumentacyjnym. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Zdanie *Balladyna to negatywna bohaterka dramatu Słowackiego* jest przykładem w funkcji argumentacyjnej.",
+          "answer": false
+        },
+        {
+          "text": "Kontrprzykład, czyli bohater, który postąpił odwrotnie i poniósł tego skutki, może wspierać tezę.",
+          "answer": true
+        },
+        {
+          "text": "Samo przywołanie imienia bohatera wystarcza, aby egzaminator uznał wykorzystanie lektury za funkcjonalne.",
+          "answer": false
+        }
+      ],
+      "explanation": "Ocena bohatera bez opisu sytuacji to stwierdzenie, a nie przykład – nie wiadomo, czego ma dowodzić. Kontrprzykład wspiera tezę, jeśli pokażesz związek skutku z postawą (np. *Balladyna ukrywała winy, dlatego…*). Zasady oceniania CKE mówią wprost, że samo przywołanie imienia bohatera nie jest funkcjonalnym wykorzystaniem utworu.",
+      "difficulty": 2,
+      "tags": [
+        "funkcjonalnosc-przykladu",
+        "kryteria-cke"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-motywy-044",
+      "type": "multiple_choice",
+      "subtopic": "dobor-lektury-do-tezy",
+      "prompt": "Które przykłady bezpośrednio ilustrują postawę opisaną w tezie: *Odpowiedzialność za innych bywa ważniejsza niż własne bezpieczeństwo*? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uczestnicy akcji pod Arsenałem narażają życie, aby uwolnić aresztowanego kolegę."
+        },
+        {
+          "id": "B",
+          "text": "Skawiński, zaczytany w *Panu Tadeuszu*, zapomina zapalić latarnię."
+        },
+        {
+          "id": "C",
+          "text": "Piotr staje do walki z wilkiem, który zaatakował Zuzannę."
+        },
+        {
+          "id": "D",
+          "text": "Papkin przechwala się odwagą, a w chwili próby myśli tylko o ocaleniu siebie."
+        },
+        {
+          "id": "E",
+          "text": "Bilbo odciąga uwagę pająków w Mrocznej Puszczy, aby uwolnić krasnoludów."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explanation": "W przykładach A, C i E bohaterowie ryzykują własne życie, by ratować innych – to dokładnie postawa z tezy. Skawiński (B) zaniedbuje obowiązek, a Papkin (D) przedkłada własne bezpieczeństwo nad wszystko. Oba mogłyby co najwyżej posłużyć jako kontrprzykłady, a polecenie pyta o bezpośrednią ilustrację tezy.",
+      "difficulty": 3,
+      "tags": [
+        "odpowiedzialnosc",
+        "warunek-tezy",
+        "kontrprzyklad"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec",
+        "latarnik",
+        "opowiesci-z-narnii",
+        "zemsta",
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-motywy-045",
+      "type": "ordering",
+      "subtopic": "dobor-lektury-do-tezy",
+      "prompt": "Uporządkuj zdania tak, aby powstał spójny akapit rozprawki: argument – przykład – komentarz – wniosek.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Najlepiej widać to na przykładzie Thorina Dębowej Tarczy z *Hobbita*."
+        },
+        {
+          "id": "b",
+          "text": "Chciwość sprawia, że człowiek traci tych, którzy są mu najbliżsi."
+        },
+        {
+          "id": "c",
+          "text": "Okazuje się więc, że żaden skarb nie jest wart utraty przyjaciół."
+        },
+        {
+          "id": "d",
+          "text": "Po śmierci Smauga Thorin nie chce podzielić się złotem, a Bilba, który oddał Arcyklejnot, by zapobiec wojnie, wypędza z Góry."
+        },
+        {
+          "id": "e",
+          "text": "Dopiero umierając, krasnolud rozumie swój błąd i prosi hobbita o przebaczenie."
+        }
+      ],
+      "answer": [
+        "b",
+        "a",
+        "d",
+        "e",
+        "c"
+      ],
+      "explanation": "Argument (b) jest zdaniem ogólnym, do którego odsyła zaimek *to* w zdaniu a. Zdania d i e opisują przykład w kolejności zdarzeń: najpierw wypędzenie Bilba, potem skrucha umierającego Thorina – i to e pełni rolę komentarza, bo pokazuje, że sam bohater uznał swój błąd. Wniosek ze spójnikiem *więc* (c) zamyka akapit.",
+      "difficulty": 2,
+      "tags": [
+        "akapit-argumentacyjny",
+        "chciwosc"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-motywy-046",
+      "type": "ordering",
+      "subtopic": "dobor-lektury-do-tezy",
+      "prompt": "Uporządkuj kroki pracy nad doborem przykładu do tezy w kolejności, w jakiej warto je wykonać.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Wybieram z lektury sytuację, która może ilustrować tezę."
+        },
+        {
+          "id": "b",
+          "text": "Zapisuję wniosek cząstkowy, który wraca do tezy."
+        },
+        {
+          "id": "c",
+          "text": "Czytam tezę i zaznaczam słowo, które zawęża jej sens (np. *zawsze*, *w trudnych chwilach*)."
+        },
+        {
+          "id": "d",
+          "text": "Piszę komentarz: dlaczego ta sytuacja dowodzi argumentu."
+        },
+        {
+          "id": "e",
+          "text": "Sprawdzam, czy wybrana sytuacja spełnia warunek tezy, czy tylko pasuje do niej „po słowie-kluczu”."
+        }
+      ],
+      "answer": [
+        "c",
+        "a",
+        "e",
+        "d",
+        "b"
+      ],
+      "explanation": "Najpierw trzeba zrozumieć tezę i jej warunek, bo od niego zależy dobór przykładu. Dopiero wybraną sytuację można sprawdzić – to krok, który chroni przed przykładem pozornym. Komentarz i wniosek powstają na końcu, gdy wiemy już, że przykład naprawdę dowodzi tezy.",
+      "difficulty": 3,
+      "tags": [
+        "planowanie",
+        "dobor-przykladu"
+      ]
+    },
+    {
+      "id": "lektury-motywy-047",
+      "type": "matching",
+      "subtopic": "bohaterowie-porownania",
+      "prompt": "Przyporządkuj każdemu bohaterowi cechę, która najtrafniej go charakteryzuje. Dwie cechy nie pasują do żadnego bohatera.",
+      "leftTitle": "Bohater",
+      "rightTitle": "Cecha",
+      "left": [
+        {
+          "id": "1",
+          "text": "Papkin (*Zemsta*)"
+        },
+        {
+          "id": "2",
+          "text": "Rejent Milczek (*Zemsta*)"
+        },
+        {
+          "id": "3",
+          "text": "Neron (*Quo vadis*)"
+        },
+        {
+          "id": "4",
+          "text": "Petroniusz (*Quo vadis*)"
+        },
+        {
+          "id": "5",
+          "text": "Gerwazy (*Pan Tadeusz*)"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "ironiczny dystans, wyrafinowany gust i odwaga wobec tyrana"
+        },
+        {
+          "id": "B",
+          "text": "wierność dawnemu rodowi i pamiętliwość"
+        },
+        {
+          "id": "C",
+          "text": "samochwalstwo połączone z tchórzostwem"
+        },
+        {
+          "id": "D",
+          "text": "skromność i pokora wobec innych"
+        },
+        {
+          "id": "E",
+          "text": "obłuda: pozorna pokora skrywająca mściwość"
+        },
+        {
+          "id": "F",
+          "text": "próżność władcy, który uważa się za wielkiego artystę"
+        },
+        {
+          "id": "G",
+          "text": "hojność wobec ubogich"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "F",
+        "4": "A",
+        "5": "B"
+      },
+      "explanation": "Papkin opowiada o swoich wyczynach, a boi się każdego zagrożenia. Rejent mówi słodko i pokornie, ale knuje przeciw Cześnikowi. Neron chce być podziwiany jako poeta i śpiewak. Petroniusz, arbiter elegancji, potrafi drwić z cesarza nawet w liście pisanym przed śmiercią. Gerwazy, klucznik Horeszków, przez lata pamięta krzywdę swojego pana. Cechy D i G nie pasują do nikogo z tej listy.",
+      "difficulty": 2,
+      "tags": [
+        "charakterystyka",
+        "cechy-bohaterow"
+      ],
+      "lektury": [
+        "zemsta",
+        "quo-vadis",
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "lektury-motywy-048",
+      "type": "single_choice",
+      "subtopic": "bohaterowie-porownania",
+      "prompt": "Które zdanie z wypracowania zawiera błąd rzeczowy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zośka z *Kamieni na szaniec* to pseudonim Tadeusza Zawadzkiego."
+        },
+        {
+          "id": "B",
+          "text": "Zosia z *Pana Tadeusza* zaręcza się z Tadeuszem Soplicą."
+        },
+        {
+          "id": "C",
+          "text": "Rudy z *Kamieni na szaniec* ginie w akcji pod Sieczychami."
+        },
+        {
+          "id": "D",
+          "text": "Zosia z *Dziadów cz. II* to pasterka, która za życia odrzucała miłość."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pod Sieczychami zginął Zośka. Rudy zmarł po akcji pod Arsenałem, wyniszczony torturami gestapo. Imiona *Zosia* i *Zośka* w trzech różnych lekturach to klasyczne źródło pomyłek: Zośka to mężczyzna (pseudonim harcerski), Zosia z *Pana Tadeusza* to wychowanica Telimeny, a Zosia z *Dziadów* – duch pasterki.",
+      "difficulty": 2,
+      "tags": [
+        "mylone-postaci",
+        "bledy-rzeczowe"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec",
+        "pan-tadeusz",
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-motywy-049",
+      "type": "true_false",
+      "subtopic": "bohaterowie-porownania",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Latarnik z planety w *Małym Księciu* sumiennie wypełnia swój obowiązek – podobnie jak Skawiński z noweli Sienkiewicza aż do dnia, w którym pochłonęła go lektura.",
+          "answer": true
+        },
+        {
+          "text": "Pustelnik w *Balladynie* to wygnany prawowity król.",
+          "answer": true
+        },
+        {
+          "text": "Gerwazy jest klucznikiem w rodzie Sopliców.",
+          "answer": false
+        }
+      ],
+      "explanation": "Obaj latarnicy są wierni obowiązkowi – latarnik z planety zapala i gasi latarnię zgodnie z rozkazem, Skawiński pilnie dba o światło, dopóki nie pochłonie go lektura. Pustelnik to rzeczywiście wygnany król. Gerwazy służył Horeszkom i to on najbardziej pragnął zemsty na Soplicach.",
+      "difficulty": 3,
+      "tags": [
+        "porownanie-bohaterow",
+        "mylone-postaci"
+      ],
+      "lektury": [
+        "maly-ksiaze",
+        "latarnik",
+        "balladyna",
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "lektury-motywy-050",
+      "type": "matching",
+      "subtopic": "bohaterowie-porownania",
+      "prompt": "Przyporządkuj każdego bohatera do lektury, w której występuje. Jeden tytuł nie pasuje do żadnego bohatera.",
+      "leftTitle": "Bohater",
+      "rightTitle": "Lektura",
+      "left": [
+        {
+          "id": "1",
+          "text": "Gerwazy"
+        },
+        {
+          "id": "2",
+          "text": "Grabiec"
+        },
+        {
+          "id": "3",
+          "text": "Ursus"
+        },
+        {
+          "id": "4",
+          "text": "Dyndalski"
+        },
+        {
+          "id": "5",
+          "text": "Bob Cratchit"
+        },
+        {
+          "id": "6",
+          "text": "Gereb"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "*Quo vadis*"
+        },
+        {
+          "id": "B",
+          "text": "*Chłopcy z Placu Broni*"
+        },
+        {
+          "id": "C",
+          "text": "*Pan Tadeusz*"
+        },
+        {
+          "id": "D",
+          "text": "*Dziady cz. II*"
+        },
+        {
+          "id": "E",
+          "text": "*Zemsta*"
+        },
+        {
+          "id": "F",
+          "text": "*Balladyna*"
+        },
+        {
+          "id": "G",
+          "text": "*Opowieść wigilijna*"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "F",
+        "3": "A",
+        "4": "E",
+        "5": "G",
+        "6": "B"
+      },
+      "explanation": "Gerwazy to klucznik Horeszków z *Pana Tadeusza*, Grabiec – wiejski chłopak, w którym zakochuje się Goplana (*Balladyna*), Ursus – siłacz chroniący Ligię (*Quo vadis*), Dyndalski – stary sługa Cześnika (*Zemsta*), Bob Cratchit – kancelista Scrooge’a, Gereb – chłopiec, który zdradza kolegów z Placu Broni. Bohaterowie drugoplanowi często dają najlepsze przykłady, ale trzeba ich bezbłędnie przypisać do utworu.",
+      "difficulty": 1,
+      "tags": [
+        "mylone-postaci",
+        "bohaterowie-drugoplanowi"
+      ],
+      "lektury": [
+        "pan-tadeusz",
+        "balladyna",
+        "quo-vadis",
+        "zemsta",
+        "opowiesc-wigilijna",
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-motywy-051",
+      "type": "find_error",
+      "subtopic": "bohaterowie-porownania",
+      "prompt": "W uczniowskim akapicie są trzy błędy rzeczowe. Zaznacz błędne fragmenty.",
+      "text": "W „Zemście” Cześnik spiera się z [[Papkinem|Rejentem]] o mur graniczny, a w „Panu Tadeuszu” Sędzia i Hrabia spierają się o [[młyn|zamek]]. Z kolei w „Hobbicie” Thorin kłóci się z Bilbem o [[pierścień|Arcyklejnot]], którego nie chce oddać.",
+      "explanation": "Przeciwnikiem Cześnika jest Rejent Milczek; Papkin to tylko jego wysłannik. Sędzia i Hrabia spierają się o zamek Horeszków. Thorin gniewa się na Bilba za oddanie Arcyklejnotu – pierścień Bilbo zachował w tajemnicy. Motyw sporu o własność łączy wszystkie trzy utwory, więc warto znać szczegóły bezbłędnie.",
+      "difficulty": 2,
+      "tags": [
+        "bledy-rzeczowe",
+        "konflikt-i-zgoda"
+      ],
+      "lektury": [
+        "zemsta",
+        "pan-tadeusz",
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-motywy-052",
+      "type": "find_error",
+      "subtopic": "bohaterowie-porownania",
+      "prompt": "W uczniowskim akapicie są trzy błędy rzeczowe. Zaznacz błędne fragmenty.",
+      "text": "Akcja pod [[Wawrem|Arsenałem]] miała na celu uwolnienie Rudego. Ciężko ranny w tej akcji zmarł [[Zośka|Alek]], a sam Rudy zmarł wkrótce po odbiciu, wyniszczony torturami. Tytuł książki Kamińskiego pochodzi z wiersza [[Mickiewicza|Słowackiego]] „Testament mój”.",
+      "explanation": "Rudego odbito w akcji pod Arsenałem; w Wawrze Niemcy dokonali masowej egzekucji, której pamięć przywoływały hasła małego sabotażu. W akcji śmiertelnie ranny został Alek – Zośka zginął później pod Sieczychami. *Testament mój* napisał Juliusz Słowacki; to w nim pojawia się obraz kamieni rzucanych na szaniec.",
+      "difficulty": 3,
+      "tags": [
+        "bledy-rzeczowe",
+        "kamienie-na-szaniec"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec"
+      ]
+    },
+    {
+      "id": "lektury-motywy-053",
+      "type": "flashcard",
+      "subtopic": "bohaterowie-porownania",
+      "prompt": "Skawiński (*Latarnik*) – do jakich tematów pasuje?",
+      "back": "**Tęsknota za ojczyzną, samotność, wierność obowiązkom, siła książek, tułaczka.** Stary tułacz, który walczył w wielu krajach, znajduje spokój jako latarnik. Lektura *Pana Tadeusza* budzi w nim tęsknotę tak silną, że zapomina zapalić latarnię i traci posadę.",
+      "difficulty": 1,
+      "tags": [
+        "fiszka-bohater",
+        "tesknota-za-ojczyzna"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-motywy-054",
+      "type": "flashcard",
+      "subtopic": "bohaterowie-porownania",
+      "prompt": "Nemeczek (*Chłopcy z Placu Broni*) – do jakich tematów pasuje?",
+      "back": "**Odwaga, honor, poświęcenie, przyjaźń, wartość „małej ojczyzny”.** Najmniejszy chłopiec, jedyny szeregowiec, przez wielu lekceważony. Mimo choroby walczy w obronie Placu, a jego śmierć pokazuje, że wielkość człowieka nie zależy od wieku ani siły.",
+      "difficulty": 1,
+      "tags": [
+        "fiszka-bohater",
+        "poswiecenie"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-motywy-055",
+      "type": "matching",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przyporządkuj każdemu cytatowi utwór, z którego pochodzi. Dwa tytuły nie pasują do żadnego cytatu.",
+      "leftTitle": "Cytat",
+      "rightTitle": "Utwór",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Ciemno wszędzie, głucho wszędzie,\nCo to będzie, co to będzie?*"
+        },
+        {
+          "id": "2",
+          "text": "*Nam strzelać nie kazano. – Wstąpiłem na działo\nI spojrzałem na pole*"
+        },
+        {
+          "id": "3",
+          "text": "*Wielkieś mi uczyniła pustki w domu moim,\nMoja droga Orszulo, tym zniknieniem swoim.*"
+        },
+        {
+          "id": "4",
+          "text": "*Niech się dzieje wola nieba,\nZ nią się zawsze zgadzać trzeba.*"
+        },
+        {
+          "id": "5",
+          "text": "*Jakiż to chłopiec piękny i młody?\nJaka to obok dziewica?*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "*Zemsta*"
+        },
+        {
+          "id": "B",
+          "text": "*Świtezianka*"
+        },
+        {
+          "id": "C",
+          "text": "*Reduta Ordona*"
+        },
+        {
+          "id": "D",
+          "text": "*Dziady cz. II*"
+        },
+        {
+          "id": "E",
+          "text": "*Tren VIII*"
+        },
+        {
+          "id": "F",
+          "text": "*Pan Tadeusz*"
+        },
+        {
+          "id": "G",
+          "text": "*Balladyna*"
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "C",
+        "3": "E",
+        "4": "A",
+        "5": "B"
+      },
+      "explanation": "Refren chóru wieśniaków otwiera obrzęd w *Dziadach cz. II*. Słowa o rozkazie, by nie strzelać, wypowiada adiutant w *Reducie Ordona*. Apostrofa do zmarłej córki Orszuli (Urszulki) to *Tren VIII*. Obłudne powiedzonko Rejenta Milczka pochodzi z *Zemsty*, a pytania o parę nad wodą otwierają balladę *Świtezianka*. Cytaty warto znać, bo w wypracowaniu krótki, dokładny cytat świadczy o znajomości tekstu.",
+      "difficulty": 1,
+      "tags": [
+        "cytaty",
+        "rozpoznawanie-lektury"
+      ],
+      "lektury": [
+        "dziady-cz-2",
+        "reduta-ordona",
+        "kochanowski-treny",
+        "zemsta",
+        "switezianka"
+      ]
+    },
+    {
+      "id": "lektury-motywy-056",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Który zestaw rekwizytów pochodzi w całości z jednej lektury?",
+      "options": [
+        {
+          "id": "A",
+          "text": "róg myśliwski, cymbały, rapier zwany Scyzorykiem"
+        },
+        {
+          "id": "B",
+          "text": "róża pod kloszem, latarnia w zimowym lesie, kotwica"
+        },
+        {
+          "id": "C",
+          "text": "pierścień, szafa, Arcyklejnot"
+        },
+        {
+          "id": "D",
+          "text": "łańcuch z kasetek, dzban malin, mur graniczny"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Róg Wojskiego, cymbały Jankiela i Scyzoryk Gerwazego to rekwizyty z *Pana Tadeusza*. W pozostałych zestawach pomieszano lektury: róża to *Mały Książę*, latarnia w lesie – *Opowieści z Narnii*, kotwica – *Kamienie na szaniec*; pierścień i Arcyklejnot to *Hobbit*, ale szafa – *Narnia*; łańcuch to *Opowieść wigilijna*, dzban – *Balladyna*, mur – *Zemsta*.",
+      "difficulty": 2,
+      "tags": [
+        "rekwizyty",
+        "rozpoznawanie-lektury"
+      ],
+      "lektury": [
+        "pan-tadeusz",
+        "maly-ksiaze",
+        "opowiesci-z-narnii",
+        "kamienie-na-szaniec",
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-motywy-057",
+      "type": "multiple_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Które z wymienionych postaci i elementów występują w *Dziadach cz. II*? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Guślarz"
+        },
+        {
+          "id": "B",
+          "text": "ziarnka gorczycy"
+        },
+        {
+          "id": "C",
+          "text": "Goplana"
+        },
+        {
+          "id": "D",
+          "text": "Kruk i Sowa"
+        },
+        {
+          "id": "E",
+          "text": "Pustelnik"
+        },
+        {
+          "id": "F",
+          "text": "pasterka Zosia"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "F"
+      ],
+      "explanation": "Guślarz prowadzi obrzęd, ziarnka gorczycy dostają duchy dzieci, Kruk i Sowa to ptaki – dawni poddani – dręczące Złego Pana, a Zosia to duch pasterki. Goplana i Pustelnik pochodzą z *Balladyny*. Oba dramaty łączy fantastyka i ludowa moralność, dlatego ich postaci bywają mylone.",
+      "difficulty": 1,
+      "tags": [
+        "dziady",
+        "mylone-postaci"
+      ],
+      "lektury": [
+        "dziady-cz-2",
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-motywy-058",
+      "type": "open_answer",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przeczytaj opis sceny i wykonaj polecenia.\n\n> W okupowanej Warszawie grupa młodych chłopców zamalowuje niemieckie napisy i rozlepia własne hasła. Jeden z nich w biały dzień wspina się na pomnik wielkiego astronoma i odkręca umieszczoną tam niemiecką tablicę.\n\n1. Podaj tytuł lektury i imię bohatera, który dokonał opisanego czynu.\n2. Do jakiego tematu wypracowania można wykorzystać tę scenę? Uzasadnij odpowiedź.",
+      "modelAnswer": "1. *Kamienie na szaniec* Aleksandra Kamińskiego, Alek.\n2. Scenę można wykorzystać w wypracowaniu o tym, że patriotyzm wyraża się także w drobnych czynach. Alek nie walczy z bronią w ręku, ale zdejmując niemiecką tablicę z pomnika Kopernika, pokazuje, że Polacy nie godzą się na odbieranie im kultury i nauki, i dodaje otuchy mieszkańcom miasta.",
+      "rubric": [
+        {
+          "text": "Podałam poprawny tytuł lektury i imię bohatera (Alek).",
+          "points": 1
+        },
+        {
+          "text": "Wskazałam temat (motyw) i uzasadniłam, dlaczego ten czyn go ilustruje.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Temat: odwaga młodych ludzi w czasie wojny – czyn Alka groził aresztowaniem, a mimo to chłopak go wykonał."
+      ],
+      "explanation": "Zadania typu „rozpoznaj lekturę i uzasadnij” uczniowie rozwiązują zwykle bezbłędnie w pierwszej części, a tracą punkty w drugiej, bo podają sam motyw bez uzasadnienia. Uzasadnienie musi odwoływać się do sensu czynu, a nie tylko go powtarzać.",
+      "difficulty": 2,
+      "tags": [
+        "rozpoznawanie-lektury",
+        "maly-sabotaz"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 10"
+    },
+    {
+      "id": "lektury-motywy-059",
+      "type": "true_false",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przeczytaj cytaty i oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "stimulus": {
+        "kind": "cytat",
+        "title": "Dwa cytaty",
+        "text": "I. *Bo kto nie doznał goryczy ni razu,\nTen nie dozna słodyczy w niebie.*\n\nII. *Litwo! Ojczyzno moja! ty jesteś jak zdrowie.\nIle cię trzeba cenić, ten tylko się dowie,\nKto cię stracił.*",
+        "source": "Adam Mickiewicz, Dziady cz. II; Pan Tadeusz, ks. I"
+      },
+      "statements": [
+        {
+          "text": "Cytat I to nauka moralna przekazana przez duchy dzieci.",
+          "answer": true
+        },
+        {
+          "text": "Porównanie w cytacie II sugeruje, że wartość ojczyzny docenia się dopiero po jej utracie.",
+          "answer": true
+        },
+        {
+          "text": "Oba utwory Mickiewicz napisał na emigracji, po opuszczeniu Litwy.",
+          "answer": false
+        }
+      ],
+      "explanation": "Józio i Rózia uczą, że życie bez cierpienia nie prowadzi do nieba. Inwokacja porównuje ojczyznę do zdrowia – oba cenimy dopiero wtedy, gdy je stracimy; to klucz do motywu tęsknoty. *Dziady cz. II* powstały jeszcze na Litwie, a *Pan Tadeusz* – w Paryżu, na emigracji; ten kontekst pomaga wyjaśnić, dlaczego Soplicowo jest w epopei krainą idealną.",
+      "difficulty": 3,
+      "tags": [
+        "cytaty",
+        "kontekst-biograficzny",
+        "tesknota-za-ojczyzna"
+      ],
+      "lektury": [
+        "dziady-cz-2",
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "lektury-motywy-060",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przeczytaj opis sceny i wybierz właściwą odpowiedź.\n\n> Mieszkaniec małej planety jest tak zajęty liczeniem, że nawet nie podnosi głowy na widok gościa. Twierdzi, że gwiazdy należą do niego, bo to on pierwszy wpadł na pomysł, by je posiadać.\n\nZ jakiej lektury pochodzi scena i co symbolizuje postać?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Mały Książę* – bezsensowne gromadzenie dóbr dla samego posiadania"
+        },
+        {
+          "id": "B",
+          "text": "*Opowieść wigilijna* – skąpstwo Scrooge’a w kantorze"
+        },
+        {
+          "id": "C",
+          "text": "*Mały Książę* – wierność obowiązkom i rozkazom"
+        },
+        {
+          "id": "D",
+          "text": "*Hobbit* – chciwość smoka strzegącego skarbu"
+        }
+      ],
+      "answer": "A",
+      "explanation": "To Bankier (biznesmen) z jednej z planet odwiedzanych przez Małego Księcia. Liczy gwiazdy, których nigdy nie użyje, i nikomu nie przynosi pożytku – to alegoria posiadania dla samego posiadania. Odpowiedź C opisuje innego mieszkańca planety, latarnika. Scrooge i Smaug także uosabiają chciwość, ale nie występują w tej scenie.",
+      "difficulty": 2,
+      "tags": [
+        "alegoria",
+        "chciwosc",
+        "rozpoznawanie-lektury"
+      ],
+      "lektury": [
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "lektury-motywy-061",
+      "type": "single_choice",
+      "subtopic": "lektura-a-tekst-kultury",
+      "prompt": "Z którą lekturą wiąże się opisany obraz i jaki motyw jest wspólny dla obrazu i tej lektury?",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Obraz – opis",
+        "text": "Wieczór nad morzem. Na skalistej wysepce stoi wysoka biała wieża latarni morskiej; jej szczyt jest ciemny – lampa się nie pali. W oknie małego pokoju u stóp wieży widać siwego, starego mężczyznę pochylonego nad otwartą książką; na jego policzkach połyskują łzy. Na stole leży rozerwana paczka z kilkoma książkami. Daleko na horyzoncie majaczą światła statku."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "*Latarnik* – chciwość i samotność"
+        },
+        {
+          "id": "B",
+          "text": "*Latarnik* – tęsknota za ojczyzną"
+        },
+        {
+          "id": "C",
+          "text": "*Mały Książę* – wierność rozkazom"
+        },
+        {
+          "id": "D",
+          "text": "*Pan Tadeusz* – powrót do domu rodzinnego"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Stary latarnik płaczący nad książką z paczki to Skawiński czytający *Pana Tadeusza*. Zgaszona lampa odpowiada zdarzeniu, w którym zaczytany bohater zapomina zapalić światło. Wspólnym motywem jest tęsknota za ojczyzną, wywołana polską książką. Latarnik z *Małego Księcia* nie czyta i nie płacze, a sam *Pan Tadeusz* nie ma związku z latarnią morską.",
+      "difficulty": 2,
+      "tags": [
+        "tekst-ikoniczny",
+        "tesknota-za-ojczyzna"
+      ],
+      "lektury": [
+        "latarnik",
+        "maly-ksiaze",
+        "pan-tadeusz"
+      ]
+    },
+    {
+      "id": "lektury-motywy-062",
+      "type": "open_answer",
+      "subtopic": "lektura-a-tekst-kultury",
+      "prompt": "Wyjaśnij, jaki motyw z *Małego Księcia* przedstawia plakat. W odpowiedzi odwołaj się do dwóch elementów plakatu i do treści lektury.",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Plakat – opis",
+        "text": "Na granatowym tle maleńka, okrągła planeta. Stoją na niej trzy niewielkie wulkany, a spod ziemi wyrastają drobne kiełki drzew. Na środku planety rośnie jedna czerwona róża przykryta szklanym kloszem. Obok róży stoi drobna postać chłopca w długim płaszczu, z konewką w ręce. U dołu plakatu jasny napis: *Za to, co kochasz, odpowiadasz*."
+      },
+      "modelAnswer": "Plakat przedstawia motyw odpowiedzialności za kogoś, kogo się kocha. Róża pod kloszem przypomina, że Mały Książę co wieczór osłaniał swoją różę przed zimnem, a konewka – że codziennie ją podlewał. Lis uczy później bohatera, że jest odpowiedzialny za to, co oswoił, dlatego Mały Książę postanawia wrócić do róży. Napis na plakacie streszcza tę naukę.",
+      "rubric": [
+        {
+          "text": "Nazwałam motyw (odpowiedzialność, troska, miłość) i powiązałam go z treścią lektury, np. z nauką lisa.",
+          "points": 1
+        },
+        {
+          "text": "Odwołałam się do dwóch elementów plakatu (np. klosz, konewka, wulkany, kiełki baobabów) i wyjaśniłam, czemu odpowiadają w lekturze.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Motyw obowiązku i troski o własny świat: Mały Książę codziennie czyści wulkany i wyrywa kiełki baobabów, aby nie zniszczyły planety – tak jak troszczy się o różę."
+      ],
+      "explanation": "W zadaniach z tekstem ikonicznym punkt przyznaje się za związek konkretnego elementu obrazu z konkretnym elementem lektury. Ogólnik „plakat jest o miłości” nie wystarczy – trzeba wskazać, co na plakacie i co w książce o tym świadczy.",
+      "difficulty": 2,
+      "tags": [
+        "tekst-ikoniczny",
+        "odpowiedzialnosc",
+        "plakat"
+      ],
+      "lektury": [
+        "maly-ksiaze"
+      ]
+    },
+    {
+      "id": "lektury-motywy-063",
+      "type": "open_answer",
+      "subtopic": "lektura-a-tekst-kultury",
+      "prompt": "Wybierz dwa spośród trzech opisanych zdjęć. Wyjaśnij, jak każde z nich wiąże się z treścią *Zemsty* Aleksandra Fredry.",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Trzy zdjęcia – opis",
+        "text": "Zdjęcie 1. Wysoki, częściowo zrujnowany kamienny mur dzieli podwórze na dwie części. Po obu stronach muru stoją dwaj starsi mężczyźni w kontuszach; jeden wygraża pięścią, drugi składa dłonie jak do modlitwy i spogląda spod oka.\n\nZdjęcie 2. Młoda para w strojach ślubnych trzyma się za ręce. Za nimi dwaj starsi mężczyźni niechętnie, ale jednak podają sobie dłonie.\n\nZdjęcie 3. Mężczyzna w krzykliwym, przesadnie ozdobnym stroju z wielką szablą u boku stoi w progu i nerwowo zerka za siebie, jakby szukał drogi ucieczki."
+      },
+      "modelAnswer": "Zdjęcie 1 nawiązuje do sporu Cześnika i Rejenta o mur graniczny, który dzieli ich części zamku. Wygrażający pięścią mężczyzna przypomina porywczego Cześnika, a ten ze złożonymi dłońmi – obłudnego Rejenta, który udaje pokorę, a potajemnie knuje.\n\nZdjęcie 2 pokazuje zakończenie komedii: ślub Wacława i Klary sprawia, że skłóceni sąsiedzi muszą się pogodzić. Niechętny uścisk dłoni dobrze oddaje to, że zgoda przychodzi z trudem.",
+      "rubric": [
+        {
+          "text": "Trafnie powiązałam pierwsze wybrane zdjęcie z konkretnym elementem *Zemsty* (bohater, zdarzenie, cecha).",
+          "points": 1
+        },
+        {
+          "text": "Trafnie powiązałam drugie wybrane zdjęcie z innym konkretnym elementem *Zemsty*.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Zdjęcie 3 – Papkin: samochwała w przesadnym stroju, który chwali się męstwem, ale w każdej groźnej sytuacji myśli o ucieczce (np. gdy zostaje posłany z wyzwaniem do Rejenta)."
+      ],
+      "explanation": "Każde zdjęcie to osobny punkt, więc każde trzeba omówić oddzielnie i konkretnie. Wszystkie trzy da się powiązać z *Zemstą*: spór o mur, pojednanie przez ślub młodych, postać Papkina. Wybierz te, o których możesz napisać najwięcej szczegółów.",
+      "difficulty": 3,
+      "tags": [
+        "tekst-ikoniczny",
+        "fotografia",
+        "konflikt-i-zgoda"
+      ],
+      "lektury": [
+        "zemsta"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 9"
+    },
+    {
+      "id": "lektury-motywy-064",
+      "type": "single_choice",
+      "subtopic": "lektura-a-tekst-kultury",
+      "prompt": "Który moment lektury przedstawia ilustracja i jaki motyw się z nim wiąże?",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Ilustracja – opis",
+        "text": "Gęsty, zaśnieżony las. Pośrodku stoi zapalona latarnia uliczna. Pod nią zatrzymał się stwór – w połowie człowiek, w połowie kozioł – z parasolem i paczkami pod pachą. Naprzeciw niego stoi mała dziewczynka, która rozgląda się ze zdumieniem. W głębi, między drzewami, widać uchylone drzwi starej szafy, przez które wpada ciepłe światło z pokoju."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "pierwsze spotkanie Łucji z panem Tumnusem – przejście do świata wyobraźni"
+        },
+        {
+          "id": "B",
+          "text": "spotkanie Edmunda z Białą Czarownicą – zdrada"
+        },
+        {
+          "id": "C",
+          "text": "śmierć Aslana na Kamiennym Stole – poświęcenie"
+        },
+        {
+          "id": "D",
+          "text": "powrót dorosłych królów i królowych przez szafę – utrata dzieciństwa"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Latarnia w zimowym lesie, faun z parasolem i paczkami oraz samotna dziewczynka na tle uchylonej szafy to scena, w której Łucja po raz pierwszy trafia do Narnii i poznaje pana Tumnusa. Uchylona szafa podkreśla motyw przejścia między światem zwykłym a fantastycznym. Edmund spotyka Czarownicę na saniach, a nie fauna, a w scenach C i D nie ma ani latarni z faunem, ani samotnej dziewczynki.",
+      "difficulty": 2,
+      "tags": [
+        "tekst-ikoniczny",
+        "ilustracja",
+        "swiat-fantastyczny"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-motywy-065",
+      "type": "open_answer",
+      "subtopic": "lektura-a-tekst-kultury",
+      "prompt": "Wyjaśnij, co symbolizuje łańcuch widoczny na rycinie, i wskaż tezę wypracowania, do której można wykorzystać przedstawioną scenę z *Opowieści wigilijnej*.",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Rycina – opis",
+        "text": "Ciemny pokój oświetlony tylko dogasającym kominkiem. Przez środek pokoju sunie półprzezroczysta postać starszego mężczyzny. Wokół pasa ma owinięty długi, ciężki łańcuch, do którego przyczepione są kasetki na pieniądze, klucze, kłódki, księgi rachunkowe i ciężkie stalowe sakiewki. W fotelu przy kominku siedzi przerażony mężczyzna w szlafroku i szlafmycy, z łyżką zawieszoną w pół drogi do ust."
+      },
+      "modelAnswer": "Łańcuch Marleya symbolizuje winy, które człowiek sam „wykuwa” za życia, gdy myśli tylko o pieniądzach i interesach – stąd kasetki, księgi rachunkowe i sakiewki. Marley ostrzega Scrooge’a, że ten wykuł już sobie łańcuch jeszcze dłuższy. Scenę można wykorzystać do tezy: *Chciwość i obojętność na innych zniewalają człowieka*, bo po śmierci Marley nie może się uwolnić od tego, czemu poświęcił życie.",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam symbol łańcucha, odwołując się do przedmiotów na rycinie i do postaci Marleya (lub Scrooge’a).",
+          "points": 1
+        },
+        {
+          "text": "Podałam tezę, którą ta scena rzeczywiście dowodzi, i krótko uzasadniłam wybór.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Teza: *Nigdy nie jest za późno na zmianę* – Marley ostrzega Scrooge’a, by ten zdążył zmienić życie, zanim spotka go ten sam los."
+      ],
+      "explanation": "Ważne, by pokazać, skąd wiadomo, co łańcuch symbolizuje: przedmioty na nim związane są z pieniędzmi i interesami, czyli z tym, czemu Marley (i Scrooge) poświęcił życie. Odpowiedź „łańcuch symbolizuje zło” jest zbyt ogólna.",
+      "difficulty": 2,
+      "tags": [
+        "tekst-ikoniczny",
+        "symbol",
+        "chciwosc"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-motywy-066",
+      "type": "open_answer",
+      "subtopic": "lektura-a-tekst-kultury",
+      "prompt": "Podaj tytuł lektury, z którą wiąże się opisany obraz, i wyjaśnij symbolikę dwóch jego elementów.",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Obraz – opis",
+        "text": "Pusta, mroczna sala tronowa. Na tronie siedzi kobieta w złotej koronie i purpurowym płaszczu; na jej czole widnieje ciemna plama, którą próbuje zasłonić dłonią. Przez wybite okno wpada oślepiająca błyskawica, która trafia prosto w tron. U stóp tronu leży przewrócony gliniany dzban, a z niego wysypały się czerwone owoce."
+      },
+      "modelAnswer": "Obraz wiąże się z *Balladyną* Juliusza Słowackiego. Przewrócony dzban z czerwonymi owocami przypomina dzban malin – to o niego toczył się wyścig sióstr, w którym Balladyna zabiła Alinę; czerwień owoców kojarzy się z przelaną krwią. Plama na czole to piętno zbrodni, którego bohaterka nie może zmyć – symbol wyrzutów sumienia i winy. Błyskawica oznacza karę: Balladyna ginie od pioruna po wydaniu wyroku na samą siebie.",
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury i wyjaśniłam symbolikę jednego elementu obrazu, odwołując się do konkretnego zdarzenia.",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam symbolikę drugiego elementu obrazu, również w powiązaniu z lekturą.",
+          "points": 1
+        }
+      ],
+      "explanation": "Każdy element obrazu to osobny ślad: dzban – zbrodnia, plama – sumienie, piorun – kara. Najwięcej punktów daje odpowiedź, która nie tylko nazywa symbol, ale też wskazuje zdarzenie z lektury, do którego się odnosi. To przykład przekładu intersemiotycznego – CKE zaleca ćwiczenie takich zadań.",
+      "difficulty": 3,
+      "tags": [
+        "tekst-ikoniczny",
+        "symbol",
+        "wina-i-kara"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-motywy-067",
+      "type": "open_answer",
+      "subtopic": "lektura-a-tekst-kultury",
+      "prompt": "Opisany obraz można wykorzystać w wypracowaniach na dwa różne tematy. Sformułuj dwie tezy i do każdej z nich dobierz element obrazu oraz sytuację z *Hobbita*.",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Obraz – opis",
+        "text": "Wnętrze ogromnej, ciemnej groty. Na górze złotych monet, pucharów i klejnotów śpi czerwonozłoty smok; z jego nozdrzy unoszą się smużki dymu. U wylotu wąskiego korytarza stoi bardzo mała postać w płaszczu; jedną ręką opiera się o skałę, druga drży, a postać zatrzymała się w pół kroku."
+      },
+      "modelAnswer": "Teza 1: *Odwaga polega na działaniu mimo strachu*. Drżąca, zatrzymana w pół kroku postać to Bilbo, który boi się, a jednak sam schodzi tunelem do Smauga – narrator uznaje to za najodważniejszy czyn hobbita.\n\nTeza 2: *Chciwość nie daje szczęścia*. Smok śpiący na stosie złota to Smaug, który strzeże skarbu, choć nic mu po nim. Podobnie Thorin – gdy zdobywa skarb, zaślepiony nim, omal nie doprowadza do wojny i zrywa z przyjacielem.",
+      "rubric": [
+        {
+          "text": "Sformułowałam pierwszą tezę i powiązałam ją z elementem obrazu oraz z konkretną sytuacją z *Hobbita*.",
+          "points": 1
+        },
+        {
+          "text": "Sformułowałam drugą, inną tezę i również powiązałam ją z elementem obrazu oraz z sytuacją z lektury.",
+          "points": 1
+        }
+      ],
+      "explanation": "Jeden tekst kultury może ilustrować różne motywy – tu dwie postacie z obrazu reprezentują dwie postawy: odwagę mimo lęku i chciwość. Umiejętność dostrzeżenia, że jedna lektura pasuje do wielu tematów, bardzo pomaga na egzaminie, bo pozwala lepiej wykorzystać książki, które znasz najlepiej.",
+      "difficulty": 3,
+      "tags": [
+        "tekst-ikoniczny",
+        "odwaga",
+        "chciwosc"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-motywy-068",
+      "type": "single_choice",
+      "subtopic": "lektura-a-tekst-kultury",
+      "prompt": "Z którą lekturą i z jakim działaniem bohaterów wiąże się opisane zdjęcie?",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Zdjęcie – opis",
+        "text": "Czarno-biała fotografia stylizowana na lata czterdzieste XX wieku. Ulica wielkiego miasta, zmierzch. Na murze kamienicy świeży, jeszcze ociekający farbą znak: litera P, której dolna część przechodzi w kotwicę. Obok niego niemiecki afisz, częściowo zamalowany. Młody chłopak w kaszkiecie chowa pędzel pod płaszcz i ogląda się przez ramię."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "*Syzyfowe prace* – tajne kółko uczniów"
+        },
+        {
+          "id": "B",
+          "text": "*Kamienie na szaniec* – mały sabotaż"
+        },
+        {
+          "id": "C",
+          "text": "*Kamienie na szaniec* – akcja pod Arsenałem"
+        },
+        {
+          "id": "D",
+          "text": "*Pan Tadeusz* – przygotowania do powstania"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kotwica Polski Walczącej, zamalowany niemiecki afisz i chłopak z pędzlem to działania małego sabotażu, opisane w *Kamieniach na szaniec*. Akcja pod Arsenałem była zbrojnym odbiciem więźniów, a nie malowaniem napisów. *Syzyfowe prace* i *Pan Tadeusz* rozgrywają się w XIX wieku i nie łączą się z symbolem kotwicy.",
+      "difficulty": 2,
+      "tags": [
+        "tekst-ikoniczny",
+        "fotografia",
+        "maly-sabotaz"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec",
+        "syzyfowe-prace",
+        "pan-tadeusz"
+      ]
+    }
+  ]
+}

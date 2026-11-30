@@ -1,0 +1,3245 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "lektury-dramat",
+  "title": "Lektury: Zemsta, Balladyna, Dziady cz. II",
+  "description": "Trzy dramaty z listy lektur: bohaterowie, problematyka, cechy gatunkowe, cytaty i wykorzystanie utworów jako argumentów w wypracowaniu.",
+  "area": "lektury",
+  "order": 8,
+  "subtopics": [
+    {
+      "id": "zemsta",
+      "title": "Zemsta"
+    },
+    {
+      "id": "balladyna",
+      "title": "Balladyna"
+    },
+    {
+      "id": "dziady-cz-2",
+      "title": "Dziady cz. II"
+    },
+    {
+      "id": "gatunki-i-konteksty",
+      "title": "Gatunki i konteksty"
+    },
+    {
+      "id": "rozpoznawanie-fragmentow",
+      "title": "Rozpoznawanie fragmentów"
+    },
+    {
+      "id": "argumentacja-z-lektury",
+      "title": "Argumentacja z lektury"
+    }
+  ],
+  "theory": [
+    {
+      "id": "lektury-dramat-t01",
+      "subtopic": "zemsta",
+      "title": "Zemsta – najważniejsze o utworze",
+      "body": "## Geneza i gatunek\n- Aleksander Fredro napisał *Zemstę* w 1833 r. Pomysł zaczerpnął z dawnych dokumentów o sporze dwóch sąsiadów o zamek w Odrzykoniu.\n- To **komedia**: kończy się szczęśliwie, ośmiesza ludzkie wady, a jej akcję napędza **intryga**. Jest pisana wierszem (ośmiozgłoskowiec), ma cztery akty.\n- Akcja trwa **jeden dzień** – od porannego śniadania Cześnika do ślubu pod wieczór.\n\n## Konflikt\nStary zamek jest podzielony między **Cześnika Raptusiewicza** i **Rejenta Milczka**. Iskrą jest naprawa **muru granicznego**. Spór sąsiadów krzyżuje się z miłością ich podopiecznych: Wacława (syna Rejenta) i Klary (synowicy Cześnika).\n\n## Sens tytułu\nCześnik chce się zemścić na Rejencie, który „ukradł” mu narzeczoną (Podstolinę) dla swojego syna. Zmusza więc Wacława do natychmiastowego ślubu z Klarą. Zemsta obraca się w dobro: młodzi są szczęśliwi, a sąsiedzi się godzą. Tytuł jest więc **ironiczny**, a motto komedii mówi: *Nie masz nic tak złego, żeby się na dobre nie przydało*.",
+      "pitfalls": [
+        "Klara to synowica (bratanica) Cześnika, nie jego córka.",
+        "Pojedynek w Czarnym Lesie się nie odbywa – nie przypisuj Cześnikowi zwycięstwa nad Rejentem."
+      ]
+    },
+    {
+      "id": "lektury-dramat-t02",
+      "subtopic": "zemsta",
+      "title": "Zemsta – problematyka, motywy i komizm",
+      "body": "## Problematyka\n- **spór i zgoda** – upór i porywczość prowadzą donikąd, zgoda przychodzi dzięki młodym;\n- **miłość a interes** – Wacław i Klara kochają się, a Cześnik, Podstolina i Rejent myślą o majątku;\n- **wady ludzkie** – obłuda (Rejent), samochwalstwo i tchórzostwo (Papkin), porywczość (Cześnik), wyrachowanie (Podstolina).\n\n## Trzy rodzaje komizmu\n| rodzaj | na czym polega | przykład |\n|---|---|---|\n| postaci | przerysowane cechy bohatera | Papkin – „lew północy”, który chowa się za węgłem |\n| sytuacyjny | zabawny układ zdarzeń | dyktowanie listu Dyndalskiemu; testament „otrutego” Papkina |\n| słowny | gra językiem | *mocium panie*; „Co, co, co, co!” – „To, to, to, to!”; Rejent dowodzący, że kto „szturknięty”, ten „zbity”, a „drapnięcie” to „skaleczenie” |\n\n## Motywy do wypracowań\nkonflikt i zgoda, miłość pokonująca przeszkody, chciwość, szlachecki obyczaj (gość w domu jest nietykalny), relacja ojca i syna.",
+      "pitfalls": [
+        "Komizm słowny i komizm postaci często się łączą – w odpowiedzi wskaż, co jest źródłem śmiechu: język, cecha bohatera czy układ zdarzeń.",
+        "Rejent nie jest „dobrym, pobożnym” bohaterem – jego pokora jest maską."
+      ]
+    },
+    {
+      "id": "lektury-dramat-t03",
+      "subtopic": "balladyna",
+      "title": "Balladyna – najważniejsze o utworze",
+      "body": "## Geneza i gatunek\n- Juliusz Słowacki napisał *Balladynę* w 1834 r., wydał w 1839 r. Podtytuł: *Tragedia w pięciu aktach*.\n- To **dramat romantyczny**: miesza tragizm i komizm (sceny z Grabcem), świat ludzi i baśni (Goplana, Skierka, Chochlik), legendarną historię Polski i celowe anachronizmy.\n- Czas: „za czasów bajecznych”; miejsce: okolice Gopła, potem Gniezno.\n\n## Oś akcji\nKirkor ma poślubić tę z córek Wdowy, która pierwsza przyniesie **dzbanek malin**. Balladyna zabija w lesie siostrę Alinę. Od tej chwili każda zbrodnia wymaga następnej: giną Gralon, Grabiec, Pustelnik, Kirkor (w bitwie), Kostryn. Balladyna zostaje królową, ale jako sędzia trzy razy skazuje na śmierć samą siebie i ginie od **pioruna**.\n\n## Sens tytułu\nImię bohaterki kojarzy się z **balladą** – utwór czerpie z ludowych ballad motywy zbrodni, kary i ingerencji sił nadprzyrodzonych.",
+      "pitfalls": [
+        "Kirkor ginie w bitwie z wojskami Balladyny – nie zabija go ona własnoręcznie.",
+        "Pustelnik to wygnany król Popiel III, a nie zwykły mnich."
+      ]
+    },
+    {
+      "id": "lektury-dramat-t04",
+      "subtopic": "balladyna",
+      "title": "Balladyna – problematyka i motywy",
+      "body": "## Problematyka\n- **władza i ambicja** – pragnienie bogactwa i korony niszczy w Balladynie uczucia, nawet miłość do matki;\n- **wina i kara** – zbrodnia „pogwałca naturę”, więc natura się mści: krwawa plama na czole, burza, piorun;\n- **sumienie** – Balladyna boi się, śni koszmary, ale odrzuca szansę naprawy (nie chce, by Alina ożyła);\n- **lawina zła** – pierwsza zbrodnia pociąga kolejne, bo każdą trzeba ukryć;\n- **dobro bezbronne wobec zła** – szlachetny Kirkor i niewinna Alina giną.\n\n## Najważniejsze sceny-argumenty\n1. Zabójstwo Aliny przy zbieraniu malin – początek zła.\n2. Uczta: Balladyna wypiera się matki i każe wypędzić ją w burzę – niewdzięczność.\n3. Sąd w akcie V: trzy sprawy, trzy wyroki śmierci na siebie samą – kara.\n\n## Motywy do wypracowań\nwładza i ambicja, wina i kara, dobro i zło, rodzina (matka i córka), przemiana bohatera na gorsze.",
+      "pitfalls": [
+        "Na sądzie Wdowa nie wymienia imienia córki – umiera na torturach, chroniąc ją.",
+        "Nie pisz, że Balladyna żałuje i się nawraca – do końca ukrywa winę."
+      ]
+    },
+    {
+      "id": "lektury-dramat-t05",
+      "subtopic": "dziady-cz-2",
+      "title": "Dziady cz. II – najważniejsze o utworze",
+      "body": "## Geneza\nAdam Mickiewicz napisał II część *Dziadów* w latach 1820–1821, wydał w 1823 r. Oparł ją na **ludowym obrzędzie dziadów** – nocnym przywoływaniu dusz zmarłych, by im ulżyć jadłem i modlitwą. Motto z *Hamleta* Szekspira („Są dziwy w niebie i na ziemi, o których ani śniło się waszym filozofom”) zapowiada świat, którego nie wyjaśni rozum.\n\n## Przebieg obrzędu\nCiemna kaplica, noc, wieśniacy i **Guślarz**. Każdy rodzaj duchów jest wywoływany innym ogniem:\n| duchy | rytuał | kto przychodzi | czego potrzebuje |\n|---|---|---|---|\n| lekkie | płonąca kądziel | Józio i Rózia | dwóch ziarnek gorczycy |\n| najcięższe | kocioł wódki (o północy) | Widmo złego pana | dwóch ziarnek pszenicy i wody – nie dostanie |\n| pośrednie | wianek święconego ziela | pasterka Zosia | dotyku młodzieńców, który przyciągnie ją do ziemi |\n\nNa końcu zjawia się **milczące widmo**, które idzie za Pasterką – tajemnica.\n\n## Gatunek\nDramat romantyczny: łączy cechy **dramatu** (dialog, didaskalia), **liryki** (pieśni chóru, refren) i **epiki** (opowieści duchów), nie ma podziału na akty.",
+      "pitfalls": [
+        "Obrzęd prowadzi Guślarz, a nie ksiądz.",
+        "Nie myl próśb: gorczyca – dzieci, pszenica i woda – Widmo."
+      ]
+    },
+    {
+      "id": "lektury-dramat-t06",
+      "subtopic": "dziady-cz-2",
+      "title": "Dziady cz. II – nauki moralne i ludowa sprawiedliwość",
+      "body": "Każdy duch zostawia żywym przestrogę, którą chór powtarza jak prawo:\n- dzieci: *Kto nie doznał goryczy ni razu, / Ten nie dozna słodyczy w niebie* – trzeba zaznać cierpienia, by docenić szczęście;\n- zły pan: *Bo kto nie był ni razu człowiekiem, / Temu człowiek nic nie pomoże* – kto nie okazał litości, sam jej nie otrzyma;\n- Zosia: *Kto nie dotknął ziemi ni razu, / Ten nigdy nie może być w niebie* – trzeba żyć wśród ludzi i kochać.\n\n## Ludowa sprawiedliwość\nKara jest **stopniowana**: najlżejsza dla dzieci, najcięższa dla okrutnego pana. Sądzą go jego ofiary – **Kruk** (głodny chłop zbity za kilka jabłek) i **Sowa** (matka z dzieckiem wypędzona na mróz w wigilię). Pan cierpi to samo, co zadawał innym: głód i brak litości. Bogactwo i pozycja po śmierci nic nie znaczą.\n\n## Problematyka\nłączność świata żywych i umarłych; pogaństwo splecione z chrześcijaństwem; krytyka okrucieństwa możnych; romantyczna wiara w prawdy ludu.",
+      "pitfalls": [
+        "Duchy lekkie nie są „grzesznikami” – zabrakło im w życiu goryczy, a nie dobroci.",
+        "Nauki duchów to argumenty ogólne – w wypracowaniu dodaj, kto je wypowiada i w jakiej sytuacji."
+      ]
+    },
+    {
+      "id": "lektury-dramat-t07",
+      "subtopic": "gatunki-i-konteksty",
+      "title": "Budowa dramatu i trzy gatunki",
+      "body": "## Budowa dramatu\n- **tekst główny** – wypowiedzi postaci: **dialog** (rozmowa) i **monolog** (dłuższa wypowiedź jednej postaci, np. testament Papkina, monolog Balladyny przed zabójstwem Grabca);\n- **didaskalia** (tekst poboczny) – wskazówki autora: miejsce, wygląd, ruch, ton (*na stronie* = kwestia, której inne postaci „nie słyszą”);\n- podział na **akty** i **sceny** (*Zemsta*: 4 akty, *Balladyna*: 5 aktów; *Dziady cz. II* – bez podziału).\n\n## Komedia, tragedia, dramat romantyczny\n| cecha | *Zemsta* | *Balladyna* | *Dziady cz. II* |\n|---|---|---|---|\n| gatunek | komedia | tragedia (dramat romantyczny) | dramat romantyczny, widowisko obrzędowe |\n| zakończenie | szczęśliwe – ślub i zgoda | upadek i śmierć bohaterki | nierozwiązana tajemnica |\n| świat | realistyczny, szlachecki | baśniowy i ludzki | ludowy i nadprzyrodzony |\n\nRomantycy łamali klasyczne zasady: mieszali tragizm i komizm, wprowadzali fantastykę i ludowość, łączyli cechy rodzajów literackich.",
+      "pitfalls": [
+        "Didaskaliów nie wypowiada żadna postać – to nie jest „głos narratora”, bo w dramacie narratora nie ma."
+      ]
+    },
+    {
+      "id": "lektury-dramat-t08",
+      "subtopic": "gatunki-i-konteksty",
+      "title": "Konteksty: szlachta, legenda, lud",
+      "body": "- *Zemsta* – **kontekst obyczajowy**: dawna szlachta sarmacka. Tytuły urzędów (cześnik, rejent, podstoli), szabla „przy boku”, wyzwanie na pojedynek, procesy sąsiedzkie, gościnność, łacińskie wtręty w mowie. Cześnik wspomina walki z czasów konfederacji barskiej.\n- *Balladyna* – **kontekst legendarny i literacki**: bajeczne początki Polski (Popiel, Gniezno, Gopło), motywy ballad i baśni (siostry, próba, nimfa, kara za zbrodnię). Słowacki zadedykował dramat Zygmuntowi Krasińskiemu.\n- *Dziady cz. II* – **kontekst ludowy i religijny**: obrzęd dziadów (pogański, połączony z Dniem Zadusznym), wiara w czyściec i pomoc zmarłym przez jałmużnę i modlitwę; romantyczne zainteresowanie ludem.\n\n## Jak użyć kontekstu w wypracowaniu\nJedno zdanie kontekstu pogłębia przykład: zamiast „Cześnik był porywczy” napisz, że jego porywczość i skłonność do pojedynków to cecha dawnej szlachty, którą Fredro ośmiesza.",
+      "pitfalls": [
+        "W *Balladynie* nie szukaj wierności historycznej – anachronizmy są celowe."
+      ]
+    },
+    {
+      "id": "lektury-dramat-t09",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "title": "Jak rozpoznać dramat po fragmencie",
+      "body": "Szukaj **sygnałów**, które jednoznacznie wskazują utwór:\n- **imiona i tytuły**: Cześnik, Rejent, Papkin, Dyndalski → *Zemsta*; Kirkor, Kostryn, Goplana, Grabiec, Pustelnik → *Balladyna*; Guślarz, Chór, Widmo → *Dziady cz. II*;\n- **powiedzonka**: *mocium panie* (Cześnik), *Niech się dzieje wola nieba* (Rejent), *serdeńko* (Rejent), *Artemiza* – szpada Papkina;\n- **rekwizyty**: mur graniczny, testament, list, krokodyl (*Zemsta*); dzbanek malin, nóż, plama na czole, korona, wierzba (*Balladyna*); kądziel, gorczyca, kocioł wódki, wianek, mak i soczewica (*Dziady*);\n- **refreny**: *Ciemno wszędzie, głucho wszędzie* i *A kto prośby nie posłucha* – *Dziady cz. II*.\n\n## Jak odpowiadać\n1. Podaj tytuł (i autora).\n2. Wskaż sygnał z fragmentu, który na to wskazuje.\n3. Umieść fragment w akcji: co było przed, co wynika potem.",
+      "pitfalls": [
+        "Duchy pojawiają się też w *Opowieści wigilijnej* – rozstrzygają szczegóły: kaplica, chór, Guślarz.",
+        "Nie myl Grabca (*Balladyna*) z Papkinem (*Zemsta*) – obaj są komiczni, ale z innych światów."
+      ]
+    },
+    {
+      "id": "lektury-dramat-t10",
+      "subtopic": "argumentacja-z-lektury",
+      "title": "Dramaty jako argumenty w rozprawce i przemówieniu",
+      "body": "Schemat akapitu: **argument** (zdanie ogólne) → **przykład** (konkretna sytuacja z lektury) → **wniosek cząstkowy** (jak przykład dowodzi tezy).\n\n> Argument: Zło wyrządzone innym wraca do sprawcy. Przykład: Widmo złego pana z *Dziadów cz. II* głodziło poddanych, a po śmierci samo cierpi głód, bo nocne ptaki – jego dawne ofiary – wyrywają mu każde jadło. Wniosek: krzywda nie znika, lecz obraca się przeciw krzywdzicielowi.\n\n## Bank tematów\n- *Zemsta*: konflikt i zgoda; miłość silniejsza od wrogości; pozory (Papkin, Rejent); honor i gościnność.\n- *Balladyna*: ambicja i władza; wina i kara; lawina zła; niewdzięczność wobec matki.\n- *Dziady cz. II*: litość i pomoc innym; cierpienie jako część życia; samotność; sprawiedliwość.\n\n## Pułapki egzaminacyjne\nSamo imię bohatera to **nie** jest przykład – potrzebna jest sytuacja i jej związek z tezą. Nie streszczaj całej fabuły – wybierz scenę, która dowodzi tezy.",
+      "pitfalls": [
+        "Przykład „po słowie-kluczu” (np. Papkin do tematu o odwadze) bez wyjaśnienia, że to kontrprzykład, nie dowodzi tezy.",
+        "Uważaj na błędy rzeczowe – mylenie imion i wymyślanie zdarzeń obniża ocenę kompetencji literackich."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lektury-dramat-001",
+      "type": "single_choice",
+      "subtopic": "zemsta",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nCześnik postanawia ożenić się z Podstoliną przede wszystkim dlatego, że",
+      "options": [
+        {
+          "id": "A",
+          "text": "zakochał się w niej od pierwszego wejrzenia."
+        },
+        {
+          "id": "B",
+          "text": "wdowa ma większy majątek niż Klara, a on liczy na korzyści z małżeństwa."
+        },
+        {
+          "id": "C",
+          "text": "chce w ten sposób pogodzić się z Rejentem."
+        },
+        {
+          "id": "D",
+          "text": "Klara namówiła go do tego małżeństwa."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Już w pierwszej scenie Cześnik, czytając papiery, zachwyca się dobrami wdowy („Trzy folwarki!”) i porównuje ją z Klarą: Klara ma dochody znaczne, ale Podstolina – znaczniejsze. Decyduje więc rachunek, nie uczucie (A). Małżeństwo nie ma nic wspólnego z pogodzeniem się z Rejentem (C) – przeciwnie, Rejent potem odbiera mu narzeczoną.",
+      "difficulty": 2,
+      "tags": [
+        "motywacja-bohatera",
+        "malzenstwo-dla-majatku"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-002",
+      "type": "true_false",
+      "subtopic": "zemsta",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Podczas starcia przy murze Papkin walczył w pierwszym szeregu ludzi Cześnika.",
+          "answer": false
+        },
+        {
+          "text": "Papkin pozwala Wacławowi zostać w zamku Cześnika, bo Wacław obiecuje mu sakiewkę ze złotem.",
+          "answer": true
+        }
+      ],
+      "explanation": "W czasie bójki Papkin cofa się za róg domu, a odgraża się mularzom dopiero, gdy wszyscy odeszli; Cześnik kwituje jego przechwałki słowami „z tyłu stałeś”. Wacław natomiast zjednuje Papkina brzękiem złota – to przekupstwo, nie przyjaźń, decyduje o jego pomocy.",
+      "difficulty": 2,
+      "tags": [
+        "papkin",
+        "komizm-postaci"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-003",
+      "type": "matching",
+      "subtopic": "zemsta",
+      "prompt": "Każdej postaci z *Zemsty* przyporządkuj właściwą charakterystykę. Jedna charakterystyka nie pasuje do żadnej postaci.",
+      "leftTitle": "Postać",
+      "rightTitle": "Charakterystyka",
+      "left": [
+        {
+          "id": "1",
+          "text": "Cześnik"
+        },
+        {
+          "id": "2",
+          "text": "Rejent"
+        },
+        {
+          "id": "3",
+          "text": "Papkin"
+        },
+        {
+          "id": "4",
+          "text": "Dyndalski"
+        },
+        {
+          "id": "5",
+          "text": "Podstolina"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "młoda dziewczyna, która stawia natrętnemu adoratorowi wymyślne próby"
+        },
+        {
+          "id": "B",
+          "text": "wdowa wybierająca kandydata na męża według korzyści"
+        },
+        {
+          "id": "C",
+          "text": "porywczy, ale prostolinijny szlachcic, powtarzający *mocium panie*"
+        },
+        {
+          "id": "D",
+          "text": "samochwała i tchórz, który nazywa siebie „lwem północy”"
+        },
+        {
+          "id": "E",
+          "text": "obłudnik, który zasłania się pokorą i wolą nieba"
+        },
+        {
+          "id": "F",
+          "text": "wierny, poczciwy sługa, któremu pisanie listu idzie bardzo opornie"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "D",
+        "4": "F",
+        "5": "B"
+      },
+      "explanation": "Cześnik jest wybuchowy, ale mówi, co myśli; Rejent udaje pokornego („Niech się dzieje wola nieba”), a działa podstępnie; Papkin przechwala się i tchórzy; Dyndalski, stary marszałek, z trudem stawia litery, gdy Cześnik dyktuje mu list; Podstolina porzuca Cześnika dla korzystniejszej umowy z Rejentem. Charakterystyka A pasuje do Klary, której nie ma na liście.",
+      "difficulty": 2,
+      "tags": [
+        "charakterystyka",
+        "bohaterowie"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-004",
+      "type": "ordering",
+      "subtopic": "zemsta",
+      "prompt": "Uporządkuj wydarzenia z *Zemsty* w kolejności, w jakiej następują w utworze.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Podstolina podpisuje u Rejenta umowę o małżeństwie z Wacławem."
+        },
+        {
+          "id": "b",
+          "text": "Wacław i Klara biorą ślub w kaplicy zamkowej."
+        },
+        {
+          "id": "c",
+          "text": "Ludzie Cześnika przepędzają mularzy naprawiających mur graniczny."
+        },
+        {
+          "id": "d",
+          "text": "Przekonany, że został otruty, Papkin pisze testament."
+        },
+        {
+          "id": "e",
+          "text": "Papkin „bierze do niewoli” Wacława, który podaje się za komisarza Rejenta."
+        }
+      ],
+      "answer": [
+        "c",
+        "e",
+        "a",
+        "d",
+        "b"
+      ],
+      "explanation": "Akt I kończy się bójką o mur i „pojmaniem” Wacława przez Papkina. W akcie III Podstolina u Rejenta podpisuje intercyzę z Wacławem. W akcie IV Papkin, po wizycie u Rejenta, wmawia sobie truciznę i pisze testament, a dopiero potem Cześnik zmusza Wacława do ślubu z Klarą.",
+      "difficulty": 2,
+      "tags": [
+        "kolejnosc-zdarzen"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-005",
+      "type": "single_choice",
+      "subtopic": "zemsta",
+      "prompt": "Motto *Zemsty* brzmi: *Nie masz nic tak złego, żeby się na dobre nie przydało*. Które stwierdzenie najlepiej pokazuje, jak motto łączy się z zakończeniem komedii?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rejent zostaje surowo ukarany za obłudę i musi opuścić zamek."
+        },
+        {
+          "id": "B",
+          "text": "Spory sąsiedzkie najlepiej rozstrzyga sąd, a nie pojedynek."
+        },
+        {
+          "id": "C",
+          "text": "Zemsta Cześnika, która miała upokorzyć Rejenta, przynosi szczęście młodym i zgodę sąsiadów."
+        },
+        {
+          "id": "D",
+          "text": "Każdy bohater komedii zostaje nagrodzony albo ukarany według zasług."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cześnik zmusza Wacława do ślubu z Klarą, by pokrzyżować plany Rejenta – to zły zamiar. Skutek jest jednak dobry: zakochani się pobierają, a wrogowie godzą się. Rejent nie zostaje ukarany ani wygnany (A), a odpowiedź D jest zbyt ogólna – Papkin na przykład zatrzymuje złoto, choć nie zasłużył na nagrodę.",
+      "difficulty": 3,
+      "tags": [
+        "motto",
+        "sens-tytulu",
+        "zakonczenie"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-006",
+      "type": "fill_blank",
+      "subtopic": "zemsta",
+      "prompt": "Uzupełnij luki, wpisując właściwe nazwy postaci z *Zemsty* (w odpowiedniej formie).",
+      "text": "Klara jest synowicą {{1}}, a Wacław – synem {{2}}. Bogata wdowa, którą Cześnik chce poślubić, a Rejent – wydać za swojego syna, to {{3}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Cześnika",
+            "Cześnika Raptusiewicza",
+            "Raptusiewicza",
+            "Macieja Raptusiewicza"
+          ],
+          "placeholder": "kogo?"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "Rejenta",
+            "Rejenta Milczka",
+            "Milczka"
+          ],
+          "placeholder": "kogo?"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Podstolina",
+            "Hanna",
+            "Anna",
+            "Podstolina Hanna"
+          ],
+          "placeholder": "kto?"
+        }
+      ],
+      "explanation": "*Synowica* to dawne słowo oznaczające córkę brata, czyli bratanicę – Klara jest więc bratanicą Cześnika, który jest jej opiekunem. Wacław Milczek to syn Rejenta. Podstolina (Hanna, Anna) jest wdową, o którą rywalizują: Cześnik dla siebie, Rejent dla syna.",
+      "difficulty": 1,
+      "tags": [
+        "bohaterowie",
+        "relacje-postaci"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-007",
+      "type": "multiple_choice",
+      "subtopic": "zemsta",
+      "prompt": "Które z podanych przykładów są przede wszystkim przykładami **komizmu sytuacyjnego**? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Papkin „bierze do niewoli” Wacława, który sam chce zostać jeńcem, bo zależy mu na tym, by dostać się do zamku Cześnika."
+        },
+        {
+          "id": "B",
+          "text": "Rejent co chwila powtarza: „Niech się dzieje wola nieba”."
+        },
+        {
+          "id": "C",
+          "text": "Papkin, przekonany, że umiera, zapisuje Klarze gitarę i kolekcję motyli, która jest w zastawie."
+        },
+        {
+          "id": "D",
+          "text": "Cześnik w każdym zdaniu wtrąca *mocium panie*."
+        },
+        {
+          "id": "E",
+          "text": "Cześnik dyktuje Dyndalskiemu list, a sługa wpisuje do niego także powiedzonka pana."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explanation": "Komizm sytuacyjny wynika z układu zdarzeń: „zwycięzca” Papkin prowadzi jeńca, który sam prosi o niewolę i tylko na tym korzysta (A),„umierający” Papkin uroczyście zapisuje ukochanej gitarę i kolekcję motyli, której nawet nie ma, bo leży w zastawie (C), a list zamienia się w pasmo nieporozumień (E). Powtarzane powiedzonka Rejenta i Cześnika (B, D) bawią językiem i charakteryzują postać – to komizm słowny i komizm postaci.",
+      "difficulty": 2,
+      "tags": [
+        "komizm",
+        "komizm-sytuacyjny"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-008",
+      "type": "true_false",
+      "subtopic": "zemsta",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Rejent wiernie zapisuje w skardze to, co opowiadają mu mularze.",
+          "answer": false
+        },
+        {
+          "text": "Rejent pozornie zdaje się na wolę nieba, a w rzeczywistości konsekwentnie przeprowadza własne plany.",
+          "answer": true
+        },
+        {
+          "text": "Rejent przekonuje mularzy, że skoro ich „szturknięto”, to zostali „zbici” i „skaleczeni”.",
+          "answer": true
+        }
+      ],
+      "explanation": "Mularze twierdzą, że ich tylko „szturknięto”, i zaprzeczają, by mieli żony i dzieci, a Rejent i tak zapisuje, że są „skaleczeni, / Przez to chleba pozbawieni”, i dopisuje im żony i dzieci – manipuluje słowami świadków, więc stwierdzenie 1. jest fałszywe. Powiedzonko o woli nieba towarzyszy kolejnym intrygom: swataniu syna z Podstoliną, skardze, odbieraniu Cześnikowi narzeczonej.",
+      "difficulty": 3,
+      "tags": [
+        "rejent",
+        "obluda",
+        "manipulacja"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-009",
+      "type": "single_choice",
+      "subtopic": "zemsta",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nKlara stawia Papkinowi warunki – pół roku milczenia, rok i sześć dni postu o chlebie i wodzie oraz przywiezienie żywego krokodyla – ponieważ",
+      "options": [
+        {
+          "id": "A",
+          "text": "naprawdę chce sprawdzić jego wierność, zanim przyjmie oświadczyny."
+        },
+        {
+          "id": "B",
+          "text": "wierzy, że Papkin jest dzielnym i sławnym rycerzem."
+        },
+        {
+          "id": "C",
+          "text": "wykonuje polecenie stryja, który chce wypróbować odwagę Papkina."
+        },
+        {
+          "id": "D",
+          "text": "w żartobliwy sposób pozbywa się natrętnego zalotnika, wiedząc, że warunków nie da się spełnić."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Didaskalia mówią, że Klara prowadzi całą tę scenę ironicznie, a sama rozmowa parodiuje rycerskie próby z dawnych romansów. Klara kocha Wacława i wie, kim jest Papkin – warunki mają go ośmieszyć i zniechęcić, a nie wypróbować (A, B). Cześnik nic o tej rozmowie nie wie (C).",
+      "difficulty": 2,
+      "tags": [
+        "klara",
+        "ironia"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-010",
+      "type": "open_answer",
+      "subtopic": "zemsta",
+      "prompt": "Wyjaśnij, na czym polega zemsta Cześnika, i uzasadnij, dlaczego tytuł komedii można uznać za ironiczny.",
+      "modelAnswer": "Cześnik mści się na Rejencie, który odebrał mu narzeczoną, Podstolinę, i chciał ją wydać za swojego syna. Cześnik zwabia Wacława do zamku i zmusza go do natychmiastowego ślubu z Klarą, żeby pokrzyżować plany Rejenta i go upokorzyć. Tytuł jest ironiczny, bo zemsta przynosi same dobre skutki: Wacław i Klara, którzy się kochają, zostają małżeństwem, a skłóceni sąsiedzi w końcu się godzą.",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam, na czym polega zemsta: Cześnik zmusza Wacława do ślubu z Klarą, by zniweczyć plan Rejenta (ślub syna z Podstoliną).",
+          "points": 1
+        },
+        {
+          "text": "Uzasadniłam ironię tytułu: zemsta zamiast krzywdy przynosi szczęście zakochanych i zgodę sąsiadów.",
+          "points": 1
+        }
+      ],
+      "explanation": "Ironia polega na rozbieżności między zamiarem a skutkiem: Cześnik chce zaszkodzić, a sprawia radość – właśnie tym, których Rejent chciał rozdzielić. Odpowiedź, która tylko streszcza zakończenie, bez nazwania tej rozbieżności, nie uzasadnia ironii.",
+      "difficulty": 3,
+      "tags": [
+        "sens-tytulu",
+        "ironia",
+        "uzasadnienie"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-011",
+      "type": "inline_choice",
+      "subtopic": "zemsta",
+      "prompt": "Wybierz właściwe uzupełnienia, tak aby zdania były zgodne z treścią *Zemsty*.",
+      "text": "Wacław dostaje się do zamku Cześnika, podając się za {{1}} Rejenta. W rzeczywistości kocha {{2}}, a dawniej, jako rzekomy książę Radosław, zalecał się do {{3}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "pisarza",
+            "komisarza",
+            "lokaja"
+          ],
+          "answer": "komisarza"
+        },
+        {
+          "id": "2",
+          "options": [
+            "Podstolinę",
+            "Klarę"
+          ],
+          "answer": "Klarę"
+        },
+        {
+          "id": "3",
+          "options": [
+            "Klary",
+            "Rózi",
+            "Podstoliny"
+          ],
+          "answer": "Podstoliny"
+        }
+      ],
+      "explanation": "Wacław, przyłapany przez Papkina przy murze, mówi, że jest komisarzem swojego pana – Rejenta. Kocha Klarę i dlatego chce zostać w zamku. Spotkanie z Podstoliną ujawnia jego dawny romans: w czasach studenckich zwodził Annę, udając księcia Radosława.",
+      "difficulty": 2,
+      "tags": [
+        "waclaw",
+        "intryga"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-012",
+      "type": "find_error",
+      "subtopic": "zemsta",
+      "prompt": "W tekście ucznia o *Zemście* są trzy błędy rzeczowe. Zaznacz błędne fragmenty.",
+      "text": "W *Zemście* Aleksandra Fredry dwaj sąsiedzi spierają się o [[ogród|mur graniczny]] w podzielonym zamku. Porywczy [[Rejent|Cześnik]] wysyła Papkina z wyzwaniem na pojedynek w Czarnym Lesie. W finale Wacław poślubia [[Podstolinę|Klarę]] i sąsiedzi się godzą.",
+      "explanation": "Iskrą sporu jest naprawa muru granicznego, który Rejent każe odbudować. To Cześnik – porywczy i skory do szabli – wyzywa sąsiada na pojedynek, a Rejent tylko odpisuje. Wacław żeni się z ukochaną Klarą; Podstolina zostaje bez męża.",
+      "difficulty": 2,
+      "tags": [
+        "bledy-rzeczowe",
+        "fabula"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-013",
+      "type": "flashcard",
+      "subtopic": "zemsta",
+      "prompt": "*Mocium panie* – kto tak mówi w *Zemście* i co to mówi o postaci?",
+      "back": "To powiedzonko **Cześnika Raptusiewicza**, wtrącane bez potrzeby w każdą wypowiedź. Świadczy o jego porywczości i prostocie, jest źródłem komizmu słownego. W scenie dyktowania listu Dyndalski zapisuje je w tekście – wtedy staje się też źródłem komizmu sytuacyjnego.",
+      "difficulty": 1,
+      "tags": [
+        "czesnik",
+        "komizm-slowny"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-014",
+      "type": "reading",
+      "subtopic": "zemsta",
+      "prompt": "Przeczytaj fragment *Zemsty* (akt III, scena 1) i wykonaj zadania.",
+      "passage": {
+        "kind": "dramat",
+        "title": "Zemsta (fragment aktu III)",
+        "author": "Aleksander Fredro",
+        "source": "Aleksander Fredro, Zemsta, akt III, scena 1",
+        "text": "(*Pokój Rejenta. Rejent siedzi przy stoliku i pisze. Dwóch mularzy przy drzwiach stoi.*)\n\n**REJENT**\nMój majstruniu, mówcie śmiało,\nOpiszemy sprawę całą;\nNa te ciężkie nasze czasy\nBoskim darem takie basy.\nKażdy kułak spieniężymy:\nŻe was bito, wszyscy wiémy.\n\n**MULARZ**\nNiekoniecznie.\n\n**REJENT**\nBili przecie,\nMój majstruniu.\n\n**MULARZ**\nNiewyraźnie.\n\n**REJENT**\nCzegóż jeszcze wam nie stało?\nBo machano dosyć raźnie.\n\n**MULARZ**\nOt, szturknięto tam coś mało.\n\n**DRUGI MULARZ**\nKtóż tam za to skarżyć zechce!\n\n**REJENT**\nLecz kto szturka, ten nie łechce?\n\n**MULARZ**\nHa! Zapewne.\n\n**REJENT**\nA więc bije?\n\n**MULARZ**\nOczywiście.\n\n**REJENT**\nKomu kije\nPorachują kości w grzbiecie,\nTen jest bity – wszak to wiecie?\nA kto bity, ten jest zbity?\nCo?\n\n**MULARZ**\nHa! dobrze pan powiada,\nTen jest zbity.\n\n**REJENT**\nWięc was zbili,\nTo rzecz jasna, moi mili.\n\n**MULARZ**\nTa, już jakoś tak wypada.\n\n**REJENT**\n(*napisawszy*)\nSkaleczyli?\n\n**MULARZ**\nA, broń Boże!\n\n**REJENT**\nNie, serdeńko?\n\n**MULARZ**\nAch, nie.\n\n**REJENT**\nPrzecie\nZnak, drapnięcie?\n\n**MULARZ**\n(*pomówiwszy z drugim*)\nZnajdziem może.\n\n**REJENT**\nA drapnięcie, pewnie wiecie,\nMała ranka, nic innego.\n\n**MULARZ**\nTać, tak niby.\n\n**REJENT**\nMała, wielka,\nJednym słowem, rana wszelka\nSkąd pochodzi?\n\n**MULARZ**\nNiby… z tego…\n\n**REJENT**\nZ skaleczenia.\n\n**MULARZ**\nNie inaczej.\n\n**REJENT**\nMieć więc ranę tyle znaczy,\nCo mieć ciało skaleczone:\nŻe zaś raną jest drapnięcie,\nWięc zapewnić możem święcie,\nŻe jesteście skaleczeni,\nPrzez to chleba pozbawieni.\n\n**MULARZ**\nO! to znowu…\n\n**REJENT**\nPozbawiony\nJesteś, bratku, i z przyczyny,\nŻe ci nie dam okruszyny –\n(*pisze*)\nZatem, zatem skaleczeni,\nPrzez to chleba pozbawieni,\nZ matką – żoną – czworgiem dzieci.\n\n**MULARZ**\nNie mam dzieci.\n\n**DRUGI MULARZ**\nNie mam żony.\n\n**REJENT**\nCo? nie macie? – nic nie szkodzi –\nMieć możecie – tacy młodzi."
+      },
+      "questions": [
+        {
+          "id": "lektury-dramat-014-q1",
+          "type": "true_false",
+          "subtopic": "zemsta",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Mularze sami twierdzą, że zostali ciężko pobici i zranieni.",
+              "answer": false
+            },
+            {
+              "text": "Rejent wpisuje do skargi informację o żonie i dzieciach mularzy, choć ci ich nie mają.",
+              "answer": true
+            }
+          ],
+          "explanation": "Mularze mówią ostrożnie: bili ich „niewyraźnie”, „szturknięto tam coś mało”, a skaleczenia „znajdziem może”. Rejent i tak dopisuje „Z matką – żoną – czworgiem dzieci”, a gdy słyszy, że mularze ich nie mają, odpowiada: „Mieć możecie – tacy młodzi”.",
+          "difficulty": 2,
+          "tags": [
+            "informacje-wprost"
+          ],
+          "lektury": [
+            "zemsta"
+          ]
+        },
+        {
+          "id": "lektury-dramat-014-q2",
+          "type": "single_choice",
+          "subtopic": "zemsta",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nKomizm tej sceny polega przede wszystkim na tym, że Rejent",
+          "options": [
+            {
+              "id": "A",
+              "text": "nie rozumie gwary, którą mówią mularze."
+            },
+            {
+              "id": "B",
+              "text": "krok po kroku, za pomocą pozornie logicznych wniosków, zmienia „szturknięcie” w poważne pobicie."
+            },
+            {
+              "id": "C",
+              "text": "przez pomyłkę oskarża samego siebie."
+            },
+            {
+              "id": "D",
+              "text": "boi się mularzy i dlatego spełnia ich żądania."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Rejent buduje łańcuch: kto szturka, ten bije; kto bity, ten zbity; drapnięcie to rana; kto ma ranę, jest skaleczony. Każdy krok brzmi rozsądnie, ale razem prowadzą do absurdu – to komizm słowny połączony z ośmieszeniem pieniactwa i manipulacji. Rejent nie boi się mularzy (D) – na końcu sceny wypycha ich za drzwi bez zapłaty.",
+          "difficulty": 3,
+          "tags": [
+            "komizm-slowny",
+            "manipulacja"
+          ],
+          "lektury": [
+            "zemsta"
+          ]
+        },
+        {
+          "id": "lektury-dramat-014-q3",
+          "type": "single_choice",
+          "subtopic": "zemsta",
+          "prompt": "Rejent zwraca się do mularzy *Mój majstruniu*, *serdeńko*, *moi mili*. Zdrobnienia i czułe zwroty w jego ustach służą przede wszystkim",
+          "options": [
+            {
+              "id": "A",
+              "text": "wyrażeniu prawdziwej troski o rannych robotników."
+            },
+            {
+              "id": "B",
+              "text": "podkreśleniu, że mularze są jego krewnymi."
+            },
+            {
+              "id": "C",
+              "text": "wywołaniu wrażenia życzliwości, które ułatwia nakłonienie mularzy do fałszywych zeznań."
+            },
+            {
+              "id": "D",
+              "text": "ośmieszeniu mularzy w oczach widzów."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Słodki, poufały ton to narzędzie manipulacji: mularze mają uwierzyć, że Rejent stoi po ich stronie, i podpisać skargę krzyżykiem. Że nie chodzi o troskę (A), widać po zakończeniu sceny – gdy mularze proszą o zapłatę, Rejent grozi im i wyrzuca ich za drzwi.",
+          "difficulty": 2,
+          "tags": [
+            "funkcja-zdrobnien",
+            "jezyk-postaci"
+          ],
+          "lektury": [
+            "zemsta"
+          ]
+        },
+        {
+          "id": "lektury-dramat-014-q4",
+          "type": "open_answer",
+          "subtopic": "zemsta",
+          "prompt": "Jaką cechę Rejenta ujawnia ten fragment? Nazwij ją i uzasadnij odpowiedź jednym przykładem z tekstu.",
+          "modelAnswer": "Fragment ujawnia obłudę i nieuczciwość Rejenta. Udaje życzliwego (nazywa mularzy „serdeńko” i „moi mili”), a w rzeczywistości przekręca ich słowa: z „szturknięcia” robi w skardze skaleczenie, a nieistniejące żony i dzieci dopisuje, bo „mieć możecie – tacy młodzi”.",
+          "rubric": [
+            {
+              "text": "Nazwałam cechę Rejenta (np. obłuda, fałszywość, nieuczciwość, skłonność do manipulacji, pieniactwo).",
+              "points": 1
+            },
+            {
+              "text": "Podałam przykład z fragmentu, który tę cechę potwierdza (np. przekręcanie słów mularzy, dopisanie żon i dzieci, czułe zwroty przy fałszowaniu skargi).",
+              "points": 1
+            }
+          ],
+          "explanation": "W tego typu zadaniu liczy się związek: cecha musi wynikać z przytoczonego zachowania. Samo stwierdzenie „Rejent jest zły” bez przykładu albo przykład bez nazwania cechy daje tylko część punktów.",
+          "difficulty": 2,
+          "tags": [
+            "charakterystyka",
+            "uzasadnienie"
+          ],
+          "lektury": [
+            "zemsta"
+          ]
+        }
+      ],
+      "explanation": "Rejent spisuje skargę na Cześnika i za pomocą sprytnych wniosków oraz słodkich słówek zmienia drobną przepychankę w pobicie, okaleczenie i krzywdę matki, żony i czworga dzieci.",
+      "difficulty": 3,
+      "tags": [
+        "fragment-dramatu",
+        "rejent"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-015",
+      "type": "ordering",
+      "subtopic": "balladyna",
+      "prompt": "Uporządkuj zbrodnie Balladyny (lub popełnione z jej udziałem) w kolejności, w jakiej następują w utworze.",
+      "items": [
+        {
+          "id": "a",
+          "text": "zabicie Gralona, posłańca Kirkora"
+        },
+        {
+          "id": "b",
+          "text": "zabicie Aliny w malinowym chruśniaku"
+        },
+        {
+          "id": "c",
+          "text": "wypędzenie matki z zamku w czasie burzy"
+        },
+        {
+          "id": "d",
+          "text": "zabicie śpiącego Grabca i zabranie korony"
+        },
+        {
+          "id": "e",
+          "text": "otrucie Kostryna chlebem przeciętym zatrutym nożem"
+        }
+      ],
+      "answer": [
+        "b",
+        "a",
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Zabójstwo Aliny (akt II) rozpoczyna łańcuch zbrodni. Gralon ginie w akcie III, bo jego opowieść o trupie pod wierzbą zbliża się do tajemnicy. Matkę Balladyna wypędza podczas uczty w akcie IV, tej samej nocy zabija Grabca. Kostryna otruwa w akcie V, tuż przed wejściem do Gniezna.",
+      "difficulty": 2,
+      "tags": [
+        "kolejnosc-zdarzen",
+        "lawina-zla"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-016",
+      "type": "single_choice",
+      "subtopic": "balladyna",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nBalladyna zabija Alinę, ponieważ",
+      "options": [
+        {
+          "id": "A",
+          "text": "zazdrości jej miłości matki i chce być jedyną córką."
+        },
+        {
+          "id": "B",
+          "text": "Alina pierwsza napełniła dzbanek malinami, a nagrodą jest małżeństwo z bogatym Kirkorem."
+        },
+        {
+          "id": "C",
+          "text": "Alina zdradziła jej nocne spotkania z Grabcem."
+        },
+        {
+          "id": "D",
+          "text": "tak każe jej Goplana, która chce zdobyć Grabca."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Wdowa wymyśla próbę: żoną Kirkora zostanie ta z córek, która pierwsza przyniesie pełny dzbanek malin. Balladyna zabija siostrę, gdy okazuje się, że dzban Aliny jest prawie pełny, a Alina mówi: „Jak będę panią…” – chodzi o awans, bogactwo i pozycję. Goplana rzeczywiście sprowadza Kirkora do chaty, ale nie każe nikogo zabijać (D); zbrodnia jest wyborem Balladyny.",
+      "difficulty": 2,
+      "tags": [
+        "motywacja-bohatera",
+        "ambicja"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-017",
+      "type": "true_false",
+      "subtopic": "balladyna",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Goplana sprawia, że Kirkor trafia do chaty Wdowy, bo chce odsunąć Balladynę od Grabca.",
+          "answer": true
+        },
+        {
+          "text": "Pustelnik radzi Kirkorowi, by szukał żony wśród królewien z możnych rodów.",
+          "answer": false
+        }
+      ],
+      "explanation": "Zakochana w Grabcu Goplana każe Skierce wywrócić powóz Kirkora i doprowadzić go do chaty ubogiej wdowy, by pan „wziął tam żonę” – wtedy Grabiec straci Balladynę. Pustelnik, którego dzieci wymordowano w walce o tron, przestrzega przed królewnami („to ród węża”) i radzi: „weź pannę ubogą”.",
+      "difficulty": 2,
+      "tags": [
+        "goplana",
+        "pustelnik",
+        "przyczyny-zdarzen"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-018",
+      "type": "matching",
+      "subtopic": "balladyna",
+      "prompt": "Każdej postaci z *Balladyny* przyporządkuj właściwą charakterystykę. Jedna charakterystyka nie pasuje do żadnej postaci.",
+      "leftTitle": "Postać",
+      "rightTitle": "Charakterystyka",
+      "left": [
+        {
+          "id": "1",
+          "text": "Kirkor"
+        },
+        {
+          "id": "2",
+          "text": "Pustelnik"
+        },
+        {
+          "id": "3",
+          "text": "Kostryn"
+        },
+        {
+          "id": "4",
+          "text": "Grabiec"
+        },
+        {
+          "id": "5",
+          "text": "Filon"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "rubaszny chłopak, którego czary nimfy zmieniają w wierzbę, a potem w „króla dzwonkowego”"
+        },
+        {
+          "id": "B",
+          "text": "nimfa, królowa jeziora, zakochana w człowieku"
+        },
+        {
+          "id": "C",
+          "text": "wygnany król, który żyje w lesie i rozpoznaje zbrodnię"
+        },
+        {
+          "id": "D",
+          "text": "szlachetny rycerz, który chce przywrócić prawowitego władcę"
+        },
+        {
+          "id": "E",
+          "text": "sentymentalny pasterz szukający „umarłej kochanki”"
+        },
+        {
+          "id": "F",
+          "text": "podstępny naczelnik straży, wspólnik zbrodni i kochanek pani zamku"
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "C",
+        "3": "F",
+        "4": "A",
+        "5": "E"
+      },
+      "explanation": "Kirkor walczy z uzurpatorem w imieniu Popiela III; Pustelnik to właśnie wygnany Popiel III, który odkrywa winę Balladyny; Kostryn podsłuchuje tajemnicę i staje się wspólnikiem; Grabiec jest postacią komiczną przemienianą przez Goplanę; Filon to parodia sentymentalnego kochanka. Charakterystyka B dotyczy Goplany, której nie ma na liście.",
+      "difficulty": 2,
+      "tags": [
+        "charakterystyka",
+        "bohaterowie"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-019",
+      "type": "multiple_choice",
+      "subtopic": "balladyna",
+      "prompt": "Które z podanych wydarzeń należą do **baśniowego (fantastycznego)** świata *Balladyny*? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Goplana zamienia Grabca w wierzbę płaczącą."
+        },
+        {
+          "id": "B",
+          "text": "Kirkor wyrusza z wojskiem do Gniezna przeciw uzurpatorowi."
+        },
+        {
+          "id": "C",
+          "text": "Skierka i Chochlik usługują przy uczcie Grabcowi przebranemu za króla."
+        },
+        {
+          "id": "D",
+          "text": "Balladyna otruwa Kostryna zatrutym nożem."
+        },
+        {
+          "id": "E",
+          "text": "Na rozkaz Goplany Skierka wywraca powóz Kirkora i prowadzi go do chaty Wdowy."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explanation": "Fantastyka w *Balladynie* to przede wszystkim działania Goplany i jej duszków: przemiany Grabca, służba Skierki i Chochlika, kierowanie losem Kirkora. Wyprawa wojenna (B) i otrucie (D) należą do realnego, ludzkiego świata władzy i zbrodni – Słowacki splata te dwa porządki, co jest cechą dramatu romantycznego.",
+      "difficulty": 2,
+      "tags": [
+        "fantastyka",
+        "dramat-romantyczny"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-020",
+      "type": "single_choice",
+      "subtopic": "balladyna",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nScena sądu w akcie V jest kulminacją tragedii, ponieważ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Balladyna, chcąc uchodzić za sprawiedliwą królową, trzykrotnie skazuje na śmierć samą siebie."
+        },
+        {
+          "id": "B",
+          "text": "Kanclerz odkrywa zbrodnie Balladyny i ogłasza je ludowi."
+        },
+        {
+          "id": "C",
+          "text": "Wdowa publicznie oskarża Balladynę z imienia."
+        },
+        {
+          "id": "D",
+          "text": "Kostryn przyznaje się do zabicia Kirkora."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Wszystkie trzy sprawy – otrucie Kostryna, zabójstwo Aliny i wypędzenie matki – dotyczą zbrodni samej Balladyny, ale nikt na sali o tym nie wie. Królowa wydaje wyroki śmierci, czyli osądza siebie, a po trzecim ginie od pioruna. Kanclerz niczego nie odkrywa (B), a Wdowa właśnie nie zdradza imienia córki (C) – to czyni scenę tragiczną.",
+      "difficulty": 3,
+      "tags": [
+        "kulminacja",
+        "wina-i-kara"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-021",
+      "type": "fill_blank",
+      "subtopic": "balladyna",
+      "prompt": "Uzupełnij luki tak, aby zdania były zgodne z treścią *Balladyny*. W każdą lukę wpisz jeden wyraz.",
+      "text": "Balladyna zabija siostrę {{1}}, gdy dziewczęta zbierają w lesie maliny. Odtąd na czole zbrodniarki widnieje krwawa {{2}}. Prawdę odkrywa {{3}}, do którego Balladyna przychodzi po lekarstwo.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "nożem"
+          ],
+          "placeholder": "czym?"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "plama",
+            "plamka"
+          ],
+          "placeholder": "co?"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Pustelnik",
+            "Popiel"
+          ],
+          "placeholder": "kto?"
+        }
+      ],
+      "explanation": "Balladyna dobywa noża i zabija Alinę, a potem przerażona plami czoło palcem – od tej chwili krwawa plama nie daje się zetrzeć. Gdy prosi Pustelnika o lek na „ranę”, starzec bada jej serce i odgaduje zbrodnię: „Tyś siostrę zabiła!”.",
+      "difficulty": 1,
+      "tags": [
+        "fabula",
+        "symbol-plamy"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-022",
+      "type": "open_answer",
+      "subtopic": "balladyna",
+      "prompt": "Pustelnik proponuje Balladynie, że wskrzesi Alinę, a ta zmaże plamę z czoła siostry. Balladyna odpowiada, że wolałaby nosić „trzy wybladłe twarze” z jeszcze straszniejszymi plamami aż do Bożego sądu. Wyjaśnij, co ta decyzja mówi o bohaterce i jak wpływa na dalszy bieg wydarzeń.",
+      "modelAnswer": "Balladyna odrzuca jedyną szansę naprawienia zła, bo żywa Alina odebrałaby jej Kirkora, bogactwo i pozycję. Pokazuje to, że ambicja jest dla niej ważniejsza niż sumienie i życie siostry – świadomie wybiera winę. Ta decyzja popycha ją dalej drogą zbrodni: skoro nie chce, by prawda wyszła na jaw, musi usuwać kolejnych świadków – Gralona, Pustelnika, a potem Kostryna.",
+      "rubric": [
+        {
+          "text": "Nazwałam cechę lub postawę Balladyny ujawnioną w tej decyzji (np. ambicja ważniejsza od sumienia, bezwzględność, świadomy wybór zła) i powiązałam ją z jej celem (pozycja, małżeństwo z Kirkorem).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam związek z dalszą akcją: odrzucenie naprawy prowadzi do kolejnych zbrodni, by ukryć pierwszą (podałam co najmniej jeden przykład).",
+          "points": 1
+        }
+      ],
+      "explanation": "To scena-klucz: Balladyna nie jest tylko „złą” postacią, lecz kimś, kto w chwili próby wybiera zło świadomie. Dobra odpowiedź łączy charakterystykę z przyczynowo-skutkowym ciągiem zdarzeń, a nie tylko streszcza rozmowę z Pustelnikiem.",
+      "difficulty": 3,
+      "tags": [
+        "charakterystyka",
+        "przyczyna-i-skutek",
+        "uzasadnienie"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-023",
+      "type": "true_false",
+      "subtopic": "balladyna",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Kirkor ginie z ręki Balladyny.",
+          "answer": false
+        },
+        {
+          "text": "Wdowa, stojąc przed sądem królowej, do końca nie wyjawia imienia córki, która ją skrzywdziła.",
+          "answer": true
+        },
+        {
+          "text": "Grabiec, który ucztuje w koronie, jest prawowitym następcą Popiela.",
+          "answer": false
+        }
+      ],
+      "explanation": "Kirkor ginie w bitwie z wojskami Balladyny i Kostryna – o jego śmierci królowa dowiaduje się od Kostryna w namiocie. Matka, choć wypędzona, na torturach nie wymienia imienia córki i umiera. Grabiec jest „królem dzwonkowym” z czarów Goplany, a koronę zabrała mu potem Balladyna.",
+      "difficulty": 3,
+      "tags": [
+        "bledy-rzeczowe",
+        "fabula"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-024",
+      "type": "single_choice",
+      "subtopic": "balladyna",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nScena uczty, podczas której Balladyna nie przyznaje się do matki, pokazuje przede wszystkim, że",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wdowa naprawdę postradała zmysły i nie poznaje córki."
+        },
+        {
+          "id": "B",
+          "text": "Kostryn próbuje pogodzić matkę z córką."
+        },
+        {
+          "id": "C",
+          "text": "pozycja i władza są dla bohaterki ważniejsze niż więzy rodzinne."
+        },
+        {
+          "id": "D",
+          "text": "Grabiec jest okrutny wobec ubogich."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Balladyna przed gośćmi udaje księżniczkę z dalekiego kraju, więc uboga matka w łachmanach zagraża jej wizerunkowi. Dlatego nazywa ją żebraczką i każe wypędzić w burzę. Wdowa mówi bardzo przytomnie (A), Kostryn każe ją wyprowadzić (B), a Grabiec – jako jedyny – proponuje, by posadzić ją przy stole (D).",
+      "difficulty": 2,
+      "tags": [
+        "niewdziecznosc",
+        "rodzina"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-025",
+      "type": "inline_choice",
+      "subtopic": "balladyna",
+      "prompt": "Wybierz właściwe uzupełnienia, tak aby zdania były zgodne z treścią *Balladyny*.",
+      "text": "Kostryn poznaje tajemnicę Balladyny, ponieważ {{1}} jej rozmowę z Pustelnikiem. Razem z nią zabija {{2}}, posłańca Kirkora. Na końcu sam ginie {{3}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "przeczytał w liście",
+            "podsłuchał",
+            "usłyszał od Grabca"
+          ],
+          "answer": "podsłuchał"
+        },
+        {
+          "id": "2",
+          "options": [
+            "Gralona",
+            "Filona",
+            "Grabca"
+          ],
+          "answer": "Gralona"
+        },
+        {
+          "id": "3",
+          "options": [
+            "w bitwie z Kirkorem",
+            "rażony piorunem",
+            "otruty przez Balladynę"
+          ],
+          "answer": "otruty przez Balladynę"
+        }
+      ],
+      "explanation": "Kostryn ukryty za celą Pustelnika słyszy „spowiedź” Balladyny i postanawia zdobyć dzięki tajemnicy panią zamku i skarby. Wspólnie zabijają Gralona – Balladyna zadaje cios od tyłu. W akcie V królowa przecina chleb nożem zatrutym z jednej strony i podaje Kostrynowi zatrutą połowę; umiera on w sali tronowej.",
+      "difficulty": 2,
+      "tags": [
+        "kostryn",
+        "fabula"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-026",
+      "type": "find_error",
+      "subtopic": "balladyna",
+      "prompt": "W tekście ucznia o *Balladynie* są trzy błędy rzeczowe. Zaznacz błędne fragmenty.",
+      "text": "Kirkor ma poślubić tę z sióstr, która pierwsza przyniesie z lasu pełny dzbanek [[poziomek|malin]]. Później Balladyna wypiera się matki na uczcie, na której jako król zasiada przebrany [[Filon|Grabiec]]. Ginie rażona piorunem po [[drugim|trzecim]] wyroku śmierci, który – podobnie jak poprzednie – dotyczy jej własnej zbrodni.",
+      "explanation": "Próba wymyślona przez Wdowę dotyczy malin – stąd dzbanek malin jako symbol zbrodni, który Filon przynosi potem na sąd. Na uczcie w koronie zasiada Grabiec, którego Goplana przemieniła w „króla dzwonkowego”. Balladyna wydaje trzy wyroki (sprawa trucizny, zabójstwa Aliny, wypędzenia matki) i dopiero po trzecim uderza piorun.",
+      "difficulty": 3,
+      "tags": [
+        "bledy-rzeczowe",
+        "fabula"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-027",
+      "type": "flashcard",
+      "subtopic": "balladyna",
+      "prompt": "Goplana – kim jest i jaką rolę odgrywa w akcji *Balladyny*?",
+      "back": "**Nimfa, królowa jeziora Gopła**, zakochana w Grabcu. Chcąc odsunąć od niego Balladynę, sprowadza Kirkora do chaty Wdowy – i nieświadomie uruchamia tragedię. Zmienia Grabca w wierzbę i w „króla dzwonkowego”. Po zabójstwie Aliny zapowiada: natura „mścić się będzie”.",
+      "difficulty": 1,
+      "tags": [
+        "goplana",
+        "fantastyka"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-028",
+      "type": "reading",
+      "subtopic": "balladyna",
+      "prompt": "Przeczytaj fragment *Balladyny* (akt IV, scena 1) i wykonaj zadania.",
+      "passage": {
+        "kind": "dramat",
+        "title": "Balladyna (fragment aktu IV)",
+        "author": "Juliusz Słowacki",
+        "source": "Juliusz Słowacki, Balladyna, akt IV, scena 1",
+        "text": "(*Sala w zamku Kirkora. Uczta. Przez okna widać błyskawice. Grabiec ubrany jak król siedzi na pierwszym miejscu.*)\n\n**BALLADYNA**\nGdzie ja się skryję?\n\n**WDOWA**\n(*wpada przebijając się przez służbę i staje śród sali – dygając pomięszana*)\nKłaniam pięknie, moi\nRycerze. – Córko! ha! to się nie godzi\nZapomnieć o mnie.\n\n**BALLADYNA**\nCo się babie roi?\nCo to za stara kobieta?\n\n**WDOWA**\nWy młodzi\nHulacie? dobrze. – Ale też o matce\nWarto pomyśleć. – A to mnie jak w klatce\nZamknięto – stara czeka, czeka, czeka –\nAni przysłała kawałeczka chleba.\nA to głód, córko! A przynajmniej mleka\nKropelkę dajcie – wszak tu manna z nieba\nPadać nie będzie dla biednej staruszki.\n\n**BALLADYNA**\nCo to się znaczy? to jakaś szalona.\n\n**WDOWA**\nA daj mi, córko, te złote dzbanuszki,\nMatce się pić chce.\n\n**BALLADYNA**\nCzemu tu wpuszczona\nTa stara?…\n\n**KOSTRYN**\nWziąć ją! idź z Bogiem. – Mój królu,\nTo obłąkana.\n\n**WDOWA**\n(*do Balladyny*)\nA powiedz: matulu\nDo twojej matki, nie nazywaj: stara –\nStara, ta stara –\n\n**BALLADYNA**\nWziąć ją! wyprowadzić!\n\n[…]\n\n**BALLADYNA**\nPiekło!\nJak tu wpuszczono tę żebraczkę wściekłą?\nPowiedz, jak weszłaś do złotych pokoi?\nJa ciebie nie znam…\n\n**WDOWA**\nO! święci anieli!\nNie znasz?… ty matki nie znasz? matki twojej?\n\n**GRABIEC**\nCha! cha! cha! – uszy królewskie weseli\nTaki rozhowor…\n\n**WDOWA**\nPowtórz, córko, śmieléj,\nTy matki nie znasz? twojej własnej matki?\n\n**BALLADYNA**\nCzy wy ją znacie, panowie? powiedzcie,\nCo to za wiedźma?\n\n**WDOWA**\nŚwiećcie mi! ach świećcie,\nNiebieskie gwiazdy! – Wy mi bądźcie świadki,\nJeśli z was który ojcem?… O ty jędzo!\nAch okropnico córko! to ja ciebie\nNie znam.\n\n**BALLADYNA**\n(*do Kostryna*)\nKaż, niech ją za wrota przepędzą,\nSzczeka za głośno.\n\n**WDOWA**\nUrodziłam z siebie\nTrumnę dla siebie – o Boże! mój Boże!…\n(*Służalce na znak dany przez Kostryna chwytają za ręce.*)\nPuszczajcie! córko! niech pomyśli – córko!…\nO córko! pomyśl – ale tam na dworze\nCiemno, deszcz pada, a piorun pod chmurką\nCzeka na siwy mój włos, by uderzył.\nPatrzaj przez okno – grom nie będzie wierzył,\nJak mię zobaczy samą w taką burzę,\nŻe ja nie jestem jaką zabójczynią,\nCo się po nocy błąka…\n(*Ciągną ją na znak gniewliwy Balladyny.*)\nPowiem chmurze,\nNiech bije w zamek gromem! Nie targajcie,\nJa pójdę sama. – Świat teraz pustynią\nDla starej matki…\n\n**BALLADYNA**\nChleba kawał dajcie.\n\n**WDOWA**\nBodaj cię chleb ten zadławił! zadławił!\nO! nie targajcie; bo i tak podarta\nSukienka moja – wiatr się będzie bawił\nZ łachmanem starej matki. O! to czarta\nCórka; nie moja! nie moja! nie moja!\n(*wychodzi – wyprowadzona przez służbę*)"
+      },
+      "questions": [
+        {
+          "id": "lektury-dramat-028-q1",
+          "type": "single_choice",
+          "subtopic": "balladyna",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nBalladyna udaje, że nie zna matki, ponieważ",
+          "options": [
+            {
+              "id": "A",
+              "text": "naprawdę nie poznaje jej w łachmanach."
+            },
+            {
+              "id": "B",
+              "text": "chce ją uchronić przed gniewem Kostryna."
+            },
+            {
+              "id": "C",
+              "text": "wstydzi się Grabca, który siedzi przy stole."
+            },
+            {
+              "id": "D",
+              "text": "przed gośćmi podaje się za księżniczkę, a uboga matka zdradziłaby jej pochodzenie."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Tuż przed wejściem Wdowy Kostryn przedstawia Balladynę jako księżniczkę z „możnej Trebizonty”, a ona dopowiada historię o wygnaniu i zamurowanej matce. Wiejska staruszka w łachmanach obaliłaby to kłamstwo – dlatego Balladyna pyta „Gdzie ja się skryję?”, a potem nazywa matkę żebraczką i wiedźmą.",
+          "difficulty": 2,
+          "tags": [
+            "motywacja-bohatera"
+          ],
+          "lektury": [
+            "balladyna"
+          ]
+        },
+        {
+          "id": "lektury-dramat-028-q2",
+          "type": "true_false",
+          "subtopic": "balladyna",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Wdowa skarży się, że w zamku zamknięto ją jak w klatce i nie przysłano jej nawet chleba.",
+              "answer": true
+            },
+            {
+              "text": "Na prośbę matki Balladyna każe dać jej miejsce przy stole.",
+              "answer": false
+            }
+          ],
+          "explanation": "Wdowa mówi wprost: „A to mnie jak w klatce / Zamknięto” i „Ani przysłała kawałeczka chleba”. Miejsce przy stole proponuje jej Grabiec, a Balladyna każe ją wyprowadzić, a na koniec rzuca tylko: „Chleba kawał dajcie”.",
+          "difficulty": 2,
+          "tags": [
+            "informacje-wprost"
+          ],
+          "lektury": [
+            "balladyna"
+          ]
+        },
+        {
+          "id": "lektury-dramat-028-q3",
+          "type": "single_choice",
+          "subtopic": "balladyna",
+          "prompt": "Słowa Wdowy *Urodziłam z siebie / Trumnę dla siebie* to przykład",
+          "options": [
+            {
+              "id": "A",
+              "text": "porównania."
+            },
+            {
+              "id": "B",
+              "text": "przenośni (metafory)."
+            },
+            {
+              "id": "C",
+              "text": "wyrazu dźwiękonaśladowczego."
+            },
+            {
+              "id": "D",
+              "text": "zdrobnienia."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Matka nie urodziła dosłownie trumny – nazywa tak córkę, która stanie się przyczyną jej śmierci. To przenośnia: znaczenie słowa zostaje przeniesione bez wyrazów porównujących (*jak*, *niby*, *jakby*), dlatego nie jest to porównanie (A).",
+          "difficulty": 2,
+          "tags": [
+            "srodki-stylistyczne",
+            "przenosnia"
+          ],
+          "lektury": [
+            "balladyna"
+          ]
+        },
+        {
+          "id": "lektury-dramat-028-q4",
+          "type": "open_answer",
+          "subtopic": "balladyna",
+          "prompt": "Wdowa mówi, że piorun „czeka na siwy mój włos” i że powie chmurze, „niech bije w zamek gromem”. Wyjaśnij, jaką funkcję pełnią te słowa w całym utworze.",
+          "modelAnswer": "Słowa Wdowy są zapowiedzią kary. Burza i piorun, które teraz grożą wypędzonej matce, na końcu dramatu dosięgną Balladynę: po trzecim wyroku, w sprawie właśnie wypędzenia matki, królowa ginie rażona piorunem. Przekleństwo skrzywdzonej matki spełnia się – natura i Bóg mszczą się za zbrodnię.",
+          "rubric": [
+            {
+              "text": "Nazwałam funkcję: zapowiedź kary (zapowiedź zakończenia, przekleństwo, które się spełni).",
+              "points": 1
+            },
+            {
+              "text": "Powiązałam te słowa z zakończeniem: Balladyna ginie od pioruna po wyroku w sprawie wypędzenia matki.",
+              "points": 1
+            }
+          ],
+          "explanation": "Zadania o funkcji fragmentu wymagają spojrzenia na całość utworu. Burza towarzyszy zbrodniom Balladyny od uczty aż do sądu, a piorun z ostatniej sceny zamyka motyw zapowiedziany w słowach matki.",
+          "difficulty": 3,
+          "tags": [
+            "funkcja-fragmentu",
+            "wina-i-kara"
+          ],
+          "lektury": [
+            "balladyna"
+          ]
+        }
+      ],
+      "explanation": "Podczas uczty do sali wdziera się Wdowa; Balladyna, udająca przed gośćmi księżniczkę, wypiera się jej i każe ją wypędzić w burzę, a matka przeklina wyrodną córkę.",
+      "difficulty": 3,
+      "tags": [
+        "fragment-dramatu",
+        "niewdziecznosc"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-029",
+      "type": "matching",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Przyporządkuj każdemu duchowi z *Dziadów cz. II* to, o co prosi uczestników obrzędu. Jedna prośba nie pasuje do żadnego ducha.",
+      "leftTitle": "Duch",
+      "rightTitle": "Prośba",
+      "left": [
+        {
+          "id": "1",
+          "text": "Józio i Rózia"
+        },
+        {
+          "id": "2",
+          "text": "Widmo złego pana"
+        },
+        {
+          "id": "3",
+          "text": "Zosia"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "aby młodzieńcy pochwycili ją za ręce i przyciągnęli do ziemi"
+        },
+        {
+          "id": "B",
+          "text": "o mszę i modlitwę za duszę"
+        },
+        {
+          "id": "C",
+          "text": "o dwa ziarnka gorczycy"
+        },
+        {
+          "id": "D",
+          "text": "o dwa ziarnka pszenicy i trochę wody"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "D",
+        "3": "A"
+      },
+      "explanation": "Dzieci odrzucają słodycze i proszą o gorzką gorczycę, bo brakuje im w życiu goryczy. Głodne i spragnione Widmo błaga o wodę i „choćby dwa pszenicy ziarka”. Zosia nie chce jadła, tylko dotyku młodzieńców, który przyciągnąłby ją do ziemi. Żaden duch nie prosi o mszę – dzieci mówią wręcz: „Niepotrzebna msza ofiarna”.",
+      "difficulty": 1,
+      "tags": [
+        "duchy",
+        "obrzed-dziadow"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-030",
+      "type": "matching",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Przyporządkuj każdemu duchowi naukę moralną, którą zostawia żywym. Jedna sentencja nie pochodzi z *Dziadów cz. II*.",
+      "leftTitle": "Duch",
+      "rightTitle": "Nauka moralna",
+      "left": [
+        {
+          "id": "1",
+          "text": "duchy lekkie (Józio i Rózia)"
+        },
+        {
+          "id": "2",
+          "text": "duch najcięższy (Widmo złego pana)"
+        },
+        {
+          "id": "3",
+          "text": "duch pośredni (Zosia)"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "„Nie ma złego bez dobrego”."
+        },
+        {
+          "id": "B",
+          "text": "„Kto nie dotknął ziemi ni razu, / Ten nigdy nie może być w niebie”."
+        },
+        {
+          "id": "C",
+          "text": "„Bo kto nie był ni razu człowiekiem, / Temu człowiek nic nie pomoże”."
+        },
+        {
+          "id": "D",
+          "text": "„Kto nie doznał goryczy ni razu, / Ten nie dozna słodyczy w niebie”."
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "C",
+        "3": "B"
+      },
+      "explanation": "Każda nauka odpowiada winie ducha: dzieci nie zaznały goryczy, pan nie okazał człowieczeństwa (litości), a Zosia żyła „nie dla świata”, z dala od ludzkich uczuć. Zdanie „Nie ma złego bez dobrego” wypowiada Rejent w *Zemście* – to pułapka dla tych, którzy dobierają cytaty tylko po brzmieniu.",
+      "difficulty": 2,
+      "tags": [
+        "nauki-moralne",
+        "cytaty"
+      ],
+      "lektury": [
+        "dziady-cz-2",
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-031",
+      "type": "true_false",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Obrzędowi przewodniczy Guślarz, a wieśniacy zgromadzeni w kaplicy powtarzają słowa duchów jako chór.",
+          "answer": true
+        },
+        {
+          "text": "Duchy lekkie nie mogą wejść do nieba, bo w dzieciństwie popełniły ciężkie grzechy.",
+          "answer": false
+        }
+      ],
+      "explanation": "Guślarz rozpoczyna obrzęd, wzywa duchy i zadaje im pytania, a chór powtarza ich nauki i refren. Józio i Rózia nie zrobili nic złego – Józio mówi: „Ach, ja w mojem życiu całem / Nic gorzkiego nie doznałem” – znał tylko pieszczoty i zabawę.",
+      "difficulty": 2,
+      "tags": [
+        "obrzed-dziadow",
+        "duchy-lekkie"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-032",
+      "type": "single_choice",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWidmo złego pana nie może otrzymać pomocy, ponieważ",
+      "options": [
+        {
+          "id": "A",
+          "text": "jego dawni poddani, zamienieni w nocne ptaki, rozszarpują każde podane mu jadło."
+        },
+        {
+          "id": "B",
+          "text": "Guślarz odmawia mu jedzenia i od razu go przegania."
+        },
+        {
+          "id": "C",
+          "text": "samo nie chce niczego przyjąć od chłopów."
+        },
+        {
+          "id": "D",
+          "text": "przybyło po północy, gdy obrzęd już się skończył."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Guślarz pyta Widmo, czego potrzebuje, a ono prosi o wodę i ziarno. Wtedy chór ptaków nocnych – sowy, kruki i puchacze, „niegdyś, panku, sługi twoje” – zapowiada, że zje pokarmy i wypije napoje. Widmo samo stwierdza: „Co dasz, to ptastwo zabierze”. Przybywa właśnie o północy, w środku obrzędu (D).",
+      "difficulty": 2,
+      "tags": [
+        "widmo-zlego-pana",
+        "kara"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-033",
+      "type": "single_choice",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nKara Widma jest przykładem ludowej sprawiedliwości, ponieważ",
+      "options": [
+        {
+          "id": "A",
+          "text": "pan zostaje ułaskawiony dzięki modlitwom zebranych chłopów."
+        },
+        {
+          "id": "B",
+          "text": "pana karze Guślarz, który za życia był jego sługą."
+        },
+        {
+          "id": "C",
+          "text": "pan cierpi, bo nie zapisał majątku swoim poddanym."
+        },
+        {
+          "id": "D",
+          "text": "pan cierpi głód i nie doznaje litości – tak jak za życia nie okazywał jej głodnym i potrzebującym."
+        }
+      ],
+      "answer": "D",
+      "explanation": "W ludowym poczuciu sprawiedliwości kara odpowiada winie: pan, który kazał zbić głodnego chłopa za kilka jabłek i wypędzić matkę z dzieckiem na mróz, sam umiera z głodu i pragnienia, a jego ofiary nie okazują mu litości („I my nie znajmy litości”). Nikt go nie ułaskawia (A), a karę wymierzają mu ptaki, nie Guślarz (B).",
+      "difficulty": 3,
+      "tags": [
+        "ludowa-sprawiedliwosc",
+        "wina-i-kara"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-034",
+      "type": "ordering",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Uporządkuj etapy obrzędu przedstawionego w *Dziadach cz. II* w kolejności, w jakiej następują w utworze.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Guślarz zapala wianek święconego ziela i wzywa duchy pośrednie."
+        },
+        {
+          "id": "b",
+          "text": "Zjawia się milczące widmo, które idzie za Pasterką."
+        },
+        {
+          "id": "c",
+          "text": "Po zapaleniu kądzieli przylatują Józio i Rózia."
+        },
+        {
+          "id": "d",
+          "text": "Zapalony zostaje kocioł wódki, a za oknem pojawia się Widmo złego pana."
+        },
+        {
+          "id": "e",
+          "text": "Guślarz rzuca w kąty kaplicy mak i soczewicę dla wszystkich dusz."
+        }
+      ],
+      "answer": [
+        "c",
+        "d",
+        "a",
+        "e",
+        "b"
+      ],
+      "explanation": "Duchy przychodzą od najlżejszych do najcięższych, a potem pośrednie: najpierw dzieci (kądziel), o północy zły pan (kocioł wódki), następnie Zosia (wianek ziela). Guślarz kończy obrzęd wspólną ofiarą z maku i soczewicy, ale już po pianiu koguta zjawia się nieprzewidziane milczące widmo.",
+      "difficulty": 1,
+      "tags": [
+        "kolejnosc-zdarzen",
+        "obrzed-dziadow"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-035",
+      "type": "multiple_choice",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Które cechy *Dziadów cz. II* pozwalają nazwać ten utwór dramatem romantycznym? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "łączenie cech trzech rodzajów literackich: pieśni chóru, opowieści duchów, dialogu i didaskaliów"
+        },
+        {
+          "id": "B",
+          "text": "przestrzeganie zasady trzech jedności i podział na pięć aktów"
+        },
+        {
+          "id": "C",
+          "text": "fantastyka – zjawy i duchy rozmawiające z żywymi"
+        },
+        {
+          "id": "D",
+          "text": "ludowość – obrzęd, wierzenia i moralność prostych ludzi"
+        },
+        {
+          "id": "E",
+          "text": "bohaterami są wyłącznie postacie historyczne"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "Romantycy celowo łamali klasyczne reguły: Mickiewicz łączy lirykę (refren chóru), epikę (opowieści Kruka, Sowy, Zosi) i dramat (dialog, didaskalia), wprowadza świat nadprzyrodzony i oddaje głos ludowi. Utwór nie ma podziału na akty (B), a jego bohaterowie to wieśniacy i duchy, nie postacie historyczne (E).",
+      "difficulty": 3,
+      "tags": [
+        "dramat-romantyczny",
+        "synkretyzm-rodzajowy"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-036",
+      "type": "fill_blank",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Uzupełnij luki tak, aby zdania były zgodne z treścią *Dziadów cz. II*. W każdą lukę wpisz jeden wyraz.",
+      "text": "Duchami lekkimi są dzieci: {{1}} i Rózia. Zosia za życia była piękną {{2}}, która nie pokochała żadnego z adoratorów. Guślarz zapowiada jej, że musi jeszcze przez {{3}} lata latać z wiatrem, zanim trafi do nieba.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Józio",
+            "Józef"
+          ],
+          "placeholder": "imię"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "pasterką",
+            "dziewczyną",
+            "pastereczką"
+          ],
+          "placeholder": "kim?"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "dwa",
+            "2"
+          ],
+          "placeholder": "ile?"
+        }
+      ],
+      "explanation": "Aniołek przedstawia się matce: „Ja to Józio, ja ten samy, / A to siostra moja Rózia”. Zosia pasała baranki i śmiała się z Józia, Antosia i Olesia. Guślarz odkrywa „przyszłe wyroki”: dziewczyna ma latać z wiatrem „przez dwa roki”, a potem stanie „za niebieskim progiem”.",
+      "difficulty": 2,
+      "tags": [
+        "fabula",
+        "duchy"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-037",
+      "type": "open_answer",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Czego dowiadujemy się o panu z opowieści Kruka i Sowy? Wyjaśnij, dlaczego te opowieści są potrzebne w utworze.",
+      "modelAnswer": "Kruk był chłopem, który po trzech dniach głodu otrząsnął kilka jabłek w pańskim ogrodzie – pan kazał go przywiązać do sochy i zbić rózgami „dla przykładu”. Sowa była biedną matką, która w wigilię błagała o pomoc, a pan kazał ją wypędzić – zamarzła z dzieckiem na drodze. Te opowieści są dowodem w „sądzie” nad panem: pokazują, że jego kara – głód i brak litości – jest sprawiedliwa i odpowiada jego winie.",
+      "rubric": [
+        {
+          "text": "Przedstawiłam, jaką krzywdę pan wyrządził Krukowi (chłosta za kilka jabłek zerwanych z głodu) i Sowie (wypędzenie matki z dzieckiem na mróz).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam funkcję opowieści: uzasadniają karę, są jak zeznania świadków, pokazują, że kara odpowiada winie.",
+          "points": 1
+        }
+      ],
+      "explanation": "Opowieści ptaków to fragmenty epickie wewnątrz dramatu. Bez nich widz widziałby tylko cierpiącego ducha i mógłby mu współczuć – dzięki nim rozumie, za co pan cierpi i dlaczego nikt mu nie pomoże.",
+      "difficulty": 2,
+      "tags": [
+        "funkcja-fragmentu",
+        "ludowa-sprawiedliwosc"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-038",
+      "type": "single_choice",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Mottem *Dziadów cz. II* są słowa z *Hamleta* Szekspira: *Są dziwy w niebie i na ziemi, o których ani śniło się waszym filozofom*. Jaką funkcję pełni to motto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ostrzega czytelnika przed wiarą w ludowe zabobony."
+        },
+        {
+          "id": "B",
+          "text": "Zapowiada świat, którego nie da się wyjaśnić rozumem, i dowartościowuje wiarę prostych ludzi."
+        },
+        {
+          "id": "C",
+          "text": "Informuje, że utwór jest przekładem dramatu angielskiego."
+        },
+        {
+          "id": "D",
+          "text": "Streszcza nauki moralne, które przekażą duchy."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Motto mówi, że istnieje rzeczywistość większa niż ta, którą znają uczeni („filozofowie”). To program romantyków: obok rozumu liczą się uczucie, wiara i ludowa mądrość. Mickiewicz nie ośmiesza obrzędu (A) – we wstępie podkreśla jego „dążenie moralne”.",
+      "difficulty": 3,
+      "tags": [
+        "motto",
+        "romantyzm",
+        "kontekst"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-039",
+      "type": "true_false",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Milczące widmo znika, gdy Guślarz kropi je wodą święconą.",
+          "answer": false
+        },
+        {
+          "text": "Pasterka, na którą patrzy widmo, nosi żałobę, choć – jak mówi Guślarz – jej mąż i rodzina są zdrowi.",
+          "answer": true
+        },
+        {
+          "text": "Widmo pojawia się wtedy, gdy Guślarz uznał już obrzęd za zakończony.",
+          "answer": true
+        }
+      ],
+      "explanation": "Guślarz próbuje kropidła, przekleństwa, stuły i gromnicy – „Nie pomaga i kropidło!”, a widmo stoi „jak kamień pośród cmentarza”, potem rusza za Pasterką. Guślarz dziwi się jej żałobie („Wszak mąż i rodzina zdrowa?”). Widmo zjawia się już po słowach „Skończona straszna ofiara” – to niespodziewane, otwarte zakończenie.",
+      "difficulty": 3,
+      "tags": [
+        "zakonczenie",
+        "tajemnica"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-040",
+      "type": "inline_choice",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Wybierz właściwe uzupełnienia, tak aby zdanie było zgodne z przebiegiem obrzędu w *Dziadach cz. II*.",
+      "text": "Każdy rodzaj duchów Guślarz przywołuje innym ogniem: duchy lekkie – płonącą {{1}}, duchy najcięższe – zapalonym {{2}}, a duchy pośrednie – wiankiem {{3}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "świecą",
+            "pochodnią",
+            "kądzielą"
+          ],
+          "answer": "kądzielą"
+        },
+        {
+          "id": "2",
+          "options": [
+            "kotłem wódki",
+            "garścią maku",
+            "kadzidłem"
+          ],
+          "answer": "kotłem wódki"
+        },
+        {
+          "id": "3",
+          "options": [
+            "róż",
+            "święconego ziela",
+            "jemioły"
+          ],
+          "answer": "święconego ziela"
+        }
+      ],
+      "explanation": "Rytuały pasują do natury duchów: lekka kądziel szybko spłonie jak krótkie życie dzieci; ciężkie duchy wzywa się „przez żywioł wasz, przez ognisko” – płonącą wódką w kotle; duchy pośrednie, podobne do pachnących, ale bezużytecznych ziół na ścianie, wzywa wianek święconego ziela.",
+      "difficulty": 2,
+      "tags": [
+        "obrzed-dziadow",
+        "symbolika"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-041",
+      "type": "flashcard",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Guślarz – kim jest w *Dziadach cz. II*?",
+      "back": "Przewodnik obrzędu dziadów – ludowy kapłan i poeta. Wywołuje duchy, pyta je: „Czego potrzebujesz, duszeczko, / Żeby się dostać do nieba?”, daje im jadło i przegania formułą „A kto prośby nie posłucha, / W imię Ojca, Syna, Ducha”. W jego słowach łączy się pogaństwo i chrześcijaństwo.",
+      "difficulty": 1,
+      "tags": [
+        "guslarz",
+        "obrzed-dziadow"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-042",
+      "type": "reading",
+      "subtopic": "dziady-cz-2",
+      "prompt": "Przeczytaj fragment *Dziadów cz. II* i wykonaj zadania.",
+      "passage": {
+        "kind": "dramat",
+        "title": "Dziady cz. II (fragment)",
+        "author": "Adam Mickiewicz",
+        "source": "Adam Mickiewicz, Dziady, część II",
+        "text": "[Guślarz pyta Widmo złego pana, czego potrzeba jego duszy, aby uniknąć katuszy i dostać się do nieba.]\n\n**WIDMO**\nDo nieba?… bluźnisz daremnie…\nO nie! ja nie chcę do nieba;\nJa tylko chcę, żeby ze mnie\nPrędzej się dusza wywlekła.\nStokroć wolę pójść do piekła,\nWszystkie męki zniosę snadnie;\nWolę jęczeć w piekle na dnie,\nNiż z duchami nieczystemi\nBłąkać się wiecznie po ziemi,\nWidzieć dawnych uciech ślady,\nPamiątki dawnej szkarady;\nOd wschodu aż do zachodu,\nOd zachodu aż do wschodu\nUmierać z pragnienia, z głodu\nI karmić drapieżne ptaki.\nLecz niestety! wyrok taki,\nŻe dopóty w ciele muszę\nPotępioną włóczyć duszę,\nNim kto z was, poddani moi,\nPożywi mię i napoi.\nAch, jak mnie pragnienie pali;\nGdyby mała wody miarka!\nAch! gdybyście mnie podali\nChoćby dwa pszenicy ziarka!\n\n**CHÓR**\nAch, jak go pragnienie pali!\nGdyby mała wody miarka!\nAch, gdybyśmy mu podali\nChoćby dwa pszenicy ziarka!\n\n**CHÓR PTAKÓW NOCNYCH**\nDarmo żebrze, darmo płacze:\nMy tu czarnym korowodem,\nSowy, kruki i puchacze,\nNiegdyś, panku, sługi twoje.\nKtóreś ty pomorzył głodem,\nZjemy pokarmy, wypijem napoje.\nHej, sowy, puchacze, kruki,\nSzponami, krzywymi dzioby\nSzarpajmy jadło na sztuki!\nChociażbyś trzymał już w gębie,\nI tam ja szponę zagłębię;\nDostanę aż do wątroby.\nNie znałeś litości, panie!\nHej, sowy, puchacze, kruki,\nI my nie znajmy litości:\nSzarpajmy jadło na sztuki,\nA kiedy jadła nie stanie,\nSzarpajmy ciało na sztuki,\nNiechaj nagie świecą kości.\n\n**KRUK**\nNie lubisz umierać z głodu!\nA pomnisz, jak raz w jesieni\nWszedłem do twego ogrodu?\nGruszka dojrzewa, jabłko się czerwieni;\nTrzy dni nic nie miałem w ustach,\nOtrząsnąłem jabłek kilka.\nLecz ogrodnik skryty w chrustach\nZaraz narobił hałasu\nI poszczuł psami jak wilka.\nNie przeskoczyłem tarasu,\nDopędziła mię obława;\nPrzed panem toczy się sprawa,\nO co? o owoce z lasu,\nKtóre na wspólną wygodę\nBóg dał jak ogień i wodę.\nAle pan gniewny zawoła:\n„Potrzeba dać przykład grozy”.\nZbiegł się lud z całego sioła,\nPrzywiązano mnie do sochy,\nZbito dziesięć pęków łozy.\nKażdą kość, jak z kłosa żyto,\nJak od suchych strąków grochy,\nOd skóry mojej odbito!\nNie znałeś litości, panie!"
+      },
+      "questions": [
+        {
+          "id": "lektury-dramat-042-q1",
+          "type": "true_false",
+          "subtopic": "dziady-cz-2",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Widmo twierdzi, że wolałoby cierpieć w piekle, niż błąkać się po ziemi.",
+              "answer": true
+            },
+            {
+              "text": "Kruk przyznaje, że ukradł z ogrodu pana cały wóz owoców.",
+              "answer": false
+            }
+          ],
+          "explanation": "Widmo mówi: „Stokroć wolę pójść do piekła” – byle nie błąkać się po ziemi z duchami nieczystymi. Kruk opowiada, że po trzech dniach głodu „Otrząsnąłem jabłek kilka”; uważa też, że owoce Bóg dał ludziom „na wspólną wygodę”.",
+          "difficulty": 2,
+          "tags": [
+            "informacje-wprost"
+          ],
+          "lektury": [
+            "dziady-cz-2"
+          ]
+        },
+        {
+          "id": "lektury-dramat-042-q2",
+          "type": "single_choice",
+          "subtopic": "dziady-cz-2",
+          "prompt": "Zdanie *Nie znałeś litości, panie!*, powtarzane w opowieściach ptaków, pełni w tekście przede wszystkim funkcję",
+          "options": [
+            {
+              "id": "A",
+              "text": "refrenu – oskarżenia, które podsumowuje każde świadectwo i uzasadnia karę."
+            },
+            {
+              "id": "B",
+              "text": "pytania retorycznego, na które Widmo musi odpowiedzieć."
+            },
+            {
+              "id": "C",
+              "text": "prośby o przebaczenie skierowanej do pana."
+            },
+            {
+              "id": "D",
+              "text": "opisu wyglądu Widma."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Powtórzenie wraca na końcu opowieści Kruka (i potem Sowy) jak wyrok sądu: każda historia jest dowodem, a refren nazywa winę. Nie jest to pytanie (B) ani prośba (C) – to stwierdzenie i oskarżenie.",
+          "difficulty": 2,
+          "tags": [
+            "powtorzenie",
+            "funkcja-srodka"
+          ],
+          "lektury": [
+            "dziady-cz-2"
+          ]
+        },
+        {
+          "id": "lektury-dramat-042-q3",
+          "type": "single_choice",
+          "subtopic": "dziady-cz-2",
+          "prompt": "W wersach *Każdą kość, jak z kłosa żyto, / Jak od suchych strąków grochy, / Od skóry mojej odbito!* zastosowano przede wszystkim",
+          "options": [
+            {
+              "id": "A",
+              "text": "apostrofę."
+            },
+            {
+              "id": "B",
+              "text": "wyraz dźwiękonaśladowczy."
+            },
+            {
+              "id": "C",
+              "text": "zdrobnienie."
+            },
+            {
+              "id": "D",
+              "text": "porównanie."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Wyraz *jak* łączy dwa obrazy: bicie chłopa i młócenie zboża cepem. Porównanie zaczerpnięte z wiejskiej pracy podkreśla okrucieństwo kary – człowieka potraktowano jak snop. Apostrofa (A) to zwrot do kogoś – pojawia się w tekście w innym miejscu (*Nie znałeś litości, panie!*), ale nie w tych wersach.",
+          "difficulty": 3,
+          "tags": [
+            "srodki-stylistyczne",
+            "porownanie"
+          ],
+          "lektury": [
+            "dziady-cz-2"
+          ]
+        },
+        {
+          "id": "lektury-dramat-042-q4",
+          "type": "open_answer",
+          "subtopic": "dziady-cz-2",
+          "prompt": "Widmo mówi, że nie chce do nieba i woli piekło. Wyjaśnij, dlaczego jego obecna kara wydaje mu się gorsza od piekła. Odwołaj się do fragmentu.",
+          "modelAnswer": "Widmo woli piekło, bo jego kara polega na wiecznym błąkaniu się po ziemi, wśród śladów dawnych uciech i „pamiątek dawnej szkarady”, czyli własnych win. Bez przerwy umiera z głodu i pragnienia, a drapieżne ptaki szarpią jego ciało. Nie może się od tego uwolnić, dopóki nie nakarmią go poddani – a oni, zamienieni w ptaki, właśnie odbierają mu jedzenie. To męka bez końca i bez nadziei.",
+          "rubric": [
+            {
+              "text": "Wskazałam, na czym polega kara Widma (błąkanie się po ziemi, głód i pragnienie, szarpanie przez ptaki, pamięć o dawnych winach).",
+              "points": 1
+            },
+            {
+              "text": "Wyjaśniłam, dlaczego kara wydaje się bez wyjścia: uwolnić może go tylko nakarmienie przez poddanych, a ptaki – jego dawne ofiary – na to nie pozwalają.",
+              "points": 1
+            }
+          ],
+          "explanation": "Kluczem jest warunek wyroku: „dopóty w ciele muszę / Potępioną włóczyć duszę, / Nim kto z was, poddani moi, / Pożywi mię i napoi”. Ci, których pan skrzywdził, nie chcą mu pomóc – kara zamyka się w błędnym kole.",
+          "difficulty": 3,
+          "tags": [
+            "interpretacja",
+            "wina-i-kara"
+          ],
+          "lektury": [
+            "dziady-cz-2"
+          ]
+        }
+      ],
+      "explanation": "Widmo złego pana wyznaje, że cierpi głód i pragnienie, a nocne ptaki – dawni poddani – wyrywają mu jedzenie; Kruk przypomina, jak pan kazał zbić głodnego chłopa za kilka jabłek.",
+      "difficulty": 3,
+      "tags": [
+        "fragment-dramatu",
+        "widmo-zlego-pana"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-043",
+      "type": "matching",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Przyporządkuj każdemu opisowi nazwę gatunku utworu, którego dotyczy. Jedna nazwa nie pasuje do żadnego opisu.",
+      "leftTitle": "Opis utworu",
+      "rightTitle": "Gatunek",
+      "left": [
+        {
+          "id": "1",
+          "text": "Szczęśliwe zakończenie, ośmieszenie wad szlachty, komizm postaci, sytuacji i słowa (*Zemsta*)."
+        },
+        {
+          "id": "2",
+          "text": "Upadek bohaterki, która z ambicji popełnia zbrodnie i ginie ukarana; pięć aktów (*Balladyna*)."
+        },
+        {
+          "id": "3",
+          "text": "Ludowy obrzęd, duchy, pieśni chóru, brak podziału na akty (*Dziady cz. II*)."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "dramat romantyczny oparty na obrzędzie"
+        },
+        {
+          "id": "B",
+          "text": "komedia"
+        },
+        {
+          "id": "C",
+          "text": "tragedia"
+        },
+        {
+          "id": "D",
+          "text": "ballada"
+        }
+      ],
+      "answer": {
+        "1": "B",
+        "2": "C",
+        "3": "A"
+      },
+      "explanation": "Komedia kończy się szczęśliwie i bawi, ośmieszając wady; tragedia przedstawia upadek bohatera i nieuchronną klęskę – *Balladyna* ma podtytuł *Tragedia w pięciu aktach*; *Dziady cz. II* to romantyczne widowisko oparte na obrzędzie, łączące cechy rodzajów. Ballada to gatunek liryczno-epicki (np. *Świtezianka*), a nie dramat – choć *Balladyna* czerpie z ballad motywy.",
+      "difficulty": 1,
+      "tags": [
+        "gatunki-dramatyczne",
+        "komedia",
+        "tragedia"
+      ],
+      "lektury": [
+        "zemsta",
+        "balladyna",
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-044",
+      "type": "true_false",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "*Zemsta* składa się z czterech aktów, a *Balladyna* – z pięciu.",
+          "answer": true
+        },
+        {
+          "text": "W *Dziadach cz. II* nie ma didaskaliów, ponieważ cały utwór jest śpiewany przez chór.",
+          "answer": false
+        }
+      ],
+      "explanation": "*Zemsta* to komedia w czterech aktach, *Balladyna* – zgodnie z podtytułem – tragedia w pięciu. *Dziady cz. II* nie dzielą się na akty, ale zawierają didaskalia, np. *kaplica, wieczór*, *Widmo znika*, *do jednej z wieśniaczek* – a chór jest tylko jednym z głosów obok Guślarza i duchów.",
+      "difficulty": 2,
+      "tags": [
+        "budowa-dramatu",
+        "didaskalia"
+      ],
+      "lektury": [
+        "zemsta",
+        "balladyna",
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-045",
+      "type": "single_choice",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "W *Zemście* podczas bójki przy murze pojawia się uwaga: *Śmigalski posuwa się ze służącymi ku mularzom, Papkin cofa się za róg domu*. Ten fragment",
+      "options": [
+        {
+          "id": "A",
+          "text": "jest didaskaliami: informuje o zachowaniu postaci i buduje komizm sytuacyjny."
+        },
+        {
+          "id": "B",
+          "text": "jest wypowiedzią narratora komentującego wydarzenia."
+        },
+        {
+          "id": "C",
+          "text": "jest monologiem Papkina wypowiadanym na stronie."
+        },
+        {
+          "id": "D",
+          "text": "opisuje myśli Cześnika obserwującego bójkę z okna."
+        }
+      ],
+      "answer": "A",
+      "explanation": "W dramacie nie ma narratora (B) – uwagi o ruchu i wyglądzie postaci to didaskalia, wskazówki autora dla aktorów i czytelnika. Tutaj didaskalia pokazują, że „lew północy” ucieka w chwili walki, co kontrastuje z jego przechwałkami – stąd komizm. Monolog (C) to wypowiedź postaci, a nie opis jej zachowania.",
+      "difficulty": 2,
+      "tags": [
+        "didaskalia",
+        "komizm-sytuacyjny"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-046",
+      "type": "single_choice",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Które zdanie trafnie opisuje romantyczny charakter *Balladyny*?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Słowacki wiernie odtwarza historię Polski za panowania Popielów, opierając się na kronikach."
+        },
+        {
+          "id": "B",
+          "text": "Dramat przestrzega klasycznej zasady, by nie mieszać scen tragicznych z komicznymi."
+        },
+        {
+          "id": "C",
+          "text": "Słowacki splata świat baśni ze światem ludzi, sceny tragiczne z komicznymi i celowo wprowadza anachronizmy."
+        },
+        {
+          "id": "D",
+          "text": "Bohaterami są wyłącznie królowie i rycerze, a lud nie odgrywa żadnej roli."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Romantycy łamali klasyczne reguły. W *Balladynie* Goplana i jej duszki wpływają na losy ludzi, groza zbrodni sąsiaduje z komizmem Grabca, a w legendarnych czasach pojawiają się np. burmistrzowie o nazwiskach Kurier i Pismo – anachronizmy, o których Słowacki pisze w dedykacji. Nie ma tu wierności kronikom (A), a ważną rolę grają postacie z ludu: Wdowa, Alina, Grabiec (D).",
+      "difficulty": 3,
+      "tags": [
+        "dramat-romantyczny",
+        "anachronizm"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-047",
+      "type": "multiple_choice",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Które cechy komedii można wskazać w *Zemście*? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "szczęśliwe zakończenie"
+        },
+        {
+          "id": "B",
+          "text": "bohaterowie o wyrazistych, przerysowanych wadach"
+        },
+        {
+          "id": "C",
+          "text": "śmierć głównych bohaterów w finale"
+        },
+        {
+          "id": "D",
+          "text": "intryga i nieporozumienia napędzające akcję"
+        },
+        {
+          "id": "E",
+          "text": "istoty fantastyczne decydujące o losach ludzi"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Komedia ośmiesza wady (porywczość Cześnika, obłuda Rejenta, tchórzostwo Papkina), a akcję napędzają intrygi: udawany komisarz, podstępny list, tajna umowa z Podstoliną. Kończy się ślubem i zgodą. Śmierć bohaterów (C) to cecha tragedii, a istoty fantastyczne (E) występują w *Balladynie* i *Dziadach*, nie w realistycznej *Zemście*.",
+      "difficulty": 2,
+      "tags": [
+        "komedia",
+        "cechy-gatunku"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-048",
+      "type": "fill_blank",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Policz sylaby w podanych wersach i uzupełnij luki.",
+      "text": "Wers z *Dziadów cz. II* *Ciemno wszędzie, głucho wszędzie* ma {{1}} sylab. Wers z *Zemsty* *Niech się dzieje wola nieba* ma {{2}} sylab. Wiersz, w którym każdy wers ma tyle sylab, nazywamy {{3}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "8",
+            "osiem"
+          ],
+          "placeholder": "liczba"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "8",
+            "osiem"
+          ],
+          "placeholder": "liczba"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "ośmiozgłoskowcem",
+            "ośmiozgłoskowym",
+            "ośmiozgłoskowiec",
+            "wierszem ośmiozgłoskowym"
+          ],
+          "placeholder": "nazwa"
+        }
+      ],
+      "explanation": "Cie-mno-wszę-dzie-głu-cho-wszę-dzie i Niech-się-dzie-je-wo-la-nie-ba – po osiem sylab. Ośmiozgłoskowiec to krótki, śpiewny wiersz bliski pieśni ludowej: w *Dziadach* buduje rytm obrzędowego zaklęcia, a w *Zemście* nadaje dialogom tempo i ułatwia zapamiętanie powiedzonek.",
+      "difficulty": 2,
+      "tags": [
+        "budowa-wiersza",
+        "osmiozgloskowiec"
+      ],
+      "lektury": [
+        "zemsta",
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-049",
+      "type": "open_answer",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Porównaj zakończenie *Zemsty* z zakończeniem *Balladyny*. Wyjaśnij, jak każde z nich wiąże się z gatunkiem utworu.",
+      "modelAnswer": "*Zemsta* kończy się ślubem Wacława i Klary oraz pogodzeniem Cześnika z Rejentem – wszystko obraca się na dobre. Takie zakończenie jest typowe dla komedii, która ośmiesza wady, ale prowadzi do szczęśliwego rozwiązania. *Balladyna* kończy się śmiercią bohaterki rażonej piorunem po trzech wyrokach, które wydała na samą siebie. To typowe dla tragedii: bohaterka nie może uniknąć klęski i ponosi karę za swoje czyny.",
+      "rubric": [
+        {
+          "text": "Przedstawiłam oba zakończenia zgodnie z treścią (ślub i zgoda w *Zemście*; śmierć Balladyny od pioruna).",
+          "points": 1
+        },
+        {
+          "text": "Powiązałam każde zakończenie z gatunkiem (komedia – szczęśliwe rozwiązanie; tragedia – upadek i kara bohatera).",
+          "points": 1
+        }
+      ],
+      "explanation": "Zadanie porównawcze wymaga dwóch kroków: opisania faktów i ich wyjaśnienia przez pojęcie gatunku. Samo opisanie zakończeń bez nazwania cech komedii i tragedii daje tylko połowę punktów.",
+      "difficulty": 2,
+      "tags": [
+        "porownanie",
+        "komedia",
+        "tragedia"
+      ],
+      "lektury": [
+        "zemsta",
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-050",
+      "type": "flashcard",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Didaskalia – co to jest? Podaj przykład z omawianych dramatów.",
+      "back": "**Tekst poboczny dramatu** – wskazówki autora dotyczące miejsca, wyglądu, ruchu, gestów i tonu postaci; nie wypowiada ich żadna postać.\n\n> *Widmo znika.* (*Dziady cz. II*); *na stronie* – uwaga, że postać mówi do siebie lub do widzów (*Zemsta*).",
+      "difficulty": 1,
+      "tags": [
+        "didaskalia",
+        "budowa-dramatu"
+      ],
+      "lektury": [
+        "zemsta",
+        "balladyna",
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-051",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Z jakiej lektury pochodzi przytoczony fragment i w jakiej sytuacji zostały napisane te słowa?",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "Ja, Józef Papkin, syn mego ojca Jana Papkina […] robię ten testament, czyli ostatnie rozporządzenie mojego ruchomego i nieruchomego majątku. Nieruchomym rozporządzać nie mogę, bo żadnego nie mam…",
+        "source": "fragment lektury obowiązkowej"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "*Balladyna* – Grabiec, przemieniony w króla, rozdaje swoje skarby."
+        },
+        {
+          "id": "B",
+          "text": "*Zemsta* – Papkin wyrusza na pojedynek z Rejentem i na wszelki wypadek spisuje ostatnią wolę."
+        },
+        {
+          "id": "C",
+          "text": "*Dziady cz. II* – Widmo złego pana żałuje, że nie oddał majątku poddanym."
+        },
+        {
+          "id": "D",
+          "text": "*Zemsta* – Papkin jest przekonany, że Rejent otruł go winem."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Imię Papkina wskazuje na *Zemstę*. Papkin pisze testament po powrocie od Rejenta, gdy Cześnik rzuca podejrzenie, że Rejent mógł go otruć – Papkin natychmiast „czuje” truciznę. Na pojedynek z Rejentem miał iść Cześnik, a Papkin tylko zanosił wyzwanie (B). Komizm fragmentu: uroczysty testament człowieka, który nie ma żadnego majątku.",
+      "difficulty": 1,
+      "tags": [
+        "rozpoznawanie-lektury",
+        "papkin"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-052",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Kto i do kogo kieruje przytoczone słowa?",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "Ale natura zbrodnią pogwałcona\nMścić się będzie – idź do chaty.",
+        "source": "Juliusz Słowacki, Balladyna"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Goplana do Balladyny, tuż po zabójstwie Aliny"
+        },
+        {
+          "id": "B",
+          "text": "Pustelnik do Kirkora, przed jego wyprawą do Gniezna"
+        },
+        {
+          "id": "C",
+          "text": "Kanclerz do Balladyny w czasie sądu"
+        },
+        {
+          "id": "D",
+          "text": "Wdowa do Balladyny w czasie uczty"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Goplana znajduje w lesie ciało Aliny, oddaje Balladynie dzbanek siostry i mówi, że nie zdradzi tajemnicy, ale natura się zemści – „Lękaj się drzewa! / Lękaj się kwiatu!”. Polecenie „idź do chaty” pasuje tylko do tego momentu, gdy Balladyna wraca z lasu do domu Wdowy, gdzie czeka Kirkor.",
+      "difficulty": 2,
+      "tags": [
+        "rozpoznawanie-fragmentu",
+        "goplana"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-053",
+      "type": "matching",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przyporządkuj każdemu cytatowi postać, która wypowiada te słowa. Dwie postacie nie pasują do żadnego cytatu.",
+      "leftTitle": "Cytat",
+      "rightTitle": "Postać",
+      "left": [
+        {
+          "id": "1",
+          "text": "„Nie znałeś litości, panie!”"
+        },
+        {
+          "id": "2",
+          "text": "„Ja z nim w zgodzie? – Mocium panie, / Wprzódy słońce w miejscu stanie!”"
+        },
+        {
+          "id": "3",
+          "text": "„Tyś siostrę zabiła!”"
+        },
+        {
+          "id": "4",
+          "text": "„Ach, mamo, dla twoich dziatek / Zamknięta do nieba droga!”"
+        },
+        {
+          "id": "5",
+          "text": "„Co los spuści, przyjąć trzeba: / Niech się dzieje wola nieba”."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "Aniołek (Józio) – *Dziady cz. II*"
+        },
+        {
+          "id": "B",
+          "text": "Rejent – *Zemsta*"
+        },
+        {
+          "id": "C",
+          "text": "Kruk – *Dziady cz. II*"
+        },
+        {
+          "id": "D",
+          "text": "Pustelnik – *Balladyna*"
+        },
+        {
+          "id": "E",
+          "text": "Cześnik – *Zemsta*"
+        },
+        {
+          "id": "F",
+          "text": "Kanclerz – *Balladyna*"
+        },
+        {
+          "id": "G",
+          "text": "Guślarz – *Dziady cz. II*"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "D",
+        "4": "A",
+        "5": "B"
+      },
+      "explanation": "Oskarżenie „Nie znałeś litości, panie!” kończy opowieść Kruka (powtarza je też Sowa). „Mocium panie” zdradza Cześnika, który odrzuca pomysł zgody z Rejentem. Pustelnik odkrywa zbrodnię Balladyny, badając jej serce. Józio zwraca się do matki obecnej w kaplicy. Pozorna pokora i „wola nieba” to stały rys Rejenta – tak odpowiada synowi, który prosi o zgodę na ślub z Klarą.",
+      "difficulty": 2,
+      "tags": [
+        "cytaty",
+        "rozpoznawanie-postaci"
+      ],
+      "lektury": [
+        "zemsta",
+        "balladyna",
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-054",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Z którą lekturą wiąże się opisany plakat teatralny?",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Plakat teatralny – opis",
+        "text": "Tło plakatu jest prawie czarne. W środku widać wnętrze drewnianej kaplicy oświetlone tylko kilkoma płomykami. Na dole stoi gromada wieśniaków w lnianych koszulach i chustach; ich twarze są zwrócone w górę. Pod sklepieniem unoszą się dwie małe, jasne postacie dzieci ze skrzydełkami. W okienku z boku majaczy wychudzona, blada twarz, wokół której krążą czarne ptaki – sowy i kruki. Nad sceną biały, nierówny napis: CIEMNO WSZĘDZIE."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "*Balladyna*"
+        },
+        {
+          "id": "B",
+          "text": "*Opowieść wigilijna*"
+        },
+        {
+          "id": "C",
+          "text": "*Dziady cz. II*"
+        },
+        {
+          "id": "D",
+          "text": "*Zemsta*"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Wszystkie elementy pochodzą z *Dziadów cz. II*: obrzęd w ciemnej kaplicy, wieśniacy, dwoje dzieci-aniołków (Józio i Rózia), Widmo złego pana w oknie otoczone nocnymi ptakami i słowa refrenu chóru. *Opowieść wigilijna* też przedstawia duchy (B), ale odwiedzają one Scrooge’a w jego domu, bez chóru wieśniaków i ptaków-mścicieli.",
+      "difficulty": 2,
+      "tags": [
+        "tekst-kultury",
+        "plakat",
+        "przeklad-intersemiotyczny"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-055",
+      "type": "open_answer",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Rozpoznaj lekturę obowiązkową, do której nawiązuje opisana ilustracja. Wyjaśnij, z jakimi wydarzeniami z utworu wiążą się dwa wybrane elementy ilustracji.",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Ilustracja – opis",
+        "text": "Leśna polana o świcie, niebo czerwone. Na pierwszym planie młoda dziewczyna w wiejskiej spódnicy trzyma na głowie gliniany dzbanek, z którego wysypują się ciemnoczerwone owoce. W opuszczonej ręce błyszczy nóż. Na jej czole widać czerwony ślad. Za nią rośnie samotna wierzba płacząca o zwieszonych gałęziach. W tle, między krzewami, leży na trawie druga dziewczyna w białej sukience."
+      },
+      "modelAnswer": "Ilustracja nawiązuje do *Balladyny* Juliusza Słowackiego. Dzbanek z malinami wiąże się z próbą wymyśloną przez Wdowę: Kirkor miał poślubić tę z córek, która pierwsza przyniesie pełny dzbanek malin. Nóż i leżąca dziewczyna przedstawiają zabójstwo Aliny, którą Balladyna zabiła, żeby zabrać jej dzbanek i zostać żoną Kirkora. Czerwony ślad na czole to krwawa plama, której Balladyna nie mogła potem zmyć.",
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury (*Balladyna*) – można też dodać autora.",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam związek dwóch elementów ilustracji z konkretnymi wydarzeniami utworu (np. dzbanek – próba malin; nóż i leżąca dziewczyna – zabójstwo Aliny; plama – znak zbrodni; wierzba – Grabiec zamieniony w wierzbę, świadek zbrodni).",
+          "points": 1
+        }
+      ],
+      "explanation": "Przy tekstach kultury nie wystarczy wymienić elementów obrazu – trzeba je połączyć z konkretną sceną lektury. Wierzba to dodatkowy trop: w tę wierzbę Goplana zamieniła Grabca, a spod niej, w chwili zabójstwa, rozlega się okrzyk „Jezus Maryja…”.",
+      "difficulty": 2,
+      "tags": [
+        "tekst-kultury",
+        "ilustracja",
+        "przeklad-intersemiotyczny"
+      ],
+      "lektury": [
+        "balladyna"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 9"
+    },
+    {
+      "id": "lektury-dramat-056",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Rozpoznaj scenę na podstawie opisu.\n\nBohater dyktuje list miłosny, który ma udawać list młodej panny do ukochanego. Pisarz z wysiłkiem stawia litery, a w tekście co chwilę pojawia się powiedzonko dyktującego. Rozgniewany autor podarty list zastępuje ustnym zaproszeniem przez służącą. Jest to scena z",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Zemsty* – Rejent dyktuje mularzom skargę."
+        },
+        {
+          "id": "B",
+          "text": "*Zemsty* – Cześnik dyktuje Dyndalskiemu list do Wacława w imieniu Klary."
+        },
+        {
+          "id": "C",
+          "text": "*Balladyny* – Kirkor dyktuje Gralonowi list do żony."
+        },
+        {
+          "id": "D",
+          "text": "*Dziadów cz. II* – Guślarz dyktuje Starcowi zaklęcie."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cześnik chce zwabić Wacława listem „od Klary”, ale Dyndalski zapisuje także jego *mocium panie*, więc Cześnik drze kartkę i posyła do Wacława Rózię z ustną prośbą. Rejent rzeczywiście dyktuje skargę (A), ale to urzędowy akt, a nie list miłosny, i pisze go sam. Kirkor nie wysyła listu, lecz zapieczętowaną skrzynię (C).",
+      "difficulty": 1,
+      "tags": [
+        "rozpoznawanie-sceny",
+        "komizm-sytuacyjny"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-057",
+      "type": "true_false",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przeczytaj cytat. Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "Nie wiem, czy jestem z tego, czy z tamtego świata:\nGdzie się przybliżam, zaraz wiatr oddali,\nPędzi w górę, w dół, z ukosa […].",
+        "source": "Adam Mickiewicz, Dziady, część II"
+      },
+      "statements": [
+        {
+          "text": "Słowa te wypowiada duch należący do duchów pośrednich.",
+          "answer": true
+        },
+        {
+          "text": "Postać skarży się w nich na głód i pragnienie, których nie może zaspokoić.",
+          "answer": false
+        },
+        {
+          "text": "Zawieszenie „między światami” jest karą za życie z dala od ludzi i ich uczuć.",
+          "answer": true
+        }
+      ],
+      "explanation": "To słowa pasterki Zosi – ducha pośredniego, który wyznaje: „Żyłam na świecie; lecz, ach! nie dla świata!”. Nie może ani wznieść się do nieba, ani dotknąć ziemi, bo za życia nikogo nie pokochała i uciekała od uczuć. Głód i pragnienie to kara Widma złego pana, nie Zosi.",
+      "difficulty": 3,
+      "tags": [
+        "rozpoznawanie-fragmentu",
+        "duchy-posrednie"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-058",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Czy zemsta może przynieść coś dobrego? Zajmij stanowisko i uzasadnij je, odwołując się do znajomości całej *Zemsty* Aleksandra Fredry.",
+      "modelAnswer": "Uważam, że zemsta może przynieść dobro, ale zwykle wbrew zamiarom mściciela. W *Zemście* Cześnik chce upokorzyć Rejenta, który odebrał mu narzeczoną, więc zmusza Wacława do natychmiastowego ślubu z Klarą. Skutek jest odwrotny od zamierzonego: zakochani zostają małżeństwem, a skłóceni sąsiedzi się godzą. Dobro nie wynika jednak z samej zemsty, tylko z miłości młodych, która okazuje się silniejsza od nienawiści.",
+      "rubric": [
+        {
+          "text": "Zajęłam jasne stanowisko (tak / nie / tylko wbrew intencjom mściciela).",
+          "points": 1
+        },
+        {
+          "text": "Uzasadniłam je konkretną sytuacją z *Zemsty* (np. wymuszony ślub Wacława i Klary, zgoda w finale) i pokazałam jej związek ze stanowiskiem.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Stanowisko przeciwne: zemsta nie przynosi dobra – w *Zemście* szczęśliwe zakończenie jest dziełem przypadku i miłości młodych, a sama zemsta Cześnika (siłą wymuszony ślub, groźba więzienia) była krzywdząca i mogła skończyć się źle."
+      ],
+      "explanation": "CKE ocenia nie stanowisko, ale jego uzasadnienie wiedzą o całym utworze. Odpowiedź bez konkretnej sytuacji („bo tak było w lekturze”) albo ze streszczeniem bez związku ze stanowiskiem nie spełnia kryterium. W 2026 r. ten typ zadania rozwiązało tylko 44% zdających.",
+      "difficulty": 2,
+      "tags": [
+        "stanowisko-i-uzasadnienie",
+        "znajomosc-calosci"
+      ],
+      "lektury": [
+        "zemsta"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 10.2"
+    },
+    {
+      "id": "lektury-dramat-059",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Podaj tytuł jednej lektury obowiązkowej spośród *Zemsty*, *Balladyny* i *Dziadów cz. II* oraz imię bohatera, który kierował się zasadą „cel uświęca środki”. Przedstaw sytuację, w której ta postawa się ujawniła.",
+      "modelAnswer": "Juliusz Słowacki, *Balladyna*. Bohaterka dąży do bogactwa i władzy za wszelką cenę. Gdy okazuje się, że żoną Kirkora zostanie ta z sióstr, która pierwsza przyniesie dzbanek malin, Balladyna zabija Alinę i zabiera jej dzbanek. Później, by zdobyć koronę, zabija śpiącego Grabca, a na koniec otruwa Kostryna, swojego wspólnika.",
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury i imię bohatera, który pasuje do zasady.",
+          "points": 1
+        },
+        {
+          "text": "Przedstawiłam konkretną sytuację, w której bohater dla osiągnięcia celu użył niegodziwych środków.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Zemsta* – Rejent Milczek: by wygrać spór z Cześnikiem, nakłania mularzy do fałszywej skargi i dopisuje im obrażenia, żony i dzieci.",
+        "*Zemsta* – Cześnik: by zemścić się na Rejencie, zwabia Wacława podstępem i grozi mu więzieniem, jeśli nie poślubi Klary."
+      ],
+      "explanation": "W tym typie zadania (lektura + bohater + sytuacja) punkt za sytuację przyznaje się tylko wtedy, gdy jest ona konkretna i rzeczywiście ilustruje zasadę. Przykład „Balladyna była zła” nie wystarcza – trzeba pokazać cel i środek, który go „uświęcał”.",
+      "difficulty": 3,
+      "tags": [
+        "bohater-i-sytuacja",
+        "cel-uswieca-srodki"
+      ],
+      "lektury": [
+        "balladyna",
+        "zemsta"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 15"
+    },
+    {
+      "id": "lektury-dramat-060",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Teza: *Zło wyrządzone innym wraca do sprawcy.* Napisz akapit argumentacyjny: sformułuj argument, podaj przykład z *Dziadów cz. II* i zakończ wnioskiem cząstkowym.",
+      "modelAnswer": "Kto krzywdzi innych, w końcu sam doświadcza podobnej krzywdy. Przekonuje o tym los Widma złego pana z *Dziadów cz. II* Adama Mickiewicza. Za życia dziedzic kazał zbić głodnego chłopa za kilka jabłek i wypędzić na mróz kobietę z dzieckiem, która prosiła o pomoc. Po śmierci sam cierpi głód i pragnienie, a jego dawni poddani, zamienieni w nocne ptaki, wyrywają mu każdy kęs jedzenia. Jak mówi chór, „kto nie był ni razu człowiekiem, / Temu człowiek nic nie pomoże”. Okrucieństwo pana obróciło się więc przeciw niemu samemu.",
+      "rubric": [
+        {
+          "text": "Sformułowałam argument – ogólne zdanie wspierające tezę, a nie streszczenie.",
+          "points": 1
+        },
+        {
+          "text": "Podałam przykład z *Dziadów cz. II* z konkretną sytuacją (krzywdy wyrządzone Krukowi lub Sowie i kara pana).",
+          "points": 1
+        },
+        {
+          "text": "Zakończyłam wnioskiem cząstkowym, który łączy przykład z tezą.",
+          "points": 1
+        }
+      ],
+      "explanation": "Typowy błąd w wypracowaniach to mylenie argumentu z przykładem: argument jest uogólnieniem (prawdą o świecie), a przykład – dowodem z lektury. Wniosek cząstkowy zamyka akapit i pokazuje, że przykład rzeczywiście potwierdza tezę.",
+      "difficulty": 2,
+      "tags": [
+        "argument-przyklad-wniosek",
+        "akapit"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-061",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Teza: *Władza zdobyta zbrodnią nie daje szczęścia.* Napisz akapit argumentacyjny z przykładem z *Balladyny* (argument – przykład – wniosek cząstkowy).",
+      "modelAnswer": "Władza zdobyta zbrodnią staje się źródłem nieustannego lęku, a nie radości. Dowodzi tego historia Balladyny z tragedii Juliusza Słowackiego. Aby zostać panią zamku, a potem królową, bohaterka zabija siostrę, Grabca, przyczynia się do śmierci Pustelnika i Kirkora, wreszcie otruwa Kostryna. Nie zaznaje jednak spokoju: nie może spać, boi się każdego świadka, a na uczcie widzi ducha Aliny. Gdy wreszcie zasiada na tronie, w dniu triumfu sama wydaje na siebie wyroki śmierci i ginie od pioruna. Korona nie dała jej więc szczęścia, tylko samotność, strach i karę.",
+      "rubric": [
+        {
+          "text": "Sformułowałam argument wspierający tezę (np. zbrodnia rodzi lęk, samotność, kolejne zbrodnie).",
+          "points": 1
+        },
+        {
+          "text": "Podałam przykład z *Balladyny* z konkretnymi sytuacjami (zbrodnie prowadzące do władzy i ich skutki dla bohaterki).",
+          "points": 1
+        },
+        {
+          "text": "Zakończyłam wnioskiem cząstkowym, który wyraźnie odnosi przykład do tezy.",
+          "points": 1
+        }
+      ],
+      "explanation": "Najczęstszy błąd: streszczenie wszystkich zbrodni bez pokazania, że władza nie dała bohaterce szczęścia. Teza dotyczy skutków władzy, więc przykład musi zawierać nie tylko drogę do tronu, ale też to, co bohaterka przeżywa po zbrodniach.",
+      "difficulty": 3,
+      "tags": [
+        "argument-przyklad-wniosek",
+        "wladza"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-062",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Podaj tytuł lektury obowiązkowej i imiona bohaterów, których historia pokazuje, że miłość może pokonać przeszkody. Przedstaw sytuację, która to potwierdza.",
+      "modelAnswer": "Aleksander Fredro, *Zemsta* – Wacław i Klara. Ich opiekunowie, Rejent i Cześnik, są śmiertelnymi wrogami, a Rejent chce ożenić syna z bogatą Podstoliną. Wacław się nie poddaje: udaje komisarza Rejenta, by zostać w zamku Cześnika blisko Klary, i odmawia ojcu ślubu z wdową. Ostatecznie zakochani pobierają się, a ich małżeństwo godzi skłócone rodziny.",
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury i imiona bohaterów pasujących do tezy.",
+          "points": 1
+        },
+        {
+          "text": "Przedstawiłam konkretną sytuację, w której miłość pokonuje przeszkodę (np. podstęp Wacława, sprzeciw wobec ojca, ślub mimo sporu rodzin).",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Kontrprzykład z *Dziadów cz. II*: pasterka Zosia, która odrzucała miłość, po śmierci cierpi samotność – pokazuje, że bez miłości człowiek „nie dotknie ziemi” ani nieba (wtedy trzeba wyraźnie zaznaczyć, że to przykład odwrotny)."
+      ],
+      "explanation": "W wypracowaniu o miłości *Zemsta* jest dobrym przykładem, bo przeszkoda jest wyraźna (spór rodzin, plany ojca), a miłość wygrywa. Wybierając kontrprzykład, trzeba to zaznaczyć słowami, inaczej egzaminator uzna przykład za niefunkcjonalny.",
+      "difficulty": 2,
+      "tags": [
+        "bohater-i-sytuacja",
+        "milosc"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    },
+    {
+      "id": "lektury-dramat-063",
+      "type": "single_choice",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Uczeń pisze rozprawkę na temat *Warto pomagać innym*. Który przykład z omawianych dramatów najlepiej (funkcjonalnie) wesprze jego tezę?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Papkin pomaga Wacławowi zostać w zamku Cześnika."
+        },
+        {
+          "id": "B",
+          "text": "Goplana pomaga Grabcowi zostać królem."
+        },
+        {
+          "id": "C",
+          "text": "Cześnik pomaga Klarze szybko wyjść za mąż."
+        },
+        {
+          "id": "D",
+          "text": "Widmo złego pana, które za życia odmawiało pomocy głodnym i ubogim, po śmierci samo nie może jej otrzymać."
+        }
+      ],
+      "answer": "D",
+      "explanation": "To przykład odwrotny, ale bardzo silny: pokazuje skutki braku pomocy i prowadzi do wniosku zgodnego z tezą („kto nie był ni razu człowiekiem, temu człowiek nic nie pomoże”). Pozostałe przykłady pasują tylko „po słowie-kluczu”: Papkin pomaga za złoto (A), czary Goplany przynoszą Grabcowi śmieszność i śmierć (B), a Cześnik żeni Klarę z zemsty, nie z życzliwości (C).",
+      "difficulty": 3,
+      "tags": [
+        "dobor-przykladu",
+        "kontrprzyklad"
+      ],
+      "lektury": [
+        "zemsta",
+        "balladyna",
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-064",
+      "type": "single_choice",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Której tezy **nie** da się poprzeć przykładem z *Dziadów cz. II*?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Człowiek powinien okazywać litość słabszym."
+        },
+        {
+          "id": "B",
+          "text": "Odwaga w walce o ojczyznę zasługuje na pamięć potomnych."
+        },
+        {
+          "id": "C",
+          "text": "Kto unika uczuć, skazuje się na samotność."
+        },
+        {
+          "id": "D",
+          "text": "Cierpienie jest potrzebną częścią ludzkiego życia."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tezę A potwierdza los Widma złego pana, tezę C – pasterka Zosia, tezę D – Józio i Rózia, którzy nie mogą wejść do nieba bez goryczy. W *Dziadach cz. II* nie ma motywu walki o ojczyznę – do takiego tematu lepiej wybrać np. *Kamienie na szaniec* albo *Redutę Ordona*.",
+      "difficulty": 2,
+      "tags": [
+        "dobor-lektury-do-tezy"
+      ],
+      "lektury": [
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-065",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Uczeń w rozprawce na temat *Jedna zbrodnia pociąga za sobą następne* napisał: *Przykładem jest Balladyna, która była zła.* Wyjaśnij, dlaczego to zdanie nie jest funkcjonalnym przykładem, i zredaguj poprawiony przykład (2–3 zdania).",
+      "modelAnswer": "To zdanie nie jest funkcjonalnym przykładem, bo zawiera tylko imię bohaterki i ogólną ocenę, a nie konkretną sytuację, i nie pokazuje związku z tezą. Poprawiony przykład: Balladyna zabija siostrę, by poślubić Kirkora, a potem musi ukrywać tę zbrodnię. Dlatego razem z Kostrynem zabija Gralona, który mógłby trafić na ślad prawdy, i każe zgładzić Pustelnika, który zna jej tajemnicę. Pierwsza zbrodnia wymusza więc kolejne.",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam, czego brakuje w zdaniu ucznia (konkretnej sytuacji z lektury i związku z tezą; sama ocena „była zła” niczego nie dowodzi).",
+          "points": 1
+        },
+        {
+          "text": "Zredagowałam przykład z konkretnymi zdarzeniami, w którym widać, że jedna zbrodnia wymusza następną.",
+          "points": 1
+        }
+      ],
+      "explanation": "Według kryteriów CKE samo przywołanie imienia bohatera nie jest funkcjonalnym wykorzystaniem utworu. Przykład musi zawierać sytuację, a jej opis – element, który dowodzi tezy (tu: związek przyczynowy między kolejnymi zbrodniami).",
+      "difficulty": 2,
+      "tags": [
+        "funkcjonalny-przyklad",
+        "poprawianie-tekstu"
+      ],
+      "lektury": [
+        "balladyna"
+      ]
+    },
+    {
+      "id": "lektury-dramat-066",
+      "type": "multiple_choice",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Teza: *Pozory mylą – nie należy oceniać ludzi po tym, jak się przedstawiają.* Które przykłady wspierają tę tezę? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Papkin przedstawia się jako „lew północy” i sławny rotmistrz, a w chwili zagrożenia chowa się za róg domu."
+        },
+        {
+          "id": "B",
+          "text": "Rejent mówi pokornie i powołuje się na wolę nieba, a działa podstępnie i bezwzględnie."
+        },
+        {
+          "id": "C",
+          "text": "Kirkor jest szlachetnym rycerzem i do końca postępuje szlachetnie."
+        },
+        {
+          "id": "D",
+          "text": "Balladyna zapewnia Kirkora, że nigdy nie wyrzekłaby się matki, a potem wypiera się jej na uczcie."
+        },
+        {
+          "id": "E",
+          "text": "Józio i Rózia wyglądają jak aniołki i rzeczywiście nie zrobili za życia nic złego."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Teza mówi o rozbieżności między wizerunkiem a prawdą. Tę rozbieżność widać u Papkina (przechwałki i tchórzostwo), Rejenta (pobożne słowa i intrygi) i Balladyny (w akcie I mówi, że byłaby „poczwarą”, gdyby się matki wyrzekła – a potem dokładnie to robi). Kirkor i dzieci z *Dziadów* (C, E) są tacy, jacy się wydają, więc nie potwierdzają tej tezy.",
+      "difficulty": 3,
+      "tags": [
+        "dobor-przykladu",
+        "pozory"
+      ],
+      "lektury": [
+        "zemsta",
+        "balladyna",
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "lektury-dramat-067",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Napisz fragment przemówienia (5–7 zdań) skierowanego do rówieśników, w którym przekonasz ich, że *warto szukać porozumienia zamiast podsycać konflikt*. Odwołaj się do *Zemsty* i użyj co najmniej jednego środka retorycznego (np. pytania retorycznego, apostrofy, powtórzenia).",
+      "modelAnswer": "Drodzy Koledzy i Koleżanki! Czy naprawdę warto latami toczyć wojnę o drobiazg? Przypomnijcie sobie Cześnika i Rejenta z *Zemsty* Aleksandra Fredry. Sąsiedzi kłócili się o naprawę muru: Cześnik wyzywał Rejenta na pojedynek, a Rejent pisał na niego skargi i odebrał mu narzeczoną. Nikt na tym nie zyskał – zyskali dopiero wtedy, gdy Cześnik podał Rejentowi rękę i powiedział: „Mocium panie, z nami zgoda”. Zgoda dała im spokój, a ich dzieciom – szczęście. Dlatego apeluję: zanim podniesiecie głos, podajcie rękę!",
+      "rubric": [
+        {
+          "text": "Zachowałam formę przemówienia: zwrot do słuchaczy i co najmniej jeden środek retoryczny.",
+          "points": 1
+        },
+        {
+          "text": "Odwołałam się do konkretnej sytuacji z *Zemsty* (spór o mur, wyzwanie, skargi, zgoda w finale) zgodnie z treścią utworu.",
+          "points": 1
+        },
+        {
+          "text": "Powiązałam przykład z tezą i zakończyłam wnioskiem lub apelem.",
+          "points": 1
+        }
+      ],
+      "minWords": 60,
+      "explanation": "W przemówieniu liczą się nie tylko argumenty, ale i kontakt ze słuchaczami: zwroty do adresatów, pytania retoryczne, apel. Przykład z lektury musi być rzeczowo poprawny – nie przypisuj na przykład pojedynku, który w *Zemście* się nie odbył.",
+      "difficulty": 3,
+      "tags": [
+        "przemowienie",
+        "srodki-retoryczne",
+        "konflikt-i-zgoda"
+      ],
+      "lektury": [
+        "zemsta"
+      ]
+    }
+  ],
+  "lektury": [
+    {
+      "id": "zemsta",
+      "title": "Zemsta",
+      "author": "Aleksander Fredro",
+      "status": "obowiazkowa-calosc",
+      "rodzaj": "dramat",
+      "gatunek": "komedia (komedia charakterów i intrygi, pisana wierszem)",
+      "kontekst": "Aleksander Fredro napisał *Zemstę* w 1833 r. Inspiracją był autentyczny spór dwóch szlachciców o zamek w Odrzykoniu, który poznał z dawnych dokumentów związanych z majątkiem żony. Komedia z humorem, ale i krytycznie pokazuje obyczaje dawnej szlachty: porywczość, pieniactwo, przywiązanie do honoru i do majątku.",
+      "czasAkcji": "Koniec XVIII wieku (Cześnik wspomina walki z czasów konfederacji barskiej); wszystkie wydarzenia rozgrywają się w ciągu jednego dnia.",
+      "miejsceAkcji": "Stary zamek na wsi, podzielony między dwóch sąsiadów – Cześnika i Rejenta: komnaty Cześnika, ogród z murem granicznym, pokój Rejenta.",
+      "bohaterowie": [
+        {
+          "name": "Cześnik Maciej Raptusiewicz",
+          "description": "Stary, porywczy szlachcic, opiekun Klary; wybuchowy i zawzięty, ale prostolinijny i przywiązany do szlacheckiego honoru. Jego powiedzonko to *mocium panie*."
+        },
+        {
+          "name": "Rejent Milczek",
+          "description": "Sąsiad i wróg Cześnika; mówi cicho i pokornie, powołuje się na wolę nieba, a w rzeczywistości jest obłudny, wyrachowany i konsekwentny w intrygach."
+        },
+        {
+          "name": "Wacław Milczek",
+          "description": "Syn Rejenta, zakochany w Klarze; sprytny i odważny, potrafi podstępem dostać się do zamku Cześnika. W przeszłości zwodził Podstolinę jako rzekomy książę Radosław."
+        },
+        {
+          "name": "Klara Raptusiewiczówna",
+          "description": "Synowica (bratanica) Cześnika, starościanka; inteligentna, dowcipna i rozsądna, kocha Wacława i z ironią traktuje zaloty Papkina."
+        },
+        {
+          "name": "Podstolina (Hanna)",
+          "description": "Trzykrotna wdowa, krewna Klary; wyrachowana, wybiera tego kandydata na męża, który daje jej większe korzyści."
+        },
+        {
+          "name": "Józef Papkin",
+          "description": "Zubożały szlachcic zależny od Cześnika, który grozi mu zamknięciem za „dawne sprawki”; samochwała i tchórz, który przedstawia się jako „lew północy”, a w razie niebezpieczeństwa się chowa. Główne źródło komizmu."
+        },
+        {
+          "name": "Dyndalski",
+          "description": "Stary marszałek (zarządca dworu) Cześnika; wierny, poczciwy i pedantyczny, ma własne poczucie przyzwoitości (protestuje przeciw pisaniu listu w imieniu Klary)."
+        }
+      ],
+      "planWydarzen": [
+        "Cześnik postanawia ożenić się z bogatą Podstoliną i prosi Papkina, aby w jego imieniu zjednał mu wdowę.",
+        "Rejent każe naprawiać mur graniczny, a ludzie Cześnika przepędzają mularzy; sąsiedzi kłócą się z okien.",
+        "Wacław, który potajemnie spotyka się z Klarą, daje się „pojmać” Papkinowi jako rzekomy komisarz Rejenta i przekupuje go, by zostać w zamku.",
+        "Wacław rozpoznaje w Podstolinie Annę, której dawniej – jako książę Radosław – obiecywał miłość.",
+        "Klara obiecuje rękę Papkinowi pod warunkiem, że będzie milczał pół roku, pościł o chlebie i wodzie oraz przywiezie żywego krokodyla.",
+        "Cześnik ogłasza zaręczyny z Podstoliną i wysyła Papkina do Rejenta z wyzwaniem na pojedynek.",
+        "Rejent spisuje skargę mularzy na Cześnika, przekręcając ich słowa, a potem nakazuje synowi poślubić Podstolinę.",
+        "Podstolina podpisuje u Rejenta intercyzę, według której strona zrywająca umowę zapłaci sto tysięcy; Papkin zostaje wyrzucony z domu Rejenta.",
+        "Papkin przynosi Cześnikowi list o zdradzie Podstoliny, a potem, przekonany, że Rejent go otruł, pisze testament.",
+        "Cześnik próbuje podyktować Dyndalskiemu list do Wacława w imieniu Klary, a w końcu wysyła po niego służącą Rózię.",
+        "Cześnik chwyta Wacława i stawia mu warunek: więzienie albo natychmiastowy ślub z Klarą.",
+        "Rejent przychodzi do zamku Cześnika w chwili, gdy w kaplicy odbywa się ślub Wacława i Klary.",
+        "Podstolina wyjawia, że majątek, którym rozporządzała, należy się Klarze, a Klara bierze na siebie zapłatę stu tysięcy.",
+        "Rejent błogosławi młodych, a Cześnik podaje mu rękę na zgodę."
+      ],
+      "problematyka": [
+        "Spór sąsiedzki o mur graniczny jako obraz szlacheckiej porywczości, uporu i pieniactwa.",
+        "Zemsta, która – wbrew zamiarom mściciela – prowadzi do szczęścia młodych i zgody (sens motta komedii).",
+        "Miłość młodych silniejsza niż wrogość starszego pokolenia.",
+        "Małżeństwo z miłości przeciwstawione małżeństwu dla majątku (Cześnik, Podstolina, Rejent).",
+        "Krytyka ludzkich wad: obłudy, samochwalstwa, tchórzostwa, wyrachowania."
+      ],
+      "motifs": [
+        {
+          "motif": "konflikt-i-zgoda",
+          "argument": "Konflikt podsycany uporem i dumą nie przynosi zwycięstwa żadnej ze stron – kończy go dopiero gotowość do pojednania.",
+          "example": "Cześnik i Rejent kłócą się o naprawę muru granicznego, wysyłają sobie wyzwania i piszą skargi. Dopiero ślub Wacława z Klarą sprawia, że Cześnik podaje Rejentowi rękę ze słowami: „Mocium panie, z nami zgoda”."
+        },
+        {
+          "motif": "milosc",
+          "argument": "Prawdziwa miłość potrafi pokonać przeszkody, nawet wrogość rodzin.",
+          "example": "Wacław i Klara spotykają się potajemnie w altanie mimo sporu ich opiekunów. Wacław udaje komisarza Rejenta, byle zostać blisko Klary, i odmawia ślubu z Podstoliną, choć nakazuje mu to ojciec."
+        },
+        {
+          "motif": "chciwosc-i-egoizm",
+          "argument": "Kto w ważnych decyzjach kieruje się tylko korzyścią, łatwo sam zostaje oszukany.",
+          "example": "Podstolina porzuca Cześnika dla korzystniejszego układu z Rejentem, a Rejent chce ożenić syna z bogatą wdową. Na końcu okazuje się, że majątek Podstoliny należy się Klarze – wyrachowanie nie przynosi nikomu zysku."
+        },
+        {
+          "motif": "tradycja-i-obyczaj",
+          "argument": "Szacunek dla tradycyjnych zasad potrafi powstrzymać nawet wielki gniew.",
+          "example": "Gdy Rejent wchodzi do zamku Cześnika, ten chwyta za szablę, ale się powstrzymuje: gość w jego domu jest nietykalny („Wszak gdy wstąpił w progi moje, / Włos mu z głowy spaść nie może”). Szlachecki obyczaj gościnności otwiera drogę do zgody."
+        },
+        {
+          "motif": "rodzina",
+          "argument": "Posłuszeństwo wobec rodziców nie może oznaczać rezygnacji z własnego szczęścia.",
+          "example": "Rejent zapowiada synowi, że ma poślubić Podstolinę, i zabrania mu myśleć o Klarze. Wacław sprzeciwia się ojcu, a na końcu prosi go o przebaczenie i błogosławieństwo dla małżeństwa z ukochaną."
+        }
+      ],
+      "cytaty": [
+        {
+          "text": "„Niech się dzieje wola nieba, / Z nią się zawsze zgadzać trzeba”.",
+          "comment": "Powiedzonko Rejenta. Pozorna pokora i pobożność maskują jego upór i intrygi – to klucz do obłudy tej postaci."
+        },
+        {
+          "text": "„Jestem Papkin – lew północy, / Rotmistrz sławny i kawaler”.",
+          "comment": "Papkin przechwala się przed Rejentem, ale wystarczy groźba wyrzucenia przez okno, by stracił animusz. Komizm postaci: kontrast słów i czynów."
+        },
+        {
+          "text": "„Ja z nim w zgodzie? – Mocium panie, / Wprzódy słońce w miejscu stanie!”",
+          "comment": "Cześnik o Rejencie. Przesadne zapewnienie brzmi komicznie, bo na końcu komedii zgoda jednak nastaje."
+        },
+        {
+          "text": "„Wszak gdy wstąpił w progi moje, / Włos mu z głowy spaść nie może”.",
+          "comment": "Cześnik powstrzymuje gniew, bo szanuje obyczaj gościnności. Dobry przykład do tematu o honorze i tradycji."
+        },
+        {
+          "text": "„Mocium panie, z nami zgoda”.",
+          "comment": "Ostatnie słowa Cześnika do Rejenta; finał komedii pokazuje, że spór mógł się skończyć pojednaniem."
+        }
+      ],
+      "pulapki": [
+        "Klara jest synowicą (bratanicą) Cześnika, a nie jego córką; Wacław jest synem Rejenta.",
+        "Papkin wcale nie został otruty – Rejent poczęstował go zwykłym (kiepskim) winem, a Papkin uwierzył w truciznę po słowach Cześnika.",
+        "Pojedynek Cześnika z Rejentem się nie odbywa.",
+        "Powiedzonko *mocium panie* należy do Cześnika, a *Niech się dzieje wola nieba* – do Rejenta.",
+        "Podstolina nie wychodzi za mąż ani za Cześnika, ani za Wacława."
+      ]
+    },
+    {
+      "id": "balladyna",
+      "title": "Balladyna",
+      "author": "Juliusz Słowacki",
+      "status": "obowiazkowa-calosc",
+      "rodzaj": "dramat",
+      "gatunek": "tragedia (dramat romantyczny)",
+      "kontekst": "Juliusz Słowacki napisał *Balladynę* w 1834 r. w Genewie, a wydał w 1839 r. w Paryżu z dedykacją dla Zygmunta Krasińskiego, autora *Irydiona*. To dramat romantyczny: łączy baśniową fantastykę i ludowość z „bajecznymi” dziejami Polski, tragizm z komizmem i świadomie stosuje anachronizmy.",
+      "czasAkcji": "Czasy legendarne („za czasów bajecznych”), gdy o tron walczą Popielowie; akcja trwa kilka dni.",
+      "miejsceAkcji": "Okolice jeziora Gopła: las, chata Wdowy, cela Pustelnika, zamek Kirkora; w ostatnim akcie pole bitwy pod Gnieznem i sala tronowa.",
+      "bohaterowie": [
+        {
+          "name": "Balladyna",
+          "description": "Starsza córka Wdowy; ambitna, bezwzględna i chciwa władzy. Pierwsza zbrodnia – zabójstwo siostry – pociąga kolejne, aż do zdobycia korony."
+        },
+        {
+          "name": "Alina",
+          "description": "Młodsza siostra Balladyny; łagodna, pracowita i niewinna. Ginie z ręki siostry, bo pierwsza nazbierała malin."
+        },
+        {
+          "name": "Wdowa (Matka)",
+          "description": "Uboga matka Balladyny i Aliny; kocha córki bezwarunkowo. Wypędzona przez Balladynę, nawet na torturach nie wyjawia jej imienia."
+        },
+        {
+          "name": "Kirkor",
+          "description": "Szlachetny, idealistyczny rycerz; za radą Pustelnika szuka żony w ubogiej chacie, a potem rusza walczyć z uzurpatorem. Ginie w bitwie z wojskami żony."
+        },
+        {
+          "name": "Pustelnik",
+          "description": "Wygnany król Popiel III, którego dzieci zamordowali ludzie jego brata; doradca Kirkora, odkrywa zbrodnię Balladyny i ginie na jej polecenie."
+        },
+        {
+          "name": "Fon Kostryn",
+          "description": "Naczelnik straży w zamku Kirkora, przybysz z Niemiec; podsłuchuje tajemnicę Balladyny i zostaje jej wspólnikiem i kochankiem. Zostaje przez nią otruty."
+        },
+        {
+          "name": "Grabiec",
+          "description": "Rubaszny, leniwy chłopak, zalotnik Balladyny; obiekt miłości Goplany, która zmienia go w wierzbę, a potem w „króla dzwonkowego”. Postać komiczna."
+        },
+        {
+          "name": "Goplana",
+          "description": "Nimfa, królowa Gopła, zakochana w Grabcu; jej czary zmieniają bieg wydarzeń. Jej słudzy to duszki Skierka i Chochlik."
+        },
+        {
+          "name": "Filon",
+          "description": "Sentymentalny pasterz, który szuka „idealnej” kochanki; znajduje ciało Aliny i przynosi na sąd dzbanek malin i nóż."
+        }
+      ],
+      "planWydarzen": [
+        "Pustelnik, wygnany król Popiel III, radzi Kirkorowi, by poślubił ubogą dziewczynę z wiejskiej chaty.",
+        "Goplana, zakochana w Grabcu, chce odsunąć od niego Balladynę i każe Skierce skierować Kirkora do chaty Wdowy.",
+        "Wdowa proponuje próbę: Kirkor poślubi tę z córek, która pierwsza przyniesie z lasu pełny dzbanek malin.",
+        "Goplana zamienia Grabca w wierzbę płaczącą.",
+        "Balladyna zabija nożem Alinę, która pierwsza nazbierała malin, i wraca z jej dzbankiem; na jej czole pojawia się krwawa plama.",
+        "Kirkor żeni się z Balladyną, a potem wyrusza do Gniezna przeciw uzurpatorowi, by przywrócić tron Popielowi III.",
+        "Pustelnik odkrywa zbrodnię Balladyny, gdy ta przychodzi prosić o lek na plamę; ich rozmowę podsłuchuje Kostryn.",
+        "Balladyna i Kostryn zabijają Gralona, posłańca Kirkora, który mógłby zdradzić tajemnicę.",
+        "Podczas uczty, na której Grabiec występuje jako król, Balladyna wypiera się matki i każe wypędzić ją w burzę.",
+        "Nocą Balladyna zabija śpiącego Grabca i zdobywa koronę, a na jej polecenie ginie Pustelnik.",
+        "Wojska Balladyny i Kostryna pokonują Kirkora, który ginie w bitwie.",
+        "Balladyna rozcina chleb nożem zatrutym z jednej strony i otruwa Kostryna; zostaje królową.",
+        "Jako sędzia skazuje na śmierć nieznanego truciciela Kostryna i zabójcę Aliny.",
+        "Matka, która przyszła poskarżyć się na wyrodną córkę, nie wyjawia jej imienia i umiera na torturach.",
+        "Balladyna wydaje trzeci wyrok śmierci – znów na samą siebie – i ginie rażona piorunem."
+      ],
+      "problematyka": [
+        "Żądza władzy, która niszczy w człowieku wszystkie uczucia i prowadzi do kolejnych zbrodni.",
+        "Wina i kara: zbrodnia nie pozostaje bez odpowiedzi – mści się natura (plama), sumienie i Bóg (piorun).",
+        "Rozdarcie między sumieniem a ambicją: Balladyna czuje lęk i wyrzuty, ale za każdym razem wybiera milczenie i kolejną zbrodnię.",
+        "Relacja matki i dziecka: bezwarunkowa miłość Wdowy i niewdzięczność córki.",
+        "Przenikanie się świata baśni (Goplana, Skierka, Chochlik) i świata ludzi; los jako gra przypadku i czarów.",
+        "Bezsilność szlachetnego idealisty (Kirkor) wobec podstępu i przemocy."
+      ],
+      "motifs": [
+        {
+          "motif": "wladza-i-ambicja",
+          "argument": "Nieograniczona ambicja potrafi zniszczyć w człowieku wszystkie ludzkie uczucia.",
+          "example": "Balladyna, by poślubić bogatego Kirkora, zabija siostrę, a by zdobyć koronę – zabija Grabca i przyczynia się do śmierci Pustelnika i męża. Dla pozycji wypiera się nawet własnej matki."
+        },
+        {
+          "motif": "wina-i-kara",
+          "argument": "Zło nie pozostaje bezkarne – prędzej czy później dosięga sprawcę.",
+          "example": "Królowa Balladyna, chcąc uchodzić za sprawiedliwą, w trzech sprawach (otrucie Kostryna, zabójstwo Aliny, wypędzenie matki) wydaje wyroki śmierci, czyli skazuje samą siebie. Po trzecim wyroku ginie od pioruna."
+        },
+        {
+          "motif": "dobro-i-zlo",
+          "argument": "Jedna zbrodnia pociąga za sobą następne, bo zło trzeba ukrywać kolejnym złem.",
+          "example": "Po zabójstwie Aliny Balladyna boi się, że tajemnica wyjdzie na jaw. Dlatego razem z Kostrynem zabija Gralona, każe zgładzić Pustelnika, a na końcu otruwa samego Kostryna – jedynego wspólnika."
+        },
+        {
+          "motif": "rodzina",
+          "argument": "Miłość rodzicielska bywa bezwarunkowa, a niewdzięczność dzieci jest jedną z najcięższych win.",
+          "example": "Wdowa, wypędzona przez córkę w burzę i oślepiona piorunem, przychodzi na sąd do królowej. Gdy słyszy, że winnej grozi śmierć, nie wyjawia jej imienia i umiera na torturach."
+        },
+        {
+          "motif": "przemiana-bohatera",
+          "argument": "Przemiana bohatera może prowadzić nie ku dobru, lecz ku upadkowi.",
+          "example": "Balladyna z wiejskiej dziewczyny, która przy Kirkorze zapewnia o miłości do matki, staje się zbrodniarką i okrutną królową, która każe wybijać zęby przeciwnikom i nie cofa się przed żadnym morderstwem."
+        }
+      ],
+      "cytaty": [
+        {
+          "text": "„Gdybym miała trzy wybladłe twarze, / Na każdej twarzy trzy / Straszniejsze plamy, / Wolę je nosić aż do Boga sądu”.",
+          "comment": "Balladyna odrzuca propozycję Pustelnika, by wskrzesić Alinę. Woli żyć z winą niż stracić to, co zdobyła – to moment świadomego wyboru zła."
+        },
+        {
+          "text": "„Ale natura zbrodnią pogwałcona / Mścić się będzie”.",
+          "comment": "Słowa Goplany po zabójstwie Aliny – zapowiedź kary, która spotka bohaterkę."
+        },
+        {
+          "text": "„A jeszcze gorszą plamę masz wyrytą / Na twoim sercu niż na twoim czole”.",
+          "comment": "Pustelnik do Balladyny: plama na czole jest znakiem winy, ale prawdziwe zło tkwi w jej sumieniu."
+        },
+        {
+          "text": "„Urodziłam z siebie / Trumnę dla siebie”.",
+          "comment": "Rozpacz Wdowy wypędzanej przez córkę – przenośnia oddająca tragedię matki."
+        },
+        {
+          "text": "„Król-kobieta piorunem boskim zastrzelony; / Zamiast w koronacyjne bić w pogrzebu dzwony!”",
+          "comment": "Słowa Kanclerza po śmierci Balladyny – kara przychodzi w dniu triumfu."
+        }
+      ],
+      "pulapki": [
+        "Balladyna zabija Alinę nożem w lesie, podczas zbierania malin – nie truje jej ani nie topi.",
+        "Kirkor ginie w bitwie z wojskami Balladyny i Kostryna – Balladyna nie zabija go własnoręcznie.",
+        "Wdowa nie oskarża córki z imienia; Balladyna sama wydaje wyrok, a matka umiera na torturach, chroniąc ją.",
+        "Pustelnik to wygnany prawowity król Popiel III; uzurpatorem jest jego brat.",
+        "Grabiec w koronie to „król dzwonkowy” stworzony czarami Goplany, a nie prawowity władca."
+      ]
+    },
+    {
+      "id": "dziady-cz-2",
+      "title": "Dziady cz. II",
+      "author": "Adam Mickiewicz",
+      "status": "obowiazkowa-calosc",
+      "rodzaj": "dramat",
+      "gatunek": "dramat romantyczny (widowisko oparte na obrzędzie ludowym)",
+      "kontekst": "Adam Mickiewicz napisał II część *Dziadów* na Litwie w latach 1820–1821, a wydał w 1823 r. w drugim tomie *Poezji*. To jeden z pierwszych utworów polskiego romantyzmu: poeta oparł go na ludowym obrzędzie przywoływania dusz zmarłych i ludowej moralności. We wstępie pisze, że w opowieściach o zmarłych dostrzegał „pewne dążenie moralne i pewne nauki”.",
+      "czasAkcji": "Noc dziadów (obrzęd obchodzony w okolicach Dnia Zadusznego): od wieczora do północy i chwilę po niej.",
+      "miejsceAkcji": "Ciemna kaplica w pobliżu cmentarza na litewskiej wsi, gdzie wieśniacy pod przewodnictwem Guślarza wywołują dusze.",
+      "bohaterowie": [
+        {
+          "name": "Guślarz",
+          "description": "Przewodnik obrzędu, ludowy kapłan i poeta; wywołuje duchy, pyta, czego potrzebują, i przekazuje zebranym ich przestrogi."
+        },
+        {
+          "name": "Starzec i chór wieśniaków",
+          "description": "Uczestnicy obrzędu; chór powtarza słowa duchów i refren „Ciemno wszędzie, głucho wszędzie”, wyrażając lęk i grozę."
+        },
+        {
+          "name": "Józio i Rózia (Aniołek)",
+          "description": "Duchy lekkie – dzieci, które za życia znały tylko zabawę i pieszczoty. Nie mogą wejść do nieba, bo nie zaznały goryczy; proszą o dwa ziarnka gorczycy."
+        },
+        {
+          "name": "Widmo złego pana",
+          "description": "Duch najcięższy – okrutny dziedzic, który nie znał litości dla poddanych. Cierpi głód i pragnienie, a każde jadło wyrywają mu nocne ptaki."
+        },
+        {
+          "name": "Kruk i Sowa (chór ptaków nocnych)",
+          "description": "Dawni poddani pana, skrzywdzeni przez niego za życia; świadczą przeciw niemu i nie pozwalają mu otrzymać pomocy."
+        },
+        {
+          "name": "Zosia (Dziewczyna)",
+          "description": "Duch pośredni – piękna pasterka, która drwiła z adoratorów i nikogo nie pokochała. Po śmierci nie może ani wznieść się do nieba, ani dotknąć ziemi."
+        },
+        {
+          "name": "Milczące widmo i Pasterka",
+          "description": "Tajemniczy duch młodzieńca z pąsową pręgą na piersi, który nie odpowiada na zaklęcia i idzie za Pasterką w żałobie; zagadka zakończenia."
+        }
+      ],
+      "planWydarzen": [
+        "Wieczorem wieśniacy zamykają się w ciemnej kaplicy, a Guślarz rozpoczyna obrzęd i wzywa dusze czyśćcowe.",
+        "Po zapaleniu garści kądzieli przybywają duchy lekkie – Józio i jego siostra Rózia.",
+        "Dzieci wyznają, że nie mogą dostać się do nieba, bo za życia nie zaznały goryczy, i proszą o dwa ziarnka gorczycy.",
+        "Guślarz daje im gorczycę i odprawia je, a chór powtarza ich naukę.",
+        "O północy zapalony zostaje kocioł wódki, by przywołać duchy najcięższe; za oknem pojawia się Widmo złego pana.",
+        "Widmo prosi o dwa ziarnka pszenicy i trochę wody, ale nocne ptaki – jego dawni poddani – rozszarpują każde jadło.",
+        "Kruk i Sowa przypominają okrucieństwo pana: pobicie głodnego chłopa za kilka jabłek i wypędzenie matki z dzieckiem na mróz w wieczór wigilijny.",
+        "Widmo odchodzi bez pomocy, bo kto nie był człowiekiem, temu człowiek nie pomoże.",
+        "Guślarz zapala wianek święconego ziela i wzywa duchy pośrednie; zjawia się pasterka Zosia.",
+        "Zosia opowiada, że za życia nikogo nie pokochała, a teraz wiatr nosi ją między niebem a ziemią.",
+        "Zosia prosi, by młodzieńcy przyciągnęli ją do ziemi; Guślarz zapowiada, że po dwóch latach takiej tułaczki trafi do nieba.",
+        "Guślarz rzuca wszystkim duszom mak i soczewicę i kończy obrzęd, gdy pieje kogut.",
+        "Niespodziewanie zjawia się milczące widmo z pąsową pręgą na piersi, które nie odchodzi mimo zaklęć i podąża za Pasterką."
+      ],
+      "problematyka": [
+        "Ludowa wiara w łączność świata żywych i umarłych; obrzęd dziadów jako połączenie pogaństwa z chrześcijaństwem.",
+        "Nauki moralne duchów: człowiek musi zaznać cierpienia, okazywać innym litość i żyć wśród ludzi, kochając ich.",
+        "Ludowa sprawiedliwość: kara odpowiada winie, a skrzywdzeni świadczą przeciw krzywdzicielowi.",
+        "Krytyka okrucieństwa możnych wobec poddanych.",
+        "Tajemnica i niedopowiedzenie (milczące widmo) – romantyczne przekonanie, że istnieje rzeczywistość niedostępna rozumowi."
+      ],
+      "motifs": [
+        {
+          "motif": "wina-i-kara",
+          "argument": "Za krzywdę wyrządzoną słabszym trzeba zapłacić, a kara bywa na miarę winy.",
+          "example": "Widmo złego pana, który głodził poddanych, po śmierci samo cierpi głód i pragnienie. Nocne ptaki – dawni poddani – wyrywają mu każde jadło, powtarzając: „Nie znałeś litości, panie!”."
+        },
+        {
+          "motif": "pomoc-innym",
+          "argument": "Kto odmawia pomocy potrzebującym, sam może zostać jej pozbawiony.",
+          "example": "Sowa przypomina, jak w wieczór wigilijny błagała pana o pomoc dla siebie i dziecka, a on kazał ją wypędzić; zamarzła z dzieckiem na drodze. Dlatego Widmo słyszy, że kto „nie był ni razu człowiekiem, / Temu człowiek nic nie pomoże”."
+        },
+        {
+          "motif": "cierpienie-i-strata",
+          "argument": "Cierpienie jest potrzebną częścią życia – bez niego nie da się w pełni docenić szczęścia.",
+          "example": "Józio i Rózia za życia znali tylko zabawę i pieszczoty. Choć w raju mają wszystkiego dostatek, nie mogą wejść do nieba i proszą o dwa ziarnka gorzkiej gorczycy, bo „Kto nie doznał goryczy ni razu, / Ten nie dozna słodyczy w niebie”."
+        },
+        {
+          "motif": "samotnosc",
+          "argument": "Kto ucieka od uczuć i od ludzi, skazuje się na samotność.",
+          "example": "Pasterka Zosia wyśmiewała zakochanych w niej chłopców i nikogo nie pokochała. Po śmierci wiatr nosi ją bez celu; skarży się: „Ach, i zawsze sama jestem!” i prosi, by młodzieńcy przyciągnęli ją do ziemi."
+        },
+        {
+          "motif": "sprawiedliwosc",
+          "argument": "Prawdziwa sprawiedliwość obejmuje wszystkich, bez względu na bogactwo i pozycję.",
+          "example": "Dawny dziedzic, który za życia sądził poddanych i karał chłopa chłostą za kilka jabłek, po śmierci sam staje przed sądem swoich ofiar – Kruka i Sowy – i nie może liczyć na żadne względy."
+        },
+        {
+          "motif": "tradycja-i-obyczaj",
+          "argument": "Tradycja ludowa przechowuje ważne prawdy moralne.",
+          "example": "W obrzędzie dziadów wieśniacy przywołują duchy, by im ulżyć, a każda dusza zostawia żywym przestrogę, którą chór powtarza. Mickiewicz podkreśla we wstępie, że w ludowych opowieściach o zmarłych kryją się „pewne nauki”."
+        }
+      ],
+      "cytaty": [
+        {
+          "text": "„Ciemno wszędzie, głucho wszędzie, / Co to będzie, co to będzie?”",
+          "comment": "Refren chóru budujący nastrój grozy i tajemnicy obrzędu."
+        },
+        {
+          "text": "„Kto nie doznał goryczy ni razu, / Ten nie dozna słodyczy w niebie”.",
+          "comment": "Nauka duchów lekkich (Józio i Rózia): cierpienie jest potrzebne, by docenić szczęście."
+        },
+        {
+          "text": "„Bo kto nie był ni razu człowiekiem, / Temu człowiek nic nie pomoże”.",
+          "comment": "Nauka ducha najcięższego: kto nie okazał innym litości, sam jej nie otrzyma."
+        },
+        {
+          "text": "„Kto nie dotknął ziemi ni razu, / Ten nigdy nie może być w niebie”.",
+          "comment": "Nauka ducha pośredniego (Zosia): człowiek musi żyć wśród ludzi i dzielić ich uczucia."
+        },
+        {
+          "text": "„Nie znałeś litości, panie!”",
+          "comment": "Oskarżenie powtarzane przez Kruka i Sowę – refren sądu nad złym panem."
+        }
+      ],
+      "pulapki": [
+        "Duchy lekkie to dzieci – Józio i Rózia; nie popełniły zła, a ich „winą” było życie bez żadnej goryczy.",
+        "Gorczycy chcą dzieci, Widmo złego pana prosi o dwa ziarnka pszenicy i wodę, a Zosia nie chce jedzenia, tylko dotyku młodzieńców.",
+        "Obrzęd prowadzi Guślarz, nie ksiądz, i odbywa się nocą w zamkniętej kaplicy, nie na otwartym cmentarzu.",
+        "Zosia nie umarła z nieszczęśliwej miłości – nigdy nikogo nie pokochała.",
+        "Milczące widmo na końcu nie mówi ani słowa i nie daje się przegnać – idzie za Pasterką."
+      ]
+    }
+  ]
+}

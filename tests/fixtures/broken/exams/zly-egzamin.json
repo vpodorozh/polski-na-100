@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "kind": "exam",
+  "id": "zly-egzamin",
+  "title": "Zły egzamin",
+  "description": "Celowo błędny egzamin.",
+  "durationMinutes": 120,
+  "passages": [
+    { "id": "zly-egzamin-tekst-1", "kind": "nieliteracki", "title": "A", "text": "Tekst pierwszy." },
+    { "id": "zly-egzamin-tekst-2", "kind": "epika", "title": "B", "text": "Tekst drugi." }
+  ],
+  "tasks": [
+    { "number": "1", "passageId": "zly-egzamin-tekst-9", "points": 2, "scoring": "proportional", "exercise": { "id": "zly-egzamin-z01", "type": "single_choice", "subtopic": "gramatyka", "prompt": "Wybierz.", "options": [ { "id": "A", "text": "a" }, { "id": "B", "text": "b" }, { "id": "C", "text": "c" } ], "answer": "A", "explanation": "Wyjaśnienie, które jest wystarczająco długie, aby przejść minimalną długość sześćdziesięciu znaków.", "difficulty": 2, "tags": ["test"] } },
+    { "number": "2", "points": 3, "exercise": { "id": "zly-egzamin-z02", "type": "open_answer", "subtopic": "forma-uzytkowa", "prompt": "Napisz ogłoszenie.", "modelAnswer": "Ogłoszenie.", "rubric": [ { "text": "a", "points": 1 } ], "explanation": "Wyjaśnienie, które jest wystarczająco długie, aby przejść minimalną długość sześćdziesięciu znaków.", "difficulty": 2, "tags": ["test"] } }
+  ],
+  "essayTopics": []
+}

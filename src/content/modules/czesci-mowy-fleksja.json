@@ -1,0 +1,2530 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "czesci-mowy-fleksja",
+  "title": "Części mowy i odmiana wyrazów",
+  "description": "Rozpoznawanie części mowy, formy czasownika i imiesłowy, strona bierna oraz poprawna odmiana rzeczowników, liczebników, zaimków i nazw własnych.",
+  "area": "jezykowe",
+  "order": 2,
+  "subtopics": [
+    {
+      "id": "rozpoznawanie-czesci-mowy",
+      "title": "Części mowy w tekście"
+    },
+    {
+      "id": "czasownik-formy",
+      "title": "Formy czasownika"
+    },
+    {
+      "id": "formy-nieosobowe",
+      "title": "Nieosobowe formy czasownika"
+    },
+    {
+      "id": "strona-czynna-i-bierna",
+      "title": "Strona czynna i bierna"
+    },
+    {
+      "id": "imieslowy",
+      "title": "Imiesłowy"
+    },
+    {
+      "id": "rzeczownik-i-przypadki",
+      "title": "Rzeczownik i przypadki"
+    },
+    {
+      "id": "przymiotnik-przyslowek-stopniowanie",
+      "title": "Przymiotnik, przysłówek, stopniowanie"
+    },
+    {
+      "id": "liczebnik",
+      "title": "Liczebnik"
+    },
+    {
+      "id": "zaimek",
+      "title": "Zaimek"
+    },
+    {
+      "id": "nazwy-wlasne-odmiana",
+      "title": "Odmiana imion, nazwisk i nazw miejscowych"
+    }
+  ],
+  "theory": [
+    {
+      "id": "czesci-mowy-fleksja-t01",
+      "subtopic": "rozpoznawanie-czesci-mowy",
+      "title": "Dziesięć części mowy",
+      "body": "## Odmienne\n- **czasownik** – czynność lub stan: *czytać, spać*\n- **rzeczownik** – osoby, rzeczy, zjawiska, uczucia: *brat, dom, radość*\n- **przymiotnik** – cechy: *wysoki, drewniany*\n- **liczebnik** – liczba lub kolejność: *pięć, piąty, pięcioro*\n- **zaimek** – zastępuje inne części mowy: *on, ten, ile, gdzie*\n\n## Nieodmienne\n- **przysłówek** – określa czasownik, przymiotnik lub inny przysłówek: *szybko, bardzo*; wiele przysłówków się stopniuje\n- **przyimek** – tworzy z rzeczownikiem lub zaimkiem wyrażenie przyimkowe: *na stole, obok domu*\n- **spójnik** – łączy wyrazy lub zdania: *i, ale, więc, że, czy*\n- **partykuła** – dodaje odcień znaczeniowy albo pomaga tworzyć formy: *nie, niech, -by, -że*\n- **wykrzyknik** – wyraża emocje, przywołuje, naśladuje dźwięki: *ach, hej, bęc*\n\n## Jak rozpoznać?\nDecyduje funkcja wyrazu w zdaniu, a nie samo brzmienie. *Usiadł obok mnie* – przyimek (łączy się z zaimkiem w dopełniaczu); *Usiadł obok* – przysłówek (samodzielnie określa czasownik).",
+      "pitfalls": [
+        "*Czy* na początku pytania to partykuła (*Czy przyjdziesz?*), ale *czy* wprowadzające zdanie podrzędne (*Nie wiem, czy przyjdzie*) to spójnik.",
+        "Liczebnik porządkowy (*pierwszy, trzeci*) to w szkolnej gramatyce liczebnik, choć odmienia się jak przymiotnik.",
+        "Zaimki *mój, swój, ten, który* zastępują przymiotniki, ale są zaimkami, nie przymiotnikami."
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-t02",
+      "subtopic": "czasownik-formy",
+      "title": "Kategorie czasownika",
+      "body": "Osobowe formy czasownika informują o:\n\n- **osobie** (1., 2., 3.) i **liczbie** (pojedyncza, mnoga): *piszę, piszecie*;\n- **czasie**: przeszły (*pisałam*), teraźniejszy (*piszę*), przyszły prosty (*napiszę*) lub złożony (*będę pisać / będę pisała*);\n- **trybie**: oznajmującym (*piszę*), przypuszczającym (*pisałabym, napisalibyśmy*), rozkazującym (*pisz, niech pisze, piszmy*);\n- **rodzaju** – w czasie przeszłym i w trybie przypuszczającym: w liczbie pojedynczej męski, żeński, nijaki, w mnogiej **męskoosobowy** (*oni pisali*) i **niemęskoosobowy** (*one pisały*);\n- **aspekcie**: niedokonany (*czytać* – czynność w toku, powtarzana) albo dokonany (*przeczytać* – czynność zakończona, ważny rezultat).\n\n## Aspekt a czas\nCzasownik dokonany **nie ma czasu teraźniejszego**: forma *przeczytam* oznacza przyszłość (czas przyszły prosty). Czas przyszły złożony (*będę czytać*) tworzą tylko czasowniki niedokonane.\n\n> *Ania czytała list* – nie wiemy, czy skończyła. *Ania przeczytała list* – czynność została zakończona.",
+      "pitfalls": [
+        "Rodzaj męskoosobowy dotyczy grup, w których jest choć jeden mężczyzna: *Ola i Tomek przyszli*, ale *Ola i Kasia przyszły*.",
+        "*Będę przeczytać* to błąd – czasownik dokonany nie tworzy czasu przyszłego złożonego."
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-t03",
+      "subtopic": "czasownik-formy",
+      "title": "Trudne formy: czas przeszły i tryb rozkazujący",
+      "body": "## Czas przeszły\n| bezokolicznik | on | ona | oni |\n|---|---|---|---|\n| *iść* | *szedł* | *szła* | *szli* |\n| *wziąć* | *wziął* | *wzięła* | *wzięli* |\n| *zacząć* | *zaczął* | *zaczęła* | *zaczęli* |\n| *przystanąć* | *przystanął* | *przystanęła* | *przystanęli* |\n\nZasada: w formach rodzaju męskiego w liczbie pojedynczej jest **-ął-** (*wziąłem, wziął*), w pozostałych **-ęł-, -ęl-** (*wzięłam, wzięła, wzięli*). Od *iść*: *poszedłem*, nie „poszłem”.\n\n*Przystać* (zgodzić się) i *przystanąć* (zatrzymać się) to dwa różne czasowniki: *przystał na propozycję*, ale *przystanął przed sklepem*.\n\n## Tryb rozkazujący\n- *wziąć* → *weź*, *weźmy*, *weźcie*\n- *pomóc* → *pomóż*; *móc* nie ma trybu rozkazującego\n- *wyjąć* → *wyjmij* (nie „wyjmnij”)\n- *jeść* → *jedz*, ale *jechać* → *jedź*\n- *włożyć* → *włóż*, *położyć* → *połóż*",
+      "pitfalls": [
+        "*Wziąść* to błąd – bezokolicznik brzmi *wziąć*.",
+        "*Rozumią* to błąd – poprawnie *rozumieją* (podobnie *umieją*)."
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-t04",
+      "subtopic": "formy-nieosobowe",
+      "title": "Nieosobowe formy czasownika",
+      "body": "Formy nieosobowe **nie informują o osobie** ani o wykonawcy czynności.\n\n- **bezokolicznik**: *czytać, biec, móc*;\n- formy zakończone na **-no, -to**: *czytano, zbudowano, umyto* – zawsze oznaczają czynność **przeszłą**, a wykonawca jest nieokreślony;\n- konstrukcje z **się**: *Mówi się, że…*, *Tutaj się nie biega*;\n- w zdaniach bezpodmiotowych również wyrazy *trzeba, można, warto, wolno* z bezokolicznikiem: *Warto czytać*.\n\n## Po co ich używamy?\nGdy wykonawca jest nieznany, nieważny albo oczywisty, a liczy się sama czynność: w kronikach (*W 1410 r. stoczono bitwę*), instrukcjach, przepisach, tekstach naukowych i informacyjnych.\n\n> *Ktoś otworzył okno.* → *Otwarto okno.* Dopełnienie zostaje w bierniku (*okno*, *szkołę*).",
+      "pitfalls": [
+        "Nie myl formy na *-no, -to* z imiesłowem w rodzaju nijakim: *Okno otwarto* (forma nieosobowa) – *Okno jest otwarte* (imiesłów przymiotnikowy bierny).",
+        "Forma *-no, -to* nie ma podmiotu: błędnie *Szkoła została wyremontowano*, poprawnie *Szkołę wyremontowano*."
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-t05",
+      "subtopic": "strona-czynna-i-bierna",
+      "title": "Strona czynna i bierna",
+      "body": "W **stronie czynnej** podmiot wykonuje czynność: *Uczniowie posadzili drzewa*. W **stronie biernej** podmiot podlega czynności: *Drzewa zostały posadzone przez uczniów*.\n\n## Budowa strony biernej\n*być* albo *zostać* + **imiesłów przymiotnikowy bierny** zgodny z podmiotem + (opcjonalnie) *przez* + biernik.\n\n1. Dopełnienie w bierniku ze zdania czynnego staje się podmiotem.\n2. Dawny podmiot przechodzi do wyrażenia *przez kogo? przez co?* albo znika.\n3. Czas zostaje ten sam: *zbudował* → *został zbudowany*, *buduje* → *jest budowany*, *zbuduje* → *zostanie zbudowany*.\n\n## Ograniczenia\n- Stronę bierną tworzą tylko czasowniki **przechodnie** – łączące się z dopełnieniem w bierniku (*czytać książkę*). Nie tworzą jej np. *spać, iść, pomagać komuś, zależeć od czegoś*.\n- *Zostać* łączy się wyłącznie z imiesłowami od czasowników **dokonanych**: *został zbudowany*, ale *był budowany*.\n\nStrona bierna przydaje się, gdy ważniejszy od wykonawcy jest przedmiot czynności lub jej skutek.",
+      "pitfalls": [
+        "*Most został remontowany* to błąd – *remontować* jest niedokonane, więc tylko *był remontowany*.",
+        "Czasownik przechodni rozpoznasz po bierniku w zdaniu twierdzącym: *widzę kogo? co?* Po przeczeniu pojawia się dopełniacz (*nie widzę domu*), ale czasownik nadal jest przechodni."
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-t06",
+      "subtopic": "imieslowy",
+      "title": "Cztery imiesłowy",
+      "body": "| imiesłów | jak tworzymy | przykład | uwagi |\n|---|---|---|---|\n| przymiotnikowy czynny | 3. os. lm. czasu teraźniejszego + *-cy* | *czytają* → *czytający* | tylko od niedokonanych; odmienny |\n| przymiotnikowy bierny | temat czasu przeszłego + *-ny, -ony, -ty* | *przeczytany, przyniesiony, umyty* | tylko od przechodnich; odmienny |\n| przysłówkowy współczesny | 3. os. lm. czasu teraźniejszego + *-c* | *czytając* | tylko od niedokonanych; nieodmienny |\n| przysłówkowy uprzedni | temat czasu przeszłego + *-wszy* / *-łszy* | *przeczytawszy, zjadłszy* | tylko od dokonanych; nieodmienny |\n\n## Znaczenie\n- Współczesny: czynność **równoczesna** z czynnością orzeczenia (*Wracając do domu, spotkałam sąsiadkę*).\n- Uprzedni: czynność **wcześniejsza** (*Wróciwszy do domu, zadzwoniłam*).\n\n## -wszy czy -łszy?\nGdy przed *-ł* w czasie przeszłym jest samogłoska, dodajemy *-wszy*: *przybył* → *przybywszy*. Gdy spółgłoska – *-łszy*: *zjadł* → *zjadłszy*, *przyniósł* → *przyniósłszy*.",
+      "pitfalls": [
+        "*Przeczytający* i *przeczytając* to błędne formy – od czasownika dokonanego nie tworzymy imiesłowów czynnego ani współczesnego.",
+        "Formy na *-ny, -ty* odmieniają się (*przeczytana, przeczytane*), a *-no, -to* (*przeczytano*) to nie imiesłów, tylko nieosobowa forma czasownika."
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-t07",
+      "subtopic": "rzeczownik-i-przypadki",
+      "title": "Przypadki i trudne formy rzeczowników",
+      "body": "| przypadek | pytania |\n|---|---|\n| mianownik | kto? co? |\n| dopełniacz | kogo? czego? |\n| celownik | komu? czemu? |\n| biernik | kogo? co? |\n| narzędnik | (z) kim? (z) czym? |\n| miejscownik | o kim? o czym? |\n| wołacz | o! |\n\n## Formy, w których najczęściej popełnia się błędy (liczba mnoga)\n- *przyjaciele – przyjaciół – przyjaciołom – z przyjaciółmi – o przyjaciołach*\n- *ludzie – ludzi – ludziom – z ludźmi*; *dzieci – dziećmi*; *bracia – braćmi*\n- *oczy – oczu – oczami (oczyma)*; *ręce – rąk – rękami (rękoma)*\n- *pieniądze – pieniędzy – pieniędzmi*; *tygodnie – tygodni*; *rok – lata – pięć lat*\n- *książę – księcia – księciu – księciem*; lm. *książęta – książąt*\n\n## Rzeczowniki nieodmienne\nNiektóre rzeczowniki (często zapożyczenia) mają jedną formę: *kakao, menu, jury, zoo, kiwi*. *Muzeum* nie odmienia się w liczbie pojedynczej, ale w mnogiej już tak: *muzea, muzeów*.",
+      "pitfalls": [
+        "W formach *przyjaciołom, przyjaciołach* piszemy **o**, a w *przyjaciół, przyjaciółmi* – **ó**.",
+        "*Ludziami, dzieciami, tygodniów, pieniądzy* to typowe błędy fleksyjne w wypracowaniach."
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-t08",
+      "subtopic": "przymiotnik-przyslowek-stopniowanie",
+      "title": "Stopniowanie przymiotników i przysłówków",
+      "body": "## Trzy sposoby\n- **regularne**: przyrostki *-szy, -ejszy*: *miły – milszy – najmilszy*, *ładny – ładniejszy*; przysłówki: *-ej*: *ładnie – ładniej*. Często z obocznością: *wąski – węższy*, *lekki – lżejszy*, *gorący – gorętszy*, *wysoko – wyżej*.\n- **nieregularne** (inny temat): *dobry – lepszy – najlepszy*, *zły – gorszy*, *duży – większy*, *mały – mniejszy*; *dobrze – lepiej*, *źle – gorzej*, *dużo – więcej*.\n- **opisowe**: *bardziej, najbardziej* (lub *mniej, najmniej*): *bardziej zadowolony*, *najbardziej odważny*.\n\n## Niestopniowalne\nPrzymiotniki oznaczające pochodzenie, materiał, przynależność lub cechę, której nie da się mieć „bardziej”: *drewniany, polski, szkolny, wczorajszy*. Także wyrazy, które już znaczą „najlepszy” – *optymalny*.\n\n## Przymiotnik czy przysłówek?\nPrzymiotnik określa rzeczownik (*smaczna zupa*, *Zupa jest smaczna*), przysłówek – czasownik (*smacznie gotuje*, *Czuję się dobrze*).",
+      "pitfalls": [
+        "*Bardziej lepszy, najbardziej najlepszy* to błąd podwójnego stopniowania.",
+        "*Najoptymalniejszy* to błąd – *optymalny* znaczy „najlepszy w danych warunkach”."
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-t09",
+      "subtopic": "liczebnik",
+      "title": "Liczebnik: rodzaje i składnia",
+      "body": "## Rodzaje\n- **główne**: *pięć, dwadzieścia*; **porządkowe**: *piąty*; **zbiorowe**: *pięcioro*; **ułamkowe**: *pół, półtora, dwie trzecie*; **nieokreślone**: *kilka, kilkanaście, wiele*.\n\n## Składnia z rzeczownikiem\n- *dwa, trzy, cztery* + mianownik, orzeczenie w lm.: *Trzy koty spały*.\n- od *pięciu* wzwyż + dopełniacz, orzeczenie w lp. rodzaju nijakiego: *Pięć kotów spało*.\n- rzeczowniki męskoosobowe: *Dwaj chłopcy przyszli* albo *Dwóch chłopców przyszło*; *Pięciu chłopców przyszło*.\n\n## Liczebniki zbiorowe\nŁączymy je z nazwami dzieci i istot młodych (*dwoje dzieci, troje kociąt*), grup mieszanych (*czworo przyjaciół* – kobiety i mężczyźni) i rzeczowników tylko w lm. (*dwoje drzwi*). Odmiana: *dwoje – dwojga – dwojgu – dwojgiem*, *pięcioro – pięciorga – pięciorgiem*.\n\n## Półtora czy półtorej?\n*Półtorej* – z rzeczownikami żeńskimi (*półtorej godziny*), *półtora* – z męskimi i nijakimi (*półtora roku, półtora jabłka*). Oba się nie odmieniają.\n\n## Daty\nW złożonym liczebniku porządkowym odmieniamy tylko dwa ostatnie człony: *w dwa tysiące dwudziestym siódmym roku*, *dziesiątego maja dwa tysiące dwudziestego siódmego roku*.",
+      "pitfalls": [
+        "*Pięciu uczniów przyszli* to błąd – po *pięciu* orzeczenie ma formę lp. r. nijakiego: *przyszło*.",
+        "*Dwóch dziewczyn* to błąd – z rzeczownikami żeńskimi łączymy *dwie*: *dwie dziewczyny*."
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-t10",
+      "subtopic": "zaimek",
+      "title": "Zaimki: rodzaje i formy",
+      "body": "## Co zastępują?\n- **rzeczowne**: *ja, ty, on, się, kto, co, ktoś, nikt*\n- **przymiotne**: *mój, swój, ten, taki, jaki, czyj, który*\n- **liczebne**: *ile, tyle, ileś*\n- **przysłowne**: *tam, gdzie, wtedy, kiedy, tak, jak*\n\nZe względu na znaczenie wyróżniamy m.in. zaimki osobowe, zwrotny (*się, siebie*), dzierżawcze, wskazujące, pytające, względne (*który*), nieokreślone (*ktoś, jakiś*) i przeczące (*nikt, nic, nigdy*).\n\n## Formy krótkie i długie\n- krótkie (*mi, ci, cię, go, mu*) – w pozycji nieakcentowanej: *Daj mi*, *Widzę go*;\n- długie (*mnie, tobie, ciebie, jego, jemu*) – na początku zdania i przy przeciwstawieniu: *Mnie to nie przeszkadza*, *Jego zaprosiłam, a ją nie*;\n- po przyimku – formy długie, w 3. osobie z *n-*: *do mnie, dla ciebie, dla niego, z nią*.\n\n## Tę czy tą? Swój czy jej?\nBiernik: *tę książkę*; narzędnik: *z tą książką*. *Swój* wskazuje, że coś należy do **podmiotu**: *Ola pożyczyła swój rower* (własny); *Ola pożyczyła jej rower* (rower innej osoby).",
+      "pitfalls": [
+        "Zaimek *go* nie może rozpoczynać zdania: zamiast *Go nie widziałam* – *Jego nie widziałam*.",
+        "W piśmie forma *tą* w bierniku (*Przeczytałam tą książkę*) jest błędem; dopuszcza się ją tylko w swobodnej mowie.",
+        "Zaimki pomagają uniknąć powtórzeń, ale muszą jednoznacznie wskazywać, do kogo lub czego się odnoszą."
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-t11",
+      "subtopic": "nazwy-wlasne-odmiana",
+      "title": "Odmiana nazwisk i nazw miejscowych",
+      "body": "## Nazwiska\n- Męskie odmieniamy zawsze: *Nowak – Nowaka*, *Mrożek – Mrożka*, *Brzechwa – Brzechwy*.\n- Żeńskie zakończone spółgłoską nie odmieniają się: *z Anną Nowak*; zakończone na *-a* – tak: *Anny Zawady*; na *-ska, -cka* – jak przymiotnik: *Kowalskiej*.\n- Pary i rodziny: *państwo Nowakowie – u państwa Nowaków – z państwem Nowakami*; *Kowalscy – u Kowalskich*.\n\n## Nazwiska obce\nOdmieniamy je według wymowy. Apostrof stawiamy, gdy końcówka dochodzi do niewymawianej litery albo do *-y* wymawianego jak *i*: *Scrooge – Scrooge’a, Scrooge’owi, Scrooge’em*; *Saint-Exupéry – Saint-Exupéry’ego, o Saint-Exupérym*. Bez apostrofu: *Dickensa, Molnára, Tolkiena*.\n\n## Nazwy miejscowe\n*Zakopane – do Zakopanego, w Zakopanem*; *Kielce – do Kielc*; *Suwałki – do Suwałk*; *Gniezno – w Gnieźnie*; *Bielsko-Biała – w Bielsku-Białej*.\n\n## Nazwy mieszkańców\nMieszkańców państw i regionów piszemy wielką literą: *Włoch – Włosi*, *Ślązak – Ślązacy*. Od 2026 r. wielką literą zapisuje się też mieszkańców miast (*Gdańszczanin*), ale na egzaminie do 2030 r. uznaje się również dawną pisownię małą literą.",
+      "pitfalls": [
+        "Nie piszemy *państwo Nowak* ani *u państwa Nowak* – nazwisko pary przybiera formę liczby mnogiej.",
+        "W *Zakopanem* (miejscownik) jest końcówka *-em*, nie *-ym*."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "czesci-mowy-fleksja-001",
+      "type": "sentence_analysis",
+      "subtopic": "rozpoznawanie-czesci-mowy",
+      "prompt": "Określ, jaką częścią mowy jest każdy z wyrazów wskazanych w zdaniu.",
+      "labels": [
+        "rzeczownik",
+        "czasownik",
+        "przymiotnik",
+        "zaimek",
+        "przysłówek",
+        "przyimek",
+        "spójnik",
+        "partykuła"
+      ],
+      "segments": [
+        {
+          "text": "Wczoraj",
+          "label": "przysłówek"
+        },
+        {
+          "text": "obok",
+          "label": "przyimek"
+        },
+        {
+          "text": "starej",
+          "label": "przymiotnik"
+        },
+        {
+          "text": "latarni",
+          "label": "rzeczownik"
+        },
+        {
+          "text": "ktoś",
+          "label": "zaimek"
+        },
+        {
+          "text": "cicho",
+          "label": "przysłówek"
+        },
+        {
+          "text": "zagrał",
+          "label": "czasownik"
+        },
+        {
+          "text": "na",
+          "label": "przyimek"
+        },
+        {
+          "text": "skrzypcach.",
+          "label": "rzeczownik"
+        }
+      ],
+      "explanation": "*Obok* łączy się tu z rzeczownikiem w dopełniaczu (*obok latarni*), więc jest przyimkiem. *Wczoraj* i *cicho* określają czasownik *zagrał* (kiedy? jak?) i się nie odmieniają – to przysłówki. *Ktoś* zastępuje rzeczownik, nie nazywając osoby, dlatego jest zaimkiem (nieokreślonym).",
+      "difficulty": 1,
+      "tags": [
+        "przyimek",
+        "przyslowek",
+        "zaimek"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-002",
+      "type": "sentence_analysis",
+      "subtopic": "rozpoznawanie-czesci-mowy",
+      "prompt": "Określ, jaką częścią mowy jest każdy z wyrazów wskazanych w zdaniu. Uwaga: ten sam wyraz może wystąpić w różnych funkcjach.",
+      "labels": [
+        "rzeczownik",
+        "czasownik",
+        "przysłówek",
+        "przyimek",
+        "spójnik",
+        "partykuła"
+      ],
+      "segments": [
+        {
+          "text": "Dzieci",
+          "label": null
+        },
+        {
+          "text": "biegały",
+          "label": "czasownik"
+        },
+        {
+          "text": "dookoła,",
+          "label": "przysłówek"
+        },
+        {
+          "text": "a",
+          "label": "spójnik"
+        },
+        {
+          "text": "dookoła",
+          "label": "przyimek"
+        },
+        {
+          "text": "domu",
+          "label": "rzeczownik"
+        },
+        {
+          "text": "szumiały",
+          "label": null
+        },
+        {
+          "text": "drzewa.",
+          "label": null
+        }
+      ],
+      "explanation": "Pierwsze *dookoła* stoi samodzielnie i określa czasownik *biegały* (gdzie?), więc jest przysłówkiem. Drugie łączy się z rzeczownikiem w dopełniaczu (*dookoła domu*) i tworzy wyrażenie przyimkowe – jest przyimkiem. *A* łączy dwa zdania, czyli jest spójnikiem. O części mowy decyduje funkcja, a nie brzmienie wyrazu.",
+      "difficulty": 3,
+      "tags": [
+        "przyimek-czy-przyslowek",
+        "spojnik"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-003",
+      "type": "sentence_analysis",
+      "subtopic": "rozpoznawanie-czesci-mowy",
+      "prompt": "Określ, jaką częścią mowy jest każdy z wyrazów wskazanych w zdaniu.",
+      "labels": [
+        "rzeczownik",
+        "czasownik",
+        "zaimek",
+        "przysłówek",
+        "spójnik",
+        "partykuła"
+      ],
+      "segments": [
+        {
+          "text": "Czy",
+          "label": "partykuła"
+        },
+        {
+          "text": "nie",
+          "label": "partykuła"
+        },
+        {
+          "text": "wiesz,",
+          "label": "czasownik"
+        },
+        {
+          "text": "czy",
+          "label": "spójnik"
+        },
+        {
+          "text": "Ola",
+          "label": "rzeczownik"
+        },
+        {
+          "text": "wróciła?",
+          "label": "czasownik"
+        }
+      ],
+      "explanation": "Pierwsze *czy* rozpoczyna pytanie i nadaje zdaniu charakter pytający – to partykuła pytajna. Drugie *czy* łączy zdanie nadrzędne z podrzędnym (*nie wiesz, czy…*), więc jest spójnikiem. *Nie* to partykuła przecząca. Pułapka polega na tym, że oba *czy* brzmią tak samo, a pełnią różne funkcje.",
+      "difficulty": 3,
+      "tags": [
+        "partykula-czy-spojnik",
+        "czy"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-004",
+      "type": "sentence_analysis",
+      "subtopic": "rozpoznawanie-czesci-mowy",
+      "prompt": "Określ, jaką częścią mowy jest każdy z wyrazów wskazanych w zdaniu.",
+      "labels": [
+        "rzeczownik",
+        "czasownik",
+        "liczebnik",
+        "zaimek",
+        "przyimek",
+        "spójnik",
+        "partykuła",
+        "wykrzyknik"
+      ],
+      "segments": [
+        {
+          "text": "Hej,",
+          "label": "wykrzyknik"
+        },
+        {
+          "text": "ktoś",
+          "label": "zaimek"
+        },
+        {
+          "text": "zostawił",
+          "label": "czasownik"
+        },
+        {
+          "text": "pod",
+          "label": "przyimek"
+        },
+        {
+          "text": "ławką",
+          "label": "rzeczownik"
+        },
+        {
+          "text": "dwa",
+          "label": "liczebnik"
+        },
+        {
+          "text": "zeszyty",
+          "label": "rzeczownik"
+        },
+        {
+          "text": "i",
+          "label": "spójnik"
+        },
+        {
+          "text": "piórnik!",
+          "label": "rzeczownik"
+        }
+      ],
+      "explanation": "*Hej* służy do przywołania kogoś – to wykrzyknik, który nie wchodzi w związki z innymi wyrazami. *Dwa* określa liczbę zeszytów, więc jest liczebnikiem głównym. *I* łączy dwa rzeczowniki (*zeszyty i piórnik*), a więc jest spójnikiem, a *pod* tworzy z rzeczownikiem wyrażenie przyimkowe.",
+      "difficulty": 1,
+      "tags": [
+        "wykrzyknik",
+        "liczebnik",
+        "spojnik"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-005",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-czesci-mowy",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWyraz *blisko* jest przyimkiem w zdaniu",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Mieszkamy bardzo blisko.*"
+        },
+        {
+          "id": "B",
+          "text": "*Szkoła jest blisko.*"
+        },
+        {
+          "id": "C",
+          "text": "*Podejdź bliżej, to zobaczysz.*"
+        },
+        {
+          "id": "D",
+          "text": "*Usiadł blisko okna.*"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Przyimek nie występuje samodzielnie – łączy się z rzeczownikiem lub zaimkiem i wymaga od niego określonego przypadka. W zdaniu D *blisko* łączy się z dopełniaczem (*blisko okna*). W zdaniach A i B *blisko* samo określa czasownik (gdzie?) – jest przysłówkiem. *Bliżej* w zdaniu C to przysłówek w stopniu wyższym; przyimki się nie stopniują.",
+      "hint": "Sprawdź, czy po wyrazie *blisko* stoi rzeczownik, którego przypadek od niego zależy.",
+      "difficulty": 2,
+      "tags": [
+        "przyimek-czy-przyslowek"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-006",
+      "type": "multiple_choice",
+      "subtopic": "rozpoznawanie-czesci-mowy",
+      "prompt": "Które z podanych wyrazów należą do nieodmiennych części mowy? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*czytać*"
+        },
+        {
+          "id": "B",
+          "text": "*obok*"
+        },
+        {
+          "id": "C",
+          "text": "*mój*"
+        },
+        {
+          "id": "D",
+          "text": "*ach*"
+        },
+        {
+          "id": "E",
+          "text": "*kilka*"
+        },
+        {
+          "id": "F",
+          "text": "*szybko*"
+        }
+      ],
+      "answer": [
+        "B",
+        "D",
+        "F"
+      ],
+      "explanation": "*Obok* (przyimek lub przysłówek), *ach* (wykrzyknik) i *szybko* (przysłówek) nie odmieniają się. Przysłówek *szybko* ma stopnie (*szybciej, najszybciej*), ale stopniowanie nie jest odmianą przez przypadki ani osoby. *Czytać* (czasownik), *mój* (zaimek) i *kilka* (liczebnik: *kilku, kilkoma*) są odmienne – *kilka* bywa mylone z wyrazami nieodmiennymi.",
+      "difficulty": 2,
+      "tags": [
+        "odmienne-nieodmienne"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-007",
+      "type": "flashcard",
+      "subtopic": "rozpoznawanie-czesci-mowy",
+      "prompt": "Które części mowy są odmienne, a które nieodmienne?",
+      "back": "**Odmienne (5):** czasownik, rzeczownik, przymiotnik, liczebnik, zaimek.\n\n**Nieodmienne (5):** przysłówek, przyimek, spójnik, partykuła, wykrzyknik.\n\n> Przysłówek się nie odmienia, ale często się stopniuje: *szybko – szybciej – najszybciej*.",
+      "difficulty": 1,
+      "tags": [
+        "odmienne-nieodmienne"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-008",
+      "type": "sentence_analysis",
+      "subtopic": "czasownik-formy",
+      "prompt": "Określ, jaką częścią mowy jest każdy z wyrazów wskazanych w zdaniu.",
+      "labels": [
+        "rzeczownik",
+        "czasownik",
+        "przysłówek",
+        "przyimek",
+        "spójnik",
+        "partykuła"
+      ],
+      "segments": [
+        {
+          "text": "Gdybyś",
+          "label": "spójnik"
+        },
+        {
+          "text": "wyszedł",
+          "label": "czasownik"
+        },
+        {
+          "text": "wcześniej,",
+          "label": "przysłówek"
+        },
+        {
+          "text": "zdążylibyśmy",
+          "label": "czasownik"
+        },
+        {
+          "text": "na",
+          "label": "przyimek"
+        },
+        {
+          "text": "pociąg.",
+          "label": "rzeczownik"
+        }
+      ],
+      "explanation": "*Gdybyś* to spójnik *gdyby* z końcówką osobową *-ś*; wprowadza zdanie warunkowe. *Zdążylibyśmy* to czasownik w trybie przypuszczającym – cząstka *-by* jest częścią formy czasownika. *Wcześniej* to przysłówek w stopniu wyższym (od *wcześnie*), a nie przymiotnik, bo określa czasownik *wyszedł*.",
+      "difficulty": 2,
+      "tags": [
+        "tryb-przypuszczajacy",
+        "spojnik"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-009",
+      "type": "fill_blank",
+      "subtopic": "czasownik-formy",
+      "prompt": "Uzupełnij tekst. Wpisz podane w nawiasach czasowniki w odpowiedniej formie czasu przeszłego.",
+      "text": "Rano Ola {{1}} (wziąć) parasol, a Tomek {{2}} (iść) do szkoły bez niego. Na rogu ulicy Ola i Tomek {{3}} (przystanąć), bo nagle {{4}} (zacząć) padać.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "wzięła"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "szedł",
+            "poszedł"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "przystanęli"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "zaczęło"
+          ]
+        }
+      ],
+      "explanation": "W formach żeńskich i w liczbie mnogiej pojawia się *-ęł-, -ęl-*: *wzięła, przystanęli*, a *-ął-* tylko w rodzaju męskim lp. (*wziął, przystanął*). *Ola i Tomek* to grupa z mężczyzną, dlatego forma męskoosobowa *przystanęli*. *Zacząć padać* ma postać bezosobową w 3. os. lp. rodzaju nijakiego: *zaczęło*. Czasownik *iść* ma w czasie przeszłym inny temat niż w bezokoliczniku: *szedł, szła, szli*.",
+      "difficulty": 2,
+      "tags": [
+        "czas-przeszly",
+        "formy-nieregularne"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-010",
+      "type": "inline_choice",
+      "subtopic": "czasownik-formy",
+      "prompt": "Wybierz poprawne formy trybu rozkazującego.",
+      "text": "{{1}} z szafy ciepły szalik i {{2}} do szkoły autobusem. Tylko nie {{3}} śniadania w biegu! A po lekcjach {{4}} babci w ogrodzie.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "Wyjmnij",
+            "Wyjmij"
+          ],
+          "answer": "Wyjmij"
+        },
+        {
+          "id": "2",
+          "options": [
+            "jedź",
+            "jedz"
+          ],
+          "answer": "jedź"
+        },
+        {
+          "id": "3",
+          "options": [
+            "jedź",
+            "jedz"
+          ],
+          "answer": "jedz"
+        },
+        {
+          "id": "4",
+          "options": [
+            "pomóc",
+            "pomóż",
+            "pomuż"
+          ],
+          "answer": "pomóż"
+        }
+      ],
+      "explanation": "Od *wyjąć* tryb rozkazujący brzmi *wyjmij* (por. *wyjmą*); forma „wyjmnij” to częsty błąd. *Jedź* pochodzi od *jechać* (jadę), a *jedz* – od *jeść* (jem); różnią się tylko kreską nad *z*, ale znaczą co innego. Od *pomóc* tworzymy *pomóż*; pisownię *ó* i *ż* uzasadnia wymiana w formie *pomogę* (*o* oraz *g*). *Pomóc* to bezokolicznik, a *pomuż* – błąd ortograficzny.",
+      "difficulty": 2,
+      "tags": [
+        "tryb-rozkazujacy",
+        "formy-nieregularne"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-011",
+      "type": "fill_blank",
+      "subtopic": "czasownik-formy",
+      "prompt": "Uzupełnij zdania. Wpisz w każdą lukę podany w nawiasie czasownik w czasie przeszłym, w rodzaju, którego wymaga zdanie. Uważaj na znaczenie czasowników.",
+      "text": "Turysta {{1}} (przystanąć) na moście i zrobił zdjęcie. Dyrektorka chętnie {{2}} (przystać) na propozycję samorządu.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "przystanął"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "przystała"
+          ]
+        }
+      ],
+      "explanation": "*Przystanąć* znaczy „zatrzymać się na chwilę” i w czasie przeszłym ma formy *przystanął, przystanęła*. *Przystać na coś* znaczy „zgodzić się” – czas przeszły: *przystał, przystała*. Uczniowie często mieszają te czasowniki i piszą *przystała* w znaczeniu „zatrzymała się” – a to zmienia sens zdania.",
+      "difficulty": 3,
+      "tags": [
+        "czas-przeszly",
+        "paronimy"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2025"
+    },
+    {
+      "id": "czesci-mowy-fleksja-012",
+      "type": "single_choice",
+      "subtopic": "czasownik-formy",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nCzasu teraźniejszego **nie** można utworzyć od czasownika",
+      "options": [
+        {
+          "id": "A",
+          "text": "*czytać*, ponieważ jest nieprzechodni."
+        },
+        {
+          "id": "B",
+          "text": "*przeczytać*, ponieważ jest dokonany."
+        },
+        {
+          "id": "C",
+          "text": "*biec*, ponieważ jest nieprzechodni."
+        },
+        {
+          "id": "D",
+          "text": "*pisać*, ponieważ jest niedokonany."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Czasowniki dokonane nazywają czynność zakończoną, więc nie mają czasu teraźniejszego: forma *przeczytam* oznacza przyszłość (czas przyszły prosty). Przechodniość nie ma wpływu na czas – nieprzechodni *biec* ma czas teraźniejszy (*biegnę*). Odpowiedź A jest podwójnie błędna, bo *czytać* jest przechodni (*czytać książkę*).",
+      "difficulty": 2,
+      "tags": [
+        "aspekt",
+        "czas"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-013",
+      "type": "find_error",
+      "subtopic": "czasownik-formy",
+      "prompt": "W tekście są trzy błędy w formach czasowników (błędy fleksyjne). Zaznacz błędnie użyte formy.",
+      "text": "Kiedy [[poszłem|poszedłem]] do biblioteki, pani bibliotekarka [[wziąła|wzięła]] z półki trzy powieści. Powiedziała, że uczniowie najlepiej [[rozumią|rozumieją]] książki o swoich rówieśnikach.",
+      "explanation": "Od *iść* forma 1. os. lp. rodzaju męskiego to *poszedłem* (jak *poszedł*), a nie „poszłem”. W rodzaju żeńskim od *wziąć* pojawia się *ę*: *wzięła* (*ą* tylko w *wziął, wziąłem*). Czasownik *rozumieć* ma w 3. os. lm. formę *rozumieją* (jak *umieją*); „rozumią” to błąd.",
+      "difficulty": 2,
+      "tags": [
+        "blad-fleksyjny",
+        "czas-przeszly"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-014",
+      "type": "open_answer",
+      "subtopic": "czasownik-formy",
+      "prompt": "Wyjaśnij, czym różnią się znaczeniem zdania *Ania czytała list od babci* i *Ania przeczytała list od babci*. Nazwij kategorię gramatyczną czasownika, która decyduje o tej różnicy.",
+      "modelAnswer": "O różnicy decyduje **aspekt** czasownika. W pierwszym zdaniu czasownik *czytała* jest niedokonany – mówi o czynności w toku i nie wiadomo, czy Ania skończyła czytać. W drugim zdaniu *przeczytała* jest dokonany – czynność została zakończona, Ania zna już cały list.",
+      "rubric": [
+        {
+          "text": "Nazwałam kategorię: aspekt (dokonany i niedokonany).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, że *czytała* oznacza czynność trwającą (nie wiadomo, czy zakończoną), a *przeczytała* – czynność zakończoną.",
+          "points": 1
+        }
+      ],
+      "explanation": "Oba zdania są w czasie przeszłym i mają tę samą osobę, liczbę i rodzaj – różnią się tylko aspektem. Odpowiedź „różny czas” jest błędna. Aspekt dokonany podkreśla rezultat, a niedokonany – przebieg czynności.",
+      "difficulty": 2,
+      "tags": [
+        "aspekt"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-015",
+      "type": "multiple_choice",
+      "subtopic": "formy-nieosobowe",
+      "prompt": "Które z podanych wyrazów są nieosobowymi formami czasownika? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*zbudowano*"
+        },
+        {
+          "id": "B",
+          "text": "*zbudowali*"
+        },
+        {
+          "id": "C",
+          "text": "*zbudować*"
+        },
+        {
+          "id": "D",
+          "text": "*zbudowałoby*"
+        },
+        {
+          "id": "E",
+          "text": "*budowano*"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explanation": "Formy nieosobowe nie wskazują osoby: bezokolicznik (*zbudować*) i formy zakończone na *-no, -to* (*zbudowano, budowano*). *Zbudowali* to 3. os. lm. czasu przeszłego, a *zbudowałoby* – 3. os. lp. rodzaju nijakiego w trybie przypuszczającym. Obie są osobowe, nawet jeśli w zdaniu nie ma podmiotu.",
+      "difficulty": 2,
+      "tags": [
+        "formy-nieosobowe",
+        "bezokolicznik"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2025"
+    },
+    {
+      "id": "czesci-mowy-fleksja-016",
+      "type": "fill_blank",
+      "subtopic": "formy-nieosobowe",
+      "prompt": "Przekształć zdania tak, aby nie wskazywały wykonawcy czynności. W każdą lukę wpisz nieosobową formę czasownika zakończoną na *-no* lub *-to*.",
+      "text": "*Ktoś otworzył okno.* → {{1}} okno.\n\n*Dawniej ludzie pisali listy gęsim piórem.* → Dawniej {{2}} listy gęsim piórem.\n\n*Ktoś zamknął bramę przed północą.* → {{3}} bramę przed północą.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Otwarto",
+            "Otworzono"
+          ],
+          "placeholder": "forma na -no/-to"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "pisano"
+          ],
+          "placeholder": "forma na -no/-to"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Zamknięto"
+          ],
+          "placeholder": "forma na -no/-to"
+        }
+      ],
+      "explanation": "Formy na *-no, -to* tworzymy od tematu czasu przeszłego: *otworzył → otwarto* (poprawna jest też forma *otworzono*), *pisał → pisano*, *zamknął → zamknięto*. Zachowujemy aspekt (*pisali → pisano*, nie *napisano*) i dopełnienie w bierniku (*okno, bramę*). Takie formy oznaczają zawsze czynność przeszłą, a wykonawca pozostaje nieokreślony.",
+      "difficulty": 2,
+      "tags": [
+        "formy-nieosobowe",
+        "przeksztalcanie-zdan"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-017",
+      "type": "single_choice",
+      "subtopic": "formy-nieosobowe",
+      "prompt": "W którym zdaniu występuje nieosobowa forma czasownika zakończona na *-no* lub *-to*? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Okno było otwarte przez cały dzień.*"
+        },
+        {
+          "id": "B",
+          "text": "*Bramę zamknięto o północy.*"
+        },
+        {
+          "id": "C",
+          "text": "*Zadanie zostało rozwiązane bezbłędnie.*"
+        },
+        {
+          "id": "D",
+          "text": "*Było już bardzo późno.*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "*Zamknięto* to nieosobowa forma czasownika: nie ma podmiotu, a *bramę* jest dopełnieniem w bierniku. W zdaniach A i C *otwarte* i *rozwiązane* to imiesłowy przymiotnikowe bierne w rodzaju nijakim (kończą się na *-te, -ne*, a nie *-to, -no*) – zgadzają się z podmiotem. *Późno* w zdaniu D to przysłówek, który tylko przypadkiem kończy się na *-no*.",
+      "difficulty": 3,
+      "tags": [
+        "formy-nieosobowe",
+        "imieslow-bierny"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-018",
+      "type": "true_false",
+      "subtopic": "formy-nieosobowe",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Forma *mówiono* informuje, że czynność odbyła się w przeszłości.",
+          "answer": true
+        },
+        {
+          "text": "Zdanie *Zbudowano nowy most* informuje, kto zbudował most.",
+          "answer": false
+        },
+        {
+          "text": "W zdaniu *Mówi się, że jutro spadnie śnieg* zastosowano konstrukcję nieosobową z wyrazem *się*.",
+          "answer": true
+        }
+      ],
+      "explanation": "Formy na *-no, -to* zawsze odnoszą się do przeszłości i pomijają wykonawcę – w zdaniu *Zbudowano nowy most* nie wiadomo, kto budował, i właśnie po to używa się tej formy. Konstrukcja *mówi się* również nie wskazuje osoby mówiącej (znaczy: „ludzie mówią”), dlatego zalicza się ją do konstrukcji nieosobowych.",
+      "difficulty": 2,
+      "tags": [
+        "formy-nieosobowe",
+        "konstrukcje-z-sie"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-019",
+      "type": "open_answer",
+      "subtopic": "formy-nieosobowe",
+      "prompt": "Przeczytaj tekst. Wypisz z niego dwie nieosobowe formy czasownika zakończone na *-no* lub *-to* i wyjaśnij, dlaczego autor tekstu użył takich form.",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Z kroniki doliny",
+        "text": "W XIX wieku w dolinie wydobywano rudę żelaza. Ścinano lasy, budowano drogi i mosty, a do pracy w kopalniach sprowadzano ludzi z całej okolicy. Po stu latach zamknięto ostatni szyb."
+      },
+      "modelAnswer": "Nieosobowe formy czasownika to np. *wydobywano* i *budowano* (także *ścinano, sprowadzano, zamknięto*). Autor użył ich, ponieważ w kronice ważne są same wydarzenia i przemiany doliny, a nie to, kto dokładnie je wykonywał – robotników było wielu i nie są znani z imienia.",
+      "rubric": [
+        {
+          "text": "Wypisałam dwie poprawne formy na *-no* lub *-to* z tekstu.",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, że formy te pozwalają skupić się na czynnościach, a pominąć nieznanego lub nieistotnego wykonawcę.",
+          "points": 1
+        }
+      ],
+      "explanation": "W zadaniach o funkcji formy gramatycznej trzeba powiązać formę z celem wypowiedzi. Formy na *-no, -to* są typowe dla kronik, sprawozdań i tekstów popularnonaukowych, gdy wykonawca jest nieznany, liczny albo nieważny. Sama nazwa formy bez wyjaśnienia funkcji nie wystarcza.",
+      "difficulty": 3,
+      "tags": [
+        "formy-nieosobowe",
+        "funkcja-w-tekscie"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-020",
+      "type": "inline_choice",
+      "subtopic": "formy-nieosobowe",
+      "prompt": "Wybierz formy, dzięki którym powstaną poprawne zdania.",
+      "text": "W zeszłym roku {{1}} naszą szkołę. Wczoraj {{2}} wszystkie bilety na koncert. O wynikach konkursu {{3}} nas dopiero dziś.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "wyremontowana",
+            "wyremontowano",
+            "wyremontowane"
+          ],
+          "answer": "wyremontowano"
+        },
+        {
+          "id": "2",
+          "options": [
+            "sprzedane",
+            "sprzedani",
+            "sprzedano"
+          ],
+          "answer": "sprzedano"
+        },
+        {
+          "id": "3",
+          "options": [
+            "poinformowano",
+            "poinformowani"
+          ],
+          "answer": "poinformowano"
+        }
+      ],
+      "explanation": "Żadne z tych zdań nie ma podmiotu, a rzeczowniki *szkołę, bilety, nas* to dopełnienia w bierniku. Takie zdania wymagają nieosobowej formy czasownika na *-no*: *wyremontowano, sprzedano, poinformowano*. Imiesłowy (*wyremontowana, sprzedane, poinformowani*) muszą się zgadzać z podmiotem i wymagają czasownika *być* lub *zostać* – tu nie mają się do czego odnieść.",
+      "difficulty": 2,
+      "tags": [
+        "formy-nieosobowe",
+        "imieslow-bierny"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-021",
+      "type": "fill_blank",
+      "subtopic": "strona-czynna-i-bierna",
+      "prompt": "Przekształć zdania ze strony czynnej na stronę bierną. W każdą lukę wpisz jeden wyraz.",
+      "text": "*Strażacy uratowali kota.* → Kot {{1}} {{2}} przez strażaków.\n\n*Uczniowie posadzili drzewa.* → Drzewa {{3}} {{4}} przez uczniów.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "został",
+            "był"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "uratowany"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "zostały",
+            "były"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "posadzone"
+          ]
+        }
+      ],
+      "explanation": "Dopełnienie ze zdania czynnego (*kota, drzewa*) staje się podmiotem, a wykonawca przechodzi do wyrażenia *przez* + biernik. Orzeczenie tworzymy z czasownika *zostać* (lub *być*) i imiesłowu biernego, który zgadza się z podmiotem: *kot został uratowany*, *drzewa zostały posadzone* (rodzaj niemęskoosobowy). Czas przeszły zostaje zachowany.",
+      "difficulty": 1,
+      "tags": [
+        "strona-bierna",
+        "przeksztalcanie-zdan"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-022",
+      "type": "single_choice",
+      "subtopic": "strona-czynna-i-bierna",
+      "prompt": "Które zdanie **nie** może zostać przekształcone na stronę bierną? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Kolega pomógł mi w nauce.*"
+        },
+        {
+          "id": "B",
+          "text": "*Burza zerwała dach.*"
+        },
+        {
+          "id": "C",
+          "text": "*Wszyscy podziwiali obraz.*"
+        },
+        {
+          "id": "D",
+          "text": "*Babcia zrobiła na drutach sweter.*"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Stronę bierną tworzą tylko czasowniki przechodnie, czyli łączące się z dopełnieniem w bierniku. *Pomóc* łączy się z celownikiem (*pomóc komu?*), więc nie można powiedzieć „zostałem pomożony”. Pozostałe zdania da się przekształcić: *Dach został zerwany przez burzę*, *Obraz był podziwiany przez wszystkich*, *Sweter został zrobiony na drutach przez babcię*. Wykonawca nie musi być człowiekiem, więc B nie jest poprawną odpowiedzią.",
+      "difficulty": 2,
+      "tags": [
+        "strona-bierna",
+        "czasownik-przechodni"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-023",
+      "type": "fill_blank",
+      "subtopic": "strona-czynna-i-bierna",
+      "prompt": "Przekształć zdania ze strony biernej na stronę czynną. W każdą lukę wpisz jeden wyraz – czasownik w odpowiedniej formie. Zachowaj czas i aspekt.",
+      "text": "*Wiersz został napisany przez Julię.* → Julia {{1}} wiersz.\n\n*Uczniowie są oceniani przez nauczycieli.* → Nauczyciele {{2}} uczniów.\n\n*List był czytany przez dziadka kilka razy.* → Dziadek {{3}} list kilka razy.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "napisała"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "oceniają"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "czytał"
+          ]
+        }
+      ],
+      "explanation": "Wykonawca z wyrażenia *przez* + biernik staje się podmiotem, a orzeczenie przyjmuje formę czynną w tym samym czasie: *został napisany* (przeszły, dokonany) → *napisała*; *są oceniani* (teraźniejszy) → *oceniają*; *był czytany* (przeszły, niedokonany) → *czytał*. Forma *przeczytał* zmieniłaby aspekt czasownika.",
+      "difficulty": 2,
+      "tags": [
+        "strona-czynna",
+        "przeksztalcanie-zdan"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-024",
+      "type": "true_false",
+      "subtopic": "strona-czynna-i-bierna",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Strona bierna pozwala wysunąć na pierwszy plan przedmiot czynności, a wykonawcę pominąć.",
+          "answer": true
+        },
+        {
+          "text": "Od czasownika *spać* można utworzyć stronę bierną.",
+          "answer": false
+        },
+        {
+          "text": "W zdaniu *Most zbudowano w rok* orzeczenie ma formę strony biernej.",
+          "answer": false
+        }
+      ],
+      "explanation": "W stronie biernej podmiotem jest przedmiot czynności, a wykonawcę można pominąć – stąd jej popularność w tekstach informacyjnych. *Spać* jest nieprzechodni (nie łączy się z biernikiem), więc nie tworzy strony biernej. *Zbudowano* to nieosobowa forma czasownika, a nie strona bierna – strona bierna wymagałaby *zostać/być* i imiesłowu (*Most został zbudowany*).",
+      "difficulty": 3,
+      "tags": [
+        "strona-bierna",
+        "formy-nieosobowe"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-025",
+      "type": "open_answer",
+      "subtopic": "strona-czynna-i-bierna",
+      "prompt": "Przekształć zdanie *Mieszkańcy miasta wybudowali nowy most* na zdanie w stronie biernej, w którym nie zostanie wymieniony wykonawca czynności. Następnie wyjaśnij, w jakiej sytuacji taki zabieg jest uzasadniony.",
+      "modelAnswer": "*Nowy most został wybudowany.*\n\nTaka konstrukcja jest uzasadniona, gdy ważniejszy jest sam skutek czynności (powstanie mostu) niż to, kto ją wykonał – np. w wiadomościach lokalnych albo w tekście informacyjnym, gdy wykonawca jest oczywisty lub nieistotny.",
+      "rubric": [
+        {
+          "text": "Napisałam poprawne zdanie w stronie biernej bez wykonawcy, w czasie przeszłym, z formą *został wybudowany* (lub *był wybudowany*).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, że strona bierna pozwala skupić uwagę na skutku czynności lub jej przedmiocie, gdy wykonawca jest nieznany, oczywisty lub nieważny.",
+          "points": 1
+        }
+      ],
+      "explanation": "Przy przekształceniu trzeba zachować czas i aspekt: *wybudowali* → *został wybudowany*. Częsty błąd to forma *został budowany* – czasownik *zostać* łączy się tylko z imiesłowami od czasowników dokonanych. Uzasadnienie musi odnosić się do celu wypowiedzi, a nie tylko powtarzać, że zdanie jest bierne.",
+      "difficulty": 3,
+      "tags": [
+        "strona-bierna",
+        "funkcja-w-tekscie"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-026",
+      "type": "single_choice",
+      "subtopic": "strona-czynna-i-bierna",
+      "prompt": "W którym zdaniu forma strony biernej została utworzona **niepoprawnie**? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Most był remontowany przez całe lato.*"
+        },
+        {
+          "id": "B",
+          "text": "*Most został remontowany przez całe lato.*"
+        },
+        {
+          "id": "C",
+          "text": "*Most został wyremontowany we wrześniu.*"
+        },
+        {
+          "id": "D",
+          "text": "*Most był odnawiany przez miejskich robotników.*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Czasownik *zostać* łączy się wyłącznie z imiesłowami biernymi od czasowników dokonanych: *został wyremontowany* (C) jest poprawne, ale *został remontowany* (B) – nie, bo *remontować* jest niedokonane. Z imiesłowami od czasowników niedokonanych łączymy *być*: *był remontowany* (A), *był odnawiany* (D).",
+      "difficulty": 3,
+      "tags": [
+        "strona-bierna",
+        "aspekt"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-027",
+      "type": "matching",
+      "subtopic": "imieslowy",
+      "prompt": "Każdej formie przyporządkuj jej nazwę. Jedna nazwa nie pasuje do żadnej formy.",
+      "leftTitle": "Forma",
+      "rightTitle": "Nazwa formy",
+      "left": [
+        {
+          "id": "1",
+          "text": "*śpiewający*"
+        },
+        {
+          "id": "2",
+          "text": "*zaśpiewany*"
+        },
+        {
+          "id": "3",
+          "text": "*śpiewając*"
+        },
+        {
+          "id": "4",
+          "text": "*zaśpiewawszy*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "imiesłów przysłówkowy uprzedni"
+        },
+        {
+          "id": "B",
+          "text": "imiesłów przymiotnikowy bierny"
+        },
+        {
+          "id": "C",
+          "text": "imiesłów przysłówkowy współczesny"
+        },
+        {
+          "id": "D",
+          "text": "imiesłów przymiotnikowy czynny"
+        },
+        {
+          "id": "E",
+          "text": "nieosobowa forma czasownika na *-no, -to*"
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "B",
+        "3": "C",
+        "4": "A"
+      },
+      "explanation": "Imiesłowy rozpoznajemy po przyrostkach: *-ący* – przymiotnikowy czynny, *-ny, -ony, -ty* – przymiotnikowy bierny, *-ąc* – przysłówkowy współczesny, *-wszy, -łszy* – przysłówkowy uprzedni. Forma na *-no, -to* (np. *zaśpiewano*) nie jest imiesłowem, tylko nieosobową formą czasownika – i nie ma jej wśród podanych wyrazów.",
+      "difficulty": 1,
+      "tags": [
+        "rodzaje-imieslowow"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-028",
+      "type": "fill_blank",
+      "subtopic": "imieslowy",
+      "prompt": "Utwórz od podanych czasowników wskazane imiesłowy. W każdą lukę wpisz jeden wyraz.",
+      "text": "*nieść* → imiesłów przysłówkowy współczesny: {{1}}\n*przynieść* → imiesłów przysłówkowy uprzedni: {{2}}\n*przynieść* → imiesłów przymiotnikowy bierny (rodzaj męski, mianownik): {{3}}\n*nieść* → imiesłów przymiotnikowy czynny (rodzaj męski, mianownik): {{4}}",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "niosąc"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "przyniósłszy"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "przyniesiony"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "niosący"
+          ]
+        }
+      ],
+      "explanation": "Imiesłowy *niosąc* i *niosący* tworzymy od 3. os. lm. czasu teraźniejszego (*niosą*) – dlatego tylko od czasownika niedokonanego *nieść*. Uprzedni i bierny tworzymy od tematu czasu przeszłego czasownika dokonanego: w formie *przyniósł* przed *-ł* stoi spółgłoska, więc imiesłów kończy się na *-łszy*: *przyniósłszy*; bierny ma postać *przyniesiony* (z wymianą *ó : e*, jak w *przyniesie*).",
+      "difficulty": 3,
+      "tags": [
+        "tworzenie-imieslowow",
+        "imieslow-uprzedni"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-029",
+      "type": "single_choice",
+      "subtopic": "imieslowy",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nImiesłowu przymiotnikowego biernego **nie** można utworzyć od czasownika",
+      "options": [
+        {
+          "id": "A",
+          "text": "*zbudować*."
+        },
+        {
+          "id": "B",
+          "text": "*przeczytać*."
+        },
+        {
+          "id": "C",
+          "text": "*biec*."
+        },
+        {
+          "id": "D",
+          "text": "*napisać*."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Imiesłów przymiotnikowy bierny tworzymy tylko od czasowników przechodnich, czyli łączących się z dopełnieniem w bierniku (*zbudować dom → zbudowany*, *przeczytać książkę → przeczytany*, *napisać list → napisany*). *Biec* jest nieprzechodni – nie można „biec kogoś, coś” – więc nie ma formy biernej.",
+      "difficulty": 2,
+      "tags": [
+        "imieslow-bierny",
+        "czasownik-przechodni"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-030",
+      "type": "true_false",
+      "subtopic": "imieslowy",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Wyraz *przeczytający* jest poprawnie utworzonym imiesłowem przymiotnikowym czynnym.",
+          "answer": false
+        },
+        {
+          "text": "Imiesłów *czytając* odmienia się przez przypadki.",
+          "answer": false
+        },
+        {
+          "text": "Wyraz *umyty* jest imiesłowem przymiotnikowym biernym.",
+          "answer": true
+        }
+      ],
+      "explanation": "Imiesłów przymiotnikowy czynny tworzymy tylko od czasowników niedokonanych, a *przeczytać* jest dokonany, więc *przeczytający* to forma błędna. *Czytając* to imiesłów przysłówkowy – takie imiesłowy są nieodmienne. *Umyty* powstał od *umyć* z przyrostkiem *-ty* i odmienia się jak przymiotnik (*umyta, umyte*), więc jest imiesłowem przymiotnikowym biernym.",
+      "difficulty": 3,
+      "tags": [
+        "tworzenie-imieslowow",
+        "odmiana-imieslowow"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-031",
+      "type": "inline_choice",
+      "subtopic": "imieslowy",
+      "prompt": "Wybierz formy, które pasują do sensu i budowy zdań.",
+      "text": "{{1}} lekcje, Kasia wyszła na rower. Chłopiec {{2}} na ławce czytał komiks. Wszystkie {{3}} książki oddałam do biblioteki.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "Odrabiając",
+            "Odrobiwszy"
+          ],
+          "answer": "Odrobiwszy"
+        },
+        {
+          "id": "2",
+          "options": [
+            "siedząc",
+            "siedzący"
+          ],
+          "answer": "siedzący"
+        },
+        {
+          "id": "3",
+          "options": [
+            "przeczytawszy",
+            "przeczytane"
+          ],
+          "answer": "przeczytane"
+        }
+      ],
+      "explanation": "Kasia najpierw odrobiła lekcje, a potem wyszła – czynność wcześniejsza wymaga imiesłowu uprzedniego *odrobiwszy*; *odrabiając* oznaczałoby, że jechała na rowerze w trakcie odrabiania. W drugim zdaniu imiesłów określa rzeczownik *chłopiec* (który chłopiec?), więc potrzebny jest odmienny imiesłów przymiotnikowy *siedzący*; imiesłów *siedząc* musiałby być oddzielony przecinkami jako równoważnik zdania. W trzecim zdaniu wyraz określa rzeczownik *książki* i zgadza się z nim – to imiesłów bierny *przeczytane*.",
+      "difficulty": 3,
+      "tags": [
+        "imieslow-uprzedni",
+        "imieslow-przymiotnikowy"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-032",
+      "type": "find_error",
+      "subtopic": "imieslowy",
+      "prompt": "W tekście są trzy błędnie utworzone imiesłowy. Zaznacz je.",
+      "text": "[[Przeczytając|Przeczytawszy]] list od wnuczki, babcia od razu do niej zadzwoniła. Wnuczka, [[przybyłszy|przybywszy]] następnego dnia, opowiedziała o wycieczce, a babcia, [[zjadwszy|zjadłszy]] z nią obiad, zaczęła oglądać zdjęcia.",
+      "explanation": "Od czasownika dokonanego *przeczytać* nie tworzymy imiesłowu współczesnego, a babcia zadzwoniła po przeczytaniu listu – stąd *przeczytawszy*. Przyrostek *-wszy* dodajemy, gdy temat kończy się samogłoską: *przyby-ł → przybywszy*; *-łszy* – gdy przed *ł* stoi spółgłoska: *zjad-ł → zjadłszy*. Formy „przybyłszy” i „zjadwszy” mieszają te dwie zasady.",
+      "difficulty": 3,
+      "tags": [
+        "tworzenie-imieslowow",
+        "imieslow-uprzedni"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-033",
+      "type": "open_answer",
+      "subtopic": "imieslowy",
+      "prompt": "Wyjaśnij, czym różnią się relacje czasowe w zdaniach *Wracając do domu, spotkałam sąsiadkę* i *Wróciwszy do domu, zadzwoniłam do sąsiadki*. Nazwij oba imiesłowy.",
+      "modelAnswer": "W pierwszym zdaniu jest imiesłów przysłówkowy **współczesny** *wracając* – spotkanie odbyło się w trakcie powrotu, obie czynności były równoczesne. W drugim zdaniu jest imiesłów przysłówkowy **uprzedni** *wróciwszy* – najpierw wróciłam, a dopiero potem zadzwoniłam, więc czynność wyrażona imiesłowem była wcześniejsza.",
+      "rubric": [
+        {
+          "text": "Nazwałam imiesłowy: *wracając* – przysłówkowy współczesny, *wróciwszy* – przysłówkowy uprzedni.",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, że w pierwszym zdaniu czynności są równoczesne, a w drugim czynność z imiesłowu jest wcześniejsza.",
+          "points": 1
+        }
+      ],
+      "explanation": "Wybór imiesłowu przysłówkowego zależy od relacji czasowej z orzeczeniem: *-ąc* – równocześnie, *-wszy, -łszy* – wcześniej. To ważne przy przekształcaniu zdań złożonych w imiesłowowe równoważniki zdania, bo zły imiesłów zmienia sens wypowiedzi.",
+      "difficulty": 2,
+      "tags": [
+        "imieslow-wspolczesny",
+        "imieslow-uprzedni"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-034",
+      "type": "flashcard",
+      "subtopic": "imieslowy",
+      "prompt": "Imiesłów przysłówkowy uprzedni – od jakich czasowników go tworzymy i co oznacza?",
+      "back": "Od czasowników **dokonanych**: temat czasu przeszłego + *-wszy* (po samogłosce) lub *-łszy* (po spółgłosce): *przybył → przybywszy*, *zjadł → zjadłszy*.\n\nOznacza czynność **wcześniejszą** niż czynność orzeczenia:\n\n> *Zjadłszy obiad, wyszedł na spacer.*",
+      "difficulty": 1,
+      "tags": [
+        "imieslow-uprzedni"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-035",
+      "type": "fill_blank",
+      "subtopic": "rzeczownik-i-przypadki",
+      "prompt": "Uzupełnij tekst. Wpisz rzeczownik *przyjaciele* w odpowiedniej formie.",
+      "text": "Wczoraj pierwszy raz od wakacji spotkałam się z {{1}}. Nie widziałam {{2}} od czerwca, więc pokazałam {{3}} zdjęcia z gór.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "przyjaciółmi"
+          ],
+          "placeholder": "przyjaciele"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "przyjaciół"
+          ],
+          "placeholder": "przyjaciele"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "przyjaciołom"
+          ],
+          "placeholder": "przyjaciele"
+        }
+      ],
+      "explanation": "Narzędnik (z kim?) to *przyjaciółmi*, dopełniacz (nie widziałam kogo?) – *przyjaciół*, celownik (pokazałam komu?) – *przyjaciołom*. W narzędniku i dopełniaczu jest *ó*, a w celowniku i miejscowniku (*o przyjaciołach*) – *o*. Formy „przyjacielami”, „przyjacielom” są błędne.",
+      "difficulty": 2,
+      "tags": [
+        "odmiana-rzeczownika",
+        "liczba-mnoga"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-036",
+      "type": "inline_choice",
+      "subtopic": "rzeczownik-i-przypadki",
+      "prompt": "Wybierz poprawne formy rzeczowników.",
+      "text": "W wakacje bawiłam się z młodszymi {{1}} i z {{2}} sąsiadów. Do tego domu wróciliśmy dopiero po pięciu {{3}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "braciami",
+            "braćmi"
+          ],
+          "answer": "braćmi"
+        },
+        {
+          "id": "2",
+          "options": [
+            "dziećmi",
+            "dzieciami"
+          ],
+          "answer": "dziećmi"
+        },
+        {
+          "id": "3",
+          "options": [
+            "rokach",
+            "latach"
+          ],
+          "answer": "latach"
+        }
+      ],
+      "explanation": "Rzeczowniki *bracia* i *dzieci* mają w narzędniku liczby mnogiej końcówkę *-mi*, przed którą pojawia się miękka spółgłoska: *braćmi, dziećmi* (podobnie *ludźmi*). Formy z *-ami* są typowym błędem. Liczbę mnogą rzeczownika *rok* zastępuje rzeczownik *lata*: *pięć lat, po pięciu latach*.",
+      "difficulty": 2,
+      "tags": [
+        "narzednik",
+        "liczba-mnoga"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-037",
+      "type": "single_choice",
+      "subtopic": "rzeczownik-i-przypadki",
+      "prompt": "W którym zdaniu wszystkie rzeczowniki mają poprawną formę? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Lis wyjaśnił Małemu Księciu, czym jest oswojenie.*"
+        },
+        {
+          "id": "B",
+          "text": "*Róża długo rozmawiała z Małym Książęciem.*"
+        },
+        {
+          "id": "C",
+          "text": "*Książę tęsknił za swoimi przyjacielami.*"
+        },
+        {
+          "id": "D",
+          "text": "*Długo rozmawiałam z tymi ludziami.*"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Rzeczownik *książę* odmienia się z tematem *księci-*: *księcia, księciu, z księciem* – dlatego poprawna jest forma *Małemu Księciu* (A), a błędna *z Małym Książęciem* (B). Narzędnik liczby mnogiej od *przyjaciele* to *przyjaciółmi* (C), a od *ludzie* – *ludźmi* (D).",
+      "difficulty": 2,
+      "tags": [
+        "odmiana-rzeczownika",
+        "ksiaze"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-038",
+      "type": "matching",
+      "subtopic": "rzeczownik-i-przypadki",
+      "prompt": "Przyporządkuj każdej wyróżnionej formie rzeczownika nazwę przypadka, w którym występuje. Jedna nazwa nie pasuje.",
+      "leftTitle": "Wyrażenie",
+      "rightTitle": "Przypadek",
+      "left": [
+        {
+          "id": "1",
+          "text": "marzyć o pięknych __oczach__"
+        },
+        {
+          "id": "2",
+          "text": "zostać bez __rąk__ do pracy"
+        },
+        {
+          "id": "3",
+          "text": "iść na spacer z __dziećmi__"
+        },
+        {
+          "id": "4",
+          "text": "pomagać __ludziom__"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "mianownik"
+        },
+        {
+          "id": "B",
+          "text": "narzędnik"
+        },
+        {
+          "id": "C",
+          "text": "dopełniacz"
+        },
+        {
+          "id": "D",
+          "text": "celownik"
+        },
+        {
+          "id": "E",
+          "text": "miejscownik"
+        }
+      ],
+      "answer": {
+        "1": "E",
+        "2": "C",
+        "3": "B",
+        "4": "D"
+      },
+      "explanation": "Przypadek ustalamy pytaniem: o czym? – *oczach* (miejscownik); bez czego? – *rąk* (dopełniacz); z kim? – *dziećmi* (narzędnik); komu? – *ludziom* (celownik). Żadna z form nie jest mianownikiem – w mianowniku mamy *oczy, ręce, dzieci, ludzie*.",
+      "difficulty": 1,
+      "tags": [
+        "przypadki"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-039",
+      "type": "true_false",
+      "subtopic": "rzeczownik-i-przypadki",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Rzeczownik *kakao* nie odmienia się przez przypadki.",
+          "answer": true
+        },
+        {
+          "text": "Rzeczownik *muzeum* odmienia się w liczbie mnogiej (np. *nie ma muzeów*).",
+          "answer": true
+        },
+        {
+          "text": "Rzeczownik *radio* jest nieodmienny.",
+          "answer": false
+        }
+      ],
+      "explanation": "*Kakao* (podobnie *menu, jury, zoo*) ma tę samą formę we wszystkich przypadkach. *Muzeum* nie odmienia się tylko w liczbie pojedynczej, w mnogiej ma formy *muzea, muzeów, muzeom*. *Radio* jest odmienne: *bez radia, w radiu, z radiem* – nie należy go mylić z nieodmiennymi zapożyczeniami.",
+      "difficulty": 2,
+      "tags": [
+        "rzeczowniki-nieodmienne"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-040",
+      "type": "find_error",
+      "subtopic": "rzeczownik-i-przypadki",
+      "prompt": "W tekście są cztery błędy w odmianie rzeczowników. Zaznacz błędne formy.",
+      "text": "Z [[przyjacielami|przyjaciółmi]] spędziłam w górach kilka [[tygodniów|tygodni]]. Codziennie rozmawialiśmy z miejscowymi [[ludziami|ludźmi]], a wieczorem liczyliśmy, ile [[pieniądzy|pieniędzy]] zostało nam na pamiątki.",
+      "explanation": "Poprawne formy to: *z przyjaciółmi* (narzędnik lm.), *kilka tygodni* (dopełniacz lm. z końcówką *-i*), *z ludźmi* (narzędnik lm. od *ludzie*) i *pieniędzy* (dopełniacz lm.; w temacie jest *ę*, choć w mianowniku *pieniądze*). To jedne z najczęstszych błędów fleksyjnych w wypracowaniach.",
+      "difficulty": 2,
+      "tags": [
+        "blad-fleksyjny",
+        "liczba-mnoga"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-041",
+      "type": "fill_blank",
+      "subtopic": "rzeczownik-i-przypadki",
+      "prompt": "Uzupełnij formy rzeczownika *książę*.",
+      "text": "mianownik lp.: *książę*\ndopełniacz lp.: {{1}}\nmianownik lm.: {{2}}\ndopełniacz lm.: {{3}}",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "księcia"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "książęta"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "książąt"
+          ]
+        }
+      ],
+      "explanation": "W liczbie pojedynczej rzeczownik *książę* odmienia się jak rzeczownik męski z tematem *księci-*: *księcia, księciu, księciem*. W liczbie mnogiej ma temat *książęt-, książąt-*: *książęta, książąt, książętom*. Formy „książęcia”, „księcie” są błędne.",
+      "difficulty": 3,
+      "tags": [
+        "ksiaze",
+        "odmiana-rzeczownika"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-042",
+      "type": "fill_blank",
+      "subtopic": "przymiotnik-przyslowek-stopniowanie",
+      "prompt": "Utwórz stopień wyższy podanych przymiotników (rodzaj męski).",
+      "text": "*dobry* → {{1}}\n*zły* → {{2}}\n*wąski* → {{3}}\n*lekki* → {{4}}\n*gorący* → {{5}}",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "lepszy"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "gorszy"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "węższy"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "lżejszy"
+          ]
+        },
+        {
+          "id": "5",
+          "accepted": [
+            "gorętszy"
+          ]
+        }
+      ],
+      "explanation": "*Dobry* i *zły* stopniują się nieregularnie – stopień wyższy ma inny temat: *lepszy, gorszy*. Pozostałe przymiotniki stopniują się regularnie, ale z wymianą głosek w temacie: *wąski → węższy* (ą : ę, sk : ż), *lekki → lżejszy*, *gorący → gorętszy*. Forma opisowa „bardziej wąski” jest możliwa, ale zadanie wymaga stopniowania prostego.",
+      "difficulty": 2,
+      "tags": [
+        "stopniowanie",
+        "stopien-wyzszy"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-043",
+      "type": "find_error",
+      "subtopic": "przymiotnik-przyslowek-stopniowanie",
+      "prompt": "W tekście są trzy błędy w stopniowaniu przymiotników. Zaznacz je.",
+      "text": "Nowa sala gimnastyczna jest [[bardziej większa|większa]] od starej, a jej sufit jest dużo [[wysokszy|wyższy]]. Trener mówi, że to [[najoptymalniejsze|optymalne]] miejsce do treningów.",
+      "explanation": "*Większa* to już stopień wyższy od *duża*, więc *bardziej* tworzy błąd podwójnego stopniowania. Od *wysoki* stopień wyższy brzmi *wyższy* (temat się skraca). *Optymalny* znaczy „najlepszy z możliwych”, dlatego się go nie stopniuje – forma *najoptymalniejszy* to błąd językowy.",
+      "difficulty": 3,
+      "tags": [
+        "bledne-stopniowanie",
+        "blad-fleksyjny"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-044",
+      "type": "single_choice",
+      "subtopic": "przymiotnik-przyslowek-stopniowanie",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nNie podlega stopniowaniu przymiotnik",
+      "options": [
+        {
+          "id": "A",
+          "text": "*szybki*."
+        },
+        {
+          "id": "B",
+          "text": "*ciekawy*."
+        },
+        {
+          "id": "C",
+          "text": "*drewniany*."
+        },
+        {
+          "id": "D",
+          "text": "*zmęczony*."
+        }
+      ],
+      "answer": "C",
+      "explanation": "*Drewniany* oznacza materiał, z którego coś zrobiono – przedmiot nie może być „bardziej drewniany”, więc przymiotnik się nie stopniuje (podobnie *szklany, polski, szkolny*). *Szybki* i *ciekawy* stopniują się regularnie (*szybszy, ciekawszy*), a *zmęczony* – opisowo (*bardziej zmęczony*). Stopniowanie opisowe to też stopniowanie, dlatego D jest błędną odpowiedzią.",
+      "difficulty": 2,
+      "tags": [
+        "przymiotniki-niestopniowalne"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-045",
+      "type": "inline_choice",
+      "subtopic": "przymiotnik-przyslowek-stopniowanie",
+      "prompt": "Wybierz właściwy wyraz: przymiotnik albo przysłówek.",
+      "text": "Zupa jest bardzo {{1}}. Po spacerze czuję się {{2}}. Ta melodia brzmi {{3}}. Zimą wcześnie robi się {{4}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "smacznie",
+            "smaczna"
+          ],
+          "answer": "smaczna"
+        },
+        {
+          "id": "2",
+          "options": [
+            "dobry",
+            "dobrze"
+          ],
+          "answer": "dobrze"
+        },
+        {
+          "id": "3",
+          "options": [
+            "smutnie",
+            "smutna"
+          ],
+          "answer": "smutnie"
+        },
+        {
+          "id": "4",
+          "options": [
+            "ciemne",
+            "ciemno"
+          ],
+          "answer": "ciemno"
+        }
+      ],
+      "explanation": "Przymiotnik określa rzeczownik i zgadza się z nim: *zupa jest smaczna* (jaka?). Przysłówek określa czasownik i odpowiada na pytanie *jak?*: *czuję się dobrze*, *brzmi smutnie*. W zdaniu bezpodmiotowym *robi się ciemno* nie ma rzeczownika, z którym mógłby się zgadzać przymiotnik, dlatego używamy przysłówka.",
+      "difficulty": 1,
+      "tags": [
+        "przymiotnik-czy-przyslowek"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-046",
+      "type": "sentence_analysis",
+      "subtopic": "przymiotnik-przyslowek-stopniowanie",
+      "prompt": "Określ, jaką częścią mowy jest każdy z wyrazów wskazanych w zdaniu.",
+      "labels": [
+        "rzeczownik",
+        "czasownik",
+        "przymiotnik",
+        "liczebnik",
+        "przysłówek",
+        "przyimek"
+      ],
+      "segments": [
+        {
+          "text": "Bardzo",
+          "label": "przysłówek"
+        },
+        {
+          "text": "stary",
+          "label": "przymiotnik"
+        },
+        {
+          "text": "pies",
+          "label": "rzeczownik"
+        },
+        {
+          "text": "szedł",
+          "label": "czasownik"
+        },
+        {
+          "text": "powoli",
+          "label": "przysłówek"
+        },
+        {
+          "text": "długą",
+          "label": "przymiotnik"
+        },
+        {
+          "text": "drogą.",
+          "label": "rzeczownik"
+        }
+      ],
+      "explanation": "*Stary* i *długą* określają rzeczowniki i zgadzają się z nimi w rodzaju, liczbie i przypadku – to przymiotniki. *Powoli* określa czasownik *szedł* (jak?), a *bardzo* – przymiotnik *stary* (jak bardzo?); oba są nieodmiennymi przysłówkami. Przysłówek może więc określać nie tylko czasownik.",
+      "difficulty": 1,
+      "tags": [
+        "przymiotnik-czy-przyslowek"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-047",
+      "type": "open_answer",
+      "subtopic": "przymiotnik-przyslowek-stopniowanie",
+      "prompt": "Wyjaśnij, dlaczego sformułowanie *bardziej lepszy* jest błędne, i podaj jego poprawną postać. Następnie podaj przykład przymiotnika, który stopniuje się wyłącznie opisowo.",
+      "modelAnswer": "*Lepszy* to już stopień wyższy przymiotnika *dobry*, więc dodanie wyrazu *bardziej* powoduje podwójne stopniowanie. Poprawnie: *lepszy*. Wyłącznie opisowo stopniuje się np. przymiotnik *zadowolony*: *bardziej zadowolony, najbardziej zadowolony*.",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam, że *lepszy* jest już stopniem wyższym, więc *bardziej* stopniuje wyraz drugi raz, i podałam poprawną formę *lepszy*.",
+          "points": 1
+        },
+        {
+          "text": "Podałam przymiotnik stopniowany tylko opisowo (np. *zadowolony, zmęczony, przerażony*).",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Bardziej lepszy* zawiera dwa wykładniki stopnia wyższego naraz – przyrostek w formie *lepszy* i wyraz *bardziej*; wystarczy jeden: *lepszy*. Przymiotnik stopniowany opisowo: *zmęczony*."
+      ],
+      "explanation": "Stopniowanie proste (*lepszy*) i opisowe (*bardziej dobry*) wykluczają się – nie wolno ich łączyć. Opisowo stopniują się zwłaszcza przymiotniki pochodzące od imiesłowów (*zadowolony, zmęczony*) i wiele wyrazów zapożyczonych.",
+      "difficulty": 3,
+      "tags": [
+        "bledne-stopniowanie",
+        "stopniowanie-opisowe"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-048",
+      "type": "inline_choice",
+      "subtopic": "liczebnik",
+      "prompt": "Wybierz poprawne formy liczebników.",
+      "text": "Państwo Nowakowie mają {{1}} dzieci. Na autobus czekałam {{2}} godziny. Wujek mieszkał za granicą {{3}} roku. Ciocia przyjechała do nas z {{4}} dzieci.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "dwa",
+            "dwoje",
+            "dwóch"
+          ],
+          "answer": "dwoje"
+        },
+        {
+          "id": "2",
+          "options": [
+            "półtora",
+            "półtorej"
+          ],
+          "answer": "półtorej"
+        },
+        {
+          "id": "3",
+          "options": [
+            "półtorej",
+            "półtora"
+          ],
+          "answer": "półtora"
+        },
+        {
+          "id": "4",
+          "options": [
+            "dwojgiem",
+            "dwoma"
+          ],
+          "answer": "dwojgiem"
+        }
+      ],
+      "explanation": "Z rzeczownikiem *dzieci* łączymy liczebniki zbiorowe: *dwoje dzieci*, a w narzędniku *z dwojgiem dzieci* (liczebnik w narzędniku, rzeczownik w dopełniaczu). *Półtorej* stoi przy rzeczownikach żeńskich (*godzina*), a *półtora* – przy męskich i nijakich (*rok*).",
+      "difficulty": 2,
+      "tags": [
+        "liczebnik-zbiorowy",
+        "poltora-poltorej"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-049",
+      "type": "fill_blank",
+      "subtopic": "liczebnik",
+      "prompt": "Zapisz słownie liczebniki podane w nawiasach. Użyj odpowiednich form.",
+      "text": "Egzamin ósmoklasisty z języka polskiego odbędzie się {{1}} (10.) maja {{2}} (2027) roku. Moja siostra urodziła się w {{3}} (2012) roku.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "dziesiątego"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "dwa tysiące dwudziestego siódmego"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "dwa tysiące dwunastym"
+          ]
+        }
+      ],
+      "explanation": "Datę dzienną podajemy liczebnikiem porządkowym w dopełniaczu (*kiedy?* – *dziesiątego maja*). W wieloczłonowym liczebniku porządkowym formę porządkową mają tylko człony dziesiątek i jedności (liczby 11–19 to jeden wyraz), a tysiące i setki zostają w mianowniku liczebnika głównego: *dwa tysiące dwudziestego siódmego roku*, *w dwa tysiące dwunastym roku*. Formy typu „dwutysięcznego dwunastego” są błędne.",
+      "hint": "Pytanie *kiedy?* wymaga dopełniacza, a wyrażenie *w … roku* – miejscownika.",
+      "difficulty": 3,
+      "tags": [
+        "daty",
+        "liczebnik-porzadkowy"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-050",
+      "type": "single_choice",
+      "subtopic": "liczebnik",
+      "prompt": "Które zdanie jest poprawne? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Pięciu uczniów przyszli na zajęcia.*"
+        },
+        {
+          "id": "B",
+          "text": "*Pięć uczniów przyszło na zajęcia.*"
+        },
+        {
+          "id": "C",
+          "text": "*Pięciu uczniowie przyszli na zajęcia.*"
+        },
+        {
+          "id": "D",
+          "text": "*Pięciu uczniów przyszło na zajęcia.*"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Z rzeczownikami męskoosobowymi łączymy formę *pięciu*, rzeczownik stoi w dopełniaczu (*uczniów*), a orzeczenie przyjmuje formę liczby pojedynczej rodzaju nijakiego: *przyszło*. Zdanie A ma błędne orzeczenie w liczbie mnogiej, B – formę liczebnika dla rzeczowników niemęskoosobowych (*pięć kotów*), a C – rzeczownik w mianowniku.",
+      "difficulty": 2,
+      "tags": [
+        "skladnia-liczebnika"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-051",
+      "type": "matching",
+      "subtopic": "liczebnik",
+      "prompt": "Przyporządkuj każdemu liczebnikowi jego rodzaj.",
+      "leftTitle": "Liczebnik",
+      "rightTitle": "Rodzaj liczebnika",
+      "left": [
+        {
+          "id": "1",
+          "text": "*trzeci*"
+        },
+        {
+          "id": "2",
+          "text": "*troje*"
+        },
+        {
+          "id": "3",
+          "text": "*trzy czwarte*"
+        },
+        {
+          "id": "4",
+          "text": "*kilkanaście*"
+        },
+        {
+          "id": "5",
+          "text": "*trzydzieści*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "nieokreślony"
+        },
+        {
+          "id": "B",
+          "text": "zbiorowy"
+        },
+        {
+          "id": "C",
+          "text": "główny"
+        },
+        {
+          "id": "D",
+          "text": "porządkowy"
+        },
+        {
+          "id": "E",
+          "text": "ułamkowy"
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "B",
+        "3": "E",
+        "4": "A",
+        "5": "C"
+      },
+      "explanation": "*Trzeci* wskazuje miejsce w kolejności (porządkowy), *troje* – liczbę osób lub rzeczy tworzących grupę (zbiorowy), *trzy czwarte* – część całości (ułamkowy), *kilkanaście* – liczbę niedokładną (nieokreślony), a *trzydzieści* – dokładną liczbę (główny).",
+      "difficulty": 1,
+      "tags": [
+        "rodzaje-liczebnikow"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-052",
+      "type": "sentence_analysis",
+      "subtopic": "liczebnik",
+      "prompt": "Określ, jaką częścią mowy jest każdy z wyrazów wskazanych w zdaniu.",
+      "labels": [
+        "rzeczownik",
+        "czasownik",
+        "przymiotnik",
+        "liczebnik",
+        "przysłówek",
+        "przyimek"
+      ],
+      "segments": [
+        {
+          "text": "Dwoje",
+          "label": "liczebnik"
+        },
+        {
+          "text": "przyjaciół",
+          "label": "rzeczownik"
+        },
+        {
+          "text": "spędziło",
+          "label": "czasownik"
+        },
+        {
+          "text": "razem",
+          "label": "przysłówek"
+        },
+        {
+          "text": "pierwsze",
+          "label": "liczebnik"
+        },
+        {
+          "text": "trzy",
+          "label": "liczebnik"
+        },
+        {
+          "text": "dni",
+          "label": "rzeczownik"
+        },
+        {
+          "text": "wakacji.",
+          "label": "rzeczownik"
+        }
+      ],
+      "explanation": "*Dwoje* to liczebnik zbiorowy, *trzy* – główny, a *pierwsze* – porządkowy. Liczebnik porządkowy odmienia się jak przymiotnik, dlatego łatwo go z nim pomylić, ale w szkolnej gramatyce jest liczebnikiem, bo wskazuje kolejność. *Razem* określa czasownik (jak?) i się nie odmienia – to przysłówek. Po liczebniku zbiorowym orzeczenie ma formę lp. rodzaju nijakiego: *spędziło*.",
+      "difficulty": 2,
+      "tags": [
+        "liczebnik-porzadkowy",
+        "liczebnik-zbiorowy"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-053",
+      "type": "true_false",
+      "subtopic": "liczebnik",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W zdaniu *Siedmiu chłopców grało w piłkę* orzeczenie ma formę liczby pojedynczej.",
+          "answer": true
+        },
+        {
+          "text": "Z rzeczownikiem *drzwi* łączymy liczebnik zbiorowy, np. *dwoje drzwi*.",
+          "answer": true
+        },
+        {
+          "text": "Liczebnik *półtorej* łączymy z rzeczownikami rodzaju męskiego i nijakiego.",
+          "answer": false
+        }
+      ],
+      "explanation": "Po liczebnikach od *pięciu* wzwyż orzeczenie ma formę lp. rodzaju nijakiego: *siedmiu chłopców grało*. Rzeczowniki występujące tylko w liczbie mnogiej (*drzwi, sanie*) łączą się z liczebnikami zbiorowymi: *dwoje drzwi*. *Półtorej* stoi przy rzeczownikach żeńskich (*półtorej godziny*), a przy męskich i nijakich – *półtora*.",
+      "difficulty": 3,
+      "tags": [
+        "skladnia-liczebnika",
+        "liczebnik-zbiorowy"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-054",
+      "type": "open_answer",
+      "subtopic": "liczebnik",
+      "prompt": "Popraw błędy w użyciu liczebników w podanym tekście, a następnie uzasadnij swoje poprawki.\n\n*W sali siedziało dwóch dziewczyn. Czekały na trenera półtora godziny.*",
+      "modelAnswer": "*W sali siedziały dwie dziewczyny. Czekały na trenera półtorej godziny.*\n\nRzeczownik *dziewczyna* jest rodzaju żeńskiego, więc łączy się z liczebnikiem *dwie* i mianownikiem liczby mnogiej, a orzeczenie ma formę liczby mnogiej (*siedziały*). *Godzina* też jest rodzaju żeńskiego, dlatego *półtorej*, a nie *półtora*.",
+      "rubric": [
+        {
+          "text": "Poprawiłam oba błędy: *siedziały dwie dziewczyny* (z dopasowanym orzeczeniem) oraz *półtorej godziny*.",
+          "points": 1
+        },
+        {
+          "text": "Uzasadniłam obie poprawki rodzajem żeńskim rzeczowników *dziewczyna* i *godzina*.",
+          "points": 1
+        }
+      ],
+      "explanation": "Forma *dwóch* łączy się z rzeczownikami męskimi (*dwóch chłopców*), a nie żeńskimi. Przy *dwie* trzeba też zmienić orzeczenie: liczebniki *dwa, trzy, cztery* wymagają orzeczenia w liczbie mnogiej. Samo poprawienie liczebnika bez orzeczenia daje zdanie wciąż niepoprawne.",
+      "difficulty": 3,
+      "tags": [
+        "skladnia-liczebnika",
+        "poltora-poltorej"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-055",
+      "type": "matching",
+      "subtopic": "zaimek",
+      "prompt": "Przyporządkuj każdemu zaimkowi nazwę grupy zaimków, do której należy ze względu na to, jaką część mowy zastępuje.",
+      "leftTitle": "Zaimek",
+      "rightTitle": "Rodzaj zaimka",
+      "left": [
+        {
+          "id": "1",
+          "text": "*ktoś*"
+        },
+        {
+          "id": "2",
+          "text": "*czyj*"
+        },
+        {
+          "id": "3",
+          "text": "*tyle*"
+        },
+        {
+          "id": "4",
+          "text": "*tam*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "przysłowny"
+        },
+        {
+          "id": "B",
+          "text": "rzeczowny"
+        },
+        {
+          "id": "C",
+          "text": "liczebny"
+        },
+        {
+          "id": "D",
+          "text": "przymiotny"
+        }
+      ],
+      "answer": {
+        "1": "B",
+        "2": "D",
+        "3": "C",
+        "4": "A"
+      },
+      "explanation": "*Ktoś* zastępuje rzeczownik (kto?), *czyj* – przymiotnik (pytamy nim o przynależność, jak przymiotnikiem *mamin*), *tyle* – liczebnik (ile?), a *tam* – przysłówek miejsca (gdzie?). Zaimki dzielimy według tego, jaką część mowy zastępują, i według znaczenia (np. nieokreślone, pytające, wskazujące).",
+      "difficulty": 2,
+      "tags": [
+        "rodzaje-zaimkow"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-056",
+      "type": "inline_choice",
+      "subtopic": "zaimek",
+      "prompt": "Wybierz poprawne formy zaimków osobowych.",
+      "text": "Daj {{1}} spokój! {{2}} się ten film nie podoba, ale tobie może się spodobać. Czekałam na {{3}} pół godziny. Nie widziałam {{4}} od rana, a przecież kupiłam dla {{5}} prezent.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "mnie",
+            "mi"
+          ],
+          "answer": "mi"
+        },
+        {
+          "id": "2",
+          "options": [
+            "Mi",
+            "Mnie"
+          ],
+          "answer": "Mnie"
+        },
+        {
+          "id": "3",
+          "options": [
+            "cię",
+            "ciebie"
+          ],
+          "answer": "ciebie"
+        },
+        {
+          "id": "4",
+          "options": [
+            "jego",
+            "go"
+          ],
+          "answer": "go"
+        },
+        {
+          "id": "5",
+          "options": [
+            "jego",
+            "niego"
+          ],
+          "answer": "niego"
+        }
+      ],
+      "explanation": "Krótkie formy (*mi, cię, go*) stoją w miejscach nieakcentowanych, np. *Daj mi spokój*, *Nie widziałam go*. Na początku zdania i przy przeciwstawieniu (*mnie – tobie*) używamy form długich: *Mnie się nie podoba*. Po przyimku stoją formy długie, a w 3. osobie – z *n-*: *na ciebie, dla niego*. *Dla jego* jest poprawne tylko w znaczeniu dzierżawczym (*dla jego siostry*).",
+      "difficulty": 2,
+      "tags": [
+        "formy-krotkie-i-dlugie"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-057",
+      "type": "single_choice",
+      "subtopic": "zaimek",
+      "prompt": "Które zdanie jednoznacznie informuje, że Marek zgubił **własny** zeszyt? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Marek zgubił jego zeszyt.*"
+        },
+        {
+          "id": "B",
+          "text": "*Marek zgubił ten zeszyt.*"
+        },
+        {
+          "id": "C",
+          "text": "*Marek zgubił jej zeszyt.*"
+        },
+        {
+          "id": "D",
+          "text": "*Marek zgubił swój zeszyt.*"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Zaimek *swój* odnosi się do podmiotu zdania, więc *swój zeszyt* to zeszyt Marka. W 3. osobie *jego* i *jej* wskazują na kogoś innego niż podmiot – zdanie A znaczy, że Marek zgubił zeszyt jakiegoś innego chłopca. Zaimek wskazujący *ten* (B) nie mówi nic o właścicielu.",
+      "difficulty": 2,
+      "tags": [
+        "swoj",
+        "zaimek-dzierzawczy"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-058",
+      "type": "sentence_analysis",
+      "subtopic": "zaimek",
+      "prompt": "Określ, jaką częścią mowy jest każdy z wyrazów wskazanych w zdaniu.",
+      "labels": [
+        "rzeczownik",
+        "czasownik",
+        "przymiotnik",
+        "zaimek",
+        "spójnik",
+        "partykuła"
+      ],
+      "segments": [
+        {
+          "text": "Ktoś",
+          "label": "zaimek"
+        },
+        {
+          "text": "zostawił",
+          "label": "czasownik"
+        },
+        {
+          "text": "tu",
+          "label": null
+        },
+        {
+          "text": "swoją",
+          "label": "zaimek"
+        },
+        {
+          "text": "książkę,",
+          "label": "rzeczownik"
+        },
+        {
+          "text": "więc",
+          "label": "spójnik"
+        },
+        {
+          "text": "ją",
+          "label": "zaimek"
+        },
+        {
+          "text": "zabrałam.",
+          "label": "czasownik"
+        }
+      ],
+      "explanation": "W zdaniu są trzy zaimki: *ktoś* (rzeczowny, nieokreślony), *swoją* (przymiotny, dzierżawczy) i *ją* (osobowy, zastępuje rzeczownik *książkę*). *Swoją* odmienia się jak przymiotnik, ale nie nazywa cechy, tylko wskazuje przynależność – dlatego nie jest przymiotnikiem. *Więc* łączy dwa zdania, jest spójnikiem.",
+      "difficulty": 3,
+      "tags": [
+        "rozpoznawanie-zaimkow",
+        "zaimek-dzierzawczy"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-059",
+      "type": "sentence_analysis",
+      "subtopic": "zaimek",
+      "prompt": "Określ, jaką częścią mowy jest każdy z wyrazów wskazanych w zdaniu.",
+      "labels": [
+        "rzeczownik",
+        "czasownik",
+        "zaimek",
+        "przysłówek",
+        "spójnik",
+        "partykuła"
+      ],
+      "segments": [
+        {
+          "text": "Nikt",
+          "label": "zaimek"
+        },
+        {
+          "text": "nie",
+          "label": "partykuła"
+        },
+        {
+          "text": "wiedział,",
+          "label": "czasownik"
+        },
+        {
+          "text": "kto",
+          "label": "zaimek"
+        },
+        {
+          "text": "to",
+          "label": "zaimek"
+        },
+        {
+          "text": "zrobił.",
+          "label": "czasownik"
+        }
+      ],
+      "explanation": "*Nikt* to zaimek przeczący, *nie* – partykuła przecząca. *Kto* wprowadza zdanie podrzędne, ale nadal jest zaimkiem (pytajnym), a nie spójnikiem – zastępuje rzeczownik i pełni w zdaniu podrzędnym funkcję podmiotu. *To* zastępuje nazwę czynności (zrobił co?), więc jest zaimkiem wskazującym.",
+      "difficulty": 2,
+      "tags": [
+        "rozpoznawanie-zaimkow",
+        "partykula"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-060",
+      "type": "find_error",
+      "subtopic": "zaimek",
+      "prompt": "W tekście są trzy błędy w użyciu zaimków (według normy obowiązującej w tekstach pisanych). Zaznacz je.",
+      "text": "[[Go|Jego]] nie zaprosiłam, ale zaprosiłam jego siostrę. Kupiłam dla [[jej|niej]] powieść i zapakowałam [[tą|tę]] książkę w kolorowy papier.",
+      "explanation": "Krótka forma *go* nie może rozpoczynać zdania, a tu dodatkowo jest przeciwstawienie (on – jego siostra), więc potrzebna jest forma *jego*. Po przyimku zaimek osobowy 3. osoby ma postać z *n-*: *dla niej*. W bierniku rodzaju żeńskiego wzorcowa forma to *tę* (*zapakowałam tę książkę*); *tą* to narzędnik (*z tą książką*).",
+      "difficulty": 2,
+      "tags": [
+        "formy-krotkie-i-dlugie",
+        "te-czy-ta"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-061",
+      "type": "open_answer",
+      "subtopic": "zaimek",
+      "prompt": "Zredaguj tekst ponownie tak, aby usunąć powtórzenia. Zastosuj co najmniej dwa zaimki.\n\n*Kasia ma psa. Pies Kasi wabi się Burek. Kasia codziennie wyprowadza Burka na spacer. Burek bardzo lubi spacery z Kasią.*",
+      "modelAnswer": "*Kasia ma psa, który wabi się Burek. Codziennie wyprowadza go na spacer, a on bardzo lubi te wspólne wyjścia.*",
+      "rubric": [
+        {
+          "text": "Zastąpiłam powtórzone rzeczowniki co najmniej dwoma zaimkami (np. *który, go, on, nią*).",
+          "points": 1
+        },
+        {
+          "text": "W moim tekście jasno wynika, do kogo odnosi się każdy zaimek, a formy zaimków są poprawne (rodzaj, liczba, przypadek).",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Kasia ma psa o imieniu Burek. Codziennie wyprowadza go na spacer, a on uwielbia spacery z nią.*"
+      ],
+      "explanation": "Zaimki są ważnym środkiem spójności tekstu: zastępują wcześniej nazwane osoby i rzeczy. Trzeba jednak pilnować jednoznaczności – gdy w tekście są dwie osoby tego samego rodzaju, zaimek *on* czy *jej* może wprowadzić w błąd. Zaimek względny *który* pozwala połączyć dwa zdania w jedno.",
+      "difficulty": 2,
+      "tags": [
+        "spojnosc-tekstu",
+        "unikanie-powtorzen"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-062",
+      "type": "fill_blank",
+      "subtopic": "nazwy-wlasne-odmiana",
+      "prompt": "Uzupełnij tekst. Wpisz podane w nawiasach nazwiska w odpowiedniej formie.",
+      "text": "W *Opowieści wigilijnej* duch dawnego wspólnika odwiedza Ebenezera {{1}} (Scrooge). Powieść Charlesa {{2}} (Dickens) czytaliśmy w grudniu, a w styczniu – *Małego Księcia* Antoine’a de {{3}} (Saint-Exupéry) i *Chłopców z Placu Broni* Ferenca {{4}} (Molnár).",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Scrooge’a"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "Dickensa"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Saint-Exupéry’ego",
+            "Saint-Exupery’ego"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "Molnára",
+            "Molnara"
+          ]
+        }
+      ],
+      "explanation": "Obce nazwiska odmieniamy według wymowy. W nazwisku *Scrooge* końcowe *e* nie jest wymawiane, dlatego końcówkę oddzielamy apostrofem: *Scrooge’a*. *Saint-Exupéry* kończy się na *-y* wymawiane jak *i*, więc odmienia się jak przymiotnik, też z apostrofem: *Saint-Exupéry’ego*. *Dickens* i *Molnár* kończą się wymawianą spółgłoską, więc końcówkę dodajemy bez apostrofu: *Dickensa, Molnára*.",
+      "difficulty": 2,
+      "tags": [
+        "nazwiska-obce",
+        "apostrof"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-063",
+      "type": "inline_choice",
+      "subtopic": "nazwy-wlasne-odmiana",
+      "prompt": "Wybierz poprawne formy nazw miejscowości.",
+      "text": "Ferie spędziłam w {{1}}, potem pojechałam do {{2}}, a na koniec odwiedziłam ciocię w {{3}}. Do domu wróciłam pociągiem z {{4}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "Bielsko-Białej",
+            "Bielsku-Białej",
+            "Bielsku-Biała"
+          ],
+          "answer": "Bielsku-Białej"
+        },
+        {
+          "id": "2",
+          "options": [
+            "Katowicy",
+            "Katowic",
+            "Katowiców"
+          ],
+          "answer": "Katowic"
+        },
+        {
+          "id": "3",
+          "options": [
+            "Gnieznie",
+            "Gnieźnie"
+          ],
+          "answer": "Gnieźnie"
+        },
+        {
+          "id": "4",
+          "options": [
+            "Suwałek",
+            "Suwałk",
+            "Suwałków"
+          ],
+          "answer": "Suwałk"
+        }
+      ],
+      "explanation": "W nazwie *Bielsko-Biała* odmieniają się oba człony: *w Bielsku-Białej*. *Katowice* i *Suwałki* występują tylko w liczbie mnogiej i mają dopełniacz bez końcówki: *do Katowic, z Suwałk* (podobnie *do Kielc*). W miejscowniku *Gniezno* ma wymianę *zn : źn*: *w Gnieźnie*.",
+      "difficulty": 2,
+      "tags": [
+        "nazwy-miejscowe"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-064",
+      "type": "single_choice",
+      "subtopic": "nazwy-wlasne-odmiana",
+      "prompt": "Które zdanie jest poprawne? Wybierz właściwą odpowiedź spośród podanych.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Byliśmy wczoraj u państwa Nowak.*"
+        },
+        {
+          "id": "B",
+          "text": "*Byliśmy wczoraj u państwa Nowaków.*"
+        },
+        {
+          "id": "C",
+          "text": "*Byliśmy wczoraj u państwa Nowakowie.*"
+        },
+        {
+          "id": "D",
+          "text": "*Byliśmy wczoraj u państwo Nowaków.*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gdy mówimy o małżeństwie lub rodzinie, nazwisko przybiera formę liczby mnogiej i odmienia się razem z wyrazem *państwo*: *państwo Nowakowie – u państwa Nowaków – z państwem Nowakami*. W zdaniu A nazwisko nie zostało odmienione, w C ma formę mianownika, a w D nieodmieniony jest wyraz *państwo*.",
+      "difficulty": 2,
+      "tags": [
+        "nazwiska-par"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-065",
+      "type": "true_false",
+      "subtopic": "nazwy-wlasne-odmiana",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W wyrażeniu *rozmawiałam z Anną Nowak* nazwisko poprawnie pozostawiono bez odmiany.",
+          "answer": true
+        },
+        {
+          "text": "Nazwisko *Mrożek* ma w dopełniaczu formę *Mrożeka*.",
+          "answer": false
+        },
+        {
+          "text": "Mieszkańcy Włoch to *Włosi*, a mieszkańcy Węgier – *Węgrzy*.",
+          "answer": true
+        }
+      ],
+      "explanation": "Nazwiska kobiet zakończone spółgłoską się nie odmieniają: *z Anną Nowak*. W nazwisku *Mrożek*, podobnie jak w rzeczowniku *piesek – pieska*, *e* wypada w odmianie: *opowiadania Mrożka*. Nazwy mieszkańców państw mają w liczbie mnogiej wymiany głosek: *Włoch – Włosi*, *Węgier – Węgrzy*.",
+      "difficulty": 2,
+      "tags": [
+        "nazwiska",
+        "nazwy-mieszkancow"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-066",
+      "type": "fill_blank",
+      "subtopic": "nazwy-wlasne-odmiana",
+      "prompt": "Uzupełnij zdania odpowiednimi nazwami mieszkańców.",
+      "text": "Mieszkaniec Śląska to {{1}}, a mieszkańcy tego regionu to {{2}}. Mieszkańców Kaszub nazywamy {{3}}. Mieszkaniec Gdańska to {{4}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Ślązak"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "Ślązacy"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Kaszubami"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "Gdańszczanin"
+          ]
+        }
+      ],
+      "explanation": "W liczbie mnogiej *Ślązak* ma formę *Ślązacy* (wymiana *k : c*, jak *Polak – Polacy*). Po czasowniku *nazywamy* (kim?) potrzebny jest narzędnik: *Kaszubami*. Mieszkańca Gdańska nazywamy *Gdańszczaninem* – według zasad z 2026 r. wielką literą, ale na egzaminie do 2030 r. uznawany jest też zapis małą literą, dlatego wielkość litery nie jest tu sprawdzana.",
+      "difficulty": 3,
+      "tags": [
+        "nazwy-mieszkancow"
+      ]
+    },
+    {
+      "id": "czesci-mowy-fleksja-067",
+      "type": "find_error",
+      "subtopic": "nazwy-wlasne-odmiana",
+      "prompt": "W tekście są trzy błędy w odmianie nazw własnych. Zaznacz je.",
+      "text": "W wakacje odwiedziłam [[państwo|państwa]] Nowaków w [[Zakopanym|Zakopanem]], a potem pojechałam z ciocią do [[Kielcy|Kielc]]. Wieczorami czytałam opowiadania Mrożka.",
+      "explanation": "Wyraz *państwo* odmienia się razem z nazwiskiem: *odwiedziłam państwa Nowaków*. Nazwa *Zakopane* odmienia się jak przymiotnik, ale w miejscowniku ma utrwaloną końcówkę *-em*: *w Zakopanem*. *Kielce* mają dopełniacz *Kielc*. Forma *Mrożka* jest poprawna – *e* wypada jak w *piesek – pieska*.",
+      "difficulty": 2,
+      "tags": [
+        "nazwy-miejscowe",
+        "nazwiska-par"
+      ]
+    }
+  ]
+}

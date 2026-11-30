@@ -1,0 +1,2220 @@
+{
+  "schemaVersion": 1,
+  "kind": "essay",
+  "id": "wypracowanie",
+  "title": "Wypracowanie",
+  "description": "Tematy w stylu CKE, przewodniki po rozprawce, przemówieniu i opowiadaniu twórczym, wzorcowe i przeciętne prace z komentarzem egzaminatora oraz bank zwrotów.",
+  "guides": [
+    {
+      "id": "wypracowanie-t01",
+      "form": "wszystkie",
+      "title": "Jak czytać temat i wypisać elementy polecenia",
+      "body": "Zanim napiszesz pierwsze zdanie, poświęć 3–4 minuty na rozbiór tematu. W kryterium 1 egzaminator sprawdza, czy zrealizowałaś **wszystkie elementy polecenia** – a pominięcie dwóch z nich oznacza 0 punktów za całą pracę.\n\n## Jak to zrobić\n\n1. Podkreśl **formę**: rozprawka, przemówienie czy opowiadanie. Forma jest pierwszym elementem polecenia.\n2. Podkreśl **problem** albo **sytuację fabularną**: o czym masz przekonać, co rozważyć, co ma się wydarzyć.\n3. Zaznacz **adresata** (np. „skierowane do rówieśników”) – w przemówieniu musi on być widoczny w całym tekście.\n4. Sprawdź, czego temat wymaga od lektury: *wybranej lektury obowiązkowej* (wybierasz z listy wydrukowanej na początku arkusza) czy **lektury wskazanej** (np. *Balladyny*). Sprawdź też, czy potrzebny jest **inny utwór literacki**.\n5. Wypisz **dodatkowe warunki**: przedmiot o niezwykłych właściwościach, sytuacja z ilustracji, spotkanie dwóch bohaterów, retrospekcja.\n\n## Lista kontrolna\n\nZamień każdy element w zdanie zaczynające się od „Napisałam…” albo „Odwołałam się…”. Po skończeniu pracy odhacz je po kolei. Jeśli czegoś brakuje, najpierw dopisz brakujący fragment, a dopiero potem poprawiaj przecinki.\n\n> „Napisz przemówienie skierowane do rówieśników, w którym przekonasz ich, że warto marzyć. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.” → forma: przemówienie; adresat: rówieśnicy; teza: warto marzyć; lektura obowiązkowa; inny utwór literacki.",
+      "pitfalls": [
+        "Jeśli temat podaje gotową tezę, nie zmieniaj jej i nie polemizuj z nią – masz przekonać do podanego stanowiska.",
+        "Gdy temat wymaga lektury **wskazanej**, odwołanie do innej lektury obowiązkowej jej nie zastąpi. Brak wskazanej lektury to 0 punktów za całą pracę."
+      ]
+    },
+    {
+      "id": "wypracowanie-t02",
+      "form": "rozprawka",
+      "title": "Rozprawka – budowa krok po kroku",
+      "body": "Rozprawka to tekst, w którym **rozważasz problem i dowodzisz swojego stanowiska**. Ma trzy części, a każda z nich zaczyna się od nowego akapitu.\n\n## Wstęp (1 akapit)\n\nWprowadź problem – krótką obserwacją, pytaniem, sytuacją z życia lub definicją kluczowego słowa – i sformułuj **tezę** (twierdzenie, którego będziesz bronić) albo **hipotezę** (przypuszczenie, które sprawdzisz).\n\n## Rozwinięcie (2–3 akapity)\n\nKażdy akapit to jeden argument według schematu: **argument → przykład z utworu → komentarz → wniosek cząstkowy**. Argumenty uporządkuj, najlepiej od słabszego do najmocniejszego. Dojrzała rozprawka zawiera też **kontrargument**: przytaczasz pogląd przeciwny i pokazujesz, dlaczego go nie przyjmujesz.\n\n## Zakończenie (1 akapit)\n\nPotwierdź tezę (przy hipotezie – sformułuj ostateczny wniosek), podsumuj argumenty innymi słowami niż we wstępie i możesz dodać refleksję wykraczającą poza lektury.\n\n## Styl\n\nRozprawka jest tekstem rzeczowym. Pisz w pierwszej osobie („uważam”, „moim zdaniem”) albo bezosobowo, unikaj potocyzmów i zwrotów do słuchaczy typowych dla przemówienia. Wyrazy porządkujące (*po pierwsze*, *ponadto*, *co więcej*, *z tego wynika*) pomagają egzaminatorowi śledzić tok Twojego rozumowania.",
+      "pitfalls": [
+        "Rozprawka to nie streszczenie: z lektury bierzesz tylko te zdarzenia, które dowodzą argumentu.",
+        "Teza i zakończenie muszą mówić to samo. Jeśli w trakcie pisania zmieniłaś zdanie, popraw wstęp."
+      ]
+    },
+    {
+      "id": "wypracowanie-t03",
+      "form": "rozprawka",
+      "title": "Teza czy hipoteza? Jak odczytać polecenie rozprawki",
+      "body": "Temat rozprawki bywa sformułowany na dwa sposoby i od tego zależy budowa wstępu oraz zakończenia.\n\n## Temat ze stwierdzeniem → teza\n\n> „Napisz rozprawkę, w której udowodnisz, że…”\n\nTeza jest już w temacie. We wstępie formułujesz ją własnymi słowami, w rozwinięciu podajesz argumenty, które ją potwierdzają, a w zakończeniu stwierdzasz, że teza została udowodniona.\n\n## Temat z pytaniem lub poleceniem „rozważ” → teza albo hipoteza\n\n> „Napisz rozprawkę, w której rozważysz, czy…”\n\nMożesz:\n- od razu zająć stanowisko (**teza**: „Uważam, że…”), a w zakończeniu je potwierdzić;\n- postawić **hipotezę** („Przypuszczam, że…”, „Spróbuję sprawdzić, czy…”), rozważyć argumenty – także przeciwne – i dopiero w zakończeniu sformułować wniosek: hipoteza się potwierdziła albo nie.\n\nBezpieczna i zarazem dojrzała jest **teza z dopowiedzeniem**, np. „Ambicja może zniszczyć człowieka, gdy staje się ważniejsza niż sumienie”. Taka teza od razu pokazuje pogłębione myślenie i ułatwia wprowadzenie kontrargumentu.\n\n## „Rozważ trafność stwierdzenia”\n\nTo polecenie oznacza: oceń, czy podane zdanie jest prawdziwe. Możesz się z nim zgodzić, nie zgodzić albo zgodzić częściowo – ważne, by stanowisko było jasne i konsekwentne od wstępu do zakończenia.",
+      "pitfalls": [
+        "Hipoteza bez wniosku w zakończeniu to błąd kompozycyjny – egzaminator nie wie, do czego doszłaś.",
+        "Teza jest zdaniem oznajmującym. Pytanie może otwierać wstęp, ale nie zastąpi tezy."
+      ]
+    },
+    {
+      "id": "wypracowanie-t04",
+      "form": "przemowienie",
+      "title": "Przemówienie – forma, budowa, ton",
+      "body": "Przemówienie to tekst **argumentacyjny przeznaczony do wygłoszenia**. Ma budowę rozprawki (teza – argumenty z przykładami – wnioski), ale przez cały czas zwracasz się do słuchaczy i chcesz ich do czegoś przekonać.\n\n## Obowiązkowe wyróżniki formy\n\n- **Zwrot do adresatów** na początku, w osobnej linijce: „Drodzy Rówieśnicy!”, „Szanowni Nauczyciele, Drogie Koleżanki i Drodzy Koledzy!”.\n- **Bezpośrednie zwroty w tekście**, nie tylko we wstępie: „Zastanówcie się…”, „Pomyślcie…”, „Wiem, że wielu z Was…”.\n- **Apel** w zakończeniu: wezwanie do działania lub zmiany myślenia („Nie czekajmy…”, „Spróbujcie już dziś…”).\n- Na końcu możesz podziękować za uwagę.\n\n## Budowa\n\n1. Zwrot do adresatów.\n2. Wstęp: nawiązanie kontaktu (pytanie retoryczne, sytuacja z życia słuchaczy) i teza – zwykle podana w temacie.\n3. Dwa lub trzy akapity argumentacyjne: argument, przykład z lektury lub z innego utworu, komentarz, wniosek cząstkowy, zwrot do słuchaczy.\n4. Zakończenie: podsumowanie, apel, podziękowanie.\n\n## Ton\n\nPrzemówienie może być emocjonalne, ale nie potoczne. Forma „my” (*wszyscy*, *nasze pokolenie*) buduje wspólnotę ze słuchaczami. Unikaj slangu i żartów czyimś kosztem.",
+      "pitfalls": [
+        "Zwrot do adresatów tylko w pierwszej linijce to za mało – forma przemówienia ma być widoczna w całym tekście.",
+        "Przemówienie to nie list: nie zaczynaj od „Cześć” i nie kończ podpisem."
+      ]
+    },
+    {
+      "id": "wypracowanie-t05",
+      "form": "przemowienie",
+      "title": "Środki retoryczne i rodzaje argumentów",
+      "body": "Elementy retoryczne ocenia się w kryterium 2 (0–5 pkt). W przemówieniu – bardziej niż w rozprawce – możesz sięgać po środki, które angażują słuchaczy. Każdy z nich ma być **funkcjonalny**: wzmacniać argument, a nie ozdabiać tekst.\n\n| Środek | Przykład | Funkcja |\n|---|---|---|\n| pytanie retoryczne | Czy ktoś z nas chciałby skończyć samotnie jak Scrooge? | skłania do refleksji |\n| apostrofa | Przyjaciele, nie bójcie się prosić o pomoc! | bezpośrednio angażuje |\n| powtórzenie | Warto czytać, bo… Warto czytać, bo… | porządkuje i zapada w pamięć |\n| wyliczenie | odwaga, lojalność, poświęcenie | pokazuje bogactwo racji |\n| przykład z życia | Każdy z nas pamięta pierwszy dzień w nowej szkole. | buduje wspólnotę |\n\n## Rodzaje argumentów\n\n- **rzeczowe** – fakty, przykłady z lektur, wiedza;\n- **logiczne** – wynikanie: *jeśli…, to…*; *skoro…, to…*;\n- **emocjonalne** – odwołanie do uczuć i doświadczeń słuchaczy.\n\nNa 5 punktów potrzebujesz **pogłębionej argumentacji**: argumenty muszą być zilustrowane trafnymi przykładami, a całość – uporządkowana, np. od argumentu dotyczącego jednostki do argumentu dotyczącego wspólnoty. Środki retoryczne dodane do płytkiej argumentacji nie podniosą oceny.",
+      "pitfalls": [
+        "Trzy pytania retoryczne pod rząd męczą słuchacza – jedno dobrze postawione działa lepiej.",
+        "Argumenty wyłącznie emocjonalne, bez przykładów z utworów, to najwyżej 1–2 punkty za elementy retoryczne."
+      ]
+    },
+    {
+      "id": "wypracowanie-t06",
+      "form": "opowiadanie",
+      "title": "Opowiadanie twórcze – 10 elementów z kryteriów CKE",
+      "body": "Opowiadanie twórcze to tekst, w którym **Ty wymyślasz fabułę**, ale korzystasz z wiedzy o lekturze. W kryterium 2 (0–5 pkt) egzaminator sprawdza, czy elementy świata przedstawionego i kompozycji zostały użyte **funkcjonalnie**.\n\n## 10 elementów\n\n1. opis (miejsca, przedmiotu, postaci)\n2. charakterystyka bohatera\n3. czas akcji\n4. miejsce akcji\n5. zwrot akcji\n6. puenta\n7. punkt kulminacyjny\n8. dialog\n9. monolog (wewnętrzny lub wypowiedziany)\n10. retrospekcja\n\nNa **5 punktów** potrzebujesz co najmniej **6 elementów**, logicznego układu zdarzeń, urozmaiconej fabuły i twórczego wykorzystania lektury. Prosta fabuła z 4 elementami to 3 punkty.\n\n## Jak to zaplanować\n\n- Czas i miejsce akcji zarysuj w pierwszym akapicie.\n- Zaplanuj **zwrot akcji** (coś idzie nie tak) i **punkt kulminacyjny** (moment największego napięcia).\n- Dialog wpleć tam, gdzie charakteryzuje bohatera lektury – niech mówi tak jak w książce.\n- Retrospekcję wprowadź akapitem wspomnienia („Przypomniał sobie…”).\n- Zakończ **puentą** – zdaniem, które zaskakuje albo odsłania sens przygody.\n\nNarracja ma być konsekwentna: wybierz narratora pierwszo- albo trzecioosobowego i nie zmieniaj go w połowie tekstu.",
+      "pitfalls": [
+        "Element liczy się, gdy pełni funkcję w fabule: „Był wtorek” to słaby czas akcji, a „Tamtej wigilijnej nocy, gdy Londyn tonął we mgle…” buduje nastrój.",
+        "Nie podpisuj akapitów nazwami elementów (np. „retrospekcja:”) – to egzaminator ma je rozpoznać."
+      ]
+    },
+    {
+      "id": "wypracowanie-t07",
+      "form": "opowiadanie",
+      "title": "Twórcze, a nie odtwórcze wykorzystanie lektury",
+      "body": "W opowiadaniu musisz udowodnić, że **dobrze znasz lekturę** – ale nie przez streszczenie. Powtarzanie fabuły książki to wykorzystanie odtwórcze, które obniża ocenę w kryteriach 2 i 3.\n\n## Co znaczy „twórczo”?\n\n- Bohater lektury **zachowuje się zgodnie ze swoim charakterem**: Papkin się przechwala, Scrooge przed przemianą liczy każdy grosz, Bilbo tęskni za swoją norką, ale w kryzysie okazuje odwagę.\n- Bohater **wspomina zdarzenia z książki** w dialogu lub w retrospekcji, a te wspomnienia mają znaczenie dla Twojej fabuły.\n- Wykorzystujesz **realia świata przedstawionego**: wieczną zimę w Narnii, obrzęd dziadów w kaplicy, latarnię na skale w pobliżu Aspinwall.\n- Nowa przygoda **nie przeczy** treści lektury – nie wskrzeszasz bohaterów, którzy zginęli, i nie zmieniasz zakończeń.\n\n## Narrator i dialog\n\nNarrator pierwszoosobowy ułatwia temat o spotkaniu z bohaterem. Każdą wypowiedź w dialogu zaczynasz od myślnika w nowej linii:\n\n> – Nie lękaj się – powiedział cicho Bilbo. – Bywałem w gorszych opałach.\n\nJeśli po wypowiedzi następuje czasownik mówienia, piszesz go małą literą, po myślniku (*powiedział*, *szepnęła*).\n\n## Puenta\n\nNajlepsza puenta łączy przygodę z problemem lektury: przyjaźnią, odpowiedzialnością, odwagą.",
+      "pitfalls": [
+        "Samo imię bohatera to za mało – musi on działać, mówić i myśleć zgodnie z lekturą.",
+        "Bohater, który przeczy lekturze (np. tchórzliwy Zośka), oznacza błąd rzeczowy w kryterium 3."
+      ]
+    },
+    {
+      "id": "wypracowanie-t08",
+      "form": "wszystkie",
+      "title": "Argument – przykład – wniosek",
+      "body": "Najczęstszy błąd w pracach argumentacyjnych to **mylenie argumentu z przykładem**. Argument to ogólne twierdzenie, które uzasadnia tezę. Przykład to konkretna sytuacja z utworu, która ten argument potwierdza.\n\n| | Argument | Przykład |\n|---|---|---|\n| Czym jest? | zdanie ogólne, prawdziwe dla wielu ludzi | konkretny bohater i sytuacja |\n| Pytanie kontrolne | Dlaczego teza jest słuszna? | Gdzie to widać? |\n| Wzór | Przyjaźń pomaga przetrwać najtrudniejsze chwile. | Alek, Rudy i Zośka wspierali się w czasie okupacji. |\n\n## Schemat akapitu\n\n1. **Argument** – jedno zdanie ogólne.\n2. **Przykład** – bohater, sytuacja i jej znaczenie (2–4 zdania, nie streszczenie).\n3. **Komentarz** – co z tego przykładu wynika dla argumentu.\n4. **Wniosek cząstkowy** – zdanie, które łączy akapit z tezą („Zatem…”, „Ten przykład dowodzi, że…”).\n\n## Hierarchia\n\nUłóż argumenty od najsłabszego do najmocniejszego albo od dotyczącego jednostki do dotyczącego wspólnoty. Zasygnalizuj to słowami: *po pierwsze*, *co ważniejsze*, *najistotniejsze jest jednak to, że…*. Argumentację pogłębia także **kontrargument** z rzeczową odpowiedzią.",
+      "pitfalls": [
+        "„Pierwszym argumentem jest *Balladyna*” – to nie argument, tylko tytuł. Argument jest zdaniem o świecie, nie o książce.",
+        "Przykład bez komentarza to wyliczenie, za które dostaniesz najwyżej 1–2 punkty w kryterium 2."
+      ]
+    },
+    {
+      "id": "wypracowanie-t09",
+      "form": "wszystkie",
+      "title": "Jak funkcjonalnie wykorzystać lekturę",
+      "body": "Kryterium 3 (0–2 pkt) sprawdza, czy **funkcjonalnie** wykorzystałaś lekturę obowiązkową (oraz inny utwór, jeśli temat go wymaga) i czy nie popełniłaś błędów rzeczowych. Brak jakiegokolwiek odwołania do lektury obowiązkowej oznacza 0 punktów za całą pracę.\n\n## Funkcjonalnie, czyli…\n\n- przywołujesz **konkretną sytuację**, a nie tylko imię bohatera;\n- wyjaśniasz, **czego ta sytuacja dowodzi** w odniesieniu do tematu;\n- przy pierwszym przywołaniu podajesz **tytuł i autora** (*Kamienie na szaniec* Aleksandra Kamińskiego).\n\n## Jak dobrać lekturę\n\nNie szukaj słowa-klucza („przyjaźń” → pierwsza książka o przyjaciołach). Zapytaj: w której lekturze ten problem jest **wyraźny i ma konsekwencje**? Najlepsze są przykłady, w których bohater dokonuje wyboru i ponosi jego skutki.\n\n## Inny utwór literacki\n\nMoże to być druga lektura obowiązkowa, lektura z klas IV–VI, mit, przypowieść biblijna albo książka przeczytana samodzielnie. Utworem literackim nie są: film, serial, gra komputerowa, manga, powieść graficzna.\n\n## Poprawność rzeczowa\n\nImiona, relacje między postaciami i przebieg zdarzeń muszą się zgadzać. Już jeden błąd rzeczowy obniża ocenę do 1 punktu. Jeśli nie pamiętasz szczegółu, opisz sytuację ogólniej, zamiast zgadywać.",
+      "pitfalls": [
+        "Ten sam przykład nie powinien wracać w dwóch argumentach – sygnalizuje to ubogą znajomość lektur.",
+        "W pracy pisanej ręcznie tytuł ujmij w cudzysłów i zapisz wielką literą tylko pierwszy wyraz (oraz nazwy własne): „Kamienie na szaniec”, „Chłopcy z Placu Broni”."
+      ]
+    },
+    {
+      "id": "wypracowanie-t10",
+      "form": "wszystkie",
+      "title": "Kompozycja i styl – cztery punkty do zdobycia",
+      "body": "Kompozycja (0–2 pkt) i styl (0–2 pkt) to cztery punkty, które dobra uczennica może zdobyć prawie zawsze – pod warunkiem, że pilnuje kilku zasad.\n\n## Kompozycja\n\n- **Akapity muszą być widoczne**: nowa linia i wcięcie. Tekst bez akapitów nie dostanie 2 punktów.\n- Jeden akapit = jedna myśl (jeden argument, jedno zdarzenie, jedna scena).\n- Proporcje: wstęp i zakończenie krótsze, rozwinięcie najdłuższe.\n- **Spójność**: akapity łączysz wyrazami (*ponadto*, *z kolei*, *tymczasem*, *wkrótce potem*) i zaimkami odsyłającymi do wcześniejszych zdań.\n- **Logika**: zdarzenia i argumenty wynikają z siebie, a zakończenie odpowiada wstępowi.\n\nNa 2 punkty dopuszczalna jest najwyżej jedna usterka; 2–3 usterki to 1 punkt.\n\n## Styl\n\nStyl ma być **odpowiedni do formy i jednolity**.\n- Rozprawka: rzeczowy, oficjalny.\n- Przemówienie: oficjalny, ale żywy, z emocjonalnymi akcentami.\n- Opowiadanie: artystyczny; w dialogach wolno mówić nieco swobodniej, jeśli charakteryzuje to postać.\n\nNajczęstsze usterki stylu: wtrącenia potoczne (*fajny*, *ogarnąć*, *mega*), nagłe przejścia od tonu rzeczowego do poetyckiego, powtarzanie tego samego słowa w sąsiednich zdaniach, przesadny patos.",
+      "pitfalls": [
+        "Nie zaczynaj pracy od „W tej rozprawce napiszę…” – to sztuczne i osłabia wstęp.",
+        "Jeśli słowo „bohater” pojawia się trzy razy w akapicie, zastąp je imieniem, zaimkiem lub określeniem (*młody harcerz*, *stary latarnik*)."
+      ]
+    },
+    {
+      "id": "wypracowanie-t11",
+      "form": "wszystkie",
+      "title": "Kryteria oceny CKE punkt po punkcie",
+      "body": "Wypracowanie jest warte **20 punktów**, czyli prawie połowę wyniku całego egzaminu (45 pkt). Egzaminator ocenia je według ośmiu kryteriów.\n\n| Kryterium | Punkty | Na najwyższą ocenę |\n|---|---|---|\n| 1. Realizacja tematu | 0–2 | właściwa forma, wszystkie elementy polecenia, całość na temat |\n| 2. Elementy twórcze lub retoryczne | 0–5 | opowiadanie: co najmniej 6 z 10 elementów i urozmaicona fabuła; argumentacja pogłębiona, z przykładami, uporządkowana |\n| 3. Kompetencje literackie i kulturowe | 0–2 | funkcjonalne użycie utworów, bez błędów rzeczowych |\n| 4. Kompozycja | 0–2 | układ zgodny z formą, akapity, najwyżej 1 usterka |\n| 5. Styl | 0–2 | stosowny i jednolity |\n| 6. Język | 0–4 | szeroki zakres środków i najwyżej 4 błędy językowe |\n| 7. Ortografia | 0–2 | najwyżej 1 błąd |\n| 8. Interpunkcja | 0–1 | najwyżej 9 błędów |\n\n## Kryterium językowe\n\nOcena zależy od dwóch rzeczy naraz: **zakresu środków** (szeroki, zadowalający, wąski) i **liczby błędów**. Szeroki zakres to zróżnicowana składnia (zdania złożone, imiesłowowe równoważniki zdania), bogate i precyzyjne słownictwo, frazeologia. Przy 5–7 błędach nawet szeroki zakres daje tylko 3 punkty.\n\n## Gdzie uczniowie tracą punkty\n\nW 2026 roku zdający uzyskali średnio 89% punktów za realizację tematu, ale tylko 36% za język, 29% za ortografię i 33% za interpunkcję. Najwięcej do zyskania jest więc w poprawności.",
+      "pitfalls": [
+        "Kryterium 1 działa jak bramka: 0 punktów za realizację tematu oznacza 0 punktów za całą pracę."
+      ]
+    },
+    {
+      "id": "wypracowanie-t12",
+      "form": "wszystkie",
+      "title": "Pułapki za 0 punktów",
+      "body": "Niektóre błędy kosztują nie jeden punkt, ale całe wypracowanie albo ponad połowę jego wartości. Sprawdź je przed oddaniem arkusza.\n\n## 0 punktów za całą pracę\n\n- **Forma niezgodna z poleceniem**: list zamiast przemówienia, rozprawka zamiast opowiadania.\n- **Pominięte co najmniej dwa elementy polecenia** (np. brak innego utworu literackiego i brak tezy).\n- **Brak odwołania do lektury obowiązkowej** – a przy temacie z lekturą wskazaną: brak odwołania do tej konkretnej lektury.\n- **Praca w całości nie na temat**.\n- Praca nieczytelna albo bez rozwinięcia.\n\n## Utrata do 11 punktów\n\nTekst, który ma **180 wyrazów lub mniej**, jest oceniany tylko w kryteriach 1–3. Kompozycja, styl, język, ortografia i interpunkcja dostają wtedy 0. Polecenie wymaga co najmniej 200 wyrazów, więc policz je w czystopisie, zanim skończysz. Bezpieczna długość to 250–350 wyrazów: wystarczy na pełną argumentację i nie zabierze czasu potrzebnego na korektę.\n\n## Inne pułapki\n\n- Film, gra komputerowa ani manga nie spełniają wymogu „innego utworu literackiego”.\n- Wulgaryzmy i pochwała nieetycznego postępowania bohatera są niedopuszczalne.\n- Brudnopis nie podlega ocenie – całe wypracowanie musi znaleźć się w czystopisie.",
+      "pitfalls": [
+        "Krótkie wyrazy też się liczą: *i*, *w*, *z*, *się* to pełnoprawne wyrazy. Nie licz jednak znaków interpunkcyjnych."
+      ]
+    },
+    {
+      "id": "wypracowanie-t13",
+      "form": "wszystkie",
+      "title": "Czas na egzaminie i 15 minut na korektę",
+      "body": "Na cały egzamin masz **150 minut**. Część I zajmuje zwykle 60–75 minut, więc na wypracowanie zostaje ok. 60–70 minut. Podziel je świadomie.\n\n| Etap | Czas |\n|---|---|\n| wybór tematu, rozbiór polecenia | 3–5 min |\n| plan (teza i argumenty albo kolejne zdarzenia) | 8–10 min |\n| pisanie czystopisu | 35–40 min |\n| korekta | 10–15 min |\n\nPisanie całej pracy najpierw w brudnopisie zwykle się nie opłaca – zabraknie czasu na korektę. Wystarczy dokładny plan.\n\n## Korekta w trzech przejściach\n\n1. **Treść i forma**: czy są wszystkie elementy polecenia, zwroty do słuchaczy, wniosek w zakończeniu? Ile jest wyrazów?\n2. **Ortografia**: *nie* z czasownikami i przymiotnikami, *ó/u*, *rz/ż*, *-ę* na końcu wyrazów (*proponuję*, *tę książkę*), pisownia łączna i rozdzielna (*na pewno*, *w ogóle*, *naprawdę*), zapis tytułów.\n3. **Interpunkcja i język**: przecinek przed *że*, *który*, *ponieważ*, *gdy*; przecinki przy imiesłowowych równoważnikach zdania i wtrąceniach; czy wykonawca czynności w równoważniku jest ten sam co w zdaniu; związki zgody i rządu; powtórzenia.\n\nBłędny zapis przekreśl jedną linią i napisz obok poprawną wersję – czytelnie i bez korektora.",
+      "pitfalls": [
+        "Kolejność rozwiązywania zadań należy do Ciebie, ale na wypracowanie zostaw co najmniej 60 minut."
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "temat-01",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której rozważysz trafność stwierdzenia, że warto pomagać innym. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę: wstęp z tezą lub hipotezą, rozwinięcie z argumentami i zakończenie z wnioskiem.",
+        "Oceniłam trafność stwierdzenia, że warto pomagać innym – cała praca dotyczy tego problemu.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "pomoc-innym",
+        "poswiecenie"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Akcja pod Arsenałem: przyjaciele ryzykują życie, by odbić z rąk gestapo aresztowanego Rudego."
+        },
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Scrooge po przemianie pomaga rodzinie Cratchitów i odkrywa, że pomaganie uszczęśliwia także jego samego."
+        },
+        {
+          "lektura": "biblia",
+          "why": "Przypowieść o miłosiernym Samarytaninie: pomoc, która nie pyta, kim jest potrzebujący, i nie oczekuje nagrody."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Bilbo uwalnia krasnoludy z sieci pająków w Mrocznej Puszczy, a potem z lochów króla elfów, choć sam bardzo się boi."
+        }
+      ],
+      "planHints": [
+        "Najprościej przyjąć, że stwierdzenie jest trafne; możesz je też doprecyzować, np. „warto pomagać mądrze”.",
+        "Argument 1: pomoc czyni nas lepszymi ludźmi, nawet gdy nic na niej nie zyskujemy (Samarytanin).",
+        "Argument 2: wzajemna pomoc buduje wspólnotę, która pozwala przetrwać najtrudniejsze chwile (akcja pod Arsenałem).",
+        "Kontrargument: pomaganie bywa ryzykowne albo niedoceniane – wyjaśnij, dlaczego mimo to warto.",
+        "W zakończeniu wróć do słowa „trafność” i oceń stwierdzenie jednoznacznie."
+      ],
+      "difficulty": 2,
+      "source": "arkusz CKE, maj 2024"
+    },
+    {
+      "id": "temat-02",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której rozważysz, czy o tym, jakim człowiekiem się staniemy, decydujemy przede wszystkim my sami. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę: wstęp z tezą lub hipotezą, rozwinięcie z argumentami i zakończenie z wnioskiem.",
+        "Rozważyłam, czy o tym, jakim człowiekiem się stajemy, decydujemy sami – i zajęłam jasne stanowisko.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "przemiana-bohatera",
+        "odpowiedzialnosc",
+        "dojrzewanie"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Duchy pokazują Scrooge’owi jego życie, ale decyzję o przemianie podejmuje on sam."
+        },
+        {
+          "lektura": "balladyna",
+          "why": "Siostry są w tej samej sytuacji, a jednak Alina postępuje uczciwie, a Balladyna wybiera zbrodnię – o człowieku decydują jego wybory."
+        },
+        {
+          "lektura": "syzyfowe-prace",
+          "why": "Marcin Borowicz ulega rusyfikacji w gimnazjum, ale pod wpływem kolegów i polskiej literatury świadomie wraca do polskości."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Harcerze świadomie kształtują swój charakter według harcerskich zasad, mimo okupacji i zagrożenia."
+        }
+      ],
+      "planHints": [
+        "Teza z dopowiedzeniem brzmi dojrzalej: „Decydujemy sami, choć wpływają na nas inni ludzie i okoliczności”.",
+        "Argument 1: o człowieku świadczą jego wybory, nie sytuacja, w której się znalazł (Balladyna i Alina).",
+        "Argument 2: nawet po latach błędów można zdecydować o zmianie (Scrooge).",
+        "Kontrargument: wpływ otoczenia i czasów (rusyfikacja w *Syzyfowych pracach*) – pokaż, że ostatecznie i tak liczy się decyzja bohatera."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "temat-03",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której rozważysz, czy ambicja może zniszczyć człowieka. W argumentacji odwołaj się do *Balladyny* Juliusza Słowackiego oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę: wstęp z tezą lub hipotezą, rozwinięcie z argumentami i zakończenie z wnioskiem.",
+        "Rozważyłam, czy ambicja może zniszczyć człowieka.",
+        "Odwołałam się funkcjonalnie do *Balladyny* Juliusza Słowackiego.",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wskazana",
+      "requiredLektura": "balladyna",
+      "needsSecondWork": true,
+      "motifs": [
+        "wladza-i-ambicja",
+        "wina-i-kara"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "balladyna",
+          "why": "Pragnienie bogactwa i władzy prowadzi Balladynę od zabójstwa siostry do kolejnych zbrodni i ostatecznej kary."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Thorin chce odzyskać dziedzictwo przodków, ale gdy skarb jest w zasięgu ręki, ambicja zamienia się w chciwość, która niemal wywołuje wojnę."
+        },
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Duch Minionych Wigilii pokazuje, jak narzeczona odchodzi od młodego Scrooge’a, bo żądza zysku stała się dla niego ważniejsza niż miłość."
+        },
+        {
+          "lektura": "mity-greckie",
+          "why": "Ikar chce wzlecieć wyżej, niż pozwala rozsądek, i spada do morza – przestroga przed pychą."
+        }
+      ],
+      "planHints": [
+        "Postaw tezę z warunkiem: ambicja niszczy, gdy staje się ważniejsza niż sumienie i drugi człowiek.",
+        "Argument 1: ambicja bez hamulców moralnych prowadzi do zbrodni, a każda następna przychodzi łatwiej (Balladyna).",
+        "Argument 2: nawet osiągnięty cel nie daje szczęścia (Balladyna jako królowa, Thorin przy skarbie).",
+        "Kontrargument: zdrowa ambicja motywuje do rozwoju – rozgranicz ją od żądzy władzy."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-04",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której rozważysz, czy prawdziwa przyjaźń wymaga poświęcenia. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę: wstęp z tezą lub hipotezą, rozwinięcie z argumentami i zakończenie z wnioskiem.",
+        "Rozważyłam, czy prawdziwa przyjaźń wymaga poświęcenia.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "przyjazn",
+        "poswiecenie"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Przyjaciele Rudego ryzykują życie w akcji pod Arsenałem, a Alek umiera od rany odniesionej w tej akcji."
+        },
+        {
+          "lektura": "chlopcy-z-placu-broni",
+          "why": "Chory Nemeczek przychodzi bronić placu i swoich kolegów, choć płaci za to najwyższą cenę."
+        },
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Oswojenie wymaga czasu i cierpliwości; Książę rozumie, że róża jest jedyna, bo poświęcił jej swój czas."
+        }
+      ],
+      "planHints": [
+        "Rozgranicz poświęcenie wielkie (ryzyko życia) i codzienne (czas, cierpliwość, rezygnacja z własnej wygody).",
+        "Argument 1: przyjaźń buduje się, poświęcając drugiemu człowiekowi czas (lis i Mały Książę).",
+        "Argument 2: w chwili próby przyjaciel jest gotów zaryzykować dla nas wszystko (akcja pod Arsenałem).",
+        "Nie streszczaj lektury – wybierz jedną scenę i wyjaśnij, czego dowodzi."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-05",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której udowodnisz, że tęsknota za ojczyzną może być źródłem siły. W argumentacji odwołaj się do *Latarnika* Henryka Sienkiewicza oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę: wstęp z tezą lub hipotezą, rozwinięcie z argumentami i zakończenie z wnioskiem.",
+        "Udowodniłam, że tęsknota za ojczyzną może być źródłem siły – nie zmieniłam tezy podanej w temacie.",
+        "Odwołałam się funkcjonalnie do *Latarnika* Henryka Sienkiewicza.",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wskazana",
+      "requiredLektura": "latarnik",
+      "needsSecondWork": true,
+      "motifs": [
+        "tesknota-za-ojczyzna",
+        "patriotyzm"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "latarnik",
+          "why": "Lektura *Pana Tadeusza* budzi w Skawińskim uśpioną tęsknotę, która przywraca mu tożsamość i poczucie sensu."
+        },
+        {
+          "lektura": "pan-tadeusz",
+          "why": "Poeta, przebywając na emigracji, odtwarza w wyobraźni utraconą ojczyznę – Inwokacja zamienia tęsknotę w twórczą siłę."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Miłość do zniewolonej ojczyzny daje młodym harcerzom siłę do walki i znoszenia cierpienia."
+        }
+      ],
+      "planHints": [
+        "Teza jest podana – Twoim zadaniem jest jej dowieść, a nie ją podważać.",
+        "Argument 1: tęsknota przypomina człowiekowi, kim jest (Skawiński przy lekturze Inwokacji).",
+        "Argument 2: tęsknota może stać się źródłem twórczości i nadziei (Mickiewicz pisze *Pana Tadeusza* na emigracji).",
+        "Rozważ, że Skawiński traci posadę – wyjaśnij, dlaczego mimo to zyskał coś cenniejszego."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-06",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której rozważysz, czy pieniądze mogą dać człowiekowi szczęście. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę: wstęp z tezą lub hipotezą, rozwinięcie z argumentami i zakończenie z wnioskiem.",
+        "Rozważyłam, czy pieniądze mogą dać człowiekowi szczęście.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "chciwosc-i-egoizm"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Bogaty Scrooge jest samotny i nieszczęśliwy; radość przynosi mu dopiero dzielenie się majątkiem."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Smok strzeże skarbu, z którego nie korzysta, a Thorin dla złota niemal traci przyjaciół – dopiero przed śmiercią docenia rzeczy prostsze niż bogactwo."
+        },
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Biznesmen bez końca liczy gwiazdy, które uważa za swoje, ale nic mu z tego posiadania nie przychodzi."
+        }
+      ],
+      "planHints": [
+        "Rozsądna teza: pieniądze zapewniają bezpieczeństwo, ale nie dają szczęścia, jeśli stają się celem samym w sobie.",
+        "Argument 1: majątek nie zastąpi więzi z ludźmi (Scrooge przed przemianą).",
+        "Argument 2: chciwość niszczy relacje (Thorin i skarb spod Samotnej Góry).",
+        "Kontrargument: bieda też odbiera szczęście – odpowiedz przykładem Cratchitów, którzy mimo ubóstwa tworzą kochającą się rodzinę."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-07",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której rozważysz, czy w konflikcie lepiej szukać porozumienia, niż walczyć do końca. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę: wstęp z tezą lub hipotezą, rozwinięcie z argumentami i zakończenie z wnioskiem.",
+        "Rozważyłam, czy w konflikcie lepiej szukać porozumienia, niż walczyć do końca.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "konflikt-i-zgoda"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "zemsta",
+          "why": "Spór Cześnika z Rejentem o mur graniczny niszczy spokój obu rodów, a kończy się pojednaniem i ślubem Klary z Wacławem."
+        },
+        {
+          "lektura": "chlopcy-z-placu-broni",
+          "why": "Chłopcy wygrywają bitwę o plac, ale tracą Nemeczka, a sam plac ma wkrótce zostać zabudowany."
+        },
+        {
+          "lektura": "pan-tadeusz",
+          "why": "Wieloletni spór Sopliców z Horeszkami o zamek kończy się pojednaniem i zaręczynami Tadeusza z Zosią."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Bilbo oddaje Arcyklejnot Bardowi, by skłonić Thorina do rokowań, zamiast dopuścić do krwawej walki o skarb."
+        }
+      ],
+      "planHints": [
+        "Teza: porozumienie jest mądrzejsze, bo zwycięstwo za wszelką cenę przynosi więcej strat niż korzyści.",
+        "Argument 1: przedłużający się spór traci związek z przyczyną i krzywdzi niewinnych (Klara i Wacław w *Zemście*).",
+        "Argument 2: zwycięstwo bywa puste, a jego cena zbyt wysoka (*Chłopcy z Placu Broni*).",
+        "Kontrargument: są wartości, z których nie wolno rezygnować – porozumienie nie oznacza jednak wyrzeczenia się zasad."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-08",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której rozważysz, czy warto pozostać wiernym swoim zasadom, nawet jeśli wiąże się to z cierpieniem lub stratą. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę: wstęp z tezą lub hipotezą, rozwinięcie z argumentami i zakończenie z wnioskiem.",
+        "Rozważyłam, czy warto pozostać wiernym zasadom mimo cierpienia lub straty.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "wiernosc-zasadom",
+        "sprawiedliwosc"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Torturowany na gestapo Rudy nie wydaje nikogo – jego wierność zasadom chroni innych."
+        },
+        {
+          "lektura": "quo-vadis",
+          "why": "Chrześcijanie w Rzymie za Nerona, wśród nich Ligia, trwają przy swojej wierze mimo okrutnych prześladowań."
+        },
+        {
+          "lektura": "syzyfowe-prace",
+          "why": "Uczniowie gimnazjum w Klerykowie potajemnie poznają polską literaturę i historię, choć szkoła ma ich zrusyfikować."
+        }
+      ],
+      "planHints": [
+        "Zdefiniuj we wstępie, czym są zasady: przekonania, których nie zmieniamy dla wygody.",
+        "Argument 1: wierność zasadom chroni innych ludzi (Rudy na przesłuchaniach).",
+        "Argument 2: wierność zasadom daje człowiekowi poczucie godności, którego nie odbierze nawet cierpienie (*Quo vadis*).",
+        "Kontrargument: upór bywa szkodliwy – odróżnij wierność wartościom od zwykłego uporu."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "temat-09",
+      "form": "przemowienie",
+      "prompt": "Napisz przemówienie skierowane do swoich rówieśników, w którym przekonasz ich, że każdy może kształtować swoją przyszłość. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam przemówienie: jest zwrot do adresatów, bezpośrednie zwroty do słuchaczy w tekście i apel w zakończeniu.",
+        "Przekonuję rówieśników, że każdy może kształtować swoją przyszłość.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "marzenia-i-cele",
+        "odpowiedzialnosc"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Duch Przyszłych Wigilii pokazuje Scrooge’owi samotną śmierć, a on postanawia zmienić życie – i zmienia przyszłość."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Młodzi harcerze, choć żyją w czasie okupacji, sami decydują, kim chcą być i jak służyć ojczyźnie."
+        },
+        {
+          "lektura": "syzyfowe-prace",
+          "why": "Marcin Borowicz świadomie odrzuca narzuconą mu rusyfikację i wybiera własną drogę."
+        },
+        {
+          "lektura": "mity-greckie",
+          "why": "Dedal własnym pomysłem i pracą wydostaje się z Krety, a Ikar, lekceważąc przestrogi, ginie – przyszłość wymaga odwagi i rozwagi."
+        }
+      ],
+      "planHints": [
+        "Zacznij od sytuacji znanej słuchaczom: „taki już jesteś”, „na to nie masz wpływu”.",
+        "Argument 1: przyszłość zależy od decyzji, które podejmujemy dziś (Scrooge).",
+        "Argument 2: przyszłość buduje się pracą i rozwagą, a nie samymi marzeniami (Dedal i Ikar).",
+        "Kontrargument: nie wybieramy rodziny ani okoliczności – ale wybieramy, co z nimi zrobimy.",
+        "Zakończ apelem: pierwszy krok można zrobić już dziś."
+      ],
+      "difficulty": 2,
+      "source": "arkusz CKE, maj 2026"
+    },
+    {
+      "id": "temat-10",
+      "form": "przemowienie",
+      "prompt": "Napisz przemówienie skierowane do rówieśników, w którym przekonasz ich, że przyjaźń potrafi połączyć ludzi o zupełnie różnych charakterach. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam przemówienie: jest zwrot do adresatów, bezpośrednie zwroty do słuchaczy w tekście i apel w zakończeniu.",
+        "Przekonuję, że przyjaźń może połączyć ludzi o różnych charakterach.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "przyjazn"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Wędrowiec z odległej planety i dzikie zwierzę tworzą więź dzięki oswojeniu – lis uczy Księcia, czym jest przyjaźń."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Żywiołowy Alek, wrażliwy Rudy i odpowiedzialny Zośka różnią się charakterami, a jednak ich przyjaźń wytrzymuje najcięższą próbę."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Spokojny, kochający wygodę hobbit i dumne krasnoludy początkowo się nie rozumieją, ale wspólna wyprawa rodzi szacunek i przyjaźń."
+        }
+      ],
+      "planHints": [
+        "Metafora harmonii: różne dźwięki brzmią razem najpiękniej – można nią otworzyć i zamknąć przemówienie.",
+        "Argument 1: różnice sprawiają, że przyjaciele się uzupełniają (Alek, Rudy, Zośka).",
+        "Argument 2: przyjaźń rodzi się z cierpliwości i otwartości na kogoś innego (lis i Mały Książę).",
+        "Pamiętaj o zwrotach do słuchaczy w każdym akapicie i o apelu na końcu."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-11",
+      "form": "przemowienie",
+      "prompt": "Napisz przemówienie, w którym przekonasz rówieśników, że książka może zmienić życie człowieka. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam przemówienie: jest zwrot do adresatów, bezpośrednie zwroty do słuchaczy w tekście i apel w zakończeniu.",
+        "Przekonuję, że książka może zmienić życie człowieka.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "sila-wyobrazni-i-ksiazek"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "latarnik",
+          "why": "*Pan Tadeusz* przywraca samotnemu Skawińskiemu wspomnienia ojczyzny i poczucie tożsamości."
+        },
+        {
+          "lektura": "syzyfowe-prace",
+          "why": "*Reduta Ordona*, wyrecytowana na lekcji przez Bernarda Zygiera, staje się dla Marcina Borowicza przełomem w powrocie do polskości; odtąd chłopcy potajemnie czytają polską literaturę."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Tytuł książki pochodzi z wiersza Juliusza Słowackiego – literatura dawała młodym konspiratorom język, którym mogli nazwać swoje ideały."
+        }
+      ],
+      "planHints": [
+        "Wstęp: pytanie do słuchaczy o ostatnią książkę, od której nie mogli się oderwać.",
+        "Argument 1: książka przywraca pamięć i tożsamość (Skawiński).",
+        "Argument 2: książka kształtuje ideały i decyzje (Marcin Borowicz albo Don Kichot).",
+        "Kontrargument: „czytanie to ucieczka od życia” – pokaż, że książki prowadzą do życia, a nie od niego."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-12",
+      "form": "przemowienie",
+      "prompt": "Napisz przemówienie skierowane do uczniów młodszych klas, w którym przekonasz ich, że szkoła uczy nie tylko wiedzy, lecz także życia wśród ludzi. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam przemówienie: jest zwrot do adresatów, bezpośrednie zwroty do słuchaczy w tekście i apel w zakończeniu.",
+        "Przekonuję młodszych uczniów, że szkoła uczy także życia wśród ludzi.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "nauka-i-szkola",
+        "dojrzewanie"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "syzyfowe-prace",
+          "why": "W gimnazjum w Klerykowie uczniowie przeciwstawiają się rusyfikacji, a w potajemnym kółku uczą się solidarności i odpowiedzialności."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Alek, Rudy i Zośka przyjaźnili się od czasów Gimnazjum im. Stefana Batorego, a nawet w czasie okupacji nie przestali się uczyć."
+        },
+        {
+          "lektura": "akademia-pana-kleksa",
+          "why": "Niezwykłe lekcje w Akademii rozwijają wyobraźnię i uczą uczniów samodzielności."
+        },
+        {
+          "lektura": "chlopcy-z-placu-broni",
+          "why": "Choć akcja toczy się głównie poza szkołą, koledzy z jednej klasy uczą się lojalności, odpowiedzialności i honoru."
+        }
+      ],
+      "planHints": [
+        "Dostosuj język do młodszych słuchaczy: prostsze zdania, przykłady z ich codzienności.",
+        "Argument 1: w szkole uczymy się współpracy i lojalności (*Syzyfowe prace*, *Kamienie na szaniec*).",
+        "Argument 2: szkoła rozwija wyobraźnię i odwagę myślenia (*Akademia Pana Kleksa*).",
+        "Apel: „Nie traktujcie szkoły tylko jak miejsca, w którym zbiera się oceny”."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "temat-13",
+      "form": "przemowienie",
+      "prompt": "Napisz przemówienie, które wygłosisz w imieniu uczniów podczas uroczystości nadania szkole imienia Bohaterów Szarych Szeregów. Przekonaj w nim słuchaczy, że odwaga nie polega na braku strachu. W argumentacji odwołaj się do *Kamieni na szaniec* Aleksandra Kamińskiego oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam przemówienie: jest zwrot do adresatów, bezpośrednie zwroty do słuchaczy w tekście i apel w zakończeniu.",
+        "Przekonuję, że odwaga nie polega na braku strachu.",
+        "Odwołałam się funkcjonalnie do *Kamieni na szaniec* Aleksandra Kamińskiego.",
+        "Odwołałam się do innego utworu literackiego.",
+        "Uwzględniłam okoliczność: uroczystość nadania szkole imienia."
+      ],
+      "lekturaRule": "wskazana",
+      "requiredLektura": "kamienie-na-szaniec",
+      "needsSecondWork": true,
+      "motifs": [
+        "odwaga-i-bohaterstwo",
+        "poswiecenie"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Harcerze bali się aresztowań i tortur, a mimo to podejmowali akcje małego sabotażu i ruszyli na ratunek Rudemu."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Bilbo, drżąc ze strachu, sam schodzi tunelem do legowiska smoka – sam narrator nazywa to jego największym zwycięstwem nad sobą."
+        },
+        {
+          "lektura": "opowiesci-z-narnii",
+          "why": "Piotr staje do walki z wilkiem, który zaatakował Zuzannę, choć sam jest przerażony."
+        },
+        {
+          "lektura": "reduta-ordona",
+          "why": "Garstka żołnierzy broni reduty do końca wobec przytłaczającej przewagi wroga."
+        }
+      ],
+      "planHints": [
+        "Zwrot do adresatów uwzględnia gości uroczystości: „Szanowni Goście, Drodzy Nauczyciele, Koleżanki i Koledzy!”.",
+        "Argument 1: odwaga to działanie mimo strachu (Bilbo w tunelu, harcerze w małym sabotażu).",
+        "Argument 2: najwyższą odwagą jest narażenie się dla innych (akcja pod Arsenałem).",
+        "Zakończenie: co znaczy dla nas imię szkoły – apel o odwagę na co dzień."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-14",
+      "form": "przemowienie",
+      "prompt": "Napisz przemówienie skierowane do rówieśników, w którym przekonasz ich, że w trudnych chwilach nie należy tracić nadziei. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam przemówienie: jest zwrot do adresatów, bezpośrednie zwroty do słuchaczy w tekście i apel w zakończeniu.",
+        "Przekonuję, że w trudnych chwilach nie należy tracić nadziei.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "nadzieja-i-wytrwalosc"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "opowiesci-z-narnii",
+          "why": "W Narnii, gdzie przez czary Białej Czarownicy panuje wieczna zima, wiara w powrót Aslana podtrzymuje mieszkańców – i zima rzeczywiście ustępuje."
+        },
+        {
+          "lektura": "latarnik",
+          "why": "Po latach tułaczki Skawiński wciąż wierzy, że znajdzie spokojny kąt – i odnajduje go na wyspie latarni."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Nadzieja na wolną Polskę pozwala harcerzom przetrwać okupację i działać mimo strat."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Gdy krasnoludowie siedzą uwięzieni w lochach króla elfów, Bilbo nie traci nadziei i znajduje sposób na ucieczkę w beczkach."
+        }
+      ],
+      "planHints": [
+        "Teza jest podana – wzmocnij ją pytaniem retorycznym we wstępie.",
+        "Argument 1: nadzieja daje siłę, by przetrwać (Narnia pod władzą Czarownicy).",
+        "Argument 2: nadzieja popycha do działania, a nie tylko do czekania (Bilbo i beczki).",
+        "Apel: przypomnij słuchaczom, że każda zima kiedyś się kończy."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "temat-15",
+      "form": "przemowienie",
+      "prompt": "Napisz przemówienie skierowane do rówieśników, w którym przekonasz ich, że rodzina i miłość bliskich są wartościami, o które trzeba dbać. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam przemówienie: jest zwrot do adresatów, bezpośrednie zwroty do słuchaczy w tekście i apel w zakończeniu.",
+        "Przekonuję, że o rodzinę i miłość bliskich trzeba dbać.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "rodzina",
+        "milosc"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Ubodzy Cratchitowie są szczęśliwi dzięki wzajemnej miłości, a odmieniony Scrooge przychodzi na świąteczny obiad do siostrzeńca."
+        },
+        {
+          "lektura": "balladyna",
+          "why": "Kontrprzykład: Balladyna zabija siostrę i wypędza matkę – zerwanie więzi rodzinnych zapowiada jej upadek."
+        },
+        {
+          "lektura": "kochanowski-treny",
+          "why": "Tren VIII pokazuje pustkę domu po śmierci Urszulki – miłość do bliskich odkrywamy najmocniej, gdy ich tracimy."
+        },
+        {
+          "lektura": "pan-tadeusz",
+          "why": "Jacek Soplica jako ksiądz Robak z ukrycia czuwa nad synem i naprawia krzywdy wyrządzone rodowi Horeszków."
+        },
+        {
+          "lektura": "opowiesci-z-narnii",
+          "why": "Edmund zdradza rodzeństwo, ale wraca, a bracia i siostry mu przebaczają."
+        }
+      ],
+      "planHints": [
+        "Wstęp: sytuacja znana słuchaczom – kłótnia z rodzeństwem, brak czasu dla dziadków.",
+        "Argument 1: miłość bliskich daje szczęście niezależne od bogactwa (Cratchitowie).",
+        "Argument 2: zerwanie więzi rodzinnych niszczy człowieka (Balladyna) – argument przez kontrast.",
+        "Argument 3: rodzina potrafi przebaczyć (Edmund w Narnii).",
+        "Apel: „Zadzwońcie dziś do kogoś, z kim dawno nie rozmawialiście”."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-16",
+      "form": "przemowienie",
+      "prompt": "Napisz przemówienie skierowane do rówieśników, w którym przekonasz ich, że nikt nie powinien zostać sam. W argumentacji odwołaj się do *Małego Księcia* Antoine’a de Saint-Exupéry’ego oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam przemówienie: jest zwrot do adresatów, bezpośrednie zwroty do słuchaczy w tekście i apel w zakończeniu.",
+        "Przekonuję, że nikt nie powinien zostać sam.",
+        "Odwołałam się funkcjonalnie do *Małego Księcia* Antoine’a de Saint-Exupéry’ego.",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wskazana",
+      "requiredLektura": "maly-ksiaze",
+      "needsSecondWork": true,
+      "motifs": [
+        "samotnosc",
+        "przyjazn"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Mieszkańcy kolejnych planet są samotni w swoich obsesjach, a lis uczy, że więź z drugim nadaje życiu sens."
+        },
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Samotność Scrooge’a jest skutkiem jego egoizmu; zmienia się, gdy otwiera się na ludzi."
+        },
+        {
+          "lektura": "latarnik",
+          "why": "Skawiński wybiera samotność na skale, ale to książka – głos rodaków – przywraca mu poczucie wspólnoty."
+        },
+        {
+          "lektura": "chlopcy-z-placu-broni",
+          "why": "Lekceważony przez kolegów Nemeczek pragnie uznania i przynależności do grupy."
+        }
+      ],
+      "planHints": [
+        "Pytanie retoryczne we wstępie: czy znacie kogoś, kto na przerwie zawsze stoi sam?",
+        "Argument 1: samotność zamyka człowieka w świecie bez sensu (król, próżny, pijak, biznesmen).",
+        "Argument 2: jedna więź może odmienić życie (lis i Książę, Scrooge po przemianie).",
+        "Apel: „Nie przechodźcie obojętnie obok kogoś, kto jest sam”."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-17",
+      "form": "przemowienie",
+      "prompt": "Napisz przemówienie, które wygłosisz podczas szkolnych obchodów Narodowego Święta Niepodległości. Przekonaj w nim słuchaczy, że o wolność trzeba dbać każdego dnia. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam przemówienie: jest zwrot do adresatów, bezpośrednie zwroty do słuchaczy w tekście i apel w zakończeniu.",
+        "Przekonuję, że o wolność trzeba dbać każdego dnia.",
+        "Odwołałam się funkcjonalnie do wybranej lektury obowiązkowej (konkretna sytuacja, nie tylko imię bohatera).",
+        "Odwołałam się do innego utworu literackiego.",
+        "Uwzględniłam okoliczność: obchody Narodowego Święta Niepodległości."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "wolnosc",
+        "patriotyzm"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Harcerze Szarych Szeregów walczą o wolność codziennie – od małego sabotażu po akcje zbrojne."
+        },
+        {
+          "lektura": "syzyfowe-prace",
+          "why": "Walka o wolność trwa także w szkolnej ławce: uczniowie bronią polskiego języka i kultury przed rusyfikacją."
+        },
+        {
+          "lektura": "reduta-ordona",
+          "why": "Obrona reduty w 1831 roku pokazuje, jak wysoką cenę płacono za wolność."
+        },
+        {
+          "lektura": "opowiesci-z-narnii",
+          "why": "Narnia odzyskuje wolność dzięki ofierze Aslana i odwadze rodzeństwa Pevensie."
+        }
+      ],
+      "planHints": [
+        "Połącz okoliczność (11 listopada) z codziennością słuchaczy.",
+        "Argument 1: wolność została okupiona ofiarą poprzednich pokoleń (Szare Szeregi).",
+        "Argument 2: wolność to także wolność myśli i języka, której trzeba bronić bez broni (*Syzyfowe prace*).",
+        "Apel: jak dbać o wolność na co dzień – szacunek, prawda, odpowiedzialność za wspólnotę."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-18",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o spotkaniu z bohaterem wybranej lektury obowiązkowej. Podczas wspólnej przygody znaleźliście przedmiot o niezwykłych właściwościach, dzięki któremu Wasza przygoda zakończyła się pomyślnie. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie: jest narrator, fabuła i logiczny ciąg zdarzeń.",
+        "Opisałam spotkanie z bohaterem wybranej lektury obowiązkowej i wspólną przygodę.",
+        "Podczas przygody znaleźliśmy przedmiot o niezwykłych właściwościach.",
+        "Dzięki temu przedmiotowi przygoda zakończyła się pomyślnie.",
+        "Bohater lektury działa i mówi zgodnie z jej treścią – pokazałam, że dobrze znam lekturę."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": false,
+      "motifs": [
+        "przyjazn",
+        "odwaga-i-bohaterstwo"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "opowiesci-z-narnii",
+          "why": "Magiczny świat Narnii naturalnie mieści niezwykły przedmiot, a Łucja to bohaterka, której charakter łatwo pokazać w działaniu."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Wyprawa Bilba jest pełna niebezpieczeństw, a magiczne przedmioty (pierścień, mapa z księżycowymi runami) należą do świata tej powieści."
+        },
+        {
+          "lektura": "akademia-pana-kleksa",
+          "why": "W Akademii niezwykłe przedmioty i wynalazki Pana Kleksa są czymś zwyczajnym."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Trudniejszy wybór: przedmiot musi pasować do realiów okupowanej Warszawy, a bohaterowie – do historycznych postaci."
+        }
+      ],
+      "planHints": [
+        "Przedmiot ma odegrać rolę w punkcie kulminacyjnym – nie wprowadzaj go dopiero w ostatnim zdaniu.",
+        "Bohater lektury działa zgodnie ze swoim charakterem i wspomina zdarzenia z książki.",
+        "Zaplanuj co najmniej 6 elementów: czas, miejsce, opis, dialog, zwrot akcji, punkt kulminacyjny, puenta.",
+        "Pomyślne zakończenie wynika z właściwości przedmiotu – i z decyzji bohaterów."
+      ],
+      "difficulty": 2,
+      "source": "arkusz CKE, maj 2026"
+    },
+    {
+      "id": "temat-19",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o spotkaniu z bohaterem wybranej lektury obowiązkowej, który dokonał czynu godnego podziwu. Jednym z elementów fabuły uczyń sytuację przedstawioną na ilustracji: w czasie nocnej burzy na skalistym brzegu stoi postać z latarnią uniesioną wysoko nad głową, a w oddali, wśród spienionych fal, widać małą łódź. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie: jest narrator, fabuła i logiczny ciąg zdarzeń.",
+        "Opisałam spotkanie z bohaterem lektury obowiązkowej, który dokonał czynu godnego podziwu.",
+        "Sytuacja z ilustracji (burza, postać z latarnią, łódź wśród fal) jest elementem fabuły.",
+        "Bohater lektury działa i mówi zgodnie z jej treścią – pokazałam, że dobrze znam lekturę."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": false,
+      "motifs": [
+        "odwaga-i-bohaterstwo",
+        "pomoc-innym"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "latarnik",
+          "why": "Burza i latarnia to naturalne tło dla Skawińskiego, a jego czynem godnym podziwu jest wierność polskości przez całe życie tułaczki."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Czyny Alka, Rudego i Zośki są godne podziwu; ilustrację możesz wpleść jako sen, wspomnienie lub symboliczną scenę."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Bilbo ratuje towarzyszy w Mrocznej Puszczy i w lochach elfów – burza może zastać was nad Długim Jeziorem."
+        },
+        {
+          "lektura": "opowiesci-z-narnii",
+          "why": "Rodzeństwo Pevensie walczy o wyzwolenie Narnii; burzę i łódź można umieścić na wybrzeżu przy Ker-Paravelu."
+        }
+      ],
+      "planHints": [
+        "Czyn bohatera musi być zgodny z lekturą – możesz go przywołać w retrospekcji albo pokazać podobną postawę w nowej sytuacji.",
+        "Scena z ilustracji świetnie nadaje się na punkt kulminacyjny.",
+        "Opisz burzę zmysłami: dźwięk, światło, zimno, zapach morza.",
+        "Puenta: co zrozumiałaś, patrząc na czyn bohatera?"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "temat-20",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o spotkaniu bohatera wybranej lektury obowiązkowej z bohaterem innego utworu literackiego. Opisz najzabawniejszą sytuację, jaka przydarzyła się im podczas tego spotkania. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie: jest narrator, fabuła i logiczny ciąg zdarzeń.",
+        "Bohater lektury obowiązkowej spotyka bohatera innego utworu literackiego.",
+        "Opisałam zabawną sytuację, która wydarzyła się podczas spotkania.",
+        "Bohater lektury działa i mówi zgodnie z jej treścią – pokazałam, że dobrze znam lekturę.",
+        "Bohater drugiego utworu też jest pokazany zgodnie z jego cechami."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "konflikt-i-zgoda",
+        "przyjazn"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "zemsta",
+          "why": "Papkin – samochwała i tchórz – to postać stworzona do komicznych scen."
+        },
+        {
+          "lektura": "akademia-pana-kleksa",
+          "why": "Ekscentryczny Pan Kleks i jego niezwykłe metody mogą zderzyć się z każdym innym bohaterem."
+        },
+        {
+          "lektura": "pan-tadeusz",
+          "why": "Spór Asesora z Rejentem o charty Kusego i Sokoła to gotowy wzór komicznej kłótni."
+        },
+        {
+          "lektura": "mikolajek",
+          "why": "Mikołajek i jego koledzy jako bohaterowie innego utworu – ich szkolne psoty łatwo połączyć z postacią z lektury."
+        }
+      ],
+      "planHints": [
+        "Komizm sytuacyjny (ktoś wpada w pułapkę, której sam się bał) i komizm postaci (przechwałki, upór) – wykorzystaj oba.",
+        "Zestaw bohaterów na zasadzie podobieństwa (dwóch samochwałów) albo kontrastu (pedant i bałaganiarz).",
+        "Dialog musi oddawać sposób mówienia bohaterów.",
+        "Puenta może być zabawna, ale niech coś mówi o bohaterach."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-21",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o spotkaniu z bohaterem wybranej lektury obowiązkowej, który nauczył Cię czegoś ważnego. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie: jest narrator, fabuła i logiczny ciąg zdarzeń.",
+        "Opisałam spotkanie z bohaterem wybranej lektury obowiązkowej.",
+        "Pokazałam, czego nauczył mnie bohater – wynika to z fabuły, a nie tylko z ostatniego zdania.",
+        "Bohater lektury działa i mówi zgodnie z jej treścią – pokazałam, że dobrze znam lekturę."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": false,
+      "motifs": [
+        "dojrzewanie",
+        "przemiana-bohatera"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Mały Książę i lis to naturalni nauczyciele – ale nie streszczaj ich rozmów, tylko stwórz nową sytuację."
+        },
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Scrooge po przemianie może nauczyć hojności kogoś, kto dziś zachowuje się tak jak on kiedyś."
+        },
+        {
+          "lektura": "latarnik",
+          "why": "Skawiński może nauczyć pamięci o swoich korzeniach."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Spotkanie z Zośką albo Alkiem może uczyć odwagi i odpowiedzialności."
+        }
+      ],
+      "planHints": [
+        "Najpierw wymyśl problem narratora (np. kłamstwo, wstyd, zazdrość), a dopiero potem dobierz bohatera, który pomoże go rozwiązać.",
+        "Bohater uczy przez działanie lub wspomnienie z lektury – nie przez wykład.",
+        "Zwrot akcji: narrator popełnia błąd albo bohater stawia go przed wyborem.",
+        "Puenta: nauka wyrażona jednym obrazem lub zdaniem, bez moralizowania."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "temat-22",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o wigilijnym wieczorze, podczas którego spotykasz Ebenezera Scrooge’a już po jego przemianie. Scrooge pomaga Ci zrozumieć błąd, który popełniasz. Wypracowanie powinno dowodzić, że dobrze znasz *Opowieść wigilijną* Charlesa Dickensa.",
+      "requirements": [
+        "Napisałam opowiadanie: jest narrator, fabuła i logiczny ciąg zdarzeń.",
+        "Opisałam wigilijny wieczór i spotkanie ze Scrooge’em po przemianie.",
+        "Scrooge pomaga mi zrozumieć mój własny błąd.",
+        "Pokazałam, że dobrze znam *Opowieść wigilijną* (przeszłość Scrooge’a, duchy, przemiana)."
+      ],
+      "lekturaRule": "wskazana",
+      "requiredLektura": "opowiesc-wigilijna",
+      "needsSecondWork": false,
+      "motifs": [
+        "przemiana-bohatera",
+        "pomoc-innym"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Lektura wymagana: wykorzystaj wizyty Marleya i trzech duchów, postać Boba Cratchita i małego Tima."
+        },
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Dodatkowe nawiązanie (nieobowiązkowe): Scrooge przed przemianą przypomina dorosłych z planet, którzy liczą i posiadają, ale nie kochają."
+        },
+        {
+          "lektura": "biblia",
+          "why": "Dodatkowe nawiązanie (nieobowiązkowe): przypowieść o miłosiernym Samarytaninie pasuje do przesłania hojności."
+        }
+      ],
+      "planHints": [
+        "Twój błąd powinien przypominać dawne przewinienie Scrooge’a: skąpstwo, obojętność, zamknięcie się na ludzi.",
+        "Scrooge może posłużyć się retrospekcją – wspomnieniem wizyty któregoś z duchów.",
+        "Realia: londyńska mgła, kantor, rodzina Cratchitów, siostrzeniec Fred – albo przenieś Scrooge’a do współczesności, zachowując jego cechy.",
+        "Puenta: Twoja własna mała przemiana."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-23",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o przygodzie, którą przeżyłaś lub przeżyłeś razem z Bilbem Bagginsem podczas jego wyprawy do Samotnej Góry. Pokaż, jak w trudnej sytuacji ujawniły się zalety bohatera. Wypracowanie powinno dowodzić, że dobrze znasz *Hobbita, czyli tam i z powrotem* J.R.R. Tolkiena.",
+      "requirements": [
+        "Napisałam opowiadanie: jest narrator, fabuła i logiczny ciąg zdarzeń.",
+        "Opisałam przygodę przeżytą z Bilbem podczas wyprawy do Samotnej Góry.",
+        "W trudnej sytuacji pokazałam zalety Bilba.",
+        "Pokazałam, że dobrze znam *Hobbita* (realia, postacie, przebieg wyprawy)."
+      ],
+      "lekturaRule": "wskazana",
+      "requiredLektura": "hobbit",
+      "needsSecondWork": false,
+      "motifs": [
+        "podroz",
+        "odwaga-i-bohaterstwo"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "hobbit",
+          "why": "Lektura wymagana: wybierz etap wyprawy (trolle, Góry Mgliste, Mroczna Puszcza, Miasto na Jeziorze, Samotna Góra) i trzymaj się jego realiów."
+        },
+        {
+          "lektura": "opowiesci-z-narnii",
+          "why": "Dodatkowe nawiązanie (nieobowiązkowe): podobnie jak rodzeństwo Pevensie, Bilbo odkrywa w sobie odwagę dopiero w niebezpieczeństwie."
+        },
+        {
+          "lektura": "mity-greckie",
+          "why": "Dodatkowe nawiązanie (nieobowiązkowe): wyprawa Bilba przypomina wędrówki mitycznych herosów – z tą różnicą, że bohater jest mały i wcale nie chce być bohaterem."
+        }
+      ],
+      "planHints": [
+        "Wybierz jeden epizod i nie zmieniaj jego wyniku – Twoja postać może w nim uczestniczyć.",
+        "Zalety Bilba: spryt, odwaga mimo strachu, lojalność, poczucie sprawiedliwości.",
+        "Retrospekcja: Bilbo wspomina Bag End albo grę w zagadki z Gollumem.",
+        "Puenta może nawiązywać do podtytułu: „tam i z powrotem”."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-24",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o nocy, podczas której jako świadek obrzędu dziadów w wiejskiej kaplicy poznajesz historię jednej z przywołanych dusz. To, co zobaczysz, wpłynie na Twoje postępowanie. Wypracowanie powinno dowodzić, że dobrze znasz *Dziady cz. II* Adama Mickiewicza.",
+      "requirements": [
+        "Napisałam opowiadanie: jest narrator, fabuła i logiczny ciąg zdarzeń.",
+        "Byłam świadkiem obrzędu dziadów i poznałam historię jednej z dusz.",
+        "Pokazałam, jak to doświadczenie wpłynęło na moje postępowanie.",
+        "Pokazałam, że dobrze znam *Dziady cz. II* (Guślarz, przebieg obrzędu, trzy rodzaje duchów i ich winy)."
+      ],
+      "lekturaRule": "wskazana",
+      "requiredLektura": "dziady-cz-2",
+      "needsSecondWork": false,
+      "motifs": [
+        "wina-i-kara",
+        "sprawiedliwosc",
+        "dobro-i-zlo"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "dziady-cz-2",
+          "why": "Lektura wymagana: duchy lekkie (Józio i Rózia), ciężkie (widmo złego pana) i pośrednie (pasterka Zosia) – każdy niesie inną przestrogę."
+        },
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Dodatkowe nawiązanie (nieobowiązkowe): również Scrooge’a zmienia nocna wizyta duchów."
+        },
+        {
+          "lektura": "switezianka",
+          "why": "Dodatkowe nawiązanie (nieobowiązkowe): ballada Mickiewicza o karze za złamaną przysięgę ma podobny, ludowy klimat."
+        }
+      ],
+      "planHints": [
+        "Zacznij od opisu: ciemna kaplica, okna zasłonięte całunami, Guślarz zapalający garść kądzieli.",
+        "Wybierz jedną duszę i jej przestrogę – np. pasterka Zosia: kto nie zaznał ziemskich trosk i uczuć, nie może trafić do nieba.",
+        "Zwrot akcji: duch zwraca się wprost do Ciebie albo przypomina Ci Twoje przewinienie.",
+        "Puenta: zmiana Twojego postępowania jako odpowiedź na przestrogę."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "temat-25",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o dniu spędzonym w Soplicowie. W czasie Twojej wizyty dochodzi do sporu, który udaje się zażegnać dzięki Twojemu pomysłowi. Wypracowanie powinno dowodzić, że dobrze znasz *Pana Tadeusza* Adama Mickiewicza.",
+      "requirements": [
+        "Napisałam opowiadanie: jest narrator, fabuła i logiczny ciąg zdarzeń.",
+        "Opisałam dzień spędzony w Soplicowie.",
+        "Przedstawiłam spór i sposób, w jaki dzięki mojemu pomysłowi udało się go zażegnać.",
+        "Pokazałam, że dobrze znam *Pana Tadeusza* (postacie, obyczaje, realia szlacheckiego dworu)."
+      ],
+      "lekturaRule": "wskazana",
+      "requiredLektura": "pan-tadeusz",
+      "needsSecondWork": false,
+      "motifs": [
+        "tradycja-i-obyczaj",
+        "konflikt-i-zgoda"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "pan-tadeusz",
+          "why": "Lektura wymagana: wykorzystaj obyczaje dworu Sędziego, polowanie, grzybobranie albo spór o charty Kusego i Sokoła."
+        },
+        {
+          "lektura": "zemsta",
+          "why": "Dodatkowe nawiązanie (nieobowiązkowe): szlachecka kłótnia sąsiedzka kończy się zgodą także u Fredry."
+        },
+        {
+          "lektura": "kochanowski-fraszki",
+          "why": "Dodatkowe nawiązanie (nieobowiązkowe): fraszki pokazują szlachecki humor, którym można rozładować spór."
+        }
+      ],
+      "planHints": [
+        "Opis dworu i obyczajów: grzeczność przy stole, porządek miejsc, rola Sędziego jako gospodarza.",
+        "Spór najlepiej oprzeć na lekturze: Asesor i Rejent kłócą się o to, czyj chart był lepszy.",
+        "Twój pomysł powinien pasować do realiów epoki (np. zawody, zakład, rozstrzygnięcie przez Wojskiego).",
+        "Puenta: co znaczy szlachecka zgoda – i czy ludzie dziś kłócą się o podobne drobiazgi."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "temat-26",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o tym, jak bohater wybranej lektury obowiązkowej pomógł Ci podjąć trudną decyzję. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie: jest narrator, fabuła i logiczny ciąg zdarzeń.",
+        "Przedstawiłam trudną decyzję, przed którą stanęłam.",
+        "Bohater lektury obowiązkowej pomógł mi ją podjąć – jego rada lub postawa wynika z lektury.",
+        "Bohater lektury działa i mówi zgodnie z jej treścią – pokazałam, że dobrze znam lekturę."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": false,
+      "motifs": [
+        "odpowiedzialnosc",
+        "wiernosc-zasadom"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Zośka jako odpowiedzialny przywódca, który zna ciężar decyzji o życiu innych."
+        },
+        {
+          "lektura": "opowiesci-z-narnii",
+          "why": "Edmund zna smak złej decyzji i jej skutków – może przestrzec przed zdradą zaufania."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Bilbo podejmuje trudną decyzję, oddając Arcyklejnot Bardowi, choć wie, że rozgniewa Thorina."
+        },
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Książę decyduje się wrócić do róży, bo czuje się za nią odpowiedzialny."
+        }
+      ],
+      "planHints": [
+        "Decyzja powinna być naprawdę trudna: wybór między lojalnością a uczciwością, wygodą a odpowiedzialnością.",
+        "Monolog wewnętrzny dobrze pokazuje rozterkę narratora.",
+        "Bohater lektury nie podejmuje decyzji za Ciebie – opowiada o swoim doświadczeniu.",
+        "Puenta: skutek decyzji i to, co zrozumiałaś."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-27",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o spotkaniu z bohaterem wybranej lektury obowiązkowej, który przeżył utratę kogoś lub czegoś bardzo dla niego ważnego. W opowiadaniu wykorzystaj retrospekcję. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie: jest narrator, fabuła i logiczny ciąg zdarzeń.",
+        "Opisałam spotkanie z bohaterem, który przeżył ważną stratę.",
+        "W opowiadaniu jest retrospekcja.",
+        "Bohater lektury działa i mówi zgodnie z jej treścią – pokazałam, że dobrze znam lekturę."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": false,
+      "motifs": [
+        "cierpienie-i-strata",
+        "tesknota-za-ojczyzna"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "latarnik",
+          "why": "Skawiński utracił ojczyznę i spędził życie na tułaczce – retrospekcja może przywołać jego dawne losy."
+        },
+        {
+          "lektura": "chlopcy-z-placu-broni",
+          "why": "Boka po śmierci Nemeczka i utracie placu przeżywa pierwsze dorosłe rozczarowanie."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Zośka po śmierci Rudego i Alka musi nieść dalej ciężar dowodzenia."
+        },
+        {
+          "lektura": "kochanowski-treny",
+          "why": "Ojciec opłakujący Urszulkę – w Trenie VII ból straty wywołują ubranka córki, a w Trenie VIII – cisza opustoszałego domu."
+        },
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Książę tęskni za różą, którą zostawił na swojej planecie."
+        }
+      ],
+      "planHints": [
+        "Retrospekcję wprowadź wyraźnie: zmianą czasu, słowami „Przypomniał sobie…”, „Wiele lat wcześniej…”.",
+        "Pokaż stratę z wyczuciem – przez gesty, pamiątki, milczenie, a nie przez wielkie słowa.",
+        "Twoja rola: wysłuchać, pocieszyć albo czegoś się nauczyć.",
+        "Puenta może dotyczyć pamięci: to, co straciliśmy, żyje w nas dalej."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "temat-28",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o przygodzie, podczas której razem z bohaterem wybranej lektury obowiązkowej stanęliście do walki ze złem, choć nie mieliście pewności zwycięstwa. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie: jest narrator, fabuła i logiczny ciąg zdarzeń.",
+        "Opisałam przygodę, w której razem z bohaterem lektury walczyłam ze złem.",
+        "Pokazałam niepewność zwycięstwa – ryzyko i wahanie.",
+        "Bohater lektury działa i mówi zgodnie z jej treścią – pokazałam, że dobrze znam lekturę."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": false,
+      "motifs": [
+        "dobro-i-zlo",
+        "odwaga-i-bohaterstwo"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "opowiesci-z-narnii",
+          "why": "Walka z Białą Czarownicą to klasyczne starcie dobra ze złem, w którym zwycięstwo wcale nie jest pewne."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "Pająki w Mrocznej Puszczy, smok, Bitwa Pięciu Armii – zło ma tu wiele postaci."
+        },
+        {
+          "lektura": "quo-vadis",
+          "why": "Ursus staje na arenie do walki z turem, by ocalić Ligię – siła niewinnych przeciw okrucieństwu Nerona."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Mały sabotaż wymagał odwagi bez gwarancji sukcesu – zło okupacji było realne."
+        }
+      ],
+      "planHints": [
+        "Zło powinno pochodzić ze świata lektury i działać zgodnie z jego zasadami.",
+        "Punkt kulminacyjny: moment, w którym wszystko wydaje się stracone.",
+        "Pokaż strach i wahanie – odwaga bez strachu nie jest ciekawa.",
+        "Puenta: dlaczego warto było stanąć do walki, nawet bez pewności zwycięstwa."
+      ],
+      "difficulty": 2
+    }
+  ],
+  "modelEssays": [
+    {
+      "id": "wzor-01",
+      "topicId": "temat-01",
+      "form": "rozprawka",
+      "level": "wzorcowe",
+      "paragraphs": [
+        {
+          "text": "Pomaganie kojarzy się zwykle z drobnymi gestami: pożyczeniem notatek, przytrzymaniem drzwi, wysłuchaniem kogoś w trudnej chwili. Bywa jednak, że pomoc wymaga odwagi, a nawet ryzyka. Czy i wtedy jest warta wysiłku? Uważam, że stwierdzenie, iż warto pomagać innym, jest trafne, ponieważ pomoc czyni nas lepszymi ludźmi i buduje wspólnotę, bez której nikt nie przetrwa najtrudniejszych chwil.",
+          "roles": [
+            "wstep",
+            "teza"
+          ],
+          "note": "Wstęp prowadzi od codzienności do problemu, a teza od razu zapowiada dwa argumenty – egzaminator wie, czego się spodziewać."
+        },
+        {
+          "text": "Po pierwsze, prawdziwa pomoc nie wybiera i nie liczy na nagrodę, a właśnie dlatego nas uszlachetnia. Pokazuje to przypowieść o miłosiernym Samarytaninie z Ewangelii według świętego Łukasza. Obok człowieka pobitego przez zbójców przechodzą obojętnie kapłan i lewita. Zatrzymuje się dopiero Samarytanin, choć Żydzi i Samarytanie byli sobie wrodzy: opatruje rannego, zawozi go do gospody i płaci za opiekę nad nim. Nie pyta, kim jest potrzebujący, i niczego nie oczekuje w zamian. Wynika z tego, że wartość pomocy nie zależy od tego, komu jej udzielamy, lecz od tego, kim stajemy się, gdy pomagamy.",
+          "roles": [
+            "argument",
+            "przyklad",
+            "wniosek-czastkowy"
+          ],
+          "note": "Wzorcowy akapit: argument ogólny, przykład z innego utworu opowiedziany tylko w potrzebnym zakresie, wniosek cząstkowy wracający do tezy."
+        },
+        {
+          "text": "Po drugie, i to wydaje mi się najważniejsze, pomoc jest warta nawet wysokiej ceny, bo ocala nie tylko jednego człowieka, lecz także wartości całej wspólnoty. Przekonują o tym *Kamienie na szaniec* Aleksandra Kamińskiego. Gdy w marcu 1943 roku gestapo aresztowało Rudego, jego przyjaciele z Szarych Szeregów nie pogodzili się z tym, że zostanie zamęczony podczas przesłuchań. Zośka i jego koledzy odbili więźniów w akcji pod Arsenałem. Rudy zmarł kilka dni później w wyniku tortur, a Alek – od rany odniesionej w walce. Mimo tej straty harcerze nie uznali akcji za błąd, ponieważ udowodnili, że w świecie przemocy nie zostawia się przyjaciela samego.",
+          "roles": [
+            "argument",
+            "przyklad",
+            "wniosek-czastkowy"
+          ],
+          "note": "Argument zapowiedziany jako najważniejszy – to hierarchizacja, której CKE wymaga na 5 punktów. Fakty z lektury są ścisłe: data, okoliczności śmierci Rudego i Alka."
+        },
+        {
+          "text": "Ktoś mógłby zarzucić, że pomaganie bywa naiwne, bo nie każdy docenia okazaną mu życzliwość. Nawet jeśli tak się zdarza, ten, kto pomaga, niczego nie traci: zyskuje świadomość, że postąpił zgodnie z sumieniem.",
+          "roles": [
+            "kontrargument"
+          ],
+          "note": "Krótki kontrargument z odpowiedzią pogłębia argumentację."
+        },
+        {
+          "text": "Podsumowując, uważam stwierdzenie, że warto pomagać innym, za w pełni trafne. Postawa Samarytanina pokazuje, że pomoc czyni nas ludźmi, a historia Rudego i jego przyjaciół – że wspólnota oparta na wzajemnym wsparciu jest silniejsza niż strach.",
+          "roles": [
+            "zakonczenie"
+          ],
+          "note": "Zakończenie wraca do słowa „trafne” z polecenia i syntetyzuje oba argumenty innymi słowami niż we wstępie."
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 2,
+        "elementy": 5,
+        "kompetencjeLiterackie": 2,
+        "kompozycja": 2,
+        "styl": 2,
+        "jezyk": 4,
+        "ortografia": 2,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 20 punktów?\n\n- **Realizacja tematu (2/2):** forma rozprawki, ocena trafności stwierdzenia, lektura obowiązkowa (*Kamienie na szaniec*) i inny utwór (przypowieść biblijna) – wszystkie elementy polecenia są obecne.\n- **Elementy retoryczne (5/5):** dwa argumenty, każdy z przykładem i wnioskiem cząstkowym; argumenty zhierarchizowane („i to wydaje mi się najważniejsze”); kontrargument z odpowiedzią.\n- **Kompetencje literackie (2/2):** przykłady są funkcjonalne i rzeczowo poprawne – nie ma streszczenia, jest interpretacja.\n- **Kompozycja (2/2):** trójdzielna budowa, wyraźne akapity, spójniki porządkujące (*po pierwsze*, *po drugie*, *podsumowując*).\n- **Styl (2/2):** rzeczowy i jednolity, bez potocyzmów.\n- **Język (4/4):** szeroki zakres środków – zdania wielokrotnie złożone, precyzyjne słownictwo (*uszlachetnia*, *wspólnota*, *zgodnie z sumieniem*).\n- **Ortografia i interpunkcja (2/2, 1/1):** brak błędów; zwróć uwagę na przecinki przed *że*, *bo*, *ponieważ* i przy wtrąceniu *i to wydaje mi się najważniejsze*."
+    },
+    {
+      "id": "wzor-02",
+      "topicId": "temat-03",
+      "form": "rozprawka",
+      "level": "wzorcowe",
+      "paragraphs": [
+        {
+          "text": "Ambicję często nazywa się motorem postępu: dzięki niej sportowcy biją rekordy, a naukowcy dokonują odkryć. Czy jednak zawsze służy człowiekowi? Uważam, że ambicja może zniszczyć człowieka, jeśli staje się dla niego ważniejsza niż sumienie i niż drugi człowiek.",
+          "roles": [
+            "wstep",
+            "teza"
+          ],
+          "note": "Teza z warunkiem („jeśli…”) jest dojrzalsza niż proste „tak” – pozwala potem uczciwie omówić kontrargument."
+        },
+        {
+          "text": "Przede wszystkim ambicja pozbawiona moralnych hamulców prowadzi do zbrodni, a każda kolejna przychodzi łatwiej. Najlepiej widać to w *Balladynie* Juliusza Słowackiego. Tytułowa bohaterka pragnie zamieszkać w zamku jako żona Kirkora, dlatego zabija siostrę, która zebrała więcej malin i miała go poślubić. Od tej chwili jedna zbrodnia pociąga za sobą następne: Balladyna usuwa każdego, kto zna jej tajemnicę lub stoi jej na drodze do władzy, a nawet wypędza z zamku własną matkę. Ambicja zamienia ją w osobę zdolną do wszystkiego.",
+          "roles": [
+            "argument",
+            "przyklad",
+            "wniosek-czastkowy"
+          ]
+        },
+        {
+          "text": "Co więcej, ambicja nie daje szczęścia nawet wtedy, gdy cel zostaje osiągnięty. Balladyna zostaje królową, ale w pierwszym dniu panowania musi jako sędzia rozstrzygnąć sprawę zabójstwa Aliny. Skazuje winnego na śmierć, czyli wydaje wyrok na samą siebie, i ginie rażona piorunem. Władza zdobyta zbrodnią nie przynosi jej ani chwili spokoju – staje się pułapką.",
+          "roles": [
+            "argument",
+            "przyklad",
+            "wniosek-czastkowy"
+          ],
+          "note": "Drugi argument nie powtarza pierwszego: dotyczy skutków, a nie drogi do celu. Ten sam utwór, ale inny aspekt – to pogłębienie, a nie streszczenie."
+        },
+        {
+          "text": "Podobny mechanizm, choć w łagodniejszej postaci, przedstawia J.R.R. Tolkien w *Hobbicie*. Thorin Dębowa Tarcza wyrusza, by odzyskać dziedzictwo przodków, i to pragnienie jest zrozumiałe. Gdy jednak skarb jest w zasięgu ręki, odmawia sprawiedliwego podziału z mieszkańcami Miasta na Jeziorze i gotów jest walczyć o każdą monetę. Dopiero śmiertelnie ranny w Bitwie Pięciu Armii godzi się z Bilbem i przyznaje, że świat byłby weselszy, gdyby ludzie bardziej cenili radość niż złoto.",
+          "roles": [
+            "przyklad",
+            "wniosek-czastkowy"
+          ],
+          "note": "Inny utwór literacki wykorzystany funkcjonalnie: pokazuje, że ambicja niszczy, kiedy zamienia się w chciwość."
+        },
+        {
+          "text": "Nie znaczy to, że ambicji należy się wyrzec. Zdrowa ambicja każe nam się rozwijać, groźna staje się dopiero wtedy, gdy przestajemy liczyć się z innymi. Losy Balladyny i Thorina potwierdzają moją tezę: żaden cel nie jest wart utraty sumienia.",
+          "roles": [
+            "kontrargument",
+            "zakonczenie"
+          ],
+          "note": "Kontrargument połączony z zakończeniem – zgrabne rozwiązanie przy ograniczonej liczbie wyrazów."
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 2,
+        "elementy": 5,
+        "kompetencjeLiterackie": 2,
+        "kompozycja": 2,
+        "styl": 2,
+        "jezyk": 4,
+        "ortografia": 2,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 20 punktów?\n\n- **Realizacja tematu (2/2):** rozprawka rozważa wskazany problem, odwołuje się do lektury wskazanej (*Balladyna*) i do innego utworu (*Hobbit*).\n- **Elementy retoryczne (5/5):** teza z warunkiem, dwa argumenty dotyczące różnych aspektów (droga do celu i jego skutki), przykład z drugiego utworu, kontrargument. Każdy akapit kończy się wnioskiem.\n- **Kompetencje literackie (2/2):** fakty z obu utworów są ścisłe (maliny, wyrok na samą siebie, piorun; Thorin, Miasto na Jeziorze, Bitwa Pięciu Armii).\n- **Kompozycja (2/2):** wstęp – trzy akapity rozwinięcia – zakończenie z kontrargumentem; spójność zapewniają wyrażenia *przede wszystkim*, *co więcej*, *podobny mechanizm*.\n- **Styl (2/2), język (4/4):** styl rzeczowy, słownictwo precyzyjne (*moralne hamulce*, *dziedzictwo przodków*), składnia zróżnicowana.\n- **Ortografia i interpunkcja:** bez błędów."
+    },
+    {
+      "id": "wzor-03",
+      "topicId": "temat-07",
+      "form": "rozprawka",
+      "level": "wzorcowe",
+      "paragraphs": [
+        {
+          "text": "Konflikty są nieuniknione – spieramy się z rodzeństwem, z przyjaciółmi, z sąsiadami. O wiele ważniejsze od samego sporu jest jednak to, jak go zakończymy. Moim zdaniem w konflikcie lepiej szukać porozumienia, niż walczyć do końca, ponieważ zwycięstwo za wszelką cenę zwykle przynosi więcej strat niż korzyści.",
+          "roles": [
+            "wstep",
+            "teza"
+          ]
+        },
+        {
+          "text": "Po pierwsze, spór prowadzony z uporem szybko traci związek ze swoją przyczyną i zaczyna krzywdzić wszystkich wokół. Widać to w *Zemście* Aleksandra Fredry. Cześnik Raptusiewicz i Rejent Milczek mieszkają w jednym zamku i kłócą się o mur graniczny. Zamiast porozmawiać, Cześnik wysyła do sąsiada Papkina z wyzwaniem na pojedynek, a Rejent odpowiada podstępem i groźbą procesu. Najbardziej cierpią na tym Klara i Wacław, którzy się kochają, ale przez wrogość stryja i ojca nie mogą być razem.",
+          "roles": [
+            "argument",
+            "przyklad"
+          ],
+          "note": "Przykład dobrany trafnie: pokazuje mechanizm sporu, a nie tylko jego treść."
+        },
+        {
+          "text": "Po drugie, porozumienie pozwala zachować to, co naprawdę ważne. W finale komedii zemsta Cześnika obraca się przeciwko niemu: chcąc zrobić na złość Rejentowi, zmusza Wacława do natychmiastowego ślubu z Klarą, czyli spełnia marzenie zakochanych. Wobec faktów dokonanych dawni wrogowie się godzą. Fredro pokazuje w ten sposób, że pojednanie nie jest porażką żadnej ze stron, bo zyskują na nim wszyscy.",
+          "roles": [
+            "argument",
+            "przyklad",
+            "wniosek-czastkowy"
+          ]
+        },
+        {
+          "text": "Jeszcze dobitniej dowodzi tego powieść Ferenca Molnára *Chłopcy z Placu Broni*. Chłopcy pod wodzą Boki walczą z Czerwonymi Koszulami o plac, który jest dla nich całym światem. Bitwę wygrywają, ale najmłodszy z nich, Nemeczek, który mimo choroby przyszedł bronić placu, wkrótce umiera. Na domiar złego okazuje się, że na placu ma stanąć budynek. Zwycięstwo okazuje się puste, a jego cena – zbyt wysoka.",
+          "roles": [
+            "przyklad",
+            "wniosek-czastkowy"
+          ],
+          "note": "Mocny przykład z innego utworu. Zabrakło jednak zdania, które wprost łączyłoby go z tezą – to drobne osłabienie argumentacji."
+        },
+        {
+          "text": "Rozważania te potwierdzają moje stanowisko. Walka do końca może dać chwilowy triumf, ale porozumienie chroni ludzi i więzi, które są cenniejsze od wygranej. Zgoda nie odbiera nikomu godności – przeciwnie, wymaga dojrzałości.",
+          "roles": [
+            "zakonczenie"
+          ]
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 2,
+        "elementy": 4,
+        "kompetencjeLiterackie": 2,
+        "kompozycja": 2,
+        "styl": 2,
+        "jezyk": 4,
+        "ortografia": 2,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 19 punktów?\n\n- **Realizacja tematu (2/2):** rozprawka, jasne stanowisko, lektura obowiązkowa (*Zemsta*) i inny utwór (*Chłopcy z Placu Broni*).\n- **Elementy retoryczne (4/5):** argumenty są trafne i poparte przykładami, ale argumentacja nie jest w pełni pogłębiona: brakuje kontrargumentu (np. „są sytuacje, w których nie wolno ustąpić”), a przykład z *Chłopców z Placu Broni* nie ma wyraźnego komentarza odnoszącego go do tezy. Wystarczyłoby jedno zdanie, by zdobyć piąty punkt.\n- **Kompetencje literackie (2/2):** przykłady funkcjonalne i rzeczowo poprawne.\n- **Kompozycja (2/2), styl (2/2):** budowa klarowna, styl rzeczowy.\n- **Język (4/4), ortografia (2/2), interpunkcja (1/1):** bez błędów, szeroki zakres środków.\n\n## Jak dojść do 20 punktów?\n\nDopisz przed zakończeniem kontrargument z odpowiedzią: „Ktoś powie, że ustępując, pozwalamy innym wygrać. Porozumienie nie oznacza jednak rezygnacji z zasad, tylko szukanie rozwiązania, w którym nikt nie traci tego, co najcenniejsze”."
+    },
+    {
+      "id": "wzor-04",
+      "topicId": "temat-04",
+      "form": "rozprawka",
+      "level": "przecietne",
+      "paragraphs": [
+        {
+          "text": "W dzisiejszych czasach przyjaźń jest bardzo ważna dla każdego człowieka. W tej rozprawce napiszę czy prawdziwa przyjaźń wymaga poświęcenia. Uważam że tak, bo przyjaciel powinien dużo dla nas zrobić. Przyjaciel to ktoś, na kogo zawsze można liczyć.",
+          "roles": [
+            "wstep",
+            "teza"
+          ],
+          "note": "Banalne otwarcie („w dzisiejszych czasach”) i zapowiedź „w tej rozprawce napiszę” – usterki stylu. Brak przecinków przed *czy* i przed *że* – **2 błędy interpunkcyjne**. Teza jest, ale uzasadnienie płytkie."
+        },
+        {
+          "text": "Ernest Nemeczek był bohaterem książki „Chłopcy z Placu Broni”. Był najmniejszy z chłopców i był jedynym szeregowcem. Chłopcy bawili się na placu, który był ich ulubionym miejscem. Plac był dla nich bardzo ważny, bo w Budapeszcie nie było dużo miejsc do zabawy. Mieli tam swoje forty i swoją armię, a Boka był ich wodzem. Pewnego dnia Czerwone Koszule zabrały Nemeczkowi kulki. Potem chłopcy poszli do Ogrodu Botanicznego i Nemeczek wpadł do wody i się przeziębił. Potem jeszcze raz był w wodzie i dalej był chory. Potem była bitwa o plac.",
+          "roles": [
+            "przyklad"
+          ],
+          "note": "**Streszczenie zamiast argumentu.** Akapit opowiada fabułę, ale nie zawiera żadnego twierdzenia o przyjaźni. Powtórzenia (*był* kilkakrotnie, *potem* trzy razy) to błąd językowy i stylistyczny."
+        },
+        {
+          "text": "W czasie bitwy Nemeczek mimo, że był chory przyszedł na plac i przewrócił Feriego Acza. Był bardzo odważny. Po bitwie umarł. Leżąc w łóżku, odwiedził go Boka. Moim zdaniem to jest napewno największe poświęcenie, bo oddał dla nich życie.",
+          "roles": [
+            "przyklad",
+            "wniosek-czastkowy"
+          ],
+          "note": "Błędy: *mimo, że* (przecinek wewnątrz spójnika – zbędny) i brak przecinka po *chory* – **2 błędy interpunkcyjne**; *napewno* zamiast *na pewno* – **błąd ortograficzny**; *Leżąc w łóżku, odwiedził go Boka* – błędny imiesłowowy równoważnik (leżał Nemeczek, a odwiedzał Boka); *oddał dla nich życie* zamiast *oddał za nich życie* – błąd składniowy. Wniosek pojawia się, ale nie wyjaśnia, co poświęcenie ma wspólnego z przyjaźnią."
+        },
+        {
+          "text": "Drugim przykładem jest Boka, który był wodzem. On też poświęcał się dla chłopców bo zawsze o nich dbał. Był bardziej starszy od innych i mądry.",
+          "roles": [
+            "przyklad"
+          ],
+          "note": "Drugi „przykład” jest ogólnikowy, bez żadnej sytuacji z lektury. Brak przecinka przed *bo* – **błąd interpunkcyjny**; *bardziej starszy* – podwójne stopniowanie, **błąd językowy**."
+        },
+        {
+          "text": "Podsumowując przyjaźń wymaga poświęcenia, co pokazał Nemeczek. Nemeczek jest dla mnie wzorem prawdziwego przyjaciela. Każdy powinien być takim przyjacielem. Wogóle przyjaźń to najważniejsza rzecz w życiu.",
+          "roles": [
+            "zakonczenie"
+          ],
+          "note": "Brak przecinka po *Podsumowując* – **błąd interpunkcyjny**; *Wogóle* zamiast *W ogóle* – **drugi błąd ortograficzny**. Zakończenie nie wspomina o innym utworze, bo w pracy go zabrakło."
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 1,
+        "elementy": 1,
+        "kompetencjeLiterackie": 1,
+        "kompozycja": 1,
+        "styl": 1,
+        "jezyk": 2,
+        "ortografia": 1,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 9 punktów?\n\n- **Realizacja tematu (1/2):** forma rozprawki jest zachowana, ale pominięto jeden element polecenia – **nie ma odwołania do innego utworu literackiego**. Boka pochodzi z tej samej powieści.\n- **Elementy retoryczne (1/5):** to próba argumentowania – praca wylicza i streszcza zdarzenia, zamiast formułować argumenty. Brak hierarchii i kontrargumentu.\n- **Kompetencje literackie (1/2):** lektura wykorzystana częściowo funkcjonalnie: fakty się zgadzają, ale służą streszczeniu, a nie dowodzeniu tezy.\n- **Kompozycja (1/2):** akapity są wyodrębnione, ale akapit drugi nie ma związku z tezą, a zakończenie nie podsumowuje argumentów – dwie usterki.\n- **Styl (1/2):** szablonowe zwroty („w dzisiejszych czasach”, „w tej rozprawce napiszę”), potoczne „najważniejsza rzecz w życiu”.\n- **Język (2/4):** wąski zakres środków (krótkie zdania, powtórzenia) i 4 błędy językowe.\n- **Ortografia (1/2):** 2 błędy (*napewno*, *wogóle*).\n- **Interpunkcja (1/1):** 6 błędów – poniżej progu 10, więc punkt zostaje, ale to sygnał ostrzegawczy.\n\n## Jak to poprawić?\n\n1. Zamień streszczenie na schemat: **argument** („Przyjaźń sprawdza się w chwili próby, gdy trzeba zaryzykować coś własnego”) → **przykład** (Nemeczek przychodzi na bitwę mimo gorączki) → **wniosek**.\n2. Dodaj drugi argument z **innego utworu**, np. przyjaciół Rudego z *Kamieni na szaniec* albo lisa i Małego Księcia (poświęcenie czasu).\n3. Przed oddaniem pracy sprawdź przecinki przed *że*, *czy*, *bo* i pisownię wyrażeń przyimkowych (*na pewno*, *w ogóle*)."
+    },
+    {
+      "id": "wzor-05",
+      "topicId": "temat-09",
+      "form": "przemowienie",
+      "level": "wzorcowe",
+      "paragraphs": [
+        {
+          "text": "Drodzy Rówieśnicy!",
+          "roles": [
+            "zwrot-do-adresatow"
+          ]
+        },
+        {
+          "text": "Ile razy słyszeliście, że „taki już jesteś” albo „na to nie masz wpływu”? Wielu z nas zaczyna w to wierzyć, zanim spróbuje cokolwiek zmienić. Chcę Was dziś przekonać, że każdy z nas może kształtować swoją przyszłość – i że nigdy nie jest na to za późno.",
+          "roles": [
+            "wstep",
+            "teza"
+          ],
+          "note": "Pytanie retoryczne i znane słuchaczom zdania budują kontakt; teza powtarza polecenie własnymi słowami i dodaje akcent („nigdy nie jest za późno”)."
+        },
+        {
+          "text": "Po pierwsze, przyszłość zależy od decyzji, które podejmujemy dzisiaj. Najlepiej dowodzi tego Ebenezer Scrooge z *Opowieści wigilijnej* Charlesa Dickensa. Ten skąpy i samotny właściciel kantoru w wigilijną noc zobaczył dzięki duchom, jak może wyglądać jego przyszłość: umiera samotnie i nikt po nim nie płacze, a w domu jego ubogiego pracownika, Boba Cratchita, brakuje małego Tima. Scrooge nie uznał tej wizji za wyrok. Następnego ranka posłał Cratchitom indyka i przyszedł na świąteczny obiad do siostrzeńca, wkrótce podniósł Bobowi pensję, a dla Tima stał się drugim ojcem. Pomyślcie: skoro swoje życie odmienił starszy człowiek, który latami myślał tylko o pieniądzach, to tym bardziej możemy to zrobić my.",
+          "roles": [
+            "argument",
+            "przyklad",
+            "wniosek-czastkowy"
+          ],
+          "note": "Przykład zawiera tylko te zdarzenia, które dowodzą argumentu, a wniosek przybiera formę argumentu logicznego (*skoro…, to…*) skierowanego wprost do słuchaczy."
+        },
+        {
+          "text": "Po drugie, przyszłość budujemy pracą i rozwagą, a nie samymi marzeniami. Przypomnijcie sobie mit o Dedalu i Ikarze. Dedal, więziony na Krecie przez króla Minosa, nie czekał na ratunek: zbudował skrzydła z piór sklejonych woskiem i odzyskał wolność. Jego syn Ikar zlekceważył przestrogi ojca, wzbił się zbyt blisko słońca i runął do morza, gdy wosk się roztopił. Ta historia uczy, że los jest w naszych rękach, ale tylko wtedy, gdy odwagę łączymy z odpowiedzialnością.",
+          "roles": [
+            "argument",
+            "przyklad",
+            "wniosek-czastkowy"
+          ],
+          "note": "Inny utwór literacki (mit) użyty podwójnie: Dedal potwierdza argument, Ikar go doprecyzowuje."
+        },
+        {
+          "text": "Wiem, że niektórzy z Was odpowiedzą: „Nie wszystko od nas zależy – nie wybieramy rodziny ani miejsca, w którym się urodziliśmy”. To prawda. Nie wybieramy punktu startu, ale wybieramy kierunek. Scrooge nie mógł odzyskać straconych lat, a Dedal nie wybrał niewoli, lecz obaj zdecydowali, co zrobią z sytuacją, w której się znaleźli.",
+          "roles": [
+            "kontrargument"
+          ],
+          "note": "Kontrargument wypowiedziany „głosem słuchaczy” – typowy, skuteczny chwyt przemówienia."
+        },
+        {
+          "text": "Dlatego apeluję do Was: nie mówcie, że jakoś to będzie. Zastanówcie się, kim chcecie być za kilka lat, i zróbcie dziś pierwszy, choćby mały krok. Nasza przyszłość nie jest zapisana w gwiazdach, tylko w naszych codziennych wyborach. Dziękuję za uwagę.",
+          "roles": [
+            "apel",
+            "zakonczenie"
+          ]
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 2,
+        "elementy": 5,
+        "kompetencjeLiterackie": 2,
+        "kompozycja": 2,
+        "styl": 2,
+        "jezyk": 4,
+        "ortografia": 2,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 20 punktów?\n\n- **Realizacja tematu (2/2):** forma przemówienia widoczna od zwrotu do adresatów po apel i podziękowanie; zwroty do słuchaczy pojawiają się w każdym akapicie (*pomyślcie*, *przypomnijcie sobie*, *wiem, że niektórzy z Was*). Jest lektura obowiązkowa i inny utwór.\n- **Elementy retoryczne (5/5):** dwa argumenty uporządkowane od decyzji do działania, przykłady w funkcji argumentacyjnej, argument logiczny (*skoro…, to…*), kontrargument, pytanie retoryczne, apel.\n- **Kompetencje literackie (2/2):** przebieg przemiany Scrooge’a i mitu o Dedalu przedstawiony ściśle i funkcjonalnie.\n- **Kompozycja (2/2), styl (2/2):** budowa przemówienia, ton oficjalny, ale żywy; emocje nie przechodzą w patos.\n- **Język (4/4), ortografia (2/2), interpunkcja (1/1):** szeroki zakres środków, brak błędów."
+    },
+    {
+      "id": "wzor-06",
+      "topicId": "temat-10",
+      "form": "przemowienie",
+      "level": "wzorcowe",
+      "paragraphs": [
+        {
+          "text": "Drogie Koleżanki, Drodzy Koledzy!",
+          "roles": [
+            "zwrot-do-adresatow"
+          ]
+        },
+        {
+          "text": "Często wydaje nam się, że przyjaciel to ktoś, kto słucha tej samej muzyki i śmieje się z tych samych żartów. Tymczasem najtrwalsze przyjaźnie łączą ludzi, którzy różnią się charakterami. Chcę Was przekonać, że przyjaźń jest jak harmonia w muzyce: różne dźwięki brzmią razem najpiękniej.",
+          "roles": [
+            "wstep",
+            "teza"
+          ],
+          "note": "Metafora harmonii zapowiada myśl przewodnią i wróci w zakończeniu – to klamra kompozycyjna."
+        },
+        {
+          "text": "Pomyślcie najpierw o Małym Księciu i lisie z utworu Antoine’a de Saint-Exupéry’ego. Trudno o dwie bardziej różne istoty: wędrowiec z odległej planety i dzikie zwierzę, które poluje na kury i boi się myśliwych. A jednak to lis prosi Księcia, by go oswoił, czyli stworzył z nim więź. Wymaga to cierpliwości: codziennych spotkań o tej samej porze i siadania coraz bliżej. Dzięki tej przyjaźni nawet złote zboże, dotąd lisowi obojętne, będzie mu przypominać włosy przyjaciela. Różnica nie przeszkodziła im więc w budowaniu bliskości – przeciwnie, każdy z nich dał drugiemu to, czego ten wcześniej nie miał.",
+          "roles": [
+            "argument",
+            "przyklad",
+            "wniosek-czastkowy"
+          ]
+        },
+        {
+          "text": "Co ważniejsze, przyjaźń ludzi o różnych charakterach daje siłę w najtrudniejszych chwilach. Wiecie o tym z *Kamieni na szaniec* Aleksandra Kamińskiego. Alek był żywiołowy i skory do działania, Rudy – wrażliwy, rozważny i pełen pasji, a Zośka – poważny i odpowiedzialny. Te różnice nie dzieliły ich, lecz uzupełniały. Gdy Rudy trafił w ręce gestapo, przyjaciele zaryzykowali życie, by go odbić. Ich więź pokazuje, że przyjaciel nie musi być naszym odbiciem w lustrze – wystarczy, że jest wierny.",
+          "roles": [
+            "argument",
+            "przyklad",
+            "wniosek-czastkowy"
+          ],
+          "note": "Wyrażenie *co ważniejsze* sygnalizuje hierarchię argumentów; charakterystyki bohaterów są zwięzłe i zgodne z lekturą."
+        },
+        {
+          "text": "Być może ktoś z Was pomyśli, że z kimś zupełnie innym trudno się porozumieć. To prawda, różnice wymagają wysiłku. Lis mówi jednak Księciu, że dobrze widzi się tylko sercem. Jeśli patrzymy na drugiego człowieka sercem, a nie przez pryzmat tego, czym się od nas różni, odkrywamy, ile możemy się od niego nauczyć.",
+          "roles": [
+            "kontrargument"
+          ]
+        },
+        {
+          "text": "Dlatego zachęcam Was: nie zamykajcie się w gronie osób takich samych jak Wy. Zagadnijcie kogoś, kto wydaje się Waszym przeciwieństwem. Może właśnie on stanie się przyjacielem, który dopełni Waszą melodię. Dziękuję za uwagę.",
+          "roles": [
+            "apel",
+            "zakonczenie"
+          ],
+          "note": "Apel jest konkretny (co zrobić jutro w szkole), a ostatnie zdanie domyka metaforę harmonii."
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 2,
+        "elementy": 5,
+        "kompetencjeLiterackie": 2,
+        "kompozycja": 2,
+        "styl": 2,
+        "jezyk": 4,
+        "ortografia": 2,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 20 punktów?\n\n- **Realizacja tematu (2/2):** przemówienie z wyraźnym adresatem, zwrotami do słuchaczy i apelem; lektura obowiązkowa (*Mały Książę*) i inny utwór (*Kamienie na szaniec* – druga lektura może pełnić tę funkcję).\n- **Elementy retoryczne (5/5):** metafora przewodnia, dwa zhierarchizowane argumenty z przykładami i wnioskami, kontrargument z odpowiedzią, apel.\n- **Kompetencje literackie (2/2):** oswojenie, zboże i tajemnica lisa oraz charakterystyki Alka, Rudego i Zośki są przywołane trafnie i bez błędów rzeczowych.\n- **Kompozycja (2/2):** klamra (harmonia – melodia), proporcjonalne akapity.\n- **Styl (2/2), język (4/4):** styl żywy, ale oficjalny; bogate słownictwo i zróżnicowana składnia.\n- **Ortografia (2/2), interpunkcja (1/1):** bez błędów."
+    },
+    {
+      "id": "wzor-07",
+      "topicId": "temat-11",
+      "form": "przemowienie",
+      "level": "wzorcowe",
+      "paragraphs": [
+        {
+          "text": "Szanowni Nauczyciele, Drodzy Uczniowie!",
+          "roles": [
+            "zwrot-do-adresatow"
+          ]
+        },
+        {
+          "text": "Kiedy ostatnio przeczytaliście książkę, od której nie mogliście się oderwać? Jeśli trudno Wam to sobie przypomnieć, nie jesteście wyjątkiem. Właśnie dlatego chcę Was dziś przekonać, że książka może zmienić życie człowieka.",
+          "roles": [
+            "wstep",
+            "teza"
+          ]
+        },
+        {
+          "text": "Opowiem Wam o Skawińskim, bohaterze noweli Henryka Sienkiewicza *Latarnik*. To stary Polak, który po latach walk i tułaczki po świecie otrzymał wreszcie posadę latarnika na skalistej wysepce w pobliżu Aspinwall. Pewnego dnia dostał paczkę polskich książek, a wśród nich *Pana Tadeusza*. Gdy przeczytał pierwsze słowa: „Litwo! Ojczyzno moja!”, wybuchnął płaczem. Po latach na obczyźnie poczuł, że ojczyzna znów jest blisko. Książka przywróciła mu wspomnienia, mowę i poczucie, kim naprawdę jest.",
+          "roles": [
+            "argument",
+            "przyklad"
+          ],
+          "note": "Cytat z *Pana Tadeusza* (utwór z domeny publicznej) jest krótki i funkcjonalny – to moment przełomu w noweli."
+        },
+        {
+          "text": "Zwróćcie jednak uwagę, co stało się dalej. Zatopiony w lekturze i we wspomnieniach Skawiński zasnął i nie zapalił latarni. Stracił posadę i musiał ruszyć w dalszą drogę, ale zabrał ze sobą książkę. Odzyskał coś cenniejszego niż spokojna praca: świadomość, skąd pochodzi. Wniosek jest prosty – książki mogą dać nam to, czego nie zapewnią żadne pieniądze.",
+          "roles": [
+            "argument",
+            "wniosek-czastkowy"
+          ],
+          "note": "Mówca nie ukrywa niewygodnego faktu (utrata posady), tylko wykorzystuje go do pogłębienia argumentu."
+        },
+        {
+          "text": "Ktoś z Was może przypomnieć Don Kichota z powieści Miguela de Cervantesa, któremu od czytania romansów rycerskich tak pomieszało się w głowie, że walczył z wiatrakami, biorąc je za olbrzymów. Czy więc książki są niebezpieczne? Pomyślcie, czego naprawdę nauczyły Don Kichota: chciał bronić słabszych, być wiernym i szlachetnym. Śmiejemy się z jego przygód, ale podziwiamy jego serce. Książki nie odbierają rozumu, tylko kształtują ideały.",
+          "roles": [
+            "kontrargument",
+            "przyklad"
+          ],
+          "note": "Inny utwór literacki wprowadzony jako kontrargument i odparty – sprawne, choć jedyne użycie drugiego utworu w pracy."
+        },
+        {
+          "text": "Dlatego proszę Was: dajcie książkom szansę. Wyłączcie na godzinę telefon i sięgnijcie po powieść, którą ktoś Wam polecił. Może i Wy, jak Skawiński, odnajdziecie w niej cząstkę siebie. Dziękuję za uwagę.",
+          "roles": [
+            "apel",
+            "zakonczenie"
+          ]
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 2,
+        "elementy": 4,
+        "kompetencjeLiterackie": 2,
+        "kompozycja": 2,
+        "styl": 2,
+        "jezyk": 4,
+        "ortografia": 2,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 19 punktów?\n\n- **Realizacja tematu (2/2):** forma przemówienia, zwroty do słuchaczy w każdym akapicie, apel; lektura obowiązkowa i inny utwór są obecne.\n- **Elementy retoryczne (4/5):** argumentacja jest przemyślana (przykład, pogłębienie, kontrargument), ale opiera się głównie na jednym przykładzie. Argument „książki kształtują ideały” pojawia się dopiero w odpowiedzi na kontrargument i nie ma własnego, pozytywnego przykładu – np. Marcina Borowicza z *Syzyfowych prac*, dla którego przełomem była usłyszana na lekcji *Reduta Ordona*.\n- **Kompetencje literackie (2/2):** fakty z *Latarnika* i *Don Kichota* są ścisłe.\n- **Kompozycja (2/2), styl (2/2):** budowa czytelna, ton oficjalny i bezpośredni zarazem.\n- **Język (4/4), ortografia (2/2), interpunkcja (1/1):** bez błędów.\n\n## Jak dojść do 20 punktów?\n\nDodaj przed kontrargumentem akapit z drugim argumentem i osobnym przykładem, np.: „Co więcej, książka może pomóc odnaleźć własną drogę. Marcin Borowicz z *Syzyfowych prac*…”."
+    },
+    {
+      "id": "wzor-08",
+      "topicId": "temat-17",
+      "form": "przemowienie",
+      "level": "przecietne",
+      "paragraphs": [
+        {
+          "text": "Drodzy Koledzy i Koleżanki!",
+          "roles": [
+            "zwrot-do-adresatow"
+          ]
+        },
+        {
+          "text": "Dzisiaj jest Święto Niepodległości i chciałabym powiedzieć coś o wolności. Nasi przodkowie walczyli o wolność przez wiele lat i dlatego dzisiaj możemy żyć w wolnym kraju. Wolność jest bardzo ważna i trzeba o nią dbać, bo bez wolności nie da się żyć. Wolność jest jak powietrze. Każdy to wie.",
+          "roles": [
+            "wstep",
+            "teza"
+          ],
+          "note": "Teza jest, ale wstęp nie nawiązuje kontaktu ze słuchaczami. Zdanie „Każdy to wie” zamyka dyskusję zamiast ją otwierać."
+        },
+        {
+          "text": "Pierwszym przykładem jest książka „Kamienie na Szaniec”. Bohaterami są Rudy, Alek i Zośka, którzy walczyli z Niemcami w czasie drugiej wojny światowej. To było w Warszawie. Pamiętam, że kiedy czytaliśmy tę książkę na lekcji, bardzo mi się podobała. Robili mały sabotaż, na przykład malowali napisy na murach. Rudy zginął w akcji pod Arsenałem. Oni bardzo kochali wolność i oddali za nią życie, to było mega odważne.",
+          "roles": [
+            "przyklad"
+          ],
+          "note": "*Szaniec* wielką literą – **błąd ortograficzny** (w tytule wielką literą piszemy tylko pierwszy wyraz). **Błąd rzeczowy:** Rudy nie zginął w akcji, tylko zmarł kilka dni po niej w wyniku tortur. *Mega odważne* – potocyzm. Połączenie dwóch zdań przecinkiem (*życie, to było*) – błąd składniowy. Brak argumentu: od razu „pierwszy przykład”."
+        },
+        {
+          "text": "Drugim przykładem jest „Reduta Ordona” Adama Mickiewicza. Mickiewicz napisał ten wiersz o powstaniu listopadowym. Tam żołnierze bronili reduty przed Moskalami i na końcu reduta wyleciała w powietrze. Żołnierze byli bardzo dzielni i woleli zginąć, niż się poddać. To też pokazuje że wolność jest ważna. Moim zdaniem to dobry przykład.",
+          "roles": [
+            "przyklad",
+            "wniosek-czastkowy"
+          ],
+          "note": "Przykład powierzchowny, a wniosek ogólnikowy. Brak przecinka przed *że* – **błąd interpunkcyjny**."
+        },
+        {
+          "text": "Trzecim przykładem jest „Mały Książę”, bo róża też chciała być wolna. Wolność jest potrzebna każdemu, nawet róży.",
+          "roles": [
+            "przyklad"
+          ],
+          "note": "**Fragment nie na temat.** Przykład dobrany „po słowie-kluczu” – róża nie jest bohaterką utworu o wolności, a samo stwierdzenie nie ma oparcia w lekturze. Taki akapit obniża ocenę realizacji tematu."
+        },
+        {
+          "text": "Podsumowując, musimy dbać o wolność, bo jest ona najważniejsza i bez niej nie ma szczęśliwego życia. Wy też o tym pamiętajcie. Dziękuje za uwagę.",
+          "roles": [
+            "zakonczenie",
+            "apel"
+          ],
+          "note": "Apel jest bardzo ogólny – nie mówi, *jak* dbać o wolność na co dzień, choć tego wymaga temat. *Dziękuje* zamiast *Dziękuję* – **błąd ortograficzny**."
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 1,
+        "elementy": 1,
+        "kompetencjeLiterackie": 1,
+        "kompozycja": 1,
+        "styl": 1,
+        "jezyk": 2,
+        "ortografia": 1,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 9 punktów?\n\n- **Realizacja tematu (1/2):** forma przemówienia jest zachowana, ale praca zawiera fragment nie na temat (róża w *Małym Księciu*), a myśl, że o wolność trzeba dbać **każdego dnia**, w ogóle nie zostaje rozwinięta.\n- **Elementy retoryczne (1/5):** wyliczenie przykładów („pierwszym… drugim… trzecim przykładem jest”) bez argumentów i bez komentarza. Zwroty do słuchaczy pojawiają się tylko na początku i na końcu.\n- **Kompetencje literackie (1/2):** lektury przywołane powierzchownie, do tego błąd rzeczowy dotyczący śmierci Rudego.\n- **Kompozycja (1/2):** akapity są, ale brak wniosków cząstkowych i logicznego przejścia między przykładami.\n- **Styl (1/2):** wtręty potoczne (*mega odważne*, *każdy to wie*).\n- **Język (2/4):** wąski zakres środków – proste, powtarzalne konstrukcje – przy kilku błędach.\n- **Ortografia (1/2):** 2 błędy (*Szaniec*, *Dziękuje*).\n- **Interpunkcja (1/1):** mniej niż 10 błędów.\n\n## Jak to poprawić?\n\n1. Zamiast „pierwszym przykładem jest” zacznij od **argumentu**: „Wolność, którą mamy, została okupiona ofiarą młodych ludzi”. Dopiero potem przykład i wniosek.\n2. Rozwiń element tematu „każdego dnia”: wolność myśli i słowa w *Syzyfowych pracach*, odpowiedzialność za wspólnotę, szacunek dla prawdy.\n3. Usuń akapit o róży – lepiej mieć dwa przemyślane przykłady niż trzy przypadkowe.\n4. Dodaj zwroty do słuchaczy w środku tekstu i konkretny apel."
+    },
+    {
+      "id": "wzor-09",
+      "topicId": "temat-18",
+      "form": "opowiadanie",
+      "level": "wzorcowe",
+      "paragraphs": [
+        {
+          "text": "Tamtego wieczoru, w ostatni dzień ferii, schowałam się w starej szafie na strychu u dziadków. Zamiast tylnej ścianki poczułam pod palcami gałązki świerku, a po chwili stałam w zaśnieżonym lesie. Pośrodku polany płonęła samotna latarnia, a jej żółte światło kładło się na śniegu jak rozlany miód.",
+          "roles": [
+            "zawiazanie-akcji",
+            "opis"
+          ],
+          "note": "Czas, miejsce i opis w jednym akapicie; latarnia na polanie to realny element Narnii z lektury."
+        },
+        {
+          "text": "Pod latarnią stała dziewczynka w za dużym futrze. Od razu ją poznałam: Łucja Pevensie, najmłodsza z rodzeństwa, która jako pierwsza odkryła Narnię, choć bracia i siostra długo jej nie wierzyli.\n– Szukam brata – powiedziała, zanim zdążyłam o cokolwiek zapytać. – Edmund wymknął się z domu bobrów. Boję się, że poszedł do Białej Czarownicy. To przez nią w Narnii jest zawsze zima, a nigdy nie ma świąt.\n– Pójdę z tobą – odpowiedziałam bez namysłu.",
+          "roles": [
+            "charakterystyka-bohatera",
+            "dialog"
+          ],
+          "note": "Charakterystyka Łucji i nawiązanie do fabuły lektury (ucieczka Edmunda z domu bobrów) wplecione w nową przygodę – wykorzystanie twórcze, nie odtwórcze."
+        },
+        {
+          "text": "Przy zamarzniętym strumieniu Łucja potknęła się o coś twardego. Spod śniegu wydobyła mały kompas. Jego igła nie wskazywała północy, lecz kierunek, z którego wiało ciepło. Szkiełko było gorące jak kubek herbaty.\n– Pan Tumnus opowiadał mi o takich rzeczach – szepnęła Łucja.",
+          "roles": [
+            "rozwoj-akcji",
+            "opis"
+          ],
+          "note": "Niezwykły przedmiot wprowadzony w środku opowiadania, z opisem jego właściwości."
+        },
+        {
+          "text": "Przypomniała sobie pierwsze odwiedziny u fauna: herbatę w jego grocie, sardynki na grzankach i to, jak rozpłakał się, wyznając, że miał ją wydać Czarownicy, ale nie potrafił. Teraz jego grota była pusta, a on sam – w niewoli. Łucja wierzyła jednak, że w Narnii przetrwały rzeczy, które pamiętają wiosnę.",
+          "roles": [
+            "retrospekcja"
+          ],
+          "note": "Retrospekcja przywołuje ścisłe szczegóły z lektury i jednocześnie buduje nadzieję potrzebną w punkcie kulminacyjnym."
+        },
+        {
+          "text": "Nagle z mroku dobiegło wycie. Między drzewami zabłysły żółte ślepia – jedna para, druga, piąta. Wilki Czarownicy otoczyły nas, zanim zdążyłyśmy się cofnąć.",
+          "roles": [
+            "zwrot-akcji"
+          ]
+        },
+        {
+          "text": "– Trzymaj się blisko mnie – powiedziała Łucja zaskakująco spokojnie i uniosła kompas. Igła rozjarzyła się czerwonym blaskiem, a od szkiełka popłynęła fala ciepła. Śnieg wokół nas zaczął topnieć i spod niego wyjrzała trawa. Wilki zaskomlały i cofnęły się w zaspy, jakby zielony krąg parzył im łapy. Igła zaprowadziła nas aż do tamy bobrów.",
+          "roles": [
+            "punkt-kulminacyjny",
+            "dialog"
+          ],
+          "note": "Przedmiot rozstrzyga o pomyślnym zakończeniu – element polecenia zrealizowany w punkcie kulminacyjnym."
+        },
+        {
+          "text": "Pan Bóbr wysłuchał nas i postanowił natychmiast ostrzec wszystkich. Kiedy wróciłam przez szafę, kompasu nie było w mojej kieszeni. Wiem jednak, co wskazywała jego igła. Nie prowadziła tam, gdzie cieplej, tylko do ludzi, przy których człowiek przestaje się bać.",
+          "roles": [
+            "rozwiazanie-akcji",
+            "puenta"
+          ],
+          "note": "Puenta nadaje przedmiotowi znaczenie symboliczne i łączy przygodę z tematem przyjaźni i odwagi."
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 2,
+        "elementy": 5,
+        "kompetencjeLiterackie": 2,
+        "kompozycja": 2,
+        "styl": 2,
+        "jezyk": 4,
+        "ortografia": 2,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 20 punktów?\n\n- **Realizacja tematu (2/2):** opowiadanie o spotkaniu z bohaterką lektury obowiązkowej, wspólna przygoda, niezwykły przedmiot, który przesądza o pomyślnym zakończeniu – wszystkie elementy polecenia.\n- **Elementy twórcze (5/5):** funkcjonalnie użyte: czas i miejsce akcji, opis, charakterystyka bohaterki, dialog, retrospekcja, zwrot akcji, punkt kulminacyjny, puenta – osiem z dziesięciu. Fabuła jest urozmaicona i logiczna.\n- **Kompetencje literackie (2/2):** latarnia na polanie, wieczna zima bez świąt, ucieczka Edmunda, wizyta u pana Tumnusa i jego wyznanie, wilki Czarownicy, dom bobrów – realia lektury wykorzystane twórczo i bez sprzeczności z fabułą.\n- **Kompozycja (2/2):** każdy akapit to jeden etap akcji; dialog zapisany poprawnie, od myślnika w nowej linii.\n- **Styl (2/2), język (4/4):** styl artystyczny, plastyczne porównania (*jak rozlany miód*, *gorące jak kubek herbaty*), zróżnicowana składnia.\n- **Ortografia (2/2), interpunkcja (1/1):** bez błędów."
+    },
+    {
+      "id": "wzor-10",
+      "topicId": "temat-23",
+      "form": "opowiadanie",
+      "level": "wzorcowe",
+      "paragraphs": [
+        {
+          "text": "Od wielu dni szliśmy przez Mroczną Puszczę. Drzewa splatały się nad ścieżką tak gęsto, że w południe panował tu zmierzch, a nocą ciemność była czarna jak atrament. Gandalf, zanim nas opuścił, przestrzegał, żebyśmy pod żadnym pozorem nie schodzili ze ścieżki.",
+          "roles": [
+            "zawiazanie-akcji",
+            "opis"
+          ]
+        },
+        {
+          "text": "Najmniej narzekał Bilbo. Ten niski, krągły hobbit, który jeszcze niedawno nie wyobrażał sobie dnia bez drugiego śniadania i fajki przed norką, teraz oddawał nam ostatnie okruchy jedzenia. Pewnego wieczoru opowiedział mi szeptem o pieczarze pod Górami Mglistymi, o grze w zagadki z Gollumem i o złotym pierścieniu, który znalazł w ciemności.\n– Nikomu nie mów, co on potrafi – dodał, mrugając. – Krasnoludowie myślą, że jestem po prostu sprytny.",
+          "roles": [
+            "charakterystyka-bohatera",
+            "retrospekcja",
+            "dialog"
+          ],
+          "note": "Charakterystyka przez kontrast (dawny Bilbo – obecny Bilbo) i retrospekcja, która przygotowuje rozwiązanie akcji."
+        },
+        {
+          "text": "Tej nocy między drzewami zamigotały ogniska, a z oddali dobiegł śmiech i zapach pieczonego mięsa. Krasnoludowie, zapominając o przestrodze, rzucili się w tamtą stronę, a ja za nimi. Ogniska zgasły w jednej chwili. Kiedy się ocknęłam, wisiałam spętana lepką nicią wysoko w koronach drzew, a wokół mnie kołysały się tobołki z krasnoludami. Na gałęzi obok olbrzymie pająki naradzały się, kogo zjeść najpierw.",
+          "roles": [
+            "zwrot-akcji",
+            "opis"
+          ],
+          "note": "Zwrot akcji zgodny z przebiegiem wyprawy w powieści (zejście ze ścieżki, uczty elfów, pająki)."
+        },
+        {
+          "text": "Wtedy z dołu dobiegł znajomy głos:\n– Hej, wy tłuste pajęczyska! Nie złapiecie mnie!\nTo Bilbo, niewidzialny dzięki pierścieniowi, rzucał kamieniami i przedrzeźniał pająki, odciągając je w głąb lasu. Po chwili zjawił się przy mnie i jednym cięciem przeciął sieć.\n– Żądło – szepnął z dumą. – Tak go nazwałem po pierwszym pająku. A teraz pomóż mi uwolnić resztę, zanim wrócą.",
+          "roles": [
+            "punkt-kulminacyjny",
+            "dialog"
+          ],
+          "note": "Bohater działa zgodnie z lekturą: spryt, pierścień, Żądło – nazwane przez Bilba po walce z pająkiem."
+        },
+        {
+          "text": "Cięliśmy nici jedną po drugiej. Bilbo znów wsunął pierścień na palec i pobiegł zwodzić pająki, choć ręce drżały mu ze strachu. Kiedy wreszcie wydostaliśmy się na polanę, Balin położył mu dłoń na ramieniu i skłonił się nisko. Od tej pory nikt już nie nazywał hobbita zbędnym bagażem.",
+          "roles": [
+            "rozwiazanie-akcji"
+          ]
+        },
+        {
+          "text": "Dziś, gdy ktoś mówi mi, że jest za mały na wielkie rzeczy, przypominam sobie hobbita, który najbardziej na świecie kochał spokój i ciepłą norkę. W Mrocznej Puszczy nie uratował nas ani miecz, ani pierścień. Uratowało nas to, że Bilbo, choć się bał, nie uciekł.",
+          "roles": [
+            "puenta"
+          ],
+          "note": "Puenta nazywa zaletę bohatera, o którą pytał temat, i odwraca uwagę od magii ku charakterowi."
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 2,
+        "elementy": 5,
+        "kompetencjeLiterackie": 2,
+        "kompozycja": 2,
+        "styl": 2,
+        "jezyk": 4,
+        "ortografia": 2,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 20 punktów?\n\n- **Realizacja tematu (2/2):** przygoda przeżyta z Bilbem w czasie wyprawy do Samotnej Góry; zalety bohatera (odwaga mimo strachu, spryt, lojalność) ujawniają się w trudnej sytuacji; lektura wskazana jest wykorzystana.\n- **Elementy twórcze (5/5):** miejsce i czas akcji, opis, charakterystyka, retrospekcja, dialog, zwrot akcji, punkt kulminacyjny, puenta – fabuła napięta i logiczna.\n- **Kompetencje literackie (2/2):** przestroga Gandalfa, głód w Puszczy, znikające ogniska, pająki, pierścień z pieczary Golluma, Żądło – wszystko zgodne z powieścią; narratorka wchodzi w epizod, nie zmieniając jego wyniku.\n- **Kompozycja (2/2):** akapity odpowiadają etapom akcji; dialogi zapisane poprawnie.\n- **Styl (2/2), język (4/4):** narracja plastyczna (*czarna jak atrament*, *tobołki z krasnoludami*), zróżnicowana składnia, imiesłowowe równoważniki zdania użyte poprawnie.\n- **Ortografia (2/2), interpunkcja (1/1):** bez błędów."
+    },
+    {
+      "id": "wzor-11",
+      "topicId": "temat-20",
+      "form": "opowiadanie",
+      "level": "wzorcowe",
+      "paragraphs": [
+        {
+          "text": "Był deszczowy listopadowy wieczór. W przydrożnej karczmie, gdzie pod powałą wisiały wianki cebuli, a w kominie trzaskały bukowe polana, siedziało tylko dwóch gości. Przy jednym stole rozpierał się chudy jegomość w wytartym, choć niegdyś modnym stroju. Przy drugim starszy pan w peruce i starym mundurze kawalerzysty z namaszczeniem kroił pieczeń.",
+          "roles": [
+            "zawiazanie-akcji",
+            "opis"
+          ],
+          "note": "Narracja trzecioosobowa – dobry wybór, gdy w temacie spotykają się dwaj bohaterowie literaccy."
+        },
+        {
+          "text": "– Pozwoli waćpan, że się przedstawię – odezwał się pierwszy, prostując się dumnie. – Józef Papkin, lew Północy! Nie było jeszcze pojedynku, z którego nie wyszedłbym zwycięsko.\n– Baron Hieronim Münchhausen – odparł starszy pan i skłonił się z godnością. – Ja zaś nie znam przygody, której bym nie przeżył.",
+          "roles": [
+            "dialog",
+            "charakterystyka-bohatera"
+          ],
+          "note": "Papkin przedstawia się tak jak w *Zemście* – jako „lew Północy”. Sposób mówienia (*waćpan*) charakteryzuje postać."
+        },
+        {
+          "text": "Tak zaczął się pojedynek, jakiego karczma jeszcze nie widziała – pojedynek na przechwałki. Papkin opowiadał, że w ciągu jednego tygodnia rozbroił stu rębajłów, a baron – że wyciągnął z bagna siebie i konia, ciągnąc się za własne włosy. Papkin zapewniał, że sam przegnał całą chorągiew janczarów, a baron, że przeleciał nad oblężoną twierdzą na kuli armatniej. Karczmarz przestał wycierać kufle i słuchał z otwartymi ustami.",
+          "roles": [
+            "rozwoj-akcji"
+          ],
+          "note": "Przechwałki Münchhausena pochodzą z jego znanych przygód – drugi bohater też jest pokazany zgodnie ze swoim utworem."
+        },
+        {
+          "text": "– Ba! – zawołał Papkin. – A czy waćpan wie, co znaczy wypić zatrute wino i przeżyć? Już spisywałem testament, już żegnałem świat… – Tu urwał. Przypomniał sobie, jak w służbie Cześnika zaniósł Rejentowi Milczkowi wyzwanie na pojedynek, a potem drżącą ręką pisał testament, przekonany, że Rejent go otruł. Szybko więc dodał: – Ale lwa Północy byle trucizna nie zmoże!",
+          "roles": [
+            "monolog",
+            "retrospekcja"
+          ],
+          "note": "Retrospekcja przywołuje zdarzenia z lektury (wyzwanie zaniesione Rejentowi, testament pisany w przekonaniu, że Rejent go otruł) i pokazuje tchórzostwo ukryte pod przechwałkami."
+        },
+        {
+          "text": "Wtem spod ławy wybiegła mała szara mysz. Lew Północy pisnął przeraźliwie i jednym susem wskoczył na stół, przewracając kufel. Baron, chcąc zachować twarz, sięgnął po szablę, ale zaplątał się w obrus i runął na podłogę razem z pieczenią. Mysz przystanęła, popatrzyła na obu bohaterów i spokojnie odeszła z okruchem sera.",
+          "roles": [
+            "zwrot-akcji",
+            "punkt-kulminacyjny"
+          ],
+          "note": "Najzabawniejsza sytuacja – element polecenia – opiera się na komizmie sytuacyjnym, który wynika z charakterów postaci."
+        },
+        {
+          "text": "Przez chwilę panowała cisza. Potem karczmarz parsknął śmiechem, a za nim – ku zdumieniu wszystkich – obaj samochwałowie.\n– Waćpan przynajmniej upadł z godnością – wykrztusił Papkin, ocierając łzy.\n– A waćpan wskoczył na stół szybciej niż ja na kulę armatnią – odparł baron.\nTamtej nocy po raz pierwszy opowiadali sobie historie prawdziwe. Okazały się zabawniejsze od zmyślonych.",
+          "roles": [
+            "rozwiazanie-akcji",
+            "dialog",
+            "puenta"
+          ],
+          "note": "Puenta zaskakuje i jednocześnie mówi coś o bohaterach: prawda bywa ciekawsza niż przechwałki."
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 2,
+        "elementy": 5,
+        "kompetencjeLiterackie": 2,
+        "kompozycja": 2,
+        "styl": 2,
+        "jezyk": 4,
+        "ortografia": 2,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 20 punktów?\n\n- **Realizacja tematu (2/2):** spotkanie bohatera lektury obowiązkowej (Papkin z *Zemsty*) z bohaterem innego utworu (baron Münchhausen), najzabawniejsza sytuacja w centrum fabuły.\n- **Elementy twórcze (5/5):** opis, czas i miejsce, charakterystyka, dialog, monolog, retrospekcja, zwrot akcji, punkt kulminacyjny, puenta; komizm słowny, sytuacyjny i komizm postaci.\n- **Kompetencje literackie (2/2):** Papkin jest samochwałą i tchórzem jak w komedii, a jego wspomnienie (wyzwanie zaniesione Rejentowi, testament pisany w przekonaniu, że został otruty) jest zgodne z lekturą; Münchhausen opowiada swoje znane przygody.\n- **Kompozycja (2/2), styl (2/2):** archaizowane zwroty (*waćpan*) pasują do postaci i nie burzą jednolitości stylu.\n- **Język (4/4):** szeroki zakres środków: zdania złożone, imiesłowowe równoważniki zdania (*prostując się dumnie*, *ocierając łzy*), frazeologia (*zachować twarz*, *jednym susem*). Powtórzenie „pojedynek… pojedynek” jest zamierzone – to gra słów, nie usterka.\n- **Ortografia (2/2), interpunkcja (1/1):** bez błędów; zwróć uwagę na poprawny zapis wypowiedzi przerwanej narracją (*– Ba! – zawołał Papkin. – A czy…*)."
+    },
+    {
+      "id": "wzor-12",
+      "topicId": "temat-21",
+      "form": "opowiadanie",
+      "level": "przecietne",
+      "paragraphs": [
+        {
+          "text": "Pewnego dnia poszłam na spacer za miasto. Było ciepło i świeciło słońce. Szłam ścieżką między polami i myślałam o tym, że jutro mam sprawdzian z matematyki. Nagle na łące zobaczyłam małego chłopca ze złotymi włosami i długim szalikiem. Miał smutną minę i patrzył w niebo. To był Mały Książę.",
+          "roles": [
+            "zawiazanie-akcji"
+          ],
+          "note": "Czas akcji ogólnikowy („pewnego dnia”), opis szczątkowy. Bohater pojawia się bez żadnego wyjaśnienia – fabuła nie ma logicznego początku."
+        },
+        {
+          "text": "Zapytałam go skąd jest. Powiedział że z małej planety, na której zostawił różę. Potem opowiedział mi o swojej podróży. Odwiedził planetę króla, próżnego, pijaka, biznesmena, latarnika i geografa. Wszyscy dorośli byli dziwni. Opowiadał też o baobabach, które trzeba codziennie wyrywać, żeby nie zniszczyły jego planety. Potem przyleciał na Ziemię i spotkał węża i lisa.",
+          "roles": [
+            "retrospekcja"
+          ],
+          "note": "**Wykorzystanie odtwórcze:** akapit streszcza książkę zamiast budować nową przygodę. Fakty są poprawne, ale nie służą fabule. Brak przecinków przed *skąd* i przed *że* – **2 błędy interpunkcyjne**."
+        },
+        {
+          "text": "– Lis nauczył mnie, że dobrze widzi się tylko sercem – powiedział Mały Książę.\n– Co to znaczy? – spytałam.\n– To znaczy że najważniejsze jest niewidoczne dla oczu. Powiedział.\nWtedy zrozumiałam o co chodzi.",
+          "roles": [
+            "dialog"
+          ],
+          "note": "Dialog powtarza słowa z lektury, a narratorka „rozumie” bez żadnego przeżycia. Błędy: brak przecinka przed *że* i przed *o co*, a *. Powiedział.* zamiast *– powiedział.* – **3 błędy interpunkcyjne**."
+        },
+        {
+          "text": "Mały Książę powiedział, że musi wracać do róży, bo jest za nią odpowiedzialny. Ugryzł go wąż i zniknął. Byłam smutna i spojżałam w niebo. Długo siedziałam na łące i nie wiedziałam, co mam zrobić. Od tamtej pory patrze na gwiazdy i myślę o nim.",
+          "roles": [
+            "rozwiazanie-akcji"
+          ],
+          "note": "*Ugryzł go wąż i zniknął* – niejasne, kto zniknął: wąż czy Książę (**błąd składniowy**). *Spojżałam* zamiast *spojrzałam* i *patrze* zamiast *patrzę* – **2 błędy ortograficzne**. Rozstrzygnięcie powtarza zakończenie lektury, zamiast wynikać z przygody narratorki."
+        },
+        {
+          "text": "To spotkanie nauczyło mnie, że trzeba dbać o przyjaciół i patrzeć sercem. Był to najważniejszy dzień w moim życiu i myślę, że już zawsze będę o nim pamiętać.",
+          "roles": [
+            "puenta"
+          ],
+          "note": "Puenta jest deklaracją, a nie wnioskiem z przeżytej sytuacji. Narratorka niczego nie zrobiła, więc nie wiemy, czego naprawdę się nauczyła."
+        }
+      ],
+      "scores": {
+        "realizacjaTematu": 2,
+        "elementy": 2,
+        "kompetencjeLiterackie": 1,
+        "kompozycja": 1,
+        "styl": 2,
+        "jezyk": 2,
+        "ortografia": 1,
+        "interpunkcja": 1
+      },
+      "commentary": "## Dlaczego 12 punktów?\n\n- **Realizacja tematu (2/2):** to opowiadanie o spotkaniu z bohaterem lektury, który czegoś uczy – formalnie wszystkie elementy polecenia są obecne.\n- **Elementy twórcze (2/5):** fabuła jest bardzo prosta, a narracja tylko częściowo funkcjonalna. Funkcjonalnie użyte zostały zaledwie: miejsce akcji, dialog, retrospekcja (w formie streszczenia) i puenta. Brakuje zwrotu akcji i punktu kulminacyjnego.\n- **Kompetencje literackie (1/2):** fakty z *Małego Księcia* są poprawne, ale wykorzystanie jest **odtwórcze** – praca streszcza lekturę i cytuje jej przesłanie, zamiast twórczo z niej korzystać.\n- **Kompozycja (1/2):** akapity są wyodrębnione, ale początek nie motywuje spotkania, a zakończenie powtarza finał książki – dwie usterki logiczne.\n- **Styl (2/2):** prosty, ale jednolity i stosowny.\n- **Język (2/4):** wąski zakres środków (krótkie zdania, powtarzające się *potem*, *powiedział*) i 1 wyraźny błąd składniowy.\n- **Ortografia (1/2):** 2 błędy (*spojżałam*, *patrze*).\n- **Interpunkcja (1/1):** 5 błędów – poniżej progu.\n\n## Jak to poprawić?\n\n1. Wymyśl **własny problem** narratorki, np. pokłóciła się z przyjaciółką i nie chce przeprosić. Mały Książę pojawia się w chwili, gdy siedzi sama na ławce.\n2. Niech Książę **nie streszcza** swojej podróży, tylko odwoła się do jednego wspomnienia – np. do tego, jak róża była dumna i kapryśna, a on zrozumiał zbyt późno, że ją kochał.\n3. Dodaj **zwrot akcji** (przyjaciółka nagle się pojawia) i **punkt kulminacyjny** (decyzja: odejść czy podejść).\n4. Puenta powinna wynikać z działania: narratorka podchodzi pierwsza – i to jest lekcja, której nauczył ją Książę."
+    }
+  ],
+  "phraseBank": [
+    {
+      "id": "frazy-wstep",
+      "form": "wszystkie",
+      "title": "Wstęp – jak zacząć",
+      "phrases": [
+        "Każdy z nas choć raz zadał sobie pytanie, czy…",
+        "Problem ten wydaje się prosty, ale wystarczy się nad nim zastanowić, by dostrzec, że…",
+        "Słowo „…” bywa rozumiane na wiele sposobów.",
+        "Literatura od wieków stawia pytanie o…",
+        "Zjawisko to dobrze znamy z codziennego życia: …",
+        "Zanim odpowiem na to pytanie, warto przypomnieć, że…"
+      ]
+    },
+    {
+      "id": "frazy-teza",
+      "form": "rozprawka",
+      "title": "Teza i hipoteza",
+      "phrases": [
+        "Uważam, że…",
+        "Jestem przekonana, że…",
+        "Moim zdaniem stwierdzenie, że…, jest trafne, ponieważ…",
+        "Spróbuję udowodnić, że…",
+        "Przypuszczam, że…, ale zanim sformułuję wniosek, rozważę argumenty obu stron.",
+        "Postaram się wykazać, że…, choć tylko pod pewnym warunkiem."
+      ]
+    },
+    {
+      "id": "frazy-wprowadzanie-argumentu",
+      "form": "wszystkie",
+      "title": "Wprowadzanie argumentu",
+      "phrases": [
+        "Po pierwsze…",
+        "Pierwszym argumentem przemawiającym za tym jest fakt, że…",
+        "Ponadto…",
+        "Co więcej…",
+        "Co ważniejsze…",
+        "Najistotniejsze wydaje mi się jednak to, że…",
+        "Nie bez znaczenia jest również to, że…",
+        "Kolejnym dowodem słuszności tej tezy jest…"
+      ]
+    },
+    {
+      "id": "frazy-przyklad-z-lektury",
+      "form": "wszystkie",
+      "title": "Przykład z lektury",
+      "phrases": [
+        "Dobrze ilustruje to postać…",
+        "Przekonuje o tym historia…",
+        "Najlepszym przykładem jest…",
+        "Przypomnijmy sytuację, w której…",
+        "Potwierdzenie tej myśli znajdziemy w…",
+        "Widać to wyraźnie w scenie, gdy…",
+        "Podobny problem porusza…"
+      ]
+    },
+    {
+      "id": "frazy-wniosek-czastkowy",
+      "form": "wszystkie",
+      "title": "Wniosek cząstkowy",
+      "phrases": [
+        "Wynika z tego, że…",
+        "Ten przykład dowodzi, że…",
+        "Zatem…",
+        "Można więc stwierdzić, że…",
+        "Historia ta pokazuje, że…",
+        "Widzimy więc, że…"
+      ]
+    },
+    {
+      "id": "frazy-kontrargument",
+      "form": "wszystkie",
+      "title": "Kontrargument i odpowiedź",
+      "phrases": [
+        "Ktoś mógłby zarzucić, że…",
+        "Można by odpowiedzieć, że… Nawet jeśli tak jest, …",
+        "Wiem, że niektórzy z Was uważają, że…",
+        "Trzeba przyznać, że… Nie zmienia to jednak faktu, że…",
+        "Wbrew pozorom…",
+        "Zwolennicy przeciwnego poglądu twierdzą, że… Ich argument nie bierze jednak pod uwagę…"
+      ]
+    },
+    {
+      "id": "frazy-zakonczenie",
+      "form": "wszystkie",
+      "title": "Zakończenie",
+      "phrases": [
+        "Podsumowując, …",
+        "Rozważania te potwierdzają moje stanowisko.",
+        "Przytoczone argumenty przekonują, że…",
+        "Udowodniłam, że…",
+        "Hipoteza postawiona we wstępie potwierdziła się.",
+        "Na koniec warto zauważyć, że…"
+      ]
+    },
+    {
+      "id": "frazy-zwroty-do-sluchaczy",
+      "form": "przemowienie",
+      "title": "Zwroty do słuchaczy",
+      "phrases": [
+        "Drodzy Rówieśnicy!",
+        "Szanowni Nauczyciele, Drogie Koleżanki i Drodzy Koledzy!",
+        "Szanowni Państwo!",
+        "Pomyślcie…",
+        "Zastanówcie się przez chwilę…",
+        "Przypomnijcie sobie…",
+        "Wiem, że wielu z Was…",
+        "Zadajcie sobie pytanie…",
+        "Dziękuję za uwagę."
+      ]
+    },
+    {
+      "id": "frazy-apel",
+      "form": "przemowienie",
+      "title": "Apel",
+      "phrases": [
+        "Dlatego apeluję do Was: …",
+        "Zachęcam Was, abyście…",
+        "Nie czekajmy, aż…",
+        "Spróbujcie już dziś…",
+        "Pamiętajmy, że…",
+        "Proszę Was: nie bądźcie obojętni na…",
+        "Zróbmy wszystko, by…"
+      ]
+    },
+    {
+      "id": "frazy-czas-i-nastepstwo",
+      "form": "opowiadanie",
+      "title": "Czas i następstwo zdarzeń",
+      "phrases": [
+        "Tamtego wieczoru…",
+        "Nagle…",
+        "W tej samej chwili…",
+        "Zanim zdążyłam…",
+        "Po chwili…",
+        "Tymczasem…",
+        "Wkrótce potem…",
+        "Dopiero wtedy…",
+        "Wiele lat wcześniej…",
+        "Od tamtej pory…"
+      ]
+    },
+    {
+      "id": "frazy-nazywanie-emocji",
+      "form": "opowiadanie",
+      "title": "Nazywanie emocji",
+      "phrases": [
+        "Serce waliło mi jak młotem.",
+        "Zamarłam z przerażenia.",
+        "Poczułam, jak ogarnia mnie spokój.",
+        "Nie mogłam złapać tchu.",
+        "Ogarnęła mnie fala wstydu.",
+        "Nie posiadała się z radości.",
+        "Ścisnęło mnie w gardle.",
+        "Oczy zaszły mu łzami.",
+        "Drżały mi ręce.",
+        "Odetchnęłam z ulgą."
+      ]
+    },
+    {
+      "id": "frazy-synonimy-powiedzial",
+      "form": "opowiadanie",
+      "title": "Zamiast „powiedział”",
+      "phrases": [
+        "szepnęła",
+        "zawołał",
+        "odparł",
+        "mruknął",
+        "wykrztusił",
+        "zapytała z niedowierzaniem",
+        "przerwał mu",
+        "dodała po chwili",
+        "westchnął",
+        "rzuciła przez ramię",
+        "wyjąkał"
+      ]
+    }
+  ]
+}

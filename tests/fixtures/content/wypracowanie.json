@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "kind": "essay",
+  "id": "wypracowanie",
+  "title": "Wypracowanie",
+  "description": "Poradnik, tematy, wzory i zwroty do wypracowania egzaminacyjnego (dane testowe).",
+  "guides": [
+    {
+      "id": "wypracowanie-t01",
+      "form": "przemowienie",
+      "title": "Jak napisać przemówienie",
+      "body": "Przemówienie to tekst argumentacyjny przeznaczony do wygłoszenia przed słuchaczami. Na egzaminie oceniane jest tak samo jak rozprawka, ale musi mieć cechy formy.\n\n## Budowa\n\n1. Zwrot do adresatów na początku, np. *Drodzy Koledzy i Koleżanki!*\n2. Wstęp z tezą, która odpowiada na temat.\n3. Dwa lub trzy argumenty, każdy z przykładem z lektury i wnioskiem cząstkowym.\n4. Zakończenie z apelem do słuchaczy.\n\n## Cechy formy\n\n- bezpośrednie zwroty do słuchaczy w całym tekście (*Pomyślcie…*, *Zapewne pamiętacie…*);\n- pytania retoryczne, wyliczenia, powtórzenia;\n- czasowniki w 1. i 2. osobie liczby mnogiej.\n\n> Pamiętaj: samo streszczenie lektury nie jest argumentem. Najpierw napisz zdanie ogólne, potem pokaż je na przykładzie bohatera, a na końcu wyciągnij wniosek, który łączy przykład z tezą.\n\nZostaw sobie kwadrans na sprawdzenie ortografii i interpunkcji – to kryteria, w których traci się najwięcej punktów.",
+      "pitfalls": ["Brak zwrotów do słuchaczy w środku tekstu obniża ocenę realizacji formy."]
+    }
+  ],
+  "topics": [
+    {
+      "id": "temat-03",
+      "form": "przemowienie",
+      "prompt": "Napisz przemówienie skierowane do swoich rówieśników, w którym przekonasz ich, że warto przyznawać się do błędów. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam przemówienie: jest zwrot do adresatów i bezpośrednie zwroty do słuchaczy w tekście.",
+        "Przekonuję, że warto przyznawać się do błędów – cała praca dotyczy tego problemu.",
+        "Odwołałam się do wybranej lektury obowiązkowej.",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": ["wina-i-kara", "przemiana-bohatera", "odpowiedzialnosc"],
+      "suggestedLektury": [
+        { "lektura": "opowiesc-wigilijna", "why": "Scrooge dostrzega swoje błędy i dzięki temu zmienia życie – przykład na korzyści z przyznania się do winy." },
+        { "lektura": "pan-tadeusz", "why": "Jacek Soplica wyznaje winy w spowiedzi i odkupuje je służbą ojczyźnie." },
+        { "lektura": "balladyna", "why": "Kontrprzykład: Balladyna ukrywa zbrodnię, a każde kłamstwo pociąga za sobą następną." }
+      ],
+      "planHints": [
+        "Teza jest podana w temacie – nie zmieniaj jej, tylko ją uzasadnij.",
+        "Argument 1: przyznanie się do błędu jest początkiem zmiany na lepsze (przykład: Scrooge).",
+        "Argument 2: ukrywanie winy prowadzi do kolejnych złych czynów (przykład: Balladyna).",
+        "Po każdym przykładzie dopisz wniosek cząstkowy, a w zakończeniu – apel do słuchaczy."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-04",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o spotkaniu z bohaterem wybranej lektury obowiązkowej, który nauczył Cię czegoś ważnego. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie z narracją i fabułą.",
+        "Opisałam spotkanie z bohaterem lektury obowiązkowej, który mnie czegoś nauczył.",
+        "Twórczo wykorzystałam wiedzę o bohaterze i lekturze."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": false,
+      "motifs": ["przemiana-bohatera", "dojrzewanie"],
+      "suggestedLektury": [
+        { "lektura": "maly-ksiaze", "why": "Mały Książę może nauczyć narratorkę, czym jest odpowiedzialność za przyjaźń." },
+        { "lektura": "opowiesc-wigilijna", "why": "Scrooge po przemianie może opowiedzieć o wartości dzielenia się z innymi." },
+        { "lektura": "kamienie-na-szaniec", "why": "Rudy lub Zośka mogą pokazać, czym jest braterstwo i odwaga." }
+      ],
+      "planHints": [
+        "Zaplanuj co najmniej sześć elementów twórczych: dialog, opis, zwrot akcji, puentę…",
+        "Bohater powinien zachowywać się zgodnie z tym, co wiesz o nim z lektury.",
+        "Puenta powinna nazywać to, czego się nauczyłaś."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "temat-05",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której rozważysz, czy warto pomagać innym. W argumentacji odwołaj się do *Opowieści wigilijnej* Charlesa Dickensa oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę: wstęp z tezą lub hipotezą, rozwinięcie z argumentami, zakończenie.",
+        "Rozważam, czy warto pomagać innym.",
+        "Odwołałam się do *Opowieści wigilijnej*.",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wskazana",
+      "requiredLektura": "opowiesc-wigilijna",
+      "needsSecondWork": true,
+      "motifs": ["pomoc-innym", "przemiana-bohatera"],
+      "suggestedLektury": [
+        { "lektura": "opowiesc-wigilijna", "why": "Scrooge odkrywa, że pomaganie innym daje mu radość." },
+        { "lektura": "chlopcy-z-placu-broni", "why": "Nemeczek poświęca się dla kolegów." },
+        { "lektura": "biblia", "why": "Przypowieść o miłosiernym Samarytaninie." }
+      ],
+      "planHints": [
+        "Teza: warto pomagać innym, bo pomoc zmienia także pomagającego.",
+        "Argument z *Opowieści wigilijnej*: przemiana Scrooge’a.",
+        "Argument z innego utworu: miłosierny Samarytanin."
+      ],
+      "difficulty": 2
+    }
+  ],
+  "modelEssays": [
+    {
+      "id": "wzor-03",
+      "topicId": "temat-03",
+      "form": "przemowienie",
+      "level": "wzorcowe",
+      "paragraphs": [
+        { "text": "Koleżanki i Koledzy!", "roles": ["zwrot-do-adresatow"] },
+        { "text": "Kto z Was choć raz nie zrzucił winy na młodszego brata albo na zepsuty budzik? Każdemu z nas zdarza się popełniać błędy, ale tylko niektórzy mają odwagę powiedzieć: „To moja wina”. Chcę Was dziś przekonać, że właśnie ta odwaga się opłaca.", "roles": ["wstep", "teza"], "note": "Pytanie retoryczne i przykład z życia rówieśników – wstęp od razu nawiązuje kontakt ze słuchaczami." },
+        { "text": "Po pierwsze, przyznanie się do błędu jest początkiem zmiany na lepsze. Przypomnijcie sobie Ebenezera Scrooge’a z *Opowieści wigilijnej* Charlesa Dickensa. Skąpiec, który odmawiał pomocy biednym i nie dawał podwyżki swojemu pracownikowi, dzięki wizytom trzech duchów zobaczył, jak bardzo skrzywdził innych i siebie. Dopiero gdy uznał własną winę, mógł się zmienić: kupił indyka dla rodziny Cratchitów i zaczął pomagać potrzebującym. Widzicie więc, że bez szczerego przyznania się do błędu nie byłoby jego przemiany.", "roles": ["argument", "przyklad", "wniosek-czastkowy"], "note": "Najpierw argument (zdanie ogólne), potem przykład z lektury, na końcu wniosek." },
+        { "text": "Po drugie, ukrywanie winy prowadzi do kolejnych złych czynów. Doskonale pokazuje to tytułowa bohaterka *Balladyny* Juliusza Słowackiego. Zamiast przyznać się do zabójstwa siostry, popełniała następne zbrodnie, aby zatrzeć ślady i zdobyć władzę. Każde kolejne kłamstwo wymagało następnego, a strach przed odkryciem prawdy odebrał jej spokój. W końcu sama wydała na siebie wyrok i zginęła rażona piorunem. Czy nie jest to dowód, że kłamstwo tylko pogłębia nasze problemy?", "roles": ["argument", "przyklad", "wniosek-czastkowy"], "note": "Kontrprzykład z drugiego utworu wzmacnia tezę; pytanie retoryczne jako wniosek." },
+        { "text": "Drodzy Rówieśnicy, przyznanie się do błędu wymaga odwagi, ale przynosi ulgę i pozwala zacząć od nowa. Następnym razem, gdy coś pójdzie nie tak, nie szukajcie winnych wokół siebie. Powiedzcie po prostu: „Przepraszam, to moja wina”. Zobaczycie, ile zyskacie!", "roles": ["zakonczenie", "apel"] }
+      ],
+      "scores": { "realizacjaTematu": 2, "elementy": 5, "kompetencjeLiterackie": 2, "kompozycja": 2, "styl": 2, "jezyk": 4, "ortografia": 2, "interpunkcja": 1 },
+      "commentary": "## Dlaczego 20 punktów?\n\n- **Realizacja tematu:** forma przemówienia jest zachowana od pierwszego do ostatniego akapitu, a cała praca dotyczy przyznawania się do błędów.\n- **Elementy retoryczne:** dwa zhierarchizowane argumenty, każdy z przykładem i wnioskiem.\n- **Kompetencje literackie:** funkcjonalne odwołanie do lektury obowiązkowej i drugiego utworu, bez błędów rzeczowych.\n- **Kompozycja, styl, język:** wyraźne akapity, jednolity styl, bogate słownictwo, brak błędów."
+    }
+  ],
+  "phraseBank": [
+    {
+      "id": "zwroty-do-sluchaczy",
+      "form": "przemowienie",
+      "title": "Zwroty do słuchaczy",
+      "phrases": ["Drodzy Koledzy i Koleżanki!", "Zastanówcie się przez chwilę…", "Zapewne pamiętacie…", "Pomyślcie, co by było, gdyby…", "Proszę Was o…"]
+    },
+    {
+      "id": "wniosek-czastkowy",
+      "form": "wszystkie",
+      "title": "Wniosek cząstkowy",
+      "phrases": ["Ten przykład dowodzi, że…", "Widać więc wyraźnie, że…", "Z historii tego bohatera wynika, że…", "Można zatem stwierdzić, że…", "Przykład ten potwierdza moją tezę, ponieważ…"]
+    }
+  ]
+}

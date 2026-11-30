@@ -1,0 +1,725 @@
+{
+  "schemaVersion": 1,
+  "kind": "exam",
+  "id": "egzamin-probny-1",
+  "title": "Egzamin próbny nr 1",
+  "description": "Pełny arkusz na poziomie egzaminu: fragment Latarnika i tekst popularnonaukowy o latarniach morskich, 17 zadań za 25 punktów oraz wypracowanie (rozprawka albo opowiadanie).",
+  "durationMinutes": 150,
+  "passages": [
+    {
+      "id": "egzamin-probny-1-tekst-1",
+      "kind": "epika",
+      "title": "Latarnik (fragment)",
+      "author": "Henryk Sienkiewicz",
+      "source": "Henryk Sienkiewicz, Latarnik (tekst według Wolnych Lektur)",
+      "text": "Pewnego razu, gdy łódź przywiozła wodę i zapasy żywności, Skawiński, zeszedłszy w godzinę później z wieży, spostrzegł, że prócz zwykłego ładunku jest jeszcze jedna paczka więcej. Na wierzchu paczki były marki pocztowe Stanów Zjednoczonych i wyraźny adres „Skawiński Esq.” (1), wypisany na grubym żaglowym płótnie. Rozciekawiony starzec przeciął płótno i ujrzał książki: wziął jedną do ręki, spojrzał i położył na powrót, przy czym ręce poczęły mu drżeć mocno. Przysłonił oczy, jakby im nie wierząc; zdawało mu się, że śni – książka była polska. Co to miało znaczyć?! Kto mu mógł przysłać książkę? W pierwszej chwili zapomniał widocznie, iż jeszcze na początku swej latarniczej kariery przeczytał pewnego razu w pożyczonym od konsula „Heraldzie” (2) o zawiązaniu polskiego Towarzystwa w New Yorku i że zaraz przesłał Towarzystwu połowę swej miesięcznej pensji, z którą zresztą nie miał co robić na wieży. Towarzystwo wywdzięczając się przysyłało książki. Przyszły one drogą naturalną, ale w pierwszej chwili starzec nie mógł pochwytać tych myśli. Polskie książki w Aspinwall (3), na jego wieży, wśród jego samotności, była to dla niego jakaś nadzwyczajność, jakieś tchnienie dawnych czasów, cud jakiś. Teraz wydało mu się, jak owym żeglarzom wśród nocy, że coś zawołało na niego po imieniu głosem bardzo kochanym, a zapomnianym prawie. Przesiedział chwilę z zamkniętymi oczyma i był prawie pewny, że gdy je otworzy, sen zniknie. Nie! Rozcięta paczka leżała przed nim wyraźnie, oświecona blaskiem popołudniowego słońca, a na niej otwarta już książka.\n\n[…] Zdało mu się teraz, że na jego samotnej skale poczyna się dziać coś uroczystego. Jakoż była to chwila wielkiego spokoju i ciszy. Zegary aspinwallskie wybiły piątą po południu. Jasnego nieba nie zaciemniała żadna chmurka, kilka mew tylko pławiło się w błękitach. Ocean był ukołysany. Nadbrzeżne fale zaledwie bełkotały z cicha, rozpływając się łagodnie po piaskach. W dali śmiały się białe domy Aspinwallu i cudne grupy palm. Naprawdę było jakoś uroczyście, a cicho i poważnie. Nagle wśród tego spokoju natury rozległ się drżący głos starego, który czytał głośno, by się samemu lepiej rozumieć:\n\nLitwo, ojczyzno moja, ty jesteś jak zdrowie!\nIle cię trzeba cenić, ten tylko się dowie,\nKto cię stracił. Dziś piękność twą w całej ozdobie\nWidzę i opisuję, bo tęsknię po tobie…\n\nSkawińskiemu zabrakło głosu. Litery poczęły mu skakać do oczu; w piersi coś urwało się i szło na kształt fali od serca wyżej i wyżej, tłumiąc głos, ściskając za gardło… […]\n\nWezbrana fala przerwała tamę woli. Stary ryknął i rzucił się na ziemię; jego mleczne włosy zmieszały się z piaskiem nadmorskim. Oto czterdzieści lat dobiegało, jak nie widział kraju, i Bóg wie ile, jak nie słyszał mowy rodzinnej, a tu tymczasem ta mowa przyszła sama do niego – przepłynęła ocean i znalazła go, samotnika, na drugiej półkuli, taka kochana, taka droga, taka śliczna! We łkaniu, jakie nim wstrząsało, nie było bólu, ale tylko nagle rozbudzona niezmierna miłość, przy której wszystko jest niczym… On po prostu tym wielkim płaczem przepraszał tę ukochaną, oddaloną za to, że się już tak zestarzał, tak zżył z samotną skałą i tak zapamiętał, iż się w nim i tęsknota poczynała zacierać.",
+      "footnotes": [
+        "Esq. – skrót angielskiego słowa *esquire*: grzecznościowy dodatek do nazwiska w adresie, podobny do polskiego „Wielmożny Pan”.",
+        "„Herald” – nowojorska gazeta.",
+        "Aspinwall – dawna nazwa portu w Panamie (dziś Colón), w którym Skawiński był latarnikiem."
+      ]
+    },
+    {
+      "id": "egzamin-probny-1-tekst-2",
+      "kind": "nieliteracki",
+      "title": "Światło nad falami",
+      "source": "Tekst autorski przygotowany na potrzeby aplikacji",
+      "numberParagraphs": true,
+      "text": "Ludzie od tysięcy lat próbowali ostrzegać żeglarzy przed niebezpiecznymi brzegami. Początkowo wystarczało ognisko rozpalone na wzgórzu. Najsłynniejszą budowlą tego rodzaju była latarnia wzniesiona w III wieku p.n.e. na wyspie Faros u wybrzeży Aleksandrii. Według starożytnych relacji mierzyła ponad sto metrów, a ogień płonący na jej szczycie był widoczny z daleka. Zaliczono ją do siedmiu cudów świata, a nazwa wyspy przetrwała w wielu językach: Francuz powie o latarni *phare*, a Włoch – *faro*.\n\nPrzez stulecia latarnie miały jednak poważną wadę: światło ognia czy lampy oliwnej rozchodziło się na wszystkie strony, więc do statków docierała tylko niewielka jego część. Przełom nastąpił w latach dwudziestych XIX wieku, kiedy francuski fizyk Augustin Fresnel skonstruował soczewkę złożoną z wielu szklanych pierścieni. Działa ona jak ogromna lupa: zbiera rozproszone promienie i kieruje je w wąską, silną wiązkę. Dzięki temu nawet niewielki płomień stawał się widoczny z odległości kilkudziesięciu kilometrów.\n\nŻeglarz, który nocą dostrzega światło na horyzoncie, musi jednak wiedzieć, na którą latarnię patrzy. Dlatego każda z nich ma własną charakterystykę – niepowtarzalny rytm błysków i przerw, a czasem także kolor światła. Jedna błyska co pięć sekund, inna daje trzy krótkie błyski i długą przerwę. Charakterystyki latarni są zapisane w specjalnych spisach, z których korzystają nawigatorzy. Światło latarni działa więc jak podpis: nie tylko ostrzega, lecz także informuje, gdzie statek się znajduje.\n\nPrzez wiele lat wszystko to zależało od człowieka. Latarnik musiał co wieczór zapalić lampę, przycinać knot, uzupełniać paliwo, nakręcać mechanizm zegarowy obracający soczewkę i czyścić szkło z sadzy i soli. Prowadził też dziennik, w którym notował pogodę i wszystkie zdarzenia. Często mieszkał z rodziną na skalistej wysepce, z dala od ludzi, i przez całe tygodnie nie widywał nikogo poza załogą łodzi z zaopatrzeniem. Wystarczyła jedna noc zaniedbania, by doszło do katastrofy.\n\nW XX wieku latarnie zelektryfikowano, a następnie zautomatyzowano: lampy zapalają się same, gdy zapada zmrok, a ich działanie można sprawdzać na odległość. Dziś statki wyznaczają swoją pozycję głównie dzięki nawigacji satelitarnej, a latarnie stanowią przede wszystkim zabezpieczenie na wypadek awarii urządzeń. W wielu krajach zawód latarnika praktycznie zniknął.\n\nMimo to latarnie wcale nie straciły znaczenia. Wiele z nich udostępniono turystom, którzy wspinają się po krętych schodach, żeby zobaczyć morze z wysoka. Uważam jednak, że przyciągają nas nie tylko widoki. Latarnia od wieków jest symbolem czuwania i nadziei – znakiem, że ktoś w ciemności pamięta o tych, którzy są w drodze. Może właśnie dlatego tak często pojawia się w literaturze."
+    }
+  ],
+  "tasks": [
+    {
+      "number": "1",
+      "passageId": "egzamin-probny-1-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-1-z01",
+        "type": "true_false",
+        "subtopic": "czytanie-tekst-literacki",
+        "prompt": "Na podstawie przytoczonego fragmentu *Latarnika* oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+        "statements": [
+          {
+            "text": "Skawiński od razu domyślił się, kto i dlaczego przysłał mu książki.",
+            "answer": false
+          },
+          {
+            "text": "Bohater czytał wiersze na głos, aby lepiej zrozumieć ich treść.",
+            "answer": true
+          }
+        ],
+        "explanation": "Narrator mówi wprost, że *w pierwszej chwili* Skawiński zapomniał o swoim datku dla polskiego Towarzystwa w Nowym Jorku i *nie mógł pochwytać tych myśli* – był tak zaskoczony, że wziął przesyłkę niemal za cud. Drugie stwierdzenie jest prawdziwe: starzec *czytał głośno, by się samemu lepiej rozumieć*.",
+        "difficulty": 2,
+        "tags": [
+          "informacje-wprost",
+          "latarnik"
+        ],
+        "lektury": [
+          "latarnik"
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "passageId": "egzamin-probny-1-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-1-z02",
+        "type": "single_choice",
+        "subtopic": "czytanie-tekst-literacki",
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nOpis przyrody poprzedzający czytanie książki (od słów *Zdało mu się teraz…* do *…cicho i poważnie*) służy przede wszystkim",
+        "options": [
+          {
+            "id": "A",
+            "text": "zapowiedzi burzy, która za chwilę zaskoczy bohatera."
+          },
+          {
+            "id": "B",
+            "text": "ukazaniu egzotyki Panamy, którą bohater ogląda po raz pierwszy."
+          },
+          {
+            "id": "C",
+            "text": "przedstawieniu codziennych obowiązków latarnika."
+          },
+          {
+            "id": "D",
+            "text": "podkreśleniu wyjątkowego, niemal podniosłego charakteru chwili."
+          }
+        ],
+        "answer": "D",
+        "explanation": "Narrator kilkakrotnie nazywa nastrój: *coś uroczystego*, *chwila wielkiego spokoju i ciszy*, *było jakoś uroczyście, a cicho i poważnie*. Spokojny ocean i bezchmurne niebo tworzą tło dla najważniejszego wydarzenia – spotkania z polskim słowem. Nie ma tu zapowiedzi burzy (A), a Skawiński mieszka w Aspinwall od dawna, więc krajobraz nie jest dla niego nowością (B).",
+        "difficulty": 2,
+        "tags": [
+          "funkcja-opisu",
+          "nastroj"
+        ],
+        "lektury": [
+          "latarnik"
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "passageId": "egzamin-probny-1-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-1-z03",
+        "type": "open_answer",
+        "subtopic": "lektura-pan-tadeusz",
+        "prompt": "Wersy, które czyta Skawiński, pochodzą z jednej z lektur obowiązkowych. Podaj tytuł tego utworu i nazwisko jego autora oraz nazwę jego początkowej części, w której poeta zwraca się do ojczyzny.",
+        "modelAnswer": "Są to wersy z *Pana Tadeusza* Adama Mickiewicza. Pochodzą z inwokacji, która otwiera księgę I poematu.",
+        "rubric": [
+          {
+            "text": "Podałam tytuł (*Pan Tadeusz*), autora (Adam Mickiewicz) i nazwałam fragment inwokacją.",
+            "points": 1
+          }
+        ],
+        "explanation": "Inwokacja to uroczysty zwrot do adresata (tu: do Litwy-ojczyzny i do Matki Boskiej) na początku eposu. Sienkiewicz nie podaje w noweli tytułu książki, ale cytuje jej początek – to sygnał rozpoznawczy dla polskiego czytelnika. Sama nazwa *apostrofa* nie wystarczy: polecenie pyta o nazwę początkowej części utworu.",
+        "difficulty": 1,
+        "tags": [
+          "rozpoznanie-lektury",
+          "inwokacja"
+        ],
+        "lektury": [
+          "pan-tadeusz",
+          "latarnik"
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "passageId": "egzamin-probny-1-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-1-z04",
+        "type": "single_choice",
+        "subtopic": "czytanie-srodki-stylistyczne",
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWyrażenie *Wezbrana fala przerwała tamę woli* to",
+        "options": [
+          {
+            "id": "A",
+            "text": "przenośnia, która ukazuje, że bohater nie potrafił już powstrzymać wzruszenia."
+          },
+          {
+            "id": "B",
+            "text": "porównanie, które zestawia uczucia bohatera z falami oceanu."
+          },
+          {
+            "id": "C",
+            "text": "opis sztormu, który nagle przerwał lekturę bohatera."
+          },
+          {
+            "id": "D",
+            "text": "epitet, który podkreśla siłę charakteru latarnika."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Fala i tama nie są tu dosłowne: uczucia narastają w bohaterze jak woda przed tamą, aż wola przestaje je powstrzymywać – to przenośnia (metafora). Odpowiedź B kusi, ale porównanie wymaga wyrazu porównującego (*jak*, *niby*, *jakby*), którego tu nie ma. Ocean jest w tej scenie *ukołysany*, więc nie chodzi o sztorm.",
+        "difficulty": 2,
+        "tags": [
+          "przenosnia",
+          "porownanie"
+        ],
+        "lektury": [
+          "latarnik"
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "passageId": "egzamin-probny-1-tekst-1",
+      "points": 2,
+      "exercise": {
+        "id": "egzamin-probny-1-z05",
+        "type": "open_answer",
+        "subtopic": "czytanie-interpretacja",
+        "prompt": "Czy płacz Skawińskiego był wyrazem cierpienia? Zajmij stanowisko i uzasadnij je, odwołując się do przytoczonego fragmentu. Wyjaśnij także, za co bohater „przepraszał” ojczyznę.",
+        "modelAnswer": "Nie, płacz Skawińskiego nie był wyrazem cierpienia. Narrator wyraźnie mówi, że w jego łkaniu „nie było bólu”, tylko nagle rozbudzona, ogromna miłość do ojczyzny, której mowa sama do niego przypłynęła przez ocean.\n\nBohater przepraszał ojczyznę za to, że tak długo żył z dala od niej, zestarzał się, przywiązał do samotnej skały i zaczął o niej zapominać – nawet tęsknota zaczęła się w nim zacierać.",
+        "rubric": [
+          {
+            "text": "Zajęłam stanowisko (to nie był płacz z cierpienia, lecz ze wzruszenia i miłości) i uzasadniłam je odwołaniem do tekstu.",
+            "points": 1
+          },
+          {
+            "text": "Wyjaśniłam, że bohater przepraszał ojczyznę za to, że zżył się z obczyzną i zaczął o niej zapominać (zacierała się w nim tęsknota).",
+            "points": 1
+          }
+        ],
+        "altAnswers": [
+          "Można uznać, że w płaczu Skawińskiego był żal, ale nie ból: żal do samego siebie, że pozwolił, by tęsknota się w nim zatarła. Taka odpowiedź też jest poprawna, jeśli zawiera uzasadnienie z tekstu."
+        ],
+        "explanation": "W zadaniach typu „zajmij stanowisko” liczy się jasna odpowiedź „tak” albo „nie” oraz uzasadnienie oparte na tekście. Tu klucz leży w zdaniu *We łkaniu, jakie nim wstrząsało, nie było bólu, ale tylko nagle rozbudzona niezmierna miłość*. Druga część wymaga dokładnego przeczytania końca fragmentu – nie wystarczy napisać, że bohater „tęsknił”.",
+        "difficulty": 2,
+        "tags": [
+          "stanowisko-i-uzasadnienie",
+          "tesknota"
+        ],
+        "lektury": [
+          "latarnik"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 10.2"
+      }
+    },
+    {
+      "number": "6",
+      "passageId": "egzamin-probny-1-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-1-z06",
+        "type": "true_false",
+        "subtopic": "jezyk-slowotworstwo",
+        "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+        "statements": [
+          {
+            "text": "Wyraz *latarnik* jest utworzony od rzeczownika *latarnia*, a jego formant tworzy nazwę osoby, która się czymś zajmuje.",
+            "answer": true
+          },
+          {
+            "text": "Wyraz *samotny* jest wyrazem pochodnym utworzonym od wyrazu *samotność*.",
+            "answer": false
+          }
+        ],
+        "explanation": "*Latarnik* to ten, kto obsługuje latarnię – formant *-ik* (*latarn-ik*) tworzy tu nazwę wykonawcy zawodu. Kierunek derywacji w drugim stwierdzeniu jest odwrócony: to *samotność* powstała od przymiotnika *samotny* (formant *-ość* tworzy nazwę cechy), a nie odwrotnie. Wyraz podstawowy jest zawsze prostszy znaczeniowo – cechę nazywamy od przymiotnika.",
+        "difficulty": 2,
+        "tags": [
+          "wyraz-podstawowy",
+          "formant"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 6"
+      }
+    },
+    {
+      "number": "7",
+      "passageId": "egzamin-probny-1-tekst-1",
+      "points": 2,
+      "scoring": "proportional",
+      "exercise": {
+        "id": "egzamin-probny-1-z07",
+        "type": "sentence_analysis",
+        "subtopic": "jezyk-czesci-zdania",
+        "prompt": "Określ, jaką funkcję składniową pełni każdy wyraz w zdaniu utworzonym na podstawie *Latarnika*.",
+        "labels": [
+          "podmiot",
+          "orzeczenie",
+          "przydawka",
+          "dopełnienie",
+          "okolicznik"
+        ],
+        "segments": [
+          {
+            "text": "Polskie",
+            "label": "przydawka"
+          },
+          {
+            "text": "książki",
+            "label": "dopełnienie"
+          },
+          {
+            "text": "przysłało",
+            "label": "orzeczenie"
+          },
+          {
+            "text": "mu",
+            "label": "dopełnienie"
+          },
+          {
+            "text": "nowojorskie",
+            "label": "przydawka"
+          },
+          {
+            "text": "Towarzystwo.",
+            "label": "podmiot"
+          }
+        ],
+        "explanation": "Pułapką jest szyk: zdanie zaczyna się od *książki*, ale podmiotem jest *Towarzystwo* (*co przysłało?*) – wskazuje na to forma orzeczenia *przysłało* (rodzaj nijaki, liczba pojedyncza). *Książki* to dopełnienie w bierniku (*przysłało co?*), *mu* – dopełnienie w celowniku (*komu?*). *Polskie* i *nowojorskie* określają rzeczowniki, są więc przydawkami.",
+        "difficulty": 3,
+        "tags": [
+          "czesci-zdania",
+          "podmiot-po-orzeczeniu"
+        ],
+        "lektury": [
+          "latarnik"
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "passageId": "egzamin-probny-1-tekst-1",
+      "points": 2,
+      "scoring": "proportional",
+      "exercise": {
+        "id": "egzamin-probny-1-z08",
+        "type": "fill_blank",
+        "subtopic": "jezyk-imieslowy",
+        "prompt": "Przekształć zdania tak, aby zachować ich sens. W każdą lukę wpisz jeden wyraz – imiesłów utworzony od podkreślonego czasownika.",
+        "text": "Gdy Skawiński __otworzył__ paczkę, ujrzał polskie książki. → {{1}} paczkę, Skawiński ujrzał polskie książki.\n\nNagle rozległ się drżący głos starca, który __czytał__ wiersze. → Nagle rozległ się drżący głos starca {{2}} wiersze.",
+        "blanks": [
+          {
+            "id": "1",
+            "accepted": [
+              "Otworzywszy"
+            ],
+            "placeholder": "imiesłów"
+          },
+          {
+            "id": "2",
+            "accepted": [
+              "czytającego"
+            ],
+            "placeholder": "imiesłów"
+          }
+        ],
+        "explanation": "Otwarcie paczki nastąpiło wcześniej niż ujrzenie książek, dlatego potrzebny jest imiesłów przysłówkowy uprzedni: *otworzywszy*. Forma *otwierając* oznaczałaby czynność równoczesną. W drugim zdaniu zdanie przydawkowe *który czytał* zastępujemy imiesłowem przymiotnikowym czynnym, uzgodnionym z rzeczownikiem *starca* (dopełniacz): *czytającego*, a nie *czytający*.",
+        "difficulty": 2,
+        "tags": [
+          "imieslow-uprzedni",
+          "imieslow-przymiotnikowy-czynny",
+          "przeksztalcanie-zdan"
+        ],
+        "lektury": [
+          "latarnik"
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-1-z09",
+        "type": "insert_punctuation",
+        "subtopic": "jezyk-interpunkcja",
+        "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+        "text": "Skawiński przez wiele lat tułał się po świecie{,} zanim dostał posadę latarnika w Aspinwall. Wierzył{,} że na samotnej skale znajdzie wreszcie spokój. Nie przypuszczał jednak{,} jak wielkie wzruszenie wywoła w nim paczka z Nowego Jorku.",
+        "explanation": "Przecinek oddziela zdanie podrzędne od nadrzędnego: przed *zanim*, przed *że* i przed *jak* (wprowadza zdanie podrzędne dopełnieniowe: *nie przypuszczał czego?*). Pułapka w trzecim zdaniu: przecinek stoi przed *jak*, a nie przed *jednak* – *jednak* jest tu częścią zdania nadrzędnego i nie wymaga wydzielenia.",
+        "difficulty": 2,
+        "tags": [
+          "przecinek",
+          "zdanie-podrzedne"
+        ],
+        "lektury": [
+          "latarnik"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+      }
+    },
+    {
+      "number": "10",
+      "points": 2,
+      "exercise": {
+        "id": "egzamin-probny-1-z10",
+        "type": "open_answer",
+        "subtopic": "lektura-maly-ksiaze",
+        "stimulus": {
+          "kind": "opis_obrazu",
+          "title": "Ilustracja do lektury – opis",
+          "text": "Ilustracja przedstawia maleńką, kulistą planetę, na której mieszczą się tylko jedna uliczna latarnia i stojący obok niej mężczyzna. Mężczyzna ma na głowie czapkę; w jednej ręce trzyma długi drążek, którym sięga do lampy, a drugą ociera chusteczką pot z czoła. Nad lewą połową planety niebo jest granatowe i usiane gwiazdami, nad prawą – jasne, z tarczą wschodzącego słońca. Na skraju planety stoi jasnowłosy chłopiec w długim płaszczu, z szalikiem powiewającym na wietrze, i z uwagą przygląda się mężczyźnie."
+        },
+        "prompt": "Opis przedstawia ilustrację do jednej z lektur obowiązkowych. Podaj tytuł tej lektury. Następnie wyjaśnij, dlaczego chłopiec uznał mężczyznę z ilustracji za jedynego spośród dorosłych spotkanych na planetach, z którym mógłby się zaprzyjaźnić.",
+        "modelAnswer": "To ilustracja do *Małego Księcia* Antoine’a de Saint-Exupéry’ego.\n\nMały Książę uznał Latarnika za jedynego, który nie jest śmieszny, ponieważ Latarnik zajmuje się czymś innym niż samym sobą. Wiernie wykonuje swój obowiązek – zapala i gasi latarnię, choć jego planeta obraca się już raz na minutę – podczas gdy Król, Próżny, Pijak i Bankier myśleli tylko o sobie.",
+        "rubric": [
+          {
+            "text": "Podałam tytuł: *Mały Książę*.",
+            "points": 1
+          },
+          {
+            "text": "Wyjaśniłam, że Latarnik – w przeciwieństwie do innych dorosłych – zajmował się czymś innym niż sobą (wiernie wypełniał obowiązek, służył innym).",
+            "points": 1
+          }
+        ],
+        "explanation": "To zadanie sprawdza przekład intersemiotyczny: trzeba rozpoznać scenę z planety Latarnika (zmierzch i świt jednocześnie, latarnia, zmęczony mężczyzna). Za samo stwierdzenie „bo był miły” albo „bo był pracowity” punkt się nie należy – kluczowa jest myśl Małego Księcia, że Latarnik jako jedyny troszczy się o coś poza sobą.",
+        "difficulty": 2,
+        "tags": [
+          "tekst-kultury",
+          "przeklad-intersemiotyczny"
+        ],
+        "lektury": [
+          "maly-ksiaze"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 9"
+      }
+    },
+    {
+      "number": "11",
+      "points": 2,
+      "exercise": {
+        "id": "egzamin-probny-1-z11",
+        "type": "open_answer",
+        "subtopic": "lektura-kamienie-na-szaniec",
+        "prompt": "Skawiński kocha ojczyznę, choć od czterdziestu lat żyje daleko od niej. Bohaterowie *Kamieni na szaniec* Aleksandra Kamińskiego okazują miłość do ojczyzny w inny sposób. Wyjaśnij, na czym polega ta różnica. Podaj przykład jednej akcji małego sabotażu, w której wziął udział wybrany bohater *Kamieni na szaniec* (imię lub pseudonim bohatera i opis akcji).",
+        "modelAnswer": "Miłość Skawińskiego do ojczyzny jest uczuciem przeżywanym w samotności: to wzruszenie, wspomnienia i tęsknota, które budzi w nim polska książka. Bohaterowie *Kamieni na szaniec* wyrażają patriotyzm czynem – w okupowanej Warszawie podejmują konspiracyjną walkę z Niemcami, ryzykując życie.\n\nNa przykład Alek w ramach małego sabotażu zdjął niemiecką tablicę z pomnika Mikołaja Kopernika.",
+        "rubric": [
+          {
+            "text": "Wyjaśniłam różnicę: u Skawińskiego miłość do ojczyzny to uczucie, tęsknota i wspomnienia na obczyźnie, a u bohaterów *Kamieni na szaniec* – czynna walka w okupowanym kraju.",
+            "points": 1
+          },
+          {
+            "text": "Podałam imię lub pseudonim bohatera i zgodny z lekturą przykład akcji małego sabotażu.",
+            "points": 1
+          }
+        ],
+        "altAnswers": [
+          "Inne poprawne przykłady małego sabotażu: malowanie na murach kotwicy – znaku Polski Walczącej – i haseł patriotycznych, wybijanie szyb w witrynach zakładów fotograficznych, które wystawiały zdjęcia Niemców, gazowanie kin wyświetlających niemieckie filmy (bohaterem może być Rudy, Zośka lub Alek)."
+        ],
+        "explanation": "Zadanie wymaga porównania postaw, a nie streszczenia obu utworów. Mały sabotaż to akcje Wawra: działania symboliczne i propagandowe, które podtrzymywały ducha mieszkańców okupowanej Warszawy. Uwaga na błąd rzeczowy: akcja pod Arsenałem (odbicie Rudego) to już działanie dywersyjne, a nie mały sabotaż.",
+        "difficulty": 2,
+        "tags": [
+          "patriotyzm",
+          "maly-sabotaz",
+          "porownanie-postaw"
+        ],
+        "lektury": [
+          "kamienie-na-szaniec"
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "passageId": "egzamin-probny-1-tekst-2",
+      "points": 2,
+      "scoring": "proportional",
+      "exercise": {
+        "id": "egzamin-probny-1-z12",
+        "type": "matching",
+        "subtopic": "czytanie-tekst-nieliteracki",
+        "prompt": "Z podanych pytań wybierz te, na które odpowiedzi zawarto we wskazanych akapitach tekstu *Światło nad falami*. Każdemu akapitowi przyporządkuj jedno pytanie. Dwa pytania zostały podane dodatkowo i nie pasują do żadnego akapitu.",
+        "leftTitle": "Akapit",
+        "rightTitle": "Pytanie",
+        "left": [
+          {
+            "id": "1",
+            "text": "Akapit 2."
+          },
+          {
+            "id": "2",
+            "text": "Akapit 3."
+          },
+          {
+            "id": "3",
+            "text": "Akapit 5."
+          }
+        ],
+        "right": [
+          {
+            "id": "A",
+            "text": "Dlaczego latarnie nie są już głównym sposobem ustalania pozycji statku?"
+          },
+          {
+            "id": "B",
+            "text": "Skąd pochodzi słowo oznaczające latarnię w niektórych językach?"
+          },
+          {
+            "id": "C",
+            "text": "Jak żeglarz może rozpoznać, na którą latarnię patrzy?"
+          },
+          {
+            "id": "D",
+            "text": "Jakie obowiązki miał dawniej latarnik?"
+          },
+          {
+            "id": "E",
+            "text": "Jak udało się zwiększyć zasięg światła latarni?"
+          }
+        ],
+        "answer": {
+          "1": "E",
+          "2": "C",
+          "3": "A"
+        },
+        "explanation": "Akapit 2. opisuje soczewkę Fresnela, która skupia światło i zwiększa jego zasięg (E). Akapit 3. wyjaśnia, czym jest charakterystyka światła, pozwalająca rozpoznać latarnię (C). Akapit 5. mówi o nawigacji satelitarnej i automatyzacji (A). Pytania B i D dotyczą akapitów 1. i 4., o które polecenie nie pyta.",
+        "difficulty": 2,
+        "tags": [
+          "pytania-do-akapitow"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 11"
+      }
+    },
+    {
+      "number": "13",
+      "passageId": "egzamin-probny-1-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-1-z13",
+        "type": "single_choice",
+        "subtopic": "czytanie-tekst-nieliteracki",
+        "prompt": "Które stwierdzenie jest **niezgodne** z tekstem *Światło nad falami*? Wybierz właściwą odpowiedź spośród podanych.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Latarnię na wyspie Faros zaliczono do siedmiu cudów świata."
+          },
+          {
+            "id": "B",
+            "text": "Soczewka Fresnela kieruje rozproszone światło w jedną silną wiązkę."
+          },
+          {
+            "id": "C",
+            "text": "Wszystkie latarnie świecą w tym samym rytmie, a różnią się jedynie kolorem światła."
+          },
+          {
+            "id": "D",
+            "text": "Współczesne latarnie mogą działać bez stałej obecności człowieka."
+          }
+        ],
+        "answer": "C",
+        "explanation": "Z akapitu 3. wynika coś przeciwnego: każda latarnia ma własny, niepowtarzalny rytm błysków i przerw, a kolor światła jest tylko dodatkowym (i nie zawsze występującym) wyróżnikiem. Pozostałe informacje znajdują się w akapitach 1., 2. i 5.",
+        "difficulty": 1,
+        "tags": [
+          "informacje-wprost",
+          "informacja-niezgodna"
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "passageId": "egzamin-probny-1-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-1-z14",
+        "type": "single_choice",
+        "subtopic": "czytanie-tekst-nieliteracki",
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPorównanie światła latarni do podpisu (akapit 3.) ma podkreślić, że",
+        "options": [
+          {
+            "id": "A",
+            "text": "latarnie projektowali znani architekci, którzy podpisywali swoje dzieła."
+          },
+          {
+            "id": "B",
+            "text": "światło każdej latarni pozwala jednoznacznie ją rozpoznać."
+          },
+          {
+            "id": "C",
+            "text": "latarnik musiał codziennie podpisywać dziennik służby."
+          },
+          {
+            "id": "D",
+            "text": "latarnie są dziś przede wszystkim atrakcją turystyczną."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Podpis jest znakiem niepowtarzalnym, po którym rozpoznajemy osobę. Podobnie niepowtarzalny rytm błysków pozwala nawigatorowi ustalić, którą latarnię widzi, a więc gdzie znajduje się statek. Odpowiedź C wykorzystuje słowo *dziennik* z akapitu 4., ale nie ma związku z porównaniem.",
+        "difficulty": 1,
+        "tags": [
+          "funkcja-porownania"
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "passageId": "egzamin-probny-1-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-1-z15",
+        "type": "open_answer",
+        "subtopic": "czytanie-relacje-miedzy-akapitami",
+        "prompt": "Wyjaśnij, jaki związek zachodzi między treścią akapitów 4. i 5.",
+        "modelAnswer": "Akapity są sobie przeciwstawione: akapit 4. pokazuje, jak dawniej działanie latarni zależało od pracy i czujności latarnika, a akapit 5. opisuje, jak elektryfikacja, automatyzacja i nawigacja satelitarna sprawiły, że ta praca stała się prawie niepotrzebna.",
+        "rubric": [
+          {
+            "text": "Nazwałam związek (przeciwstawienie: dawniej – dziś, praca człowieka – automatyzacja) zamiast tylko streścić oba akapity.",
+            "points": 1
+          }
+        ],
+        "explanation": "W tego typu zadaniu trzeba nazwać relację między akapitami: przeciwstawienie, rozwinięcie, przykład, przyczyna – skutek. Akceptowalne jest też ujęcie przyczynowo-skutkowe: postęp techniczny (akapit 5.) jest powodem zniknięcia zawodu opisanego w akapicie 4. Samo streszczenie obu akapitów nie wystarcza.",
+        "difficulty": 2,
+        "tags": [
+          "zwiazek-akapitow"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 14"
+      }
+    },
+    {
+      "number": "16",
+      "passageId": "egzamin-probny-1-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-1-z16",
+        "type": "true_false",
+        "subtopic": "czytanie-tekst-nieliteracki",
+        "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+        "statements": [
+          {
+            "text": "Zdanie *Wystarczyła jedna noc zaniedbania, by doszło do katastrofy* (akapit 4.) można odnieść do zakończenia *Latarnika*.",
+            "answer": true
+          },
+          {
+            "text": "Autor tekstu uważa, że po wprowadzeniu nawigacji satelitarnej latarnie utraciły wszelkie znaczenie.",
+            "answer": false
+          }
+        ],
+        "explanation": "Na końcu noweli Skawiński, pochłonięty lekturą, nie zapalił latarni i łódź z San Geromo rozbiła się na mieliźnie – za to bohater stracił posadę. Drugie stwierdzenie jest fałszywe: akapit 6. zaczyna się od słów *Mimo to latarnie wcale nie straciły znaczenia*, a autor podkreśla ich znaczenie symboliczne i rolę zabezpieczenia na wypadek awarii.",
+        "difficulty": 2,
+        "tags": [
+          "opinia-autora",
+          "konteksty"
+        ],
+        "lektury": [
+          "latarnik"
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "points": 3,
+      "exercise": {
+        "id": "egzamin-probny-1-z17",
+        "type": "open_answer",
+        "subtopic": "forma-uzytkowa",
+        "prompt": "Samorząd Uczniowski Twojej szkoły organizuje zbiórkę książek w języku polskim dla biblioteki szkoły polskiej działającej za granicą. Zredaguj ogłoszenie o tej zbiórce. Zachęć do udziału w niej, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do znaczenia książek w języku ojczystym dla osób mieszkających poza Polską.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+        "modelAnswer": "**OGŁOSZENIE**\n\nDrodzy Uczniowie i Nauczyciele!\n\nOd 3 do 14 marca w szkolnej bibliotece prowadzimy zbiórkę książek w języku polskim dla biblioteki szkoły polskiej w Dublinie. Książki można przynosić codziennie w godz. 8.00–15.00.\n\nWarto się przyłączyć, ponieważ dla dzieci wychowujących się za granicą polska książka jest często jedynym codziennym kontaktem z językiem ojczystym – pomaga im nie zapomnieć mowy, którą posługują się dziadkowie. Poza tym to prosty sposób, by książki, które już przeczytaliście, nie kurzyły się na półce, tylko komuś posłużyły.\n\nSamorząd Uczniowski",
+        "rubric": [
+          {
+            "text": "Moje ogłoszenie zawiera wszystkie pięć elementów: kto ogłasza, do kogo się zwraca, co ogłasza, kiedy i gdzie odbywa się zbiórka.",
+            "points": 1
+          },
+          {
+            "text": "Użyłam dwóch różnych argumentów zachęcających do udziału, a co najmniej jeden z nich dotyczy znaczenia książek w języku ojczystym dla osób mieszkających za granicą.",
+            "points": 1
+          },
+          {
+            "text": "W całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne.",
+            "points": 1
+          }
+        ],
+        "explanation": "Zgodnie z zasadami CKE 2 punkty przyznaje się za treść i formę (pięć elementów oraz dwa argumenty, w tym jeden związany z tematyką), a 1 punkt – za poprawność. Najczęstsze straty: brak nadawcy (podpisu) lub adresata, argument niezwiązany z tematem zbiórki, więcej niż dwa błędy, np. brak przecinka przed *ponieważ*, *który*, *by*.",
+        "difficulty": 2,
+        "tags": [
+          "ogloszenie",
+          "argumentowanie"
+        ],
+        "minWords": 40,
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 17"
+      }
+    }
+  ],
+  "essayTopics": [
+    {
+      "id": "egzamin-probny-1-temat-1",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której udowodnisz, że pamięć o tym, co dla nas najważniejsze, pomaga przetrwać trudne chwile. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę: jest teza, argumenty z przykładami i zakończenie z wnioskiem.",
+        "Udowadniam, że pamięć o tym, co najważniejsze, pomaga przetrwać trudne chwile – cała praca dotyczy tego problemu.",
+        "Odwołałam się do wybranej lektury obowiązkowej.",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": true,
+      "motifs": [
+        "tesknota-za-ojczyzna",
+        "nadzieja-i-wytrwalosc",
+        "samotnosc"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "pan-tadeusz",
+          "why": "Mickiewicz pisał poemat na emigracji; inwokacja pokazuje, że wspomnienie ojczyzny podtrzymuje tułacza na duchu."
+        },
+        {
+          "lektura": "latarnik",
+          "why": "Polska książka przywraca samotnemu Skawińskiemu poczucie sensu – na nową tułaczkę zabiera ją ze sobą jak skarb."
+        },
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Myśl o róży pozwala Małemu Księciu przetrwać samotność na Ziemi – gwiazdy są dla niego piękne, bo na jednej z nich rośnie jego kwiat – a pilotowi otuchy dodaje wspomnienie przyjaciela."
+        },
+        {
+          "lektura": "hobbit",
+          "why": "W najtrudniejszych chwilach wyprawy Bilbo wspomina swoją wygodną norkę pod Pagórkiem – i mimo to idzie dalej."
+        }
+      ],
+      "planHints": [
+        "Teza jest podana w temacie – zapisz ją własnymi słowami we wstępie i nie zmieniaj w toku wywodu.",
+        "Argument 1: wspomnienie bliskich miejsc i ludzi daje poczucie tożsamości, gdy wszystko wokół jest obce (przykład: Skawiński lub inwokacja *Pana Tadeusza*).",
+        "Argument 2: pamięć o tym, co kochamy, nadaje sens trudom i pozwala nie rezygnować z celu (przykład: Mały Książę i róża).",
+        "Po każdym przykładzie dopisz wniosek cząstkowy łączący przykład z tezą.",
+        "W zakończeniu potwierdź tezę; możesz dodać refleksję, że pamięć może też ranić, jeśli zamyka nas w przeszłości."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "egzamin-probny-1-temat-2",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o spotkaniu z bohaterem wybranej lektury obowiązkowej, któremu podarowałeś/podarowałaś książkę. Prezent okazał się dla bohatera bardzo ważny – pomógł mu w trudnej chwili znanej z lektury albo skłonił go do refleksji nad sobą. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie: narracja jest konsekwentna, a wydarzenia ułożone w logicznym porządku.",
+        "Opisałam spotkanie z bohaterem lektury obowiązkowej, któremu podarowałam książkę.",
+        "Pokazałam, dlaczego książka była dla bohatera ważna (pomogła mu w trudnej chwili albo skłoniła go do refleksji).",
+        "Moja historia nie przeczy treści lektury: nie zmieniłam losów bohaterów ani zakończenia książki.",
+        "Wykorzystałam wiedzę o lekturze twórczo i bez błędów rzeczowych."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": false,
+      "motifs": [
+        "sila-wyobrazni-i-ksiazek",
+        "przemiana-bohatera"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "opowiesc-wigilijna",
+          "why": "Książka podarowana Scrooge’owi może przypomnieć mu dzieciństwo, gdy samotny w szkole czytał przygody bohaterów baśni – to dobry punkt wyjścia do przemiany."
+        },
+        {
+          "lektura": "akademia-pana-kleksa",
+          "why": "W świecie pełnym czarów i baśniowych postaci zwykła książka może stać się kluczem do zagadki lub do wyjścia z kłopotów."
+        },
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Książkę możesz podarować Małemu Księciu w czasie jego podróży między planetami – może mu pomóc zrozumieć, co znaczy „oswoić” i dlaczego jego róża jest jedyna na świecie. Nowa przygoda mieści się w fabule i nie zmienia jej przebiegu."
+        },
+        {
+          "lektura": "chlopcy-z-placu-broni",
+          "why": "Prezent dla Nemeczka lub Boki może zostać twórczo wpleciony w przygotowania do bitwy o plac."
+        }
+      ],
+      "planHints": [
+        "Zaplanuj co najmniej sześć elementów twórczych: np. opis miejsca, dialog z bohaterem, zwrot akcji, punkt kulminacyjny, retrospekcję, puentę.",
+        "Wybierz bohatera, o którym dużo wiesz, i pokaż jego cechy w działaniu i w sposobie mówienia – nie streszczaj lektury.",
+        "Zastanów się, jaka książka i dlaczego mogła być dla niego ważna; to ona może uruchomić zwrot akcji w Twojej historii – ale nie zmieniaj losów bohaterów ani zakończenia lektury (zob. poradnik „Twórcze, a nie odtwórcze wykorzystanie lektury”).",
+        "Uważaj, by fakty z lektury (imiona, miejsca, wydarzenia) były zgodne z tekstem.",
+        "Zakończ puentą, która zbiera sens spotkania."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,3702 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "lektury-klasy-4-6",
+  "title": "Lektury z klas IV–VI i konteksty",
+  "description": "Chłopcy z Placu Broni, Hobbit, Narnia, Akademia pana Kleksa i Kajko i Kokosz – bohaterowie, problematyka, gatunki i argumenty do wypracowań, a także mity, Biblia i bajki jako konteksty.",
+  "area": "lektury",
+  "order": 12,
+  "subtopics": [
+    {
+      "id": "chlopcy-z-placu-broni",
+      "title": "Chłopcy z Placu Broni"
+    },
+    {
+      "id": "hobbit",
+      "title": "Hobbit, czyli tam i z powrotem"
+    },
+    {
+      "id": "opowiesci-z-narnii",
+      "title": "Opowieści z Narnii. Lew, czarownica i stara szafa"
+    },
+    {
+      "id": "akademia-pana-kleksa",
+      "title": "Akademia pana Kleksa"
+    },
+    {
+      "id": "kajko-i-kokosz",
+      "title": "Kajko i Kokosz. Szkoła latania"
+    },
+    {
+      "id": "mity-greckie",
+      "title": "Mity greckie"
+    },
+    {
+      "id": "biblia",
+      "title": "Biblia"
+    },
+    {
+      "id": "gatunki-i-konteksty",
+      "title": "Gatunki i konteksty"
+    },
+    {
+      "id": "rozpoznawanie-fragmentow",
+      "title": "Rozpoznawanie lektur po fragmencie i opisie"
+    },
+    {
+      "id": "argumentacja-z-lektury",
+      "title": "Argumentacja z lektury"
+    },
+    {
+      "id": "bajki-i-inne-konteksty",
+      "title": "Bajki Krasickiego i inne konteksty"
+    }
+  ],
+  "theory": [
+    {
+      "id": "lektury-klasy-4-6-t01",
+      "subtopic": "chlopcy-z-placu-broni",
+      "title": "Chłopcy z Placu Broni – najważniejsze o utworze",
+      "body": "## Geneza i gatunek\n\nPowieść węgierskiego pisarza Ferenca Molnára (wydanie książkowe 1907). Akcja toczy się wiosną 1889 roku w Budapeszcie. To **powieść obyczajowa dla młodzieży** z elementami przygodowymi: realistyczny świat, narrator trzecioosobowy, bohaterowie w wieku czytelnika.\n\n## Sens tytułu\n\nPlac Broni to pusta parcela między kamienicami i tartakiem. Dla dorosłych – kawałek miejskiego gruntu, dla chłopców – ojczyzna, twierdza i pole chwały. Tytuł wskazuje, że najważniejsza jest **wspólnota** ludzi związanych z tym miejscem.\n\n## Najważniejsze wątki\n\n- spór z Czerwonymi Koszulami Feriego Acza o plac;\n- zdrada Gereba i jego powrót;\n- historia Ernesta Nemeczka – jedynego szeregowca, który okazuje się największym bohaterem;\n- gorzki finał: Nemeczek umiera, a na placu ma stanąć kamienica.\n\n## Do wypracowania\n\nNajczęściej: **poświęcenie, przyjaźń i lojalność, honor, wierność zasadom, odwaga małego człowieka, przebaczenie**. Nemeczek to idealny przykład tezy, że wartość człowieka nie zależy od jego pozycji w grupie.",
+      "pitfalls": [
+        "Nemeczek nie ginie w bitwie – umiera kilka dni później na skutek choroby, której nabawił się po kąpielach w lodowatej wodzie.",
+        "Feri Acz to wódz **Czerwonych Koszul**, nie członek grupy Boki. Wodzem Chłopców z Placu Broni jest Janosz Boka."
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-t02",
+      "subtopic": "hobbit",
+      "title": "Hobbit – najważniejsze o utworze",
+      "body": "## Geneza i gatunek\n\nPowieść J.R.R. Tolkiena, profesora z Oksfordu i znawcy dawnych języków, wydana w 1937 roku. To **powieść fantasy** (z elementami baśni i powieści przygodowej): wymyślony świat z własną historią, geografią i rasami, walka dobra ze złem, wędrówka bohatera.\n\n## Sens tytułu\n\nPodtytuł *czyli tam i z powrotem* zapowiada **kompozycję wędrówki**: Bilbo wyrusza z domu, przeżywa przygody i wraca. Wraca jednak inny – dojrzalszy i odważniejszy. Podróż zewnętrzna jest zarazem podróżą wewnętrzną.\n\n## Najważniejsze wątki\n\n- wyprawa trzynastu krasnoludów pod wodzą Thorina Dębowej Tarczy do Samotnej Góry, by odzyskać skarb zagarnięty przez smoka Smauga;\n- przemiana Bilba Bagginsa – od domatora do samodzielnego, sprytnego i odpowiedzialnego bohatera;\n- chciwość: Smaug strzegący złota, Thorin opanowany żądzą skarbu;\n- Bitwa Pięciu Armii i pojednanie umierającego Thorina z Bilbem.\n\n## Do wypracowania\n\n**Przemiana bohatera, odwaga (także odwaga bez siły fizycznej), chciwość, przyjaźń, podróż jako droga do dojrzałości.**",
+      "pitfalls": [
+        "Smauga nie zabija Bilbo ani Thorin, lecz łucznik Bard z Miasta na Jeziorze.",
+        "Pierścień w *Hobbicie* to przede wszystkim przedmiot, który czyni Bilba niewidzialnym – nie pisz o nim jak o Jedynym Pierścieniu z *Władcy Pierścieni*."
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-t03",
+      "subtopic": "opowiesci-z-narnii",
+      "title": "Lew, czarownica i stara szafa – najważniejsze o utworze",
+      "body": "## Geneza i gatunek\n\nPowieść C.S. Lewisa z 1950 roku, pierwsza wydana część cyklu *Opowieści z Narnii*. Polski przekład: Andrzej Polkowski. Gatunek: **powieść fantasy** z cechami baśni (walka dobra ze złem, magiczne istoty, przemiany, szczęśliwe zakończenie).\n\n## Świat przedstawiony\n\nCzworo rodzeństwa Pevensie – Piotr, Zuzanna, Edmund i Łucja – zostaje w czasie wojny wysłanych z Londynu na wieś, do domu starego Profesora. Przez szafę trafiają do Narnii, gdzie Biała Czarownica sprawiła, że **zawsze jest zima, a nigdy nie ma Bożego Narodzenia**.\n\n## Sens tytułu\n\nTytuł wymienia trzy kluczowe elementy: **lwa** Aslana (prawowitego władcę Narnii, symbol dobra), **czarownicę** (zło i fałszywą władzę) i **szafę** – zwyczajny przedmiot, który staje się przejściem do świata fantastycznego.\n\n## Najważniejsze wątki\n\n- zdrada Edmunda i jego przemiana;\n- ofiara Aslana, który oddaje życie za Edmunda, i jego powrót do życia;\n- odwaga i braterstwo rodzeństwa;\n- zwycięstwo dobra nad złem.\n\n## Do wypracowania\n\n**Wina, przebaczenie i przemiana; poświęcenie; dobro i zło; odwaga; rodzina.**",
+      "pitfalls": [
+        "Do Narnii pierwsza trafia Łucja, nie Edmund.",
+        "Aslan oddaje życie za Edmunda, nie za Piotra, i robi to dobrowolnie – nie zostaje pokonany w walce."
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-t04",
+      "subtopic": "akademia-pana-kleksa",
+      "title": "Akademia pana Kleksa – najważniejsze o utworze",
+      "body": "## Geneza i gatunek\n\nPowieść Jana Brzechwy wydana w 1946 roku. To **powieść fantastyczna (baśniowa)**: świat pełen czarów, przemian i niezwykłych podróży, ale osadzony w codziennym życiu szkoły.\n\n## Narracja\n\nNarratorem jest **Adaś Niezgódka**, dwunastoletni uczeń, który w pierwszej osobie opisuje swój pobyt w Akademii. Dzięki temu poznajemy zdarzenia z perspektywy dziecka – z jego zachwytem, lękami i niezrozumieniem.\n\n## Świat przedstawiony\n\nAkademia mieści się na końcu ulicy Czekoladowej, w parku otoczonym murem z furtkami prowadzącymi do innych bajek. Przyjmowani są tylko chłopcy o imionach zaczynających się na literę A. Pan Ambroży Kleks prowadzi niezwykłe lekcje (kleksografia, przędzenie liter, leczenie chorych sprzętów), a pomaga mu uczony szpak Mateusz.\n\n## Najważniejsze wątki\n\n- niezwykła edukacja rozwijająca **wyobraźnię**;\n- historia Mateusza – królewicza zamienionego w ptaka;\n- golibroda Filip i jego mechaniczna lalka Alojzy, która niszczy Akademię;\n- koniec Akademii: pan Kleks maleje i okazuje się guzikiem z czapki.\n\n## Do wypracowania\n\n**Siła wyobraźni, szkoła i nauka, dzieciństwo, przyjaźń, zło niszczące to, co piękne.**",
+      "pitfalls": [
+        "Adaś nie jest nowym uczniem na początku książki – jest w Akademii od kilku miesięcy.",
+        "Alojzy nie jest prawdziwym chłopcem, tylko lalką zbudowaną przez Filipa; jego brat Anatol jest zwykłym chłopcem."
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-t05",
+      "subtopic": "kajko-i-kokosz",
+      "title": "Kajko i Kokosz. Szkoła latania – najważniejsze o utworze",
+      "body": "## Geneza i gatunek\n\nKomiks Janusza Christy. *Szkoła latania* ukazywała się w odcinkach w czasopiśmie „Świat Młodych” (1975) i była pierwszą historią z serii wydaną jako osobny album. Gatunek: **komiks** – opowieść w kadrach, w której obraz i tekst (dymki, podpisy, wyrazy dźwiękonaśladowcze) tworzą jedną całość.\n\n## Świat przedstawiony\n\nŚwiat stylizowany na dawne czasy słowiańskie: gród Mirmiłowo, kasztelan Mirmił i jego żona Lubawa, dzielni wojowie Kajko (mały i sprytny) i Kokosz (silny, łakomy, chełpliwy), czarownica Jaga – ciotka Kokosza – i jej mąż Łamignat. Wrogami są **zbójcerze** pod wodzą Krwawego Hegemona.\n\n## Sens tytułu\n\nHegemon, przebrany za kupca, rozbudza w Mirmile marzenie o lataniu, aby wywabić go z grodu. Kurs w Wyższej Szkole Latania na Łysej Górze okazuje się podstępem – ale też źródłem maści, dzięki której bohaterowie ratują gród.\n\n## Komizm\n\nKomizm **słowny** (gry słowne, nazwy: *zbójcerze*, *Łamignat*), **sytuacyjny** (nieudane lekcje latania) i **postaci** (próżny Mirmił, łakomy Kokosz).\n\n## Do wypracowania\n\n**Spryt i współpraca silniejsze niż przemoc, przyjaźń, marzenia.** Uwaga: komiks bywa ryzykowny jako jedyny przykład – lepiej traktować go jako przykład uzupełniający.",
+      "pitfalls": [
+        "Jaga nie jest wrogiem bohaterów – to ciotka Kokosza, która pomaga bronić grodu.",
+        "Przydomek „Waleczny” Mirmił dostaje na uczcie po zwycięstwie, a nie po ukończeniu kursu latania."
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-t06",
+      "subtopic": "mity-greckie",
+      "title": "Mity greckie – co trzeba umieć",
+      "body": "**Mit** to opowieść o bogach, herosach i początkach świata, która w starożytności wyjaśniała zjawiska przyrody, pochodzenie ludzi i obyczajów. Mity nie są lekturą obowiązkową, ale można (i warto) się do nich odwoływać.\n\n| Mit | Co się dzieje | Do jakiej tezy |\n|---|---|---|\n| Prometeusz | wykrada bogom ogień dla ludzi, zostaje przykuty do skały | poświęcenie dla innych |\n| Syzyf | za oszukiwanie bogów wtacza na górę głaz, który zawsze spada | kara, daremny trud, wytrwałość |\n| Demeter i Kora | porwanie córki przez Hadesa wyjaśnia pory roku | miłość matki, tęsknota |\n| Dedal i Ikar | ucieczka z Krety na skrzydłach; Ikar leci za wysoko i ginie | nieposłuszeństwo, brawura, marzenia |\n| Herakles | dwanaście prac | siła, wytrwałość |\n| Tezeusz i Ariadna | pokonanie Minotaura dzięki nici Ariadny | odwaga, pomoc, niewdzięczność |\n\nZ mitów pochodzi wiele **frazeologizmów**: *syzyfowa praca*, *nić Ariadny*, *stajnia Augiasza*, *prometejski czyn*.",
+      "pitfalls": [
+        "Ikar nie ginie od ognia słońca, tylko spada do morza, gdy słońce roztapia wosk spajający pióra.",
+        "Syzyf nie jest karany za kradzież ognia – to kara Prometeusza. Syzyf oszukiwał bogów."
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-t07",
+      "subtopic": "biblia",
+      "title": "Biblia – stworzenie świata i przypowieści",
+      "body": "## Stworzenie świata i człowieka (Księga Rodzaju)\n\nBóg stwarza świat w sześć dni, a siódmego dnia odpoczywa. Człowiek zostaje stworzony na końcu, **na obraz i podobieństwo Boga**, i otrzymuje zadanie panowania nad ziemią i troski o nią.\n\n## Przypowieść\n\n**Przypowieść** to krótka opowieść, w której zdarzenia i postaci mają **sens przenośny** – uczą prawdy moralnej lub religijnej. Trzeba ją odczytać, a nie tylko streścić.\n\n- **O talentach** – pan powierza sługom pieniądze (talenty): pięć, dwa i jeden. Dwaj pomnażają powierzone sumy, trzeci zakopuje swój talent i zostaje ukarany. Sens: trzeba rozwijać otrzymane zdolności.\n- **O miłosiernym Samarytaninie** – napadniętego na drodze człowieka mijają kapłan i lewita; pomaga mu dopiero Samarytanin, obcy, z pogardzanego przez Żydów ludu. Sens: bliźnim jest każdy człowiek w potrzebie.\n\n## Do wypracowania\n\nPrzypowieści to świetny „inny utwór” do tez: *warto pomagać innym*, *każdy może kształtować swoją przyszłość*, *talent zobowiązuje*.",
+      "pitfalls": [
+        "Samarytanin nie jest kapłanem ani lewitą – to właśnie oni przechodzą obojętnie obok rannego.",
+        "Talent w przypowieści to dawna jednostka wagi i pieniędzy; dzisiejsze znaczenie słowa *talent* (zdolność) pochodzi właśnie z tej przypowieści."
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-t08",
+      "subtopic": "gatunki-i-konteksty",
+      "title": "Gatunki lektur z klas IV–VI",
+      "body": "| Lektura | Gatunek | Rozpoznasz po… |\n|---|---|---|\n| *Chłopcy z Placu Broni* | powieść obyczajowa dla młodzieży | realistyczny świat, prawdziwe miasto i czas |\n| *Hobbit* | powieść fantasy | wymyślony świat, wędrówka, rasy i magia |\n| *Lew, czarownica i stara szafa* | powieść fantasy | przejście z naszego świata do świata magii |\n| *Akademia pana Kleksa* | powieść fantastyczna (baśniowa) | czary w codzienności szkoły, narracja dziecka |\n| *Kajko i Kokosz. Szkoła latania* | komiks | kadry, dymki, rysunek opowiada razem ze słowem |\n\n**Powieść** to obszerny utwór epicki z rozbudowaną fabułą, wieloma wątkami i bohaterami. **Fantasy** różni się od baśni tym, że świat jest szczegółowo zbudowany (mapa, historia, języki), a bohater dojrzewa w trakcie wędrówki. Z baśnią łączy fantasy walka dobra ze złem i istoty magiczne.\n\n**Konteksty:** Tolkien i Lewis byli przyjaciółmi i obaj walczyli w I wojnie światowej; *Narnia* zaczyna się od ewakuacji dzieci z bombardowanego Londynu w czasie II wojny światowej. Molnár pokazał Budapeszt końca XIX wieku.",
+      "pitfalls": [
+        "Nie nazywaj *Chłopców z Placu Broni* powieścią fantasy – nie ma tam żadnych elementów fantastycznych.",
+        "*Kajko i Kokosz* to komiks, ale jest lekturą obowiązkową, więc wolno się do niego odwołać. Bezpieczniej jednak traktować go jako przykład uzupełniający, a główny przykład wziąć z powieści."
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-t09",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "title": "Jak rozpoznać lekturę po fragmencie, opisie lub ilustracji",
+      "body": "Na egzaminie lekturę rozpoznaje się zwykle po **szczegółach świata przedstawionego**. Szukaj:\n\n1. **Imion i nazw** – Mirmiłowo, Samotna Góra, Narnia, ulica Czekoladowa, Plac Broni.\n2. **Rekwizytów** – szklane kulki (Nemeczek), pierścień i miecz Żądło (Bilbo), zaczarowane słodycze – w zależności od przekładu rachatłukum lub ptasie mleczko (Edmund), latarnia w zaśnieżonym lesie (Narnia), piegi i pompka powiększająca (pan Kleks), magiczna fujarka i maść do latania (Kajko i Kokosz).\n3. **Sytuacji kluczowych** – kąpiel w stawie Ogrodu Botanicznego, rozmowa ze smokiem, ofiara na Kamiennym Stole, lekcja kleksografii, lot na miotle.\n4. **Narracji** – narrator pierwszoosobowy i dziecięcy to Adaś z *Akademii pana Kleksa*.\n\n## Jak odpowiadać\n\nPodaj tytuł, bohatera i **uzasadnij** jednym konkretnym szczegółem z fragmentu lub ilustracji. Odpowiedź „bo pasuje” nie daje punktu.",
+      "pitfalls": [
+        "Lot to motyw kilku lektur: lata Mirmił (na miotle i latającym pniu), ale także Adaś w *Akademii pana Kleksa* i Ikar w micie. Sprawdź pozostałe szczegóły, zanim odpowiesz.",
+        "Wilki pojawiają się i w *Narnii* (Maugrim), i w *Hobbicie* (wargowie), i w opowieści Mateusza w *Akademii pana Kleksa*."
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-t10",
+      "subtopic": "argumentacja-z-lektury",
+      "title": "Problematyka i motywy: Chłopcy z Placu Broni, Hobbit, Narnia",
+      "body": "## Chłopcy z Placu Broni\n\n- **Poświęcenie i honor:** Nemeczek mimo choroby staje do walki i rozstrzyga bitwę.\n- **Lojalność:** Nemeczek odmawia przejścia do Czerwonych Koszul, choć go upokorzono.\n- **Zdrada i przebaczenie:** Gereb zdradza, żałuje i zostaje przyjęty z powrotem.\n- **Mądre przywództwo:** Boka planuje obronę i bierze odpowiedzialność za grupę.\n\n## Hobbit\n\n- **Przemiana:** Bilbo z wygodnego domatora staje się samodzielnym bohaterem.\n- **Odwaga bez siły:** Bilbo działa sprytem – zagadki z Gollumem, uwolnienie krasnoludów w beczkach, rozmowa ze Smaugiem.\n- **Chciwość:** Smaug i Thorin; Bilbo oddaje Arcyklejnot, by zapobiec wojnie.\n\n## Lew, czarownica i stara szafa\n\n- **Wina i odkupienie:** Edmund zdradza rodzeństwo, potem żałuje i walczy po stronie dobra.\n- **Ofiara:** Aslan oddaje życie za winnego.\n- **Dobro i zło:** wieczna zima Czarownicy kontra wiosna, którą przynosi Aslan.\n\n**Pamiętaj:** argument to zdanie ogólne (*Prawdziwa odwaga polega na działaniu mimo strachu*), a przykład to konkretna sytuacja z lektury, po której dopisujesz wniosek.",
+      "pitfalls": [
+        "Nie streszczaj całej fabuły – wybierz jedną scenę, która dowodzi tezy.",
+        "Nie myl przykładu „po słowie-kluczu” z dowodem: Smaug „ma odwagę” zaatakować miasto, ale nie jest przykładem odwagi godnej podziwu."
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-t11",
+      "subtopic": "argumentacja-z-lektury",
+      "title": "Problematyka i motywy: Akademia pana Kleksa, Kajko i Kokosz",
+      "body": "## Akademia pana Kleksa\n\n- **Siła wyobraźni:** pan Kleks uczy rzeczy „nieprzydatnych” – kleksografii, przędzenia liter – a w ten sposób rozwija twórcze myślenie.\n- **Szkoła i nauka:** Akademia jest szkołą marzeń, w której wiedza łączy się z zabawą.\n- **Zło niszczące piękno:** Alojzy, sztuczny i pozbawiony uczuć, niszczy tajemnice pana Kleksa i całą Akademię.\n\n## Kajko i Kokosz. Szkoła latania\n\n- **Spryt i współpraca:** obrońcy grodu wygrywają dzięki pomysłowości i wspólnemu działaniu, a nie przewadze sił.\n- **Marzenia:** marzenie Mirmiła o lataniu zostaje wykorzystane przez wroga, ale ostatecznie pomaga ocalić gród.\n- **Przyjaźń i lojalność:** Kajko i Kokosz towarzyszą Mirmiłowi mimo jego wad.\n\n## Jak używać lektur z klas IV–VI\n\nSą dobrym materiałem zwłaszcza do **opowiadania twórczego** (spotkanie z Bilbem, wyprawa do Narnii, lekcja w Akademii) i do tez o przyjaźni, odwadze, przemianie. W przemówieniu lub rozprawce zestaw je z lekturą z klas VII–VIII, aby pokazać szerokie oczytanie.",
+      "pitfalls": [
+        "W opowiadaniu twórczym nie przepisuj fabuły lektury – wymyśl nową sytuację, w której bohater zachowuje się zgodnie ze swoim charakterem.",
+        "Pan Kleks nie jest złym nauczycielem ani czarnym charakterem – zło w powieści uosabiają Filip i Alojzy."
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-t12",
+      "subtopic": "bajki-i-inne-konteksty",
+      "title": "Bajki Krasickiego, Katarynka, W pustyni i w puszczy",
+      "body": "Te utwory **nie są obowiązkowe na egzaminie**, ale wolno się do nich odwołać jako do innego utworu literackiego (*Katarynka* i *W pustyni i w puszczy* – do 2028 roku).\n\n## Bajka\n\nKrótki utwór wierszowany z **morałem**, w którym zwierzęta lub przedmioty mają cechy ludzi (alegoria). Ignacy Krasicki pisał bajki zwięzłe, często czterowersowe, z puentą:\n\n- *Kruk i lis* – pochlebstwo służy oszustowi;\n- *Jagnię i wilcy* – silniejszy zawsze znajdzie pretekst, by skrzywdzić słabszego;\n- *Ptaszki w klatce* – wolności nie zastąpi wygoda;\n- *Przyjaciele* – fałszywi przyjaciele zawodzą w potrzebie.\n\n## Katarynka (Bolesław Prus)\n\nNowela: pan Tomasz, adwokat nienawidzący katarynek, widzi, jak muzyka katarynki uszczęśliwia niewidomą dziewczynkę z kamienicy naprzeciwko. Odtąd pozwala kataryniarzom grać na podwórzu. **Przemiana pod wpływem współczucia.**\n\n## W pustyni i w puszczy (Henryk Sienkiewicz)\n\nPowieść przygodowa: porwani Staś Tarkowski i Nel Rawlison wędrują przez Afrykę. Staś okazuje odwagę, odpowiedzialność i wierność zasadom (nie zmienia wiary pod groźbą śmierci).",
+      "pitfalls": [
+        "Morał bajki to ogólna prawda o ludziach, a nie streszczenie fabuły („wilki zjadły jagnię” to nie morał).",
+        "W *Katarynce* niewidoma dziewczynka nie odzyskuje wzroku – zmienia się postawa pana Tomasza."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lektury-klasy-4-6-001",
+      "type": "ordering",
+      "subtopic": "chlopcy-z-placu-broni",
+      "prompt": "Uporządkuj wydarzenia z *Chłopców z Placu Broni* w kolejności, w jakiej następują w powieści.",
+      "answer": [
+        "b",
+        "d",
+        "e",
+        "a",
+        "c"
+      ],
+      "items": [
+        {
+          "id": "a",
+          "text": "Chory Nemeczek przybiega na plac w czasie bitwy i przewraca Feriego Acza."
+        },
+        {
+          "id": "b",
+          "text": "Bracia Pastorowie zabierają Nemeczkowi szklane kulki."
+        },
+        {
+          "id": "c",
+          "text": "Boka dowiaduje się, że na placu stanie kamienica."
+        },
+        {
+          "id": "d",
+          "text": "Podczas wyprawy do Ogrodu Botanicznego chłopcy widzą Gereba wśród Czerwonych Koszul."
+        },
+        {
+          "id": "e",
+          "text": "Schwytany w Ogrodzie Botanicznym Nemeczek odmawia przejścia do Czerwonych Koszul i zostaje wrzucony do stawu."
+        }
+      ],
+      "explanation": "Konflikt zaczyna się od zabrania kulek Nemeczkowi. Pierwsza wyprawa do Ogrodu Botanicznego odsłania zdradę Gereba. Potem Nemeczek wraca tam sam i zostaje ukarany kąpielą w stawie – to jedna z przyczyn jego choroby. Chory chłopiec rozstrzyga bitwę, a gorzki finał przynosi wiadomość, że plac zostanie zabudowany.",
+      "difficulty": 2,
+      "tags": [
+        "kolejnosc-zdarzen",
+        "plan-wydarzen"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-002",
+      "type": "true_false",
+      "subtopic": "chlopcy-z-placu-broni",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Gereb zdradza kolegów między innymi dlatego, że nie pogodził się z tym, iż wodzem wybrano Bokę.",
+          "answer": true
+        },
+        {
+          "text": "Feri Acz, gdy schwyta Nemeczka w Ogrodzie Botanicznym, do końca powieści okazuje mu wyłącznie pogardę.",
+          "answer": false
+        },
+        {
+          "text": "O zwycięstwie Chłopców z Placu Broni przesądza starcie Nemeczka z wodzem Czerwonych Koszul.",
+          "answer": true
+        }
+      ],
+      "explanation": "Gereb przegrał z Boką wybory na wodza i z zazdrości przeszedł do wroga. Feri Acz jest przeciwnikiem, ale honorowym – docenia odwagę chłopca, który nie chciał zdradzić swoich. W bitwie chory Nemeczek przewraca Feriego Acza i to przechyla szalę zwycięstwa.",
+      "difficulty": 2,
+      "tags": [
+        "bohaterowie",
+        "motywacje"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-003",
+      "type": "single_choice",
+      "subtopic": "chlopcy-z-placu-broni",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nNa końcu powieści koledzy ze Związku Kitowców zapisują nazwisko Nemeczka wielkimi literami, ponieważ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nemeczek sam o to poprosił przed śmiercią."
+        },
+        {
+          "id": "B",
+          "text": "tak nakazał nauczyciel, który rozwiązał związek."
+        },
+        {
+          "id": "C",
+          "text": "zrozumieli, że wcześniej niesłusznie go upokorzyli, a on okazał się wzorem honoru i odwagi."
+        },
+        {
+          "id": "D",
+          "text": "Nemeczek został wybrany na prezesa związku."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Zapisanie nazwiska małymi literami było upokarzającą karą. Zmiana na wielkie litery to przeprosiny i hołd: koledzy rozumieją, że chłopiec, którego lekceważyli, okazał się najszlachetniejszy z nich. Pozostałe odpowiedzi podają powody, których w powieści nie ma.",
+      "difficulty": 2,
+      "tags": [
+        "nemeczek",
+        "symbol"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-004",
+      "type": "matching",
+      "subtopic": "chlopcy-z-placu-broni",
+      "prompt": "Do każdego bohatera *Chłopców z Placu Broni* dobierz zachowanie, które go charakteryzuje. Jedno zachowanie nie pasuje do żadnej postaci.",
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B",
+        "4": "D"
+      },
+      "leftTitle": "Bohater",
+      "rightTitle": "Zachowanie",
+      "left": [
+        {
+          "id": "1",
+          "text": "Janosz Boka"
+        },
+        {
+          "id": "2",
+          "text": "Gereb"
+        },
+        {
+          "id": "3",
+          "text": "Feri Acz"
+        },
+        {
+          "id": "4",
+          "text": "Ernest Nemeczek"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "zdradza grupę, potem żałuje i prosi o przebaczenie"
+        },
+        {
+          "id": "B",
+          "text": "choć dowodzi wrogami, docenia odwagę przeciwnika"
+        },
+        {
+          "id": "C",
+          "text": "rozważnie planuje obronę i bierze odpowiedzialność za grupę"
+        },
+        {
+          "id": "D",
+          "text": "mimo wysokiej gorączki staje do walki"
+        },
+        {
+          "id": "E",
+          "text": "zabiera młodszemu chłopcu szklane kulki"
+        }
+      ],
+      "explanation": "Boka jest rozważnym przywódcą, Gereb – zdrajcą, który się nawraca, Feri Acz – honorowym wrogiem, a Nemeczek – bohaterem, który poświęca zdrowie. Zabranie kulek to czyn braci Pastorów, a nie żadnego z wymienionych bohaterów.",
+      "difficulty": 2,
+      "tags": [
+        "bohaterowie",
+        "charakterystyka"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-005",
+      "type": "single_choice",
+      "subtopic": "chlopcy-z-placu-broni",
+      "prompt": "Które zdanie najtrafniej wyjaśnia sens zakończenia powieści, w którym okazuje się, że na Placu Broni stanie kamienica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zakończenie dowodzi, że walka chłopców była bezsensowna i niczego ich nie nauczyła."
+        },
+        {
+          "id": "B",
+          "text": "Zakończenie zapowiada nową wojnę chłopców o inny plac."
+        },
+        {
+          "id": "C",
+          "text": "Zakończenie jest szczęśliwe, bo Czerwone Koszule i Chłopcy z Placu Broni wspólnie przejmują nowy budynek."
+        },
+        {
+          "id": "D",
+          "text": "Zakończenie pokazuje, że świat dorosłych nie dostrzega tego, co dla dzieci najcenniejsze, a ofiara Nemeczka ma wartość moralną, a nie materialną."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Plac, o który walczono i za który Nemeczek oddał życie, zostanie po prostu zabudowany – dorośli nie wiedzą nawet o tej walce. Ten gorzki kontrast nie unieważnia jednak wartości postawy Nemeczka: lojalność, honor i odwaga pozostają ważne, choć nie dały trwałej korzyści. Odpowiedź A myli brak korzyści materialnej z brakiem sensu; B i C są niezgodne z treścią.",
+      "difficulty": 3,
+      "tags": [
+        "zakonczenie",
+        "interpretacja"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-006",
+      "type": "find_error",
+      "subtopic": "chlopcy-z-placu-broni",
+      "prompt": "W uczniowskiej notatce o *Chłopcach z Placu Broni* są trzy błędy rzeczowe. Zaznacz fragmenty zawierające błędy.",
+      "text": "Wodzem Chłopców z Placu Broni był [[Feri Acz|Janosz Boka]], a jedynym szeregowcem w grupie – Nemeczek. Do Czerwonych Koszul przeszedł zdrajca [[Czonakosz|Gereb]]. Nemeczek, choć chory, przyszedł na bitwę i przewrócił wodza wrogów, a kilka dni później [[wyzdrowiał|zmarł]].",
+      "explanation": "Feri Acz był wodzem Czerwonych Koszul, a grupą z Placu Broni dowodził Janosz Boka. Zdrajcą był Gereb – Czonakosz pozostał wiernym przyjacielem Boki. Nemeczek nie wyzdrowiał: zmarł na skutek choroby, której nabawił się po kąpielach w lodowatej wodzie.",
+      "difficulty": 3,
+      "tags": [
+        "bledy-rzeczowe",
+        "bohaterowie"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-007",
+      "type": "single_choice",
+      "subtopic": "chlopcy-z-placu-broni",
+      "prompt": "Dlaczego Plac Broni jest tak ważny dla bohaterów powieści?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bo to jedyne miejsce w mieście, w którym są wolni i tworzą własną wspólnotę z zasadami, stopniami i obowiązkami."
+        },
+        {
+          "id": "B",
+          "text": "Bo plac należy do rodziny Boki i chłopcy chcą bronić jej własności."
+        },
+        {
+          "id": "C",
+          "text": "Bo pod stosami drewna ukryty jest skarb, o którym wiedzą tylko oni."
+        },
+        {
+          "id": "D",
+          "text": "Bo nauczyciel nakazał im opiekować się placem."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Plac jest dla chłopców namiastką ojczyzny i wolności w ciasnym, zabudowanym mieście – dlatego mają tam fortece, wodza, stopnie wojskowe i chorągiewkę. Walczą nie o wartość materialną, lecz o miejsce, które daje im wspólnotę. Pozostałe odpowiedzi wymyślają motywy, których w powieści nie ma.",
+      "difficulty": 2,
+      "tags": [
+        "sens-tytulu",
+        "wspolnota"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-008",
+      "type": "ordering",
+      "subtopic": "hobbit",
+      "prompt": "Uporządkuj wydarzenia z *Hobbita* w kolejności, w jakiej następują w powieści.",
+      "answer": [
+        "c",
+        "a",
+        "d",
+        "f",
+        "b",
+        "e"
+      ],
+      "items": [
+        {
+          "id": "a",
+          "text": "Bilbo wygrywa z Gollumem zawody w zagadki."
+        },
+        {
+          "id": "b",
+          "text": "Bard zabija Smauga czarną strzałą."
+        },
+        {
+          "id": "c",
+          "text": "Trolle zamieniają się o świcie w kamień."
+        },
+        {
+          "id": "d",
+          "text": "Bilbo uwalnia krasnoludy z więzienia elfów, ukrywając je w beczkach."
+        },
+        {
+          "id": "e",
+          "text": "Bilbo oddaje Arcyklejnot Bardowi i Królowi Elfów."
+        },
+        {
+          "id": "f",
+          "text": "Bilbo rozmawia ze Smaugiem i dostrzega jego słaby punkt."
+        }
+      ],
+      "explanation": "Przygoda z trollami ma miejsce na początku wędrówki, przed Rivendell. W Górach Mglistych Bilbo spotyka Golluma, w Mrocznej Puszczy ratuje krasnoludy z więzienia elfów. Pod Samotną Górą rozmawia ze smokiem, Smaug ginie, atakując Miasto na Jeziorze, a dopiero potem wybucha spór o skarb, który Bilbo próbuje załagodzić, oddając Arcyklejnot.",
+      "difficulty": 2,
+      "tags": [
+        "kolejnosc-zdarzen",
+        "plan-wydarzen"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-009",
+      "type": "true_false",
+      "subtopic": "hobbit",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Bilbo dołącza do wyprawy, ponieważ od dzieciństwa marzył o walce ze smokiem.",
+          "answer": false
+        },
+        {
+          "text": "Umierający Thorin przyznaje, że przyjaźń i radość życia są cenniejsze niż złoto.",
+          "answer": true
+        },
+        {
+          "text": "Po powrocie Bilbo zastaje w swoim domu wyprzedaż rzeczy, bo uznano go za zmarłego.",
+          "answer": true
+        }
+      ],
+      "explanation": "Bilbo zostaje wciągnięty w wyprawę przez Gandalfa i na początku żałuje wygodnego domu – nie marzył o smokach. Pojednanie z umierającym Thorinem to moment, w którym przywódca krasnoludów odrzuca chciwość. Powrót do domu w trakcie licytacji jego rzeczy pokazuje, jak długo trwała wyprawa i jak bardzo Bilbo odszedł od dawnego życia.",
+      "difficulty": 2,
+      "tags": [
+        "bohaterowie",
+        "przemiana"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-010",
+      "type": "matching",
+      "subtopic": "hobbit",
+      "prompt": "Do każdej postaci z *Hobbita* dobierz jej czyn. Jeden czyn nie pasuje do żadnej postaci.",
+      "answer": {
+        "1": "D",
+        "2": "C",
+        "3": "B",
+        "4": "E",
+        "5": "A"
+      },
+      "leftTitle": "Postać",
+      "rightTitle": "Czyn",
+      "left": [
+        {
+          "id": "1",
+          "text": "Gandalf"
+        },
+        {
+          "id": "2",
+          "text": "Bard"
+        },
+        {
+          "id": "3",
+          "text": "Beorn"
+        },
+        {
+          "id": "4",
+          "text": "Gollum"
+        },
+        {
+          "id": "5",
+          "text": "Elrond"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "odczytuje ukryte znaki na mapie krasnoludów"
+        },
+        {
+          "id": "B",
+          "text": "zmienia się w niedźwiedzia i gości wędrowców"
+        },
+        {
+          "id": "C",
+          "text": "zabija smoka i upomina się o część skarbu dla mieszkańców miasta"
+        },
+        {
+          "id": "D",
+          "text": "wybiera Bilba na uczestnika wyprawy"
+        },
+        {
+          "id": "E",
+          "text": "rywalizuje z Bilbem w zagadki w podziemiach"
+        },
+        {
+          "id": "F",
+          "text": "zabiera Bilbowi Arcyklejnot i ukrywa go w Mrocznej Puszczy"
+        }
+      ],
+      "explanation": "Gandalf wybiera Bilba i przekonuje krasnoludy, że hobbit się przyda. Bard zabija Smauga i domaga się odszkodowania dla zniszczonego miasta. Beorn zmienia się w niedźwiedzia. Gollum gra z Bilbem w zagadki. Elrond w Rivendell odczytuje ukryte znaki na mapie. Ostatni czyn jest zmyślony – Arcyklejnot oddaje sam Bilbo.",
+      "difficulty": 2,
+      "tags": [
+        "bohaterowie",
+        "postaci-drugoplanowe"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-011",
+      "type": "single_choice",
+      "subtopic": "hobbit",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nBilbo oddaje Arcyklejnot Bardowi i Królowi Elfów, ponieważ",
+      "options": [
+        {
+          "id": "A",
+          "text": "chce zemścić się na Thorinie za to, że ten nie docenił go w czasie wyprawy."
+        },
+        {
+          "id": "B",
+          "text": "uważa, że cały skarb Samotnej Góry należy się elfom."
+        },
+        {
+          "id": "C",
+          "text": "liczy, że Thorin, by odzyskać najcenniejszy klejnot, zgodzi się na rozmowy i podział skarbu, a dzięki temu uda się uniknąć wojny."
+        },
+        {
+          "id": "D",
+          "text": "boi się, że krasnoludy oskarżą go o kradzież."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bilbo działa jako mediator: wie, że Thorin pragnie Arcyklejnotu bardziej niż czegokolwiek, więc klejnot w rękach Barda może skłonić krasnoluda do porozumienia. Nie chodzi o zemstę – po oddaniu klejnotu Bilbo wraca do krasnoludów i przyjmuje na siebie gniew Thorina, co świadczy o jego uczciwości i odwadze cywilnej.",
+      "difficulty": 3,
+      "tags": [
+        "motywacje",
+        "odpowiedzialnosc"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-012",
+      "type": "find_error",
+      "subtopic": "hobbit",
+      "prompt": "W notatce ucznia o *Hobbicie* są trzy błędy rzeczowe. Zaznacz fragmenty zawierające błędy.",
+      "text": "Bilbo wyruszył z Gandalfem i [[dwunastoma|trzynastoma]] krasnoludami. W Górach Mglistych znalazł pierścień, dzięki któremu stawał się niewidzialny. W Mrocznej Puszczy uratował towarzyszy z sieci pająków. Smoka Smauga zabił [[Thorin|Bard]], a w Bitwie Pięciu Armii śmiertelnie ranny został [[Gandalf|Thorin]].",
+      "explanation": "Krasnoludów było trzynastu – Bilbo był czternastym uczestnikiem wyprawy. Smauga zabił łucznik Bard z Miasta na Jeziorze, a nie Thorin. Śmiertelnie ranny w bitwie został Thorin, który przed śmiercią pogodził się z Bilbem; Gandalf przeżył.",
+      "difficulty": 3,
+      "tags": [
+        "bledy-rzeczowe",
+        "bohaterowie"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-013",
+      "type": "inline_choice",
+      "subtopic": "hobbit",
+      "prompt": "Wybierz właściwe uzupełnienia, tak aby powstał poprawny opis przemiany Bilba.",
+      "text": "Na początku wyprawy Bilbo jest {{1}}, a krasnoludy traktują go jak ciężar. Przełomem jest {{2}}: bohater po raz pierwszy sam pokonuje przeciwnika i nadaje swojemu mieczowi imię Żądło. Pod koniec to on {{3}}, choć naraża się w ten sposób na gniew Thorina.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "zuchwałym poszukiwaczem przygód",
+            "niepewnym siebie domatorem",
+            "doświadczonym wojownikiem"
+          ],
+          "answer": "niepewnym siebie domatorem"
+        },
+        {
+          "id": "2",
+          "options": [
+            "spotkanie z trollami",
+            "rozmowa z Elrondem",
+            "walka z pająkami w Mrocznej Puszczy"
+          ],
+          "answer": "walka z pająkami w Mrocznej Puszczy"
+        },
+        {
+          "id": "3",
+          "options": [
+            "próbuje doprowadzić do porozumienia między krasnoludami, ludźmi i elfami",
+            "zabija Smauga",
+            "zabiera Arcyklejnot i potajemnie wraca z nim do domu"
+          ],
+          "answer": "próbuje doprowadzić do porozumienia między krasnoludami, ludźmi i elfami"
+        }
+      ],
+      "explanation": "Bilbo zaczyna jako wygodny, niepewny siebie hobbit. W Mrocznej Puszczy, sam w ciemności, zabija pająka i nazywa miecz Żądłem – od tej chwili czuje się kimś innym. Na końcu wykazuje dojrzałość moralną: oddaje Arcyklejnot, by zapobiec wojnie. Smauga zabija Bard. Bilbo rzeczywiście przez pewien czas zatrzymuje znaleziony klejnot w tajemnicy, ale nie ucieka z nim – oddaje go oblegającym i sam wraca do krasnoludów.",
+      "difficulty": 2,
+      "tags": [
+        "przemiana-bohatera",
+        "bilbo"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-014",
+      "type": "multiple_choice",
+      "subtopic": "hobbit",
+      "prompt": "Które sytuacje pokazują, że odwaga Bilba polega bardziej na sprycie i sile charakteru niż na sile fizycznej? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "uwolnienie krasnoludów z więzienia elfów w beczkach"
+        },
+        {
+          "id": "B",
+          "text": "zawody w zagadki z Gollumem"
+        },
+        {
+          "id": "C",
+          "text": "zabicie Smauga w pojedynku"
+        },
+        {
+          "id": "D",
+          "text": "samotne zejście do smoczej sali i rozmowa ze Smaugiem"
+        },
+        {
+          "id": "E",
+          "text": "dowodzenie armią krasnoludów w Bitwie Pięciu Armii"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Bilbo wygrywa dzięki pomysłowości (beczki), bystrości umysłu (zagadki) i sile charakteru (zejście do smoka mimo strachu). Smauga zabija Bard, a nie Bilbo, a w Bitwie Pięciu Armii hobbit nie dowodzi żadną armią. Właśnie dlatego Bilbo jest dobrym przykładem do tezy, że odwaga nie wymaga siły mięśni.",
+      "difficulty": 3,
+      "tags": [
+        "odwaga",
+        "bilbo"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-015",
+      "type": "ordering",
+      "subtopic": "opowiesci-z-narnii",
+      "prompt": "Uporządkuj wydarzenia z powieści *Lew, czarownica i stara szafa* w kolejności, w jakiej następują w utworze.",
+      "answer": [
+        "b",
+        "d",
+        "e",
+        "a",
+        "c"
+      ],
+      "items": [
+        {
+          "id": "a",
+          "text": "Aslan oddaje życie na Kamiennym Stole."
+        },
+        {
+          "id": "b",
+          "text": "Łucja poznaje fauna Tumnusa."
+        },
+        {
+          "id": "c",
+          "text": "Edmund niszczy różdżkę Czarownicy w czasie bitwy."
+        },
+        {
+          "id": "d",
+          "text": "Edmund ulega Czarownicy, która częstuje go zaczarowanymi słodyczami (w zależności od przekładu: rachatłukum lub ptasie mleczko)."
+        },
+        {
+          "id": "e",
+          "text": "Święty Mikołaj wręcza dzieciom dary."
+        }
+      ],
+      "explanation": "Najpierw Łucja sama odkrywa Narnię i poznaje Tumnusa. Potem do Narnii trafia Edmund i ulega Czarownicy. Gdy cała czwórka zmierza do Aslana, zima słabnie i pojawia się Święty Mikołaj. Aslan oddaje życie za Edmunda, a następnego dnia, w bitwie, Edmund – już przemieniony – niszczy różdżkę Czarownicy.",
+      "difficulty": 2,
+      "tags": [
+        "kolejnosc-zdarzen",
+        "plan-wydarzen"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-016",
+      "type": "true_false",
+      "subtopic": "opowiesci-z-narnii",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Biała Czarownica sprawiła, że w Narnii zawsze jest zima, a nigdy nie ma Bożego Narodzenia.",
+          "answer": true
+        },
+        {
+          "text": "Aslan ginie, ponieważ przegrywa z Czarownicą w pojedynku.",
+          "answer": false
+        },
+        {
+          "text": "Po powrocie przez szafę rodzeństwo stwierdza, że w Anglii nie upłynął niemal żaden czas.",
+          "answer": true
+        }
+      ],
+      "explanation": "Wieczna zima bez świąt to obraz władzy Czarownicy – świat bez radości i nadziei. Aslan nie przegrywa walki: dobrowolnie oddaje życie w zamian za Edmunda, który według dawnego prawa jako zdrajca należał do Czarownicy. Czas w Narnii płynie inaczej niż w Anglii – dzieci wracają w tej samej chwili, w której weszły do szafy.",
+      "difficulty": 2,
+      "tags": [
+        "swiat-przedstawiony",
+        "aslan"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-017",
+      "type": "single_choice",
+      "subtopic": "opowiesci-z-narnii",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nEdmund zdradza rodzeństwo przede wszystkim dlatego, że",
+      "options": [
+        {
+          "id": "A",
+          "text": "Czarownica grozi mu śmiercią, jeśli nie przyprowadzi braci i sióstr."
+        },
+        {
+          "id": "B",
+          "text": "chce uratować pana Tumnusa z rąk Czarownicy."
+        },
+        {
+          "id": "C",
+          "text": "rodzeństwo zmusza go do powrotu do domu, a on chce zostać w Narnii."
+        },
+        {
+          "id": "D",
+          "text": "zazdrości Piotrowi i ulega obietnicy Czarownicy, że zostanie księciem, a potem królem."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Edmund czuje się gorszy od starszego brata i chce nad nim górować. Czarownica wykorzystuje tę słabość: częstuje go zaczarowanymi słodyczami i obiecuje władzę. Przy pierwszym spotkaniu nie grozi mu, lecz kusi – na tym polega mechanizm pokusy, który pokazuje powieść.",
+      "difficulty": 2,
+      "tags": [
+        "edmund",
+        "motywacje"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-018",
+      "type": "single_choice",
+      "subtopic": "opowiesci-z-narnii",
+      "prompt": "Którą z podanych tez najpełniej ilustruje ofiara Aslana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kto ma władzę, powinien za wszelką cenę unikać ryzyka."
+        },
+        {
+          "id": "B",
+          "text": "Prawo silniejszego zawsze zwycięża."
+        },
+        {
+          "id": "C",
+          "text": "Miłość i przebaczenie mogą okazać się silniejsze niż kara, na którą ktoś zasłużył."
+        },
+        {
+          "id": "D",
+          "text": "Zdrady nie można wybaczyć."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Edmund zasłużył na karę, a mimo to Aslan oddaje za niego życie. Jego powrót do życia pokazuje, że dobrowolna ofiara niewinnego jest silniejsza niż zło. Odpowiedzi B i D są wręcz zaprzeczeniem sensu tej sceny: Czarownica, która ufała sile i prawu zemsty, ostatecznie przegrywa.",
+      "difficulty": 3,
+      "tags": [
+        "aslan",
+        "poswiecenie",
+        "teza"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-019",
+      "type": "matching",
+      "subtopic": "opowiesci-z-narnii",
+      "prompt": "Przyporządkuj dzieciom dary, które otrzymały od Świętego Mikołaja. Jeden przedmiot nie pasuje do żadnego dziecka.",
+      "answer": {
+        "1": "B",
+        "2": "C",
+        "3": "A"
+      },
+      "leftTitle": "Dziecko",
+      "rightTitle": "Dar",
+      "left": [
+        {
+          "id": "1",
+          "text": "Piotr"
+        },
+        {
+          "id": "2",
+          "text": "Zuzanna"
+        },
+        {
+          "id": "3",
+          "text": "Łucja"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "flakonik z leczniczym płynem i sztylet"
+        },
+        {
+          "id": "B",
+          "text": "miecz i tarcza"
+        },
+        {
+          "id": "C",
+          "text": "łuk, strzały i róg"
+        },
+        {
+          "id": "D",
+          "text": "różdżka zamieniająca w kamień"
+        }
+      ],
+      "explanation": "Piotr, przyszły przywódca, dostaje broń do walki. Zuzanna otrzymuje łuk i róg, którym może wezwać pomoc. Łucja dostaje flakonik z płynem, który leczy rany – użyje go, by uratować Edmunda po bitwie. Różdżka zamieniająca w kamień należy do Czarownicy.",
+      "difficulty": 1,
+      "tags": [
+        "rekwizyty",
+        "dary"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-020",
+      "type": "find_error",
+      "subtopic": "opowiesci-z-narnii",
+      "prompt": "We fragmencie wypracowania są trzy błędy rzeczowe dotyczące powieści *Lew, czarownica i stara szafa*. Zaznacz je.",
+      "text": "Pierwsza do Narnii trafiła [[Zuzanna|Łucja]], która poznała fauna Tumnusa. Edmund zdradził rodzeństwo, ale Aslan oddał za niego życie na [[Kamiennej Górze|Kamiennym Stole]]. W bitwie Edmund zniszczył różdżkę Czarownicy, a po latach panowania nazywano go [[Wspaniałym|Sprawiedliwym]].",
+      "explanation": "Narnię odkryła najmłodsza Łucja – rodzeństwo długo jej nie wierzyło. Aslan zginął na Kamiennym Stole, który pękł, gdy lew powrócił do życia. Przydomek Wspaniały nosił Piotr, a Edmund został nazwany Sprawiedliwym – co jest szczególnie wymowne u dawnego zdrajcy.",
+      "difficulty": 3,
+      "tags": [
+        "bledy-rzeczowe"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-021",
+      "type": "inline_choice",
+      "subtopic": "opowiesci-z-narnii",
+      "prompt": "Wybierz właściwe uzupełnienia, tak aby powstał poprawny opis losów Edmunda.",
+      "text": "Edmund trafia do Narnii {{1}} Łucji. Gdy siostra opowiada o tym rodzeństwu, Edmund {{2}}. Jego przemiana zaczyna się, gdy {{3}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "przed",
+            "po"
+          ],
+          "answer": "po"
+        },
+        {
+          "id": "2",
+          "options": [
+            "potwierdza jej słowa",
+            "zaprzecza i ośmiesza siostrę"
+          ],
+          "answer": "zaprzecza i ośmiesza siostrę"
+        },
+        {
+          "id": "3",
+          "options": [
+            "dostaje od Świętego Mikołaja miecz",
+            "poznaje prawdziwe okrucieństwo Czarownicy",
+            "zostaje koronowany"
+          ],
+          "answer": "poznaje prawdziwe okrucieństwo Czarownicy"
+        }
+      ],
+      "explanation": "Łucja odkrywa Narnię pierwsza; Edmund trafia tam później, idąc za nią. Po powrocie kłamie, że była to tylko zabawa, i naraża siostrę na kpiny – to pierwsza zdrada. Przemiana zaczyna się, gdy Czarownica pokazuje swoje prawdziwe oblicze i traktuje go jak więźnia. Edmund nie dostał od Mikołaja daru, bo był wtedy u Czarownicy.",
+      "difficulty": 2,
+      "tags": [
+        "edmund",
+        "przemiana-bohatera"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-022",
+      "type": "ordering",
+      "subtopic": "akademia-pana-kleksa",
+      "prompt": "Uporządkuj wydarzenia z *Akademii pana Kleksa* w kolejności, w jakiej następują w powieści.",
+      "answer": [
+        "b",
+        "a",
+        "e",
+        "d",
+        "c"
+      ],
+      "items": [
+        {
+          "id": "a",
+          "text": "Filip przyprowadza do Akademii Anatola i Alojzego."
+        },
+        {
+          "id": "b",
+          "text": "Uczniowie zwiedzają fabrykę dziur i dziurek."
+        },
+        {
+          "id": "c",
+          "text": "Pan Kleks maleje i okazuje się guzikiem od czapki."
+        },
+        {
+          "id": "d",
+          "text": "Alojzy rozbija tablice z mądrością doktora Paj-Chi-Wo."
+        },
+        {
+          "id": "e",
+          "text": "Alojzy niszczy przyjęcie, na którym pan Kleks opowiada o Księżycu."
+        }
+      ],
+      "explanation": "Wycieczka do fabryki dziur należy do pogodnej części powieści. Przybycie Filipa z synami rozpoczyna upadek Akademii: Alojzy najpierw psuje przyjęcie z opowieścią o Księżycu, potem niszczy najcenniejszy skarb pana Kleksa – tablice z mądrością doktora Paj-Chi-Wo. Na końcu Akademia znika, a pan Kleks zmienia się w guzik.",
+      "difficulty": 2,
+      "tags": [
+        "kolejnosc-zdarzen",
+        "plan-wydarzen"
+      ],
+      "lektury": [
+        "akademia-pana-kleksa"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-023",
+      "type": "true_false",
+      "subtopic": "akademia-pana-kleksa",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Do Akademii przyjmowani są tylko chłopcy, których imiona zaczynają się na literę A.",
+          "answer": true
+        },
+        {
+          "text": "Alojzy to zaczarowany królewicz, który na końcu odzyskuje ludzką postać.",
+          "answer": false
+        },
+        {
+          "text": "Szpak Mateusz wymawia tylko końcówki wyrazów.",
+          "answer": true
+        }
+      ],
+      "explanation": "Zasada imion na literę A to jeden z najbardziej znanych szczegółów Akademii. Alojzy jest mechaniczną lalką zbudowaną przez golibrodę Filipa – to Mateusz według swojej opowieści był królewiczem zamienionym w ptaka. Mowa Mateusza złożona z samych końcówek wyrazów to jego znak rozpoznawczy.",
+      "difficulty": 2,
+      "tags": [
+        "swiat-przedstawiony",
+        "bohaterowie"
+      ],
+      "lektury": [
+        "akademia-pana-kleksa"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-024",
+      "type": "single_choice",
+      "subtopic": "akademia-pana-kleksa",
+      "prompt": "Która interpretacja postaci Alojzego jest najlepiej uzasadniona treścią powieści?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alojzy to obraz dziecka, które słusznie buntuje się przeciw zbyt surowej szkole."
+        },
+        {
+          "id": "B",
+          "text": "Alojzy uosabia zło sztuczne i bezduszne: szybko się uczy, ale nie ma uczuć ani wyobraźni, dlatego niszczy to, czego nie rozumie."
+        },
+        {
+          "id": "C",
+          "text": "Alojzy jest postacią wyłącznie zabawną, wprowadzoną po to, by rozśmieszyć czytelnika."
+        },
+        {
+          "id": "D",
+          "text": "Alojzy reprezentuje mądrość doktora Paj-Chi-Wo, którą przekazuje uczniom."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Alojzy, zbudowany przez wrogiego panu Kleksowi Filipa, przyswaja wiedzę bez trudu, ale jest złośliwy i pozbawiony uczuć. Niszczy przyjęcie, a potem tablice z mądrością doktora Paj-Chi-Wo – czyli właśnie to, co w Akademii najcenniejsze. Akademia nie jest surową szkołą (A), a Alojzy nie przekazuje mądrości, tylko ją unicestwia (D).",
+      "difficulty": 3,
+      "tags": [
+        "alojzy",
+        "interpretacja",
+        "dobro-i-zlo"
+      ],
+      "lektury": [
+        "akademia-pana-kleksa"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-025",
+      "type": "fill_blank",
+      "subtopic": "akademia-pana-kleksa",
+      "prompt": "Uzupełnij informacje o *Akademii pana Kleksa*. W każdą lukę wpisz jeden wyraz.",
+      "text": "Narratorem powieści jest uczeń Adaś {{1}}. Akademia mieści się na końcu ulicy {{2}}. Za dobre sprawowanie pan Kleks nagradza uczniów, dając im {{3}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Niezgódka"
+          ],
+          "placeholder": "nazwisko"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "Czekoladowej"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "piegi"
+          ]
+        }
+      ],
+      "explanation": "Adaś Niezgódka opowiada historię w pierwszej osobie. Adres – ulica Czekoladowa – od razu sygnalizuje baśniowość świata. Piegi, które pan Kleks rozdaje w nagrodę, to jeden z najbardziej charakterystycznych rekwizytów powieści.",
+      "difficulty": 1,
+      "tags": [
+        "szczegoly-swiata",
+        "rekwizyty"
+      ],
+      "lektury": [
+        "akademia-pana-kleksa"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-026",
+      "type": "multiple_choice",
+      "subtopic": "akademia-pana-kleksa",
+      "prompt": "Które elementy świata przedstawionego w *Akademii pana Kleksa* są fantastyczne? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "dwunastoletni uczeń, który bywa niezdarny i nieśmiały"
+        },
+        {
+          "id": "B",
+          "text": "szpak mówiący końcówkami wyrazów"
+        },
+        {
+          "id": "C",
+          "text": "pompka, którą pan Kleks rano przywraca sobie wzrost"
+        },
+        {
+          "id": "D",
+          "text": "golibroda niechętny swoim klientom"
+        },
+        {
+          "id": "E",
+          "text": "furtki w murze parku prowadzące do innych bajek"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "Fantastyczne są elementy niemożliwe w rzeczywistości: mówiący ptak, pompka powiększająca i przejścia do świata bajek. Niezdarny dwunastolatek i niechętny klientom golibroda to postaci realistyczne – fantastyczne staje się dopiero to, co Filip robi (budowa żywej lalki). W powieści baśniowej realizm i fantastyka przenikają się.",
+      "difficulty": 2,
+      "tags": [
+        "fantastyka",
+        "swiat-przedstawiony"
+      ],
+      "lektury": [
+        "akademia-pana-kleksa"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-027",
+      "type": "single_choice",
+      "subtopic": "akademia-pana-kleksa",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nNarracja w *Akademii pana Kleksa* jest",
+      "options": [
+        {
+          "id": "A",
+          "text": "pierwszoosobowa – opowiada uczeń Akademii, Adaś Niezgódka."
+        },
+        {
+          "id": "B",
+          "text": "trzecioosobowa – opowiada wszechwiedzący narrator spoza świata przedstawionego."
+        },
+        {
+          "id": "C",
+          "text": "pierwszoosobowa – opowiada pan Kleks."
+        },
+        {
+          "id": "D",
+          "text": "prowadzona w formie listów szpaka Mateusza."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Adaś opowiada o sobie i o Akademii, używając form pierwszej osoby. Dzięki temu poznajemy świat oczami dziecka – z jego zachwytem i ograniczoną wiedzą (np. nie rozumie od razu tajemnic pana Kleksa). Narracja trzecioosobowa występuje m.in. w *Chłopcach z Placu Broni* i *Hobbicie*.",
+      "difficulty": 1,
+      "tags": [
+        "narrator",
+        "narracja"
+      ],
+      "lektury": [
+        "akademia-pana-kleksa"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-028",
+      "type": "ordering",
+      "subtopic": "kajko-i-kokosz",
+      "prompt": "Uporządkuj wydarzenia z komiksu *Kajko i Kokosz. Szkoła latania* w kolejności, w jakiej następują w utworze.",
+      "answer": [
+        "b",
+        "d",
+        "e",
+        "a",
+        "c"
+      ],
+      "items": [
+        {
+          "id": "a",
+          "text": "Mirmił kończy kurs i otrzymuje maść do latania."
+        },
+        {
+          "id": "b",
+          "text": "Hegemon, przebrany za kupca, rozbudza w Mirmile marzenie o lataniu."
+        },
+        {
+          "id": "c",
+          "text": "Bohaterowie na latającym pniu rozbijają wojsko Hegemona."
+        },
+        {
+          "id": "d",
+          "text": "Lekcje latania u Jagi kończą się zniszczeniem jej chaty."
+        },
+        {
+          "id": "e",
+          "text": "Kajko i Kokosz niszczą dach szkoły podczas nocnego lotu na skradzionych miotłach."
+        }
+      ],
+      "explanation": "Wszystko zaczyna się od podstępu Hegemona. Pierwsza próba – lekcje u Jagi – kończy się katastrofą, więc Mirmił jedzie do Wyższej Szkoły Latania. Tam Kajko i Kokosz psocą, a Mirmił kończy kurs i dostaje maść. Resztką maści bohaterowie smarują pień i dzięki niemu rozbijają zbójcerzy.",
+      "difficulty": 2,
+      "tags": [
+        "kolejnosc-zdarzen",
+        "plan-wydarzen"
+      ],
+      "lektury": [
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-029",
+      "type": "true_false",
+      "subtopic": "kajko-i-kokosz",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Czarownica Jaga jest ciotką Kokosza.",
+          "answer": true
+        },
+        {
+          "text": "Fujarka odebrana Łamignatowi daje Hegemonowi nadludzką siłę.",
+          "answer": false
+        },
+        {
+          "text": "Wyjazd Mirmiła na Łysą Górę był częścią podstępu Hegemona.",
+          "answer": true
+        }
+      ],
+      "explanation": "Jaga to ciotka Kokosza i żona Łamignata – sojuszniczka bohaterów. Fujarka działa tylko w rękach Łamignata; gdy Hegemon ją odbiera, instrument zawodzi, co pokazuje, że siły zdobytej podstępem nie da się po prostu przywłaszczyć. Cała wyprawa po naukę latania miała wywabić kasztelana z grodu.",
+      "difficulty": 2,
+      "tags": [
+        "bohaterowie",
+        "fabula"
+      ],
+      "lektury": [
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-030",
+      "type": "single_choice",
+      "subtopic": "kajko-i-kokosz",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nKrwawy Hegemon namawia Mirmiła do nauki latania, ponieważ",
+      "options": [
+        {
+          "id": "A",
+          "text": "chce zostać jego uczniem i nauczyć się latać na miotle."
+        },
+        {
+          "id": "B",
+          "text": "chce wywabić kasztelana z grodu, aby łatwiej go zdobyć."
+        },
+        {
+          "id": "C",
+          "text": "jest właścicielem Wyższej Szkoły Latania i szuka klientów."
+        },
+        {
+          "id": "D",
+          "text": "chce się pogodzić z Mirmiłem po latach wojny."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hegemon, przebrany za kupca, wykorzystuje próżność i marzenia Mirmiła. Gdy kasztelan wyjeżdża, zbójcerze oblegają gród. Podstęp częściowo się jednak obraca przeciw Hegemonowi: z kursu Mirmił przywozi maść, dzięki której obrońcy zwyciężają.",
+      "difficulty": 2,
+      "tags": [
+        "hegemon",
+        "podstep"
+      ],
+      "lektury": [
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-031",
+      "type": "multiple_choice",
+      "subtopic": "kajko-i-kokosz",
+      "prompt": "Które środki wyrazu są typowe dla komiksu i występują w *Kajku i Kokoszu*? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "kadry ułożone w plansze"
+        },
+        {
+          "id": "B",
+          "text": "dymki z wypowiedziami postaci"
+        },
+        {
+          "id": "C",
+          "text": "wyrazy dźwiękonaśladowcze wpisane w rysunek"
+        },
+        {
+          "id": "D",
+          "text": "podział tekstu na akty i sceny"
+        },
+        {
+          "id": "E",
+          "text": "regularne, rymowane wersy we wszystkich wypowiedziach"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Komiks opowiada za pomocą kadrów, w których rysunek łączy się z tekstem: wypowiedzi zapisuje się w dymkach, a odgłosy – wyrazami dźwiękonaśladowczymi wpisanymi w obraz. Akty i sceny to cechy dramatu, a rymowane wersy – wiersza.",
+      "difficulty": 1,
+      "tags": [
+        "komiks",
+        "cechy-gatunku"
+      ],
+      "lektury": [
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-032",
+      "type": "single_choice",
+      "subtopic": "kajko-i-kokosz",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nMirmił otrzymuje przydomek Waleczny",
+      "options": [
+        {
+          "id": "A",
+          "text": "na uczcie wydanej po zwycięskiej obronie grodu."
+        },
+        {
+          "id": "B",
+          "text": "od nauczycieli Wyższej Szkoły Latania razem ze świadectwem."
+        },
+        {
+          "id": "C",
+          "text": "od Hegemona, który podziwia jego odwagę."
+        },
+        {
+          "id": "D",
+          "text": "od Jagi, po pierwszym udanym locie na miotle."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Przydomek pada na uczcie po zwycięstwie nad zbójcerzami. Jest w nim sporo humoru: Mirmił długo bardziej marzył o lataniu niż o walce, a gród uratowała przede wszystkim pomysłowość i współpraca całej drużyny. Ze szkoły kasztelan przywiózł świadectwo i maść, nie przydomek.",
+      "difficulty": 2,
+      "tags": [
+        "mirmil",
+        "zakonczenie"
+      ],
+      "lektury": [
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-033",
+      "type": "matching",
+      "subtopic": "kajko-i-kokosz",
+      "prompt": "Do każdej postaci z komiksu *Kajko i Kokosz. Szkoła latania* dobierz jej opis. Jeden opis nie pasuje do żadnej postaci.",
+      "answer": {
+        "1": "C",
+        "2": "D",
+        "3": "A",
+        "4": "B"
+      },
+      "leftTitle": "Postać",
+      "rightTitle": "Opis",
+      "left": [
+        {
+          "id": "1",
+          "text": "Kajko"
+        },
+        {
+          "id": "2",
+          "text": "Kokosz"
+        },
+        {
+          "id": "3",
+          "text": "Łamignat"
+        },
+        {
+          "id": "4",
+          "text": "Lubawa"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "dawny zbój, mąż Jagi, który dzięki fujarce odzyskuje siłę"
+        },
+        {
+          "id": "B",
+          "text": "żona kasztelana, sprzeciwiająca się jego wyjazdowi"
+        },
+        {
+          "id": "C",
+          "text": "mały i sprytny wojownik, zwykle wymyślający rozwiązanie"
+        },
+        {
+          "id": "D",
+          "text": "silny, łakomy i chełpliwy wojownik, siostrzeniec Jagi"
+        },
+        {
+          "id": "E",
+          "text": "wódz zbójcerzy przebrany za kupca"
+        }
+      ],
+      "explanation": "Kajko i Kokosz tworzą komiczny duet przeciwieństw: mały spryciarz i siłacz łasuch. Łamignat, mąż Jagi, odzyskuje siłę dzięki fujarce, a Lubawa nie zgadza się na wyprawę męża. Opis wodza zbójcerzy dotyczy Hegemona, którego nie ma w lewej kolumnie.",
+      "difficulty": 1,
+      "tags": [
+        "bohaterowie",
+        "charakterystyka"
+      ],
+      "lektury": [
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-034",
+      "type": "matching",
+      "subtopic": "mity-greckie",
+      "prompt": "Do każdego związku frazeologicznego pochodzącego z mitologii dobierz jego znaczenie. Jedno znaczenie nie pasuje do żadnego związku.",
+      "answer": {
+        "1": "B",
+        "2": "D",
+        "3": "A",
+        "4": "C"
+      },
+      "leftTitle": "Związek frazeologiczny",
+      "rightTitle": "Znaczenie",
+      "left": [
+        {
+          "id": "1",
+          "text": "*syzyfowa praca*"
+        },
+        {
+          "id": "2",
+          "text": "*nić Ariadny*"
+        },
+        {
+          "id": "3",
+          "text": "*stajnia Augiasza*"
+        },
+        {
+          "id": "4",
+          "text": "*prometejski czyn*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "miejsce skrajnie zaniedbane, wielki nieporządek"
+        },
+        {
+          "id": "B",
+          "text": "daremny, ciągle ponawiany wysiłek"
+        },
+        {
+          "id": "C",
+          "text": "bohaterskie poświęcenie dla dobra innych"
+        },
+        {
+          "id": "D",
+          "text": "sposób wyjścia z zawiłej sytuacji"
+        },
+        {
+          "id": "E",
+          "text": "pycha, która prowadzi do upadku"
+        }
+      ],
+      "explanation": "Syzyf wiecznie wtacza głaz, który spada – stąd *syzyfowa praca*. Nić Ariadny wyprowadziła Tezeusza z labiryntu. Stajnie Augiasza, nieczyszczone od lat, oczyścił Herakles. Prometeusz poświęcił się dla ludzi, wykradając bogom ogień. Znaczenie E nie odpowiada żadnemu z tych wyrażeń.",
+      "difficulty": 2,
+      "tags": [
+        "frazeologizmy",
+        "mitologia"
+      ],
+      "lektury": [
+        "mity-greckie"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-035",
+      "type": "matching",
+      "subtopic": "mity-greckie",
+      "prompt": "Do każdej tezy dobierz mit, który najlepiej ją ilustruje. Jeden mit nie pasuje do żadnej tezy.",
+      "answer": {
+        "1": "B",
+        "2": "D",
+        "3": "C",
+        "4": "A"
+      },
+      "leftTitle": "Teza",
+      "rightTitle": "Mit",
+      "left": [
+        {
+          "id": "1",
+          "text": "Miłość matki może zmienić cały świat."
+        },
+        {
+          "id": "2",
+          "text": "Brak rozwagi i nieposłuszeństwo mogą prowadzić do tragedii."
+        },
+        {
+          "id": "3",
+          "text": "Dobroczyńca ludzkości często płaci wysoką cenę."
+        },
+        {
+          "id": "4",
+          "text": "Pomoc drugiej osoby bywa kluczem do zwycięstwa."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "mit o Tezeuszu i Ariadnie"
+        },
+        {
+          "id": "B",
+          "text": "mit o Demeter i Korze"
+        },
+        {
+          "id": "C",
+          "text": "mit o Prometeuszu"
+        },
+        {
+          "id": "D",
+          "text": "mit o Dedalu i Ikarze"
+        },
+        {
+          "id": "E",
+          "text": "mit o Syzyfie"
+        }
+      ],
+      "explanation": "Rozpacz Demeter po utracie córki sprawia, że ziemia przestaje rodzić. Ikar ginie, bo nie słucha ojca. Prometeusz cierpi za to, że dał ludziom ogień. Tezeusz pokonuje Minotaura i wychodzi z labiryntu dzięki nici od Ariadny. Mit o Syzyfie lepiej pasuje do tez o daremnym trudzie lub karze za oszustwo.",
+      "difficulty": 3,
+      "tags": [
+        "mitologia",
+        "dobor-przykladu"
+      ],
+      "lektury": [
+        "mity-greckie"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-036",
+      "type": "true_false",
+      "subtopic": "mity-greckie",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Syzyf zostaje ukarany za to, że wykradł bogom ogień.",
+          "answer": false
+        },
+        {
+          "text": "Mit o Demeter i Korze wyjaśnia, skąd się biorą pory roku.",
+          "answer": true
+        },
+        {
+          "text": "Ikar ginie, ponieważ leci zbyt nisko i skrzydła nasiąkają morską wodą.",
+          "answer": false
+        }
+      ],
+      "explanation": "Ogień wykradł Prometeusz – Syzyf został ukarany za oszukiwanie bogów. Gdy Kora przebywa w podziemiu, Demeter rozpacza i przyroda zamiera; gdy wraca do matki, nastaje wiosna. Dedal przestrzegał syna i przed lotem zbyt nisko, i zbyt wysoko, ale Ikar zginął, bo wzbił się ku słońcu, które roztopiło wosk.",
+      "difficulty": 2,
+      "tags": [
+        "mitologia",
+        "pulapki"
+      ],
+      "lektury": [
+        "mity-greckie"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-037",
+      "type": "single_choice",
+      "subtopic": "mity-greckie",
+      "prompt": "Uczeń chce udowodnić tezę: *Warto mieć marzenia i odważnie je realizować*. Jak powinien wykorzystać w wypracowaniu mit o Dedalu i Ikarze?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nie powinien z niego korzystać, ponieważ mitów nie wolno przywoływać na egzaminie."
+        },
+        {
+          "id": "B",
+          "text": "Powinien przedstawić Ikara jako bohatera, który zrealizował marzenie i nie poniósł żadnych konsekwencji."
+        },
+        {
+          "id": "C",
+          "text": "Powinien opisać Dedala jako przykład człowieka, który nigdy niczego nie wymyślił."
+        },
+        {
+          "id": "D",
+          "text": "Powinien zaznaczyć, że historia Ikara pokazuje skutki lekkomyślności – i wykorzystać ją jako kontrargument albo dowód, że marzenia trzeba realizować z rozwagą."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Mity wolno przywoływać jako inny utwór. Los Ikara nie potwierdza jednak tezy wprost: chłopiec ginie, bo zapomina o przestrogach ojca. Uczciwe użycie tego przykładu polega na pokazaniu granicy – odwaga bez rozwagi kończy się tragedią – co pogłębia argumentację. Opis Ikara jako bohatera bez konsekwencji to błąd rzeczowy.",
+      "difficulty": 3,
+      "tags": [
+        "mitologia",
+        "argumentacja",
+        "kontrargument"
+      ],
+      "lektury": [
+        "mity-greckie"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-038",
+      "type": "flashcard",
+      "subtopic": "mity-greckie",
+      "prompt": "Prometeusz – co zrobił i do jakich tematów wypracowania pasuje?",
+      "back": "Tytan, który wykradł bogom ogień i podarował go ludziom. Za karę Zeus przykuł go do skały na Kaukazie, gdzie orzeł wyjadał mu wątrobę; uwolnił go Herakles.\n\n> Tematy: **poświęcenie dla innych**, bunt w słusznej sprawie, pomoc innym, cena dobra. Frazeologizm: *prometejski czyn*.",
+      "difficulty": 1,
+      "tags": [
+        "prometeusz",
+        "mitologia"
+      ],
+      "lektury": [
+        "mity-greckie"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-039",
+      "type": "true_false",
+      "subtopic": "biblia",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W przypowieści o talentach sługa, który otrzymał jeden talent, zostaje ukarany, ponieważ go zakopał, zamiast pomnożyć.",
+          "answer": true
+        },
+        {
+          "text": "Wszyscy słudzy otrzymali od pana taką samą sumę pieniędzy.",
+          "answer": false
+        },
+        {
+          "text": "Słowo *talent* w znaczeniu „wrodzona zdolność” wywodzi się z tej przypowieści.",
+          "answer": true
+        }
+      ],
+      "explanation": "Pan powierza sługom pięć, dwa i jeden talent – każdemu według jego możliwości. Ukarany zostaje ten, kto ze strachu nic nie zrobił ze swoją sumą, a nie ten, kto miał najmniej. Ponieważ przypowieść odczytywano jako naukę o rozwijaniu darów, słowo *talent* (dawna jednostka wagi i pieniądza) zaczęło oznaczać zdolność.",
+      "difficulty": 2,
+      "tags": [
+        "przypowiesc-o-talentach"
+      ],
+      "lektury": [
+        "biblia"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-040",
+      "type": "single_choice",
+      "subtopic": "biblia",
+      "prompt": "Dlaczego w przypowieści rannemu pomaga właśnie Samarytanin, a nie na przykład trzeci kapłan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bo Samarytanie słynęli jako lekarze."
+        },
+        {
+          "id": "B",
+          "text": "Bo kapłanom zabraniano podróżowania tą drogą."
+        },
+        {
+          "id": "C",
+          "text": "Bo Samarytanin był krewnym napadniętego."
+        },
+        {
+          "id": "D",
+          "text": "Bo w ten sposób przypowieść pokazuje, że bliźnim jest każdy człowiek, a miłosierdzie przekracza granice narodów i uprzedzeń – pomaga ten, po kim słuchacze najmniej by się tego spodziewali."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Samarytanie byli pogardzani przez Żydów, do których Jezus kierował przypowieść. Zestawienie obojętnych kapłana i lewity z pomocnym obcym podważa uprzedzenia i odpowiada na pytanie *Kto jest moim bliźnim?*: każdy, kto potrzebuje pomocy. Pozostałe odpowiedzi podają powody, o których tekst nie mówi.",
+      "difficulty": 3,
+      "tags": [
+        "milosierny-samarytanin",
+        "interpretacja"
+      ],
+      "lektury": [
+        "biblia"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-041",
+      "type": "matching",
+      "subtopic": "biblia",
+      "prompt": "Do każdej przypowieści dobierz jej główną naukę. Jedna nauka nie pasuje do żadnej przypowieści.",
+      "answer": {
+        "1": "D",
+        "2": "B",
+        "3": "C",
+        "4": "A"
+      },
+      "leftTitle": "Przypowieść",
+      "rightTitle": "Nauka",
+      "left": [
+        {
+          "id": "1",
+          "text": "o talentach"
+        },
+        {
+          "id": "2",
+          "text": "o miłosiernym Samarytaninie"
+        },
+        {
+          "id": "3",
+          "text": "o siewcy"
+        },
+        {
+          "id": "4",
+          "text": "o pannach roztropnych i nierozsądnych"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "Trzeba być przygotowanym i czujnym."
+        },
+        {
+          "id": "B",
+          "text": "Bliźnim jest każdy potrzebujący."
+        },
+        {
+          "id": "C",
+          "text": "Słowo przynosi owoc tylko tam, gdzie zostanie przyjęte."
+        },
+        {
+          "id": "D",
+          "text": "Należy rozwijać otrzymane zdolności."
+        },
+        {
+          "id": "E",
+          "text": "Kto się wywyższa, będzie poniżony."
+        }
+      ],
+      "explanation": "Talenty to zdolności, które trzeba pomnażać. Samarytanin uczy miłości bliźniego bez względu na pochodzenie. W przypowieści o siewcy plon zależy od gleby, czyli od tego, jak człowiek przyjmie słowo. Panny roztropne zabrały zapas oliwy i weszły na ucztę – to nauka o czujności. Ostatnie zdanie jest prawdą biblijną, ale nie streszcza żadnej z tych przypowieści.",
+      "difficulty": 2,
+      "tags": [
+        "przypowiesci",
+        "sens-przenosny"
+      ],
+      "lektury": [
+        "biblia"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-042",
+      "type": "ordering",
+      "subtopic": "biblia",
+      "prompt": "Uporządkuj etapy stworzenia świata zgodnie z opisem z Księgi Rodzaju.",
+      "answer": [
+        "c",
+        "a",
+        "e",
+        "d",
+        "b"
+      ],
+      "items": [
+        {
+          "id": "a",
+          "text": "Bóg stwarza słońce, księżyc i gwiazdy."
+        },
+        {
+          "id": "b",
+          "text": "Bóg odpoczywa."
+        },
+        {
+          "id": "c",
+          "text": "Bóg stwarza światło i oddziela je od ciemności."
+        },
+        {
+          "id": "d",
+          "text": "Bóg stwarza zwierzęta lądowe i człowieka."
+        },
+        {
+          "id": "e",
+          "text": "Bóg stwarza ryby i ptaki."
+        }
+      ],
+      "explanation": "Pierwszego dnia powstaje światło, czwartego – ciała niebieskie, piątego – istoty żyjące w wodzie i w powietrzu, szóstego – zwierzęta lądowe i człowiek jako ukoronowanie dzieła. Siódmy dzień jest dniem odpoczynku. Kolejność pokazuje, że świat powstaje od rzeczy najprostszych do człowieka.",
+      "difficulty": 2,
+      "tags": [
+        "stworzenie-swiata",
+        "ksiega-rodzaju"
+      ],
+      "lektury": [
+        "biblia"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-043",
+      "type": "flashcard",
+      "subtopic": "biblia",
+      "prompt": "Przypowieść – czym różni się od zwykłego opowiadania?",
+      "back": "Krótka opowieść o prostych zdarzeniach z życia, która ma **sens przenośny**: uczy prawdy moralnej lub religijnej. Postaci są typowe, bez rozbudowanej charakterystyki.\n\n> Przykład: przypowieść o talentach – nie chodzi o pieniądze, lecz o rozwijanie zdolności.",
+      "difficulty": 1,
+      "tags": [
+        "przypowiesc",
+        "gatunki"
+      ],
+      "lektury": [
+        "biblia"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-044",
+      "type": "reading",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Przeczytaj tekst i wykonaj zadania.",
+      "passage": {
+        "kind": "nieliteracki",
+        "title": "Dwaj profesorowie i ich światy",
+        "source": "Tekst autorski przygotowany na potrzeby aplikacji",
+        "numberParagraphs": true,
+        "text": "Zanim *Hobbit* i *Opowieści z Narnii* stały się klasyką literatury fantasy, ich autorzy byli przede wszystkim wykładowcami uniwersytetu w Oksfordzie. John Ronald Reuel Tolkien badał dawne języki i średniowieczne opowieści, a Clive Staples Lewis zajmował się historią literatury. Obaj przeżyli okopy I wojny światowej i przez wiele lat się przyjaźnili, czytając sobie nawzajem fragmenty powstających książek.\n\nTolkien opowiadał, że pierwsze zdanie o hobbicie mieszkającym w norze zapisał na czystej kartce, gdy poprawiał prace egzaminacyjne studentów. Nie wiedział jeszcze, kim jest hobbit – postanowił to sprawdzić. Z jednego zdania wyrosła powieść wydana w 1937 roku, a z niej cały świat z mapami, dziejami i językami, który pisarz rozwinął później we *Władcy Pierścieni*.\n\nLewis z kolei twierdził, że Narnia zaczęła się od obrazu, który nosił w głowie od młodości: faun niosący parasol i paczki przez zaśnieżony las. Nieprzypadkowo powieść *Lew, czarownica i stara szafa*, wydana w 1950 roku, zaczyna się od wyjazdu czworga rodzeństwa z Londynu na wieś. W czasie II wojny światowej Lewis sam przyjmował w swoim domu dzieci ewakuowane z zagrożonej bombardowaniami stolicy.\n\nChoć przyjaciele pisali w podobnym czasie, ich światy bardzo się różnią. Kraina Tolkiena przypomina prawdziwy kraj z dawnych kronik: ma własną przeszłość i istnieje niezależnie od naszego świata. Do Narnii można natomiast trafić z naszej rzeczywistości – przechodzą do niej zwykłe dzieci, a zwierzęta mówią w niej jak w baśni. Tolkien podobno krytykował przyjaciela za to, że w jednej książce umieścił fauny, Świętego Mikołaja i mówiące bobry.\n\nMimo różnic obie powieści łączy przekonanie, że w świecie wyobraźni można powiedzieć coś ważnego o prawdziwym życiu: o odwadze, która rodzi się mimo strachu, o chciwości i o przebaczeniu. Może dlatego po te książki wciąż sięgają kolejne pokolenia czytelników."
+      },
+      "questions": [
+        {
+          "id": "lektury-klasy-4-6-044-q1",
+          "type": "true_false",
+          "subtopic": "gatunki-i-konteksty",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Z akapitu 2. wynika, że Tolkien zaczął pisać *Hobbita*, mając gotowy plan całej powieści.",
+              "answer": false
+            },
+            {
+              "text": "Akapit 4. przedstawia różnice między światami stworzonymi przez obu pisarzy.",
+              "answer": true
+            }
+          ],
+          "explanation": "W akapicie 2. czytamy, że Tolkien „nie wiedział jeszcze, kim jest hobbit” – powieść wyrosła z jednego zdania, a nie z gotowego planu. Akapit 4. zaczyna się od zdania o różnicach i dalej je wylicza: świat niezależny od naszego kontra świat, do którego wchodzi się z rzeczywistości.",
+          "difficulty": 2,
+          "tags": [
+            "informacje-wprost",
+            "budowa-tekstu"
+          ]
+        },
+        {
+          "id": "lektury-klasy-4-6-044-q2",
+          "type": "single_choice",
+          "subtopic": "gatunki-i-konteksty",
+          "prompt": "Które zdanie najlepiej oddaje główną myśl tekstu?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tolkien był wybitniejszym pisarzem niż Lewis, co dostrzegali już jego studenci."
+            },
+            {
+              "id": "B",
+              "text": "Dwaj przyjaciele z Oksfordu stworzyli różne światy fantasy, które mimo odmienności mówią o prawdziwym życiu."
+            },
+            {
+              "id": "C",
+              "text": "Literatura fantasy narodziła się w czasie II wojny światowej."
+            },
+            {
+              "id": "D",
+              "text": "Narnia jest wiernym naśladowaniem świata wymyślonego przez Tolkiena."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Tekst zestawia dwóch autorów: pokazuje, co ich łączyło (przyjaźń, praca, wojna), czym różnią się ich światy, i kończy wnioskiem o wspólnym przesłaniu. Odpowiedź A to opinia, której w tekście nie ma; C i D są sprzeczne z treścią (*Hobbit* ukazał się przed wojną, a światy są opisane jako różne).",
+          "difficulty": 2,
+          "tags": [
+            "glowna-mysl"
+          ]
+        },
+        {
+          "id": "lektury-klasy-4-6-044-q3",
+          "type": "single_choice",
+          "subtopic": "gatunki-i-konteksty",
+          "prompt": "Wyrażenie *Z jednego zdania wyrosła powieść* (akapit 2.) to przykład",
+          "options": [
+            {
+              "id": "A",
+              "text": "przenośni."
+            },
+            {
+              "id": "B",
+              "text": "porównania."
+            },
+            {
+              "id": "C",
+              "text": "epitetu."
+            },
+            {
+              "id": "D",
+              "text": "wyrazu dźwiękonaśladowczego."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Powieść nie może dosłownie „wyrosnąć” – autor przenosi na nią cechę rośliny, aby pokazać, że utwór rozwijał się stopniowo z małego zalążka. To przenośnia (metafora). Porównanie wymagałoby wyrazu *jak* lub *niby*, a epitet to określenie rzeczownika.",
+          "difficulty": 2,
+          "tags": [
+            "srodki-stylistyczne",
+            "przenosnia"
+          ]
+        },
+        {
+          "id": "lektury-klasy-4-6-044-q4",
+          "type": "open_answer",
+          "subtopic": "gatunki-i-konteksty",
+          "prompt": "Na podstawie akapitu 4. wyjaśnij, czym świat Narnii różni się od świata *Hobbita*. Zilustruj tę różnicę przykładem z powieści *Lew, czarownica i stara szafa*.",
+          "modelAnswer": "Świat *Hobbita* istnieje niezależnie od naszego – nikt nie trafia do niego z rzeczywistości. Do Narnii można natomiast przejść z naszego świata. Na przykład Łucja, chowając się w szafie w domu Profesora, nagle znajduje się w zaśnieżonym narnijskim lesie.",
+          "rubric": [
+            {
+              "text": "Nazwałam różnicę: do Narnii trafia się z naszego świata, a świat *Hobbita* istnieje niezależnie.",
+              "points": 1
+            },
+            {
+              "text": "Podałam konkretny przykład z powieści (np. przejście Łucji lub rodzeństwa przez szafę).",
+              "points": 1
+            }
+          ],
+          "explanation": "Zadanie łączy czytanie tekstu z wiedzą o lekturze. Sama różnica przepisana z akapitu daje jeden punkt; drugi wymaga przykładu – konkretnej sceny, a nie ogólnika typu „dzieci tam weszły”.",
+          "difficulty": 3,
+          "tags": [
+            "porownanie",
+            "przyklad-z-lektury"
+          ],
+          "lektury": [
+            "opowiesci-z-narnii",
+            "hobbit"
+          ]
+        }
+      ],
+      "explanation": "Tekst przedstawia Tolkiena i Lewisa – przyjaciół z Oksfordu – oraz różnice między ich światami fantasy, podkreślając, że oba mówią o prawdziwych ludzkich sprawach.",
+      "difficulty": 3,
+      "tags": [
+        "tekst-popularnonaukowy",
+        "konteksty"
+      ],
+      "lektury": [
+        "hobbit",
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-045",
+      "type": "matching",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Do każdego utworu dobierz jego gatunek. Jeden gatunek nie pasuje do żadnego utworu.",
+      "answer": {
+        "1": "E",
+        "2": "D",
+        "3": "B",
+        "4": "A",
+        "5": "C"
+      },
+      "leftTitle": "Utwór",
+      "rightTitle": "Gatunek",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Chłopcy z Placu Broni*"
+        },
+        {
+          "id": "2",
+          "text": "*Hobbit, czyli tam i z powrotem*"
+        },
+        {
+          "id": "3",
+          "text": "*Kajko i Kokosz. Szkoła latania*"
+        },
+        {
+          "id": "4",
+          "text": "opowieść o Prometeuszu"
+        },
+        {
+          "id": "5",
+          "text": "opowieść o miłosiernym Samarytaninie"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "mit"
+        },
+        {
+          "id": "B",
+          "text": "komiks"
+        },
+        {
+          "id": "C",
+          "text": "przypowieść"
+        },
+        {
+          "id": "D",
+          "text": "powieść fantasy"
+        },
+        {
+          "id": "E",
+          "text": "powieść obyczajowa"
+        },
+        {
+          "id": "F",
+          "text": "bajka"
+        }
+      ],
+      "explanation": "*Chłopcy z Placu Broni* to realistyczna powieść obyczajowa, *Hobbit* – powieść fantasy z wymyślonym światem. *Kajko i Kokosz* opowiada obrazem i słowem, więc jest komiksem. Historia Prometeusza tłumaczy, skąd ludzie mają ogień – to mit. Samarytanin ma sens przenośny i uczy postawy moralnej – to przypowieść. Bajka (krótki utwór z morałem, np. Krasickiego) nie pasuje do żadnego z tych tekstów.",
+      "difficulty": 2,
+      "tags": [
+        "gatunki",
+        "rodzaje-literackie"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni",
+        "hobbit",
+        "kajko-i-kokosz",
+        "mity-greckie",
+        "biblia"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-046",
+      "type": "true_false",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "*Chłopcy z Placu Broni* to powieść realistyczna – nie ma w niej elementów fantastycznych.",
+          "answer": true
+        },
+        {
+          "text": "Zarówno w *Hobbicie*, jak i w powieści *Lew, czarownica i stara szafa* bohaterowie przechodzą z realnego świata do świata fantastycznego.",
+          "answer": false
+        },
+        {
+          "text": "W *Akademii pana Kleksa* elementy baśniowe przenikają się z codziennym życiem szkoły.",
+          "answer": true
+        },
+        {
+          "text": "W komiksie *Kajko i Kokosz* historię opowiada wyłącznie tekst narratora, a rysunki tylko go ozdabiają.",
+          "answer": false
+        }
+      ],
+      "explanation": "Budapeszt w powieści Molnára jest prawdziwym miastem, a zdarzenia mogłyby się wydarzyć naprawdę. W *Hobbicie* cała akcja toczy się w wymyślonym świecie – przejście z rzeczywistości występuje tylko w *Narnii*. W *Akademii* lekcje, pobudka i posiłki mieszają się z czarami. W komiksie rysunek współtworzy opowieść: pokazuje akcję, a wypowiedzi postaci są w dymkach.",
+      "difficulty": 2,
+      "tags": [
+        "realizm-i-fantastyka",
+        "gatunki"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni",
+        "hobbit",
+        "opowiesci-z-narnii",
+        "akademia-pana-kleksa",
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-047",
+      "type": "single_choice",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "W której z podanych lektur narrator jest jednocześnie bohaterem i opowiada o zdarzeniach z perspektywy dziecka?",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Hobbit, czyli tam i z powrotem*"
+        },
+        {
+          "id": "B",
+          "text": "*Akademia pana Kleksa*"
+        },
+        {
+          "id": "C",
+          "text": "*Chłopcy z Placu Broni*"
+        },
+        {
+          "id": "D",
+          "text": "*Lew, czarownica i stara szafa*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "W *Akademii pana Kleksa* opowiada dwunastoletni Adaś Niezgódka – narracja jest pierwszoosobowa. W pozostałych powieściach narrator stoi poza światem przedstawionym i mówi o bohaterach w trzeciej osobie, choć w *Hobbicie* i *Narnii* czasem bezpośrednio zwraca się do czytelnika.",
+      "difficulty": 1,
+      "tags": [
+        "narrator",
+        "narracja"
+      ],
+      "lektury": [
+        "akademia-pana-kleksa",
+        "hobbit",
+        "chlopcy-z-placu-broni",
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-048",
+      "type": "flashcard",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Powieść fantasy – jakie ma cechy? Podaj przykład z lektur.",
+      "back": "Powieść, której akcja toczy się w **wymyślonym świecie** z własną geografią, historią i istotami (elfy, smoki, mówiące zwierzęta). Typowe są: wędrówka, walka dobra ze złem, magia, dojrzewanie bohatera.\n\n> *Hobbit* J.R.R. Tolkiena, *Lew, czarownica i stara szafa* C.S. Lewisa.",
+      "difficulty": 1,
+      "tags": [
+        "fantasy",
+        "gatunki"
+      ],
+      "lektury": [
+        "hobbit",
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-049",
+      "type": "matching",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Do każdego opisu sytuacji dobierz lekturę, z której pochodzi. Jedna lektura nie pasuje do żadnego opisu.",
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "A",
+        "4": "D",
+        "5": "B"
+      },
+      "leftTitle": "Opis sytuacji",
+      "rightTitle": "Lektura",
+      "left": [
+        {
+          "id": "1",
+          "text": "Niewielki bohater wraca z ciemnej sali, gdzie rozmawiał z ogromnym, próżnym stworem, i opowiada towarzyszom o jego słabym punkcie."
+        },
+        {
+          "id": "2",
+          "text": "Mała dziewczynka wychodzi z szafy i zapewnia rodzeństwo, że spędziła w innym kraju kilka godzin, choć nikt nie zauważył jej nieobecności."
+        },
+        {
+          "id": "3",
+          "text": "Uczeń nagradzany piegami opisuje lekcję, na której z atramentowych plam powstają obrazy."
+        },
+        {
+          "id": "4",
+          "text": "Gorączkujący chłopiec wymyka się z domu, by stanąć do walki w obronie pustej parceli."
+        },
+        {
+          "id": "5",
+          "text": "Wojowie smarują pień drzewa resztką maści, którą ich władca przywiózł ze szkoły."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "*Akademia pana Kleksa*"
+        },
+        {
+          "id": "B",
+          "text": "*Kajko i Kokosz. Szkoła latania*"
+        },
+        {
+          "id": "C",
+          "text": "*Hobbit, czyli tam i z powrotem*"
+        },
+        {
+          "id": "D",
+          "text": "*Chłopcy z Placu Broni*"
+        },
+        {
+          "id": "E",
+          "text": "*Lew, czarownica i stara szafa*"
+        },
+        {
+          "id": "F",
+          "text": "*W pustyni i w puszczy*"
+        }
+      ],
+      "explanation": "Rozmowa ze smokiem i odkrycie jego słabego punktu to scena z *Hobbita*. Powrót Łucji z Narnii, której czasu nikt nie zauważył, pochodzi z *Narnii*. Piegi i kleksografia wskazują *Akademię pana Kleksa*. Chory Nemeczek idący na bitwę to *Chłopcy z Placu Broni*, a latający pień – *Kajko i Kokosz*. *W pustyni i w puszczy* nie pasuje do żadnego opisu.",
+      "difficulty": 2,
+      "tags": [
+        "rozpoznawanie-lektury",
+        "sytuacje"
+      ],
+      "lektury": [
+        "hobbit",
+        "opowiesci-z-narnii",
+        "akademia-pana-kleksa",
+        "chlopcy-z-placu-broni",
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-050",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Na podstawie opisu plakatu wskaż lekturę, na podstawie której przygotowano spektakl.",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Plakat teatralny – opis",
+        "text": "Na granatowym tle ogromny czarny kleks, w który wpisano biały zarys budynku z wieżyczką i dużym zegarem. Nad budynkiem leci mały ptak z rozpostartymi skrzydłami. U dołu plakatu stoi rząd chłopięcych sylwetek w jednakowych mundurkach. W prawym górnym rogu umieszczono wielką literę A ozdobioną złotymi zawijasami. Tytułu spektaklu na plakacie nie ma."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "*Chłopcy z Placu Broni*"
+        },
+        {
+          "id": "B",
+          "text": "*Akademia pana Kleksa*"
+        },
+        {
+          "id": "C",
+          "text": "*Hobbit, czyli tam i z powrotem*"
+        },
+        {
+          "id": "D",
+          "text": "*Kajko i Kokosz. Szkoła latania*"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kleks nawiązuje do nazwiska dyrektora i do lekcji kleksografii, ptak – do szpaka Mateusza, a litera A – do zasady, że w Akademii uczą się tylko chłopcy o imionach na A. Rząd chłopców pasowałby też do *Chłopców z Placu Broni*, ale pozostałe elementy jednoznacznie wskazują powieść Brzechwy – dlatego zawsze uzasadniaj odpowiedź kilkoma szczegółami.",
+      "difficulty": 2,
+      "tags": [
+        "plakat",
+        "przeklad-intersemiotyczny"
+      ],
+      "lektury": [
+        "akademia-pana-kleksa"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 9"
+    },
+    {
+      "id": "lektury-klasy-4-6-051",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przeczytaj opis sytuacji i wskaż, z którego utworu pochodzi.\n\nBohater mimo sprzeciwu bliskiej osoby postanawia nauczyć się latać. Pierwsze lekcje kończą się upadkami i zniszczeniem domu nauczycielki, a później bohater kończy kurs w specjalnej szkole i dostaje dokument, który to potwierdza.",
+      "options": [
+        {
+          "id": "A",
+          "text": "*Akademia pana Kleksa*"
+        },
+        {
+          "id": "B",
+          "text": "mit o Dedalu i Ikarze"
+        },
+        {
+          "id": "C",
+          "text": "*Kajko i Kokosz. Szkoła latania*"
+        },
+        {
+          "id": "D",
+          "text": "*Hobbit, czyli tam i z powrotem*"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Latanie pojawia się w kilku utworach, ale tylko w komiksie Christy bohater – Mirmił – uczy się go wbrew żonie Lubawie, najpierw u Jagi (jej chata zostaje zniszczona), a potem w Wyższej Szkole Latania, którą kończy ze świadectwem. Adaś w *Akademii* też uczy się latać, ale nie u nauczycielki i nie dostaje dyplomu; Ikar nie chodzi do żadnej szkoły, tylko leci na skrzydłach zrobionych przez ojca.",
+      "difficulty": 3,
+      "tags": [
+        "rozpoznawanie-lektury",
+        "motyw-lotu"
+      ],
+      "lektury": [
+        "kajko-i-kokosz",
+        "akademia-pana-kleksa",
+        "mity-greckie"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-052",
+      "type": "matching",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Do każdego przedmiotu dobierz lekturę, w której odgrywa ważną rolę. Jedna lektura nie pasuje do żadnego przedmiotu.",
+      "answer": {
+        "1": "B",
+        "2": "E",
+        "3": "A",
+        "4": "D",
+        "5": "C"
+      },
+      "leftTitle": "Przedmiot",
+      "rightTitle": "Lektura",
+      "left": [
+        {
+          "id": "1",
+          "text": "szklane kulki"
+        },
+        {
+          "id": "2",
+          "text": "Arcyklejnot"
+        },
+        {
+          "id": "3",
+          "text": "zaczarowane słodycze (w zależności od przekładu: rachatłukum lub ptasie mleczko)"
+        },
+        {
+          "id": "4",
+          "text": "pompka powiększająca"
+        },
+        {
+          "id": "5",
+          "text": "magiczna fujarka"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "*Lew, czarownica i stara szafa*"
+        },
+        {
+          "id": "B",
+          "text": "*Chłopcy z Placu Broni*"
+        },
+        {
+          "id": "C",
+          "text": "*Kajko i Kokosz. Szkoła latania*"
+        },
+        {
+          "id": "D",
+          "text": "*Akademia pana Kleksa*"
+        },
+        {
+          "id": "E",
+          "text": "*Hobbit, czyli tam i z powrotem*"
+        },
+        {
+          "id": "F",
+          "text": "*W pustyni i w puszczy*"
+        }
+      ],
+      "explanation": "Zabrane Nemeczkowi kulki rozpoczynają konflikt w *Chłopcach z Placu Broni*. O Arcyklejnot spierają się krasnoludy, ludzie i elfy w *Hobbicie*. Zaczarowane słodycze (w zależności od przekładu: rachatłukum lub ptasie mleczko; w oryginale *Turkish Delight*) to przysmak, którym Czarownica kusi Edmunda. Pompką pan Kleks przywraca sobie rano wzrost, a fujarka przywraca siłę Łamignatowi.",
+      "difficulty": 1,
+      "tags": [
+        "rekwizyty",
+        "rozpoznawanie-lektury"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni",
+        "hobbit",
+        "opowiesci-z-narnii",
+        "akademia-pana-kleksa",
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-053",
+      "type": "open_answer",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Podaj tytuł lektury, do której nawiązuje opisana ilustracja, i wyjaśnij, jaką sytuację z utworu przedstawia. Uzasadnij odpowiedź, odwołując się do dwóch elementów ilustracji.",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Ilustracja – opis",
+        "text": "Nad drewnianą palisadą grodu leci w powietrzu gruby pień drzewa. Siedzą na nim okrakiem trzej wojownicy w hełmach: jeden jest wyraźnie niższy od pozostałych, drugi – bardzo tęgi. Pod nimi uciekają w popłochu zbrojni w ciężkich zbrojach. Obok pnia wielkimi literami wpisano odgłos lotu: ŚWIST!"
+      },
+      "modelAnswer": "To komiks *Kajko i Kokosz. Szkoła latania*. Ilustracja przedstawia finał: Mirmił, Kajko i Kokosz, po wysmarowaniu pnia resztką maści do latania, nadlatują nad oblężony gród i rozbijają wojsko Hegemona. Świadczą o tym latający pień, który zastąpił bohaterom miotłę, oraz uciekający rycerze w zbrojach, czyli zbójcerze.",
+      "rubric": [
+        {
+          "text": "Podałam tytuł i nazwałam sytuację (lot na pniu i rozbicie zbójcerzy w obronie grodu).",
+          "points": 1
+        },
+        {
+          "text": "Uzasadniłam odpowiedź dwoma elementami ilustracji (np. latający pień, uciekający zbrojni, palisada grodu, niski i tęgi wojownik).",
+          "points": 1
+        }
+      ],
+      "explanation": "W zadaniach z tekstem ikonicznym CKE wymaga i rozpoznania, i uzasadnienia. Jeden punkt daje trafne powiązanie z sytuacją, drugi – wskazanie konkretnych elementów obrazu. Sam tytuł bez wyjaśnienia sytuacji nie wystarcza.",
+      "difficulty": 2,
+      "tags": [
+        "ilustracja",
+        "przeklad-intersemiotyczny"
+      ],
+      "lektury": [
+        "kajko-i-kokosz"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 9"
+    },
+    {
+      "id": "lektury-klasy-4-6-054",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Podaj tytuł lektury obowiązkowej z klas IV–VI i imię bohatera, który kierował się zasadą: *Nie zdradza się swoich, nawet jeśli grozi za to kara*. Uzasadnij odpowiedź, odwołując się do jednej sytuacji z utworu.",
+      "modelAnswer": "*Chłopcy z Placu Broni*, Ernest Nemeczek. Gdy Czerwone Koszule schwytały go w Ogrodzie Botanicznym, Feri Acz zaproponował mu przejście na ich stronę. Nemeczek odmówił, choć wiedział, że zostanie za to ukarany – bracia Pastorowie wrzucili go do lodowatej wody.",
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury i imię bohatera, które pasują do zasady.",
+          "points": 1
+        },
+        {
+          "text": "Opisałam konkretną sytuację, w której bohater pozostał wierny swoim mimo kary lub zagrożenia.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Lew, czarownica i stara szafa*, pan Tumnus – nie wydał Łucji Czarownicy, choć wiedział, że zostanie za to ukarany; został aresztowany i zamieniony w posąg."
+      ],
+      "explanation": "W tym typie zadania CKE przyznaje punkt za trafny dobór bohatera i drugi za sytuację, która rzeczywiście dowodzi zasady. Sytuacja musi zawierać i wierność, i jej cenę – samo „Nemeczek był lojalny” nie wystarcza.",
+      "difficulty": 2,
+      "tags": [
+        "bohater-i-sytuacja",
+        "wiernosc-zasadom"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 15"
+    },
+    {
+      "id": "lektury-klasy-4-6-055",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Czy Edmund z powieści *Lew, czarownica i stara szafa* zasłużył na przebaczenie? Przedstaw swoje stanowisko i uzasadnij je, odwołując się do znajomości całego utworu.",
+      "modelAnswer": "Tak, Edmund zasłużył na przebaczenie. Choć zdradził rodzeństwo z zazdrości i dla obietnic Czarownicy, szczerze żałował swojej winy, gdy poznał jej okrucieństwo. Później to udowodnił: w bitwie dotarł do Czarownicy i zniszczył jej różdżkę, choć został przy tym ciężko ranny. Jako król był nazywany Sprawiedliwym.",
+      "rubric": [
+        {
+          "text": "Zajęłam jasne stanowisko (tak albo nie).",
+          "points": 1
+        },
+        {
+          "text": "Uzasadniłam je co najmniej dwoma faktami z różnych części powieści (np. zdrada i jej motywy, skrucha, czyn w bitwie, przydomek Sprawiedliwy).",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Stanowisko „nie zasłużył, ale otrzymał przebaczenie dzięki ofierze Aslana” jest poprawne, jeśli uzasadnisz je faktami: zdrada naraziła rodzeństwo i Bobrów na śmierć, a ocalenie Edmunda było darem, nie nagrodą."
+      ],
+      "explanation": "Zadanie sprawdza znajomość całości lektury – w 2026 roku podobne zadanie rozwiązało tylko 44% zdających. Ocenia się trafność uzasadnienia, nie samo stanowisko: można bronić obu odpowiedzi, ale trzeba podać fakty z początku i z końca powieści.",
+      "difficulty": 3,
+      "tags": [
+        "stanowisko-i-uzasadnienie",
+        "edmund"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 10.2"
+    },
+    {
+      "id": "lektury-klasy-4-6-056",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Sformułuj argument do tezy *Chciwość niszczy człowieka i jego relacje z innymi* i zilustruj go przykładem z *Hobbita*.",
+      "modelAnswer": "Argument: chciwość sprawia, że człowiek przestaje dostrzegać potrzeby innych i jest gotów poświęcić nawet przyjaciół. Przykład: Thorin po odzyskaniu skarbu odmawia pomocy mieszkańcom zniszczonego Miasta na Jeziorze i jest gotów walczyć z ludźmi i elfami. Gdy Bilbo oddaje Arcyklejnot Bardowi, Thorin wpada w gniew i wypędza hobbita, który wielokrotnie ratował mu życie.",
+      "rubric": [
+        {
+          "text": "Sformułowałam argument jako zdanie ogólne (nie o lekturze), które wyjaśnia, dlaczego chciwość niszczy.",
+          "points": 1
+        },
+        {
+          "text": "Podałam trafny i zgodny z treścią przykład z *Hobbita* (Thorin, Smaug lub Gollum) z konkretną sytuacją.",
+          "points": 1
+        }
+      ],
+      "explanation": "Najczęstszy błąd to podanie przykładu zamiast argumentu („Thorin był chciwy”). Argument jest ogólną prawdą, którą przykład dopiero ilustruje. W *Hobbicie* chciwość ilustrują też Smaug, który pilnuje złota, choć z niego nie korzysta, i Gollum, opętany pragnieniem pierścienia.",
+      "difficulty": 2,
+      "tags": [
+        "argument-i-przyklad",
+        "chciwosc"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-057",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Udowodnij tezę *Odwaga nie zależy od siły fizycznej*, odwołując się do dwóch lektur obowiązkowych z klas IV–VI. Zakończ wywód wnioskiem.",
+      "modelAnswer": "Bilbo z *Hobbita* jest mały i nieprzyzwyczajony do walki, a mimo to sam schodzi do smoczej sali i rozmawia ze Smaugiem, choć bardzo się boi. Dzięki tej odwadze odkrywa słaby punkt smoka. Nemeczek z *Chłopców z Placu Broni* to najsłabszy chłopiec w grupie, ale samotnie zakrada się do obozu wroga i odmawia przejścia na jego stronę, a chory staje do bitwy. Obaj pokazują, że o odwadze decyduje siła charakteru – gotowość działania mimo strachu – a nie siła mięśni.",
+      "rubric": [
+        {
+          "text": "Podałam trafny przykład z pierwszej lektury, z konkretną sytuacją.",
+          "points": 1
+        },
+        {
+          "text": "Podałam trafny przykład z drugiej lektury, z konkretną sytuacją.",
+          "points": 1
+        },
+        {
+          "text": "Sformułowałam wniosek, który łączy oba przykłady z tezą.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Kajko z komiksu *Kajko i Kokosz. Szkoła latania* – mały, ale dzięki sprytowi zwycięża silniejszych przeciwników.",
+        "Łucja z powieści *Lew, czarownica i stara szafa* – najmłodsza, a jako pierwsza ufa Aslanowi i broni prawdy mimo kpin."
+      ],
+      "explanation": "Wniosek to nie powtórzenie tezy, lecz wskazanie, co oba przykłady razem dowodzą (tu: odwaga to siła charakteru). Wybieraj bohaterów, którzy są wyraźnie słabsi fizycznie od przeciwników – inaczej przykład nie dowodzi tezy.",
+      "difficulty": 3,
+      "tags": [
+        "teza",
+        "wniosek",
+        "odwaga"
+      ],
+      "lektury": [
+        "hobbit",
+        "chlopcy-z-placu-broni"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-058",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Czy Janosz Boka był dobrym przywódcą? Przedstaw swoje stanowisko i uzasadnij je dwoma argumentami popartymi wydarzeniami z *Chłopców z Placu Broni*.",
+      "modelAnswer": "Tak, Boka był dobrym przywódcą. Po pierwsze, był rozważny – przed bitwą starannie zaplanował obronę, przydzielił chłopcom zadania i zachował spokój, dzięki czemu słabsza grupa zwyciężyła. Po drugie, był sprawiedliwy i potrafił przebaczać: przyjął z powrotem skruszonego Gereba, choć ten wcześniej zdradził.",
+      "rubric": [
+        {
+          "text": "Zajęłam jasne stanowisko.",
+          "points": 1
+        },
+        {
+          "text": "Podałam dwa argumenty, a każdy poparłam wydarzeniem z powieści.",
+          "points": 1
+        }
+      ],
+      "explanation": "Dobre uzasadnienie nazywa cechę przywódcy (rozwaga, sprawiedliwość, odpowiedzialność) i dopiero potem przywołuje wydarzenie. Samo streszczenie bitwy bez nazwania cechy nie odpowiada na pytanie, czy Boka był dobrym przywódcą.",
+      "difficulty": 3,
+      "tags": [
+        "stanowisko-i-uzasadnienie",
+        "boka"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 10.2"
+    },
+    {
+      "id": "lektury-klasy-4-6-059",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Uzasadnij tezę *Spryt i współpraca bywają skuteczniejsze niż siła*, odwołując się do komiksu *Kajko i Kokosz. Szkoła latania*. Podaj sytuację i sformułuj wniosek.",
+      "modelAnswer": "Zbójcerze Hegemona mają przewagę liczebną i oblegają Mirmiłowo pod nieobecność kasztelana. Gród bronią wspólnie mieszkańcy, Jaga i Łamignat, a Kajko, Kokosz i Mirmił wpadają na pomysł, by wysmarować pień drzewa resztką maści do latania – lecąc na nim, rozbijają wojsko wroga. Wniosek: zwycięstwo przyniosła pomysłowość i wspólne działanie, a nie przewaga sił.",
+      "rubric": [
+        {
+          "text": "Opisałam konkretną sytuację z komiksu, w której spryt lub współpraca pokonują silniejszego przeciwnika.",
+          "points": 1
+        },
+        {
+          "text": "Sformułowałam wniosek odnoszący sytuację do tezy.",
+          "points": 1
+        }
+      ],
+      "explanation": "Komiks jest lekturą obowiązkową, więc można go użyć w argumentacji – ale opis musi być konkretny i zgodny z fabułą. W wypracowaniu warto zestawić ten przykład z drugą lekturą, np. z ucieczką krasnoludów w beczkach w *Hobbicie*.",
+      "difficulty": 2,
+      "tags": [
+        "argument-i-przyklad",
+        "wniosek"
+      ],
+      "lektury": [
+        "kajko-i-kokosz"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-060",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Wyjaśnij, w jaki sposób historia Aslana z powieści *Lew, czarownica i stara szafa* dowodzi, że pozorna przegrana może okazać się zwycięstwem.",
+      "modelAnswer": "Aslan dobrowolnie oddaje się Czarownicy i ginie na Kamiennym Stole zamiast Edmunda. Czarownica i jej sługi uważają, że wygrali. Jednak o świcie Kamienny Stół pęka, a Aslan powraca do życia, bo ten, kto niewinnie oddaje życie za zdrajcę, pokonuje śmierć. Ożywia posągi i prowadzi armię do zwycięstwa. Jego pozorna klęska ocaliła Edmunda i przyniosła Narnii wolność.",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam, na czym polegała pozorna przegrana (dobrowolna śmierć Aslana zamiast Edmunda).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, dlaczego okazała się zwycięstwem (powrót do życia, ocalenie Edmunda, pokonanie Czarownicy).",
+          "points": 1
+        }
+      ],
+      "explanation": "Odpowiedź musi pokazać obie strony paradoksu. Uczniowie często opisują tylko śmierć albo tylko zmartwychwstanie. Warto też zauważyć, że wartość ofiary polega na jej dobrowolności – Aslan nie przegrywa w walce, lecz świadomie wybiera.",
+      "difficulty": 3,
+      "tags": [
+        "aslan",
+        "poswiecenie",
+        "interpretacja"
+      ],
+      "lektury": [
+        "opowiesci-z-narnii"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-061",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Napisz akapit argumentacyjny do tezy *Wyobraźnia jest równie ważna jak wiedza*. Akapit powinien zawierać argument, przykład z *Akademii pana Kleksa* i wniosek cząstkowy.",
+      "modelAnswer": "Wyobraźnia pozwala nie tylko zapamiętywać to, co już istnieje, ale też tworzyć rzeczy nowe. Dobrze pokazuje to *Akademia pana Kleksa* Jana Brzechwy. Pan Kleks uczy swoich uczniów kleksografii, czyli tworzenia obrazów z atramentowych plam, oraz przędzenia liter. Takie lekcje nie przekazują suchych faktów, lecz rozwijają twórcze myślenie – Adaś, wcześniej niezdarny i niepewny siebie, staje się zaufanym pomocnikiem dyrektora. Szkoła, która uczy wyobraźni, przygotowuje więc do życia równie dobrze jak ta, która uczy wzorów i dat.",
+      "rubric": [
+        {
+          "text": "Mój akapit zaczyna się od argumentu – zdania ogólnego, które uzasadnia tezę.",
+          "points": 1
+        },
+        {
+          "text": "Podałam konkretny przykład z *Akademii pana Kleksa* (np. kleksografia, przędzenie liter, rozwój Adasia).",
+          "points": 1
+        },
+        {
+          "text": "Zakończyłam akapit wnioskiem cząstkowym, który wraca do tezy.",
+          "points": 1
+        }
+      ],
+      "minWords": 50,
+      "explanation": "Kompozycja argument – przykład – wniosek to szkielet każdego akapitu w rozprawce i przemówieniu. Egzaminatorzy przyznają najwyższą ocenę za elementy retoryczne, gdy przykłady pełnią funkcję argumentacyjną, a nie są tylko streszczeniem.",
+      "difficulty": 3,
+      "tags": [
+        "akapit-argumentacyjny",
+        "wyobraznia"
+      ],
+      "lektury": [
+        "akademia-pana-kleksa"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-062",
+      "type": "single_choice",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Uczeń ma udowodnić tezę *Prawdziwy przyjaciel pozostaje wierny także w trudnych chwilach*. Który przykład jest pozorny – pasuje do tematu „po słowie-kluczu”, ale nie dowodzi tezy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gereb z *Chłopców z Placu Broni*, który po zdradzie wraca do kolegów i prosi o przebaczenie."
+        },
+        {
+          "id": "B",
+          "text": "Nemeczek z *Chłopców z Placu Broni*, który mimo upokorzeń nie przechodzi na stronę wroga."
+        },
+        {
+          "id": "C",
+          "text": "Kajko i Kokosz, którzy towarzyszą Mirmiłowi w ryzykownej wyprawie na Łysą Górę, choć uważają jego pomysł za dziwactwo."
+        },
+        {
+          "id": "D",
+          "text": "Szpak Mateusz, który przez całą powieść pomaga panu Kleksowi w prowadzeniu Akademii."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Historia Gereba dotyczy przyjaźni, ale dowodzi czegoś innego – że można żałować zdrady i otrzymać przebaczenie. Gereb właśnie nie był wierny w trudnej chwili, więc jako dowód tej tezy działa wręcz odwrotnie. Pozostali bohaterowie pozostają przy przyjaciołach mimo przeciwności. Takie przykłady „po słowie-kluczu” CKE wskazuje jako częsty błąd w wypracowaniach.",
+      "difficulty": 3,
+      "tags": [
+        "dobor-przykladu",
+        "przyjazn"
+      ],
+      "lektury": [
+        "chlopcy-z-placu-broni",
+        "kajko-i-kokosz",
+        "akademia-pana-kleksa"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-063",
+      "type": "ordering",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Uporządkuj elementy akapitu argumentacyjnego tak, aby tworzyły logiczny wywód.",
+      "answer": [
+        "b",
+        "d",
+        "c",
+        "a"
+      ],
+      "items": [
+        {
+          "id": "a",
+          "text": "Kto pokonuje własny strach, odkrywa w sobie siłę, o którą się nie podejrzewał."
+        },
+        {
+          "id": "b",
+          "text": "Trudne doświadczenia mogą zmienić człowieka na lepsze."
+        },
+        {
+          "id": "c",
+          "text": "Bilbo, który na początku wyprawy tęskni za wygodnym domem, w Mrocznej Puszczy sam ratuje krasnoludy z sieci pająków."
+        },
+        {
+          "id": "d",
+          "text": "Gdy musimy radzić sobie bez pomocy innych, rozwijamy w sobie odwagę i samodzielność."
+        }
+      ],
+      "explanation": "Wywód zaczyna się od tezy (zdanie b), potem pada argument – ogólne uzasadnienie (d), następnie przykład z lektury (c), a na końcu wniosek cząstkowy (a), który uogólnia przykład i wraca do tezy. Pomylenie argumentu z przykładem to jeden z najczęstszych błędów w wypracowaniach.",
+      "difficulty": 2,
+      "tags": [
+        "teza-argument-przyklad-wniosek",
+        "kompozycja"
+      ],
+      "lektury": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-064",
+      "type": "reading",
+      "subtopic": "bajki-i-inne-konteksty",
+      "prompt": "Przeczytaj tekst i wykonaj zadania.",
+      "passage": {
+        "kind": "poezja",
+        "title": "Jagnię i wilcy. Ptaszki w klatce",
+        "author": "Ignacy Krasicki",
+        "source": "Ignacy Krasicki, Bajki i przypowieści (pisownia i interpunkcja uwspółcześnione)",
+        "text": "**Jagnię i wilcy**\n\nZawżdy (1) znajdzie przyczynę, kto zdobyczy pragnie.\nDwóch wilków jedno w lesie nadybali (2) jagnię;\nJuż go mieli rozerwać; rzekło: „Jakim prawem?”\n„Smacznyś (3), słaby i w lesie!” – Zjedli niezabawem (4).\n\n**Ptaszki w klatce**\n\n„Czegoż płaczesz? – staremu mówił czyżyk młody –\nMasz teraz lepsze w klatce niż w polu wygody”.\n„Tyś w niej zrodzon (5) – rzekł stary – przeto (6) ci wybaczę;\nJam był wolny, dziś w klatce – i dlatego płaczę”.",
+        "footnotes": [
+          "zawżdy – zawsze",
+          "nadybać – natknąć się, napotkać",
+          "smacznyś – jesteś smaczny",
+          "niezabawem – niebawem, wkrótce",
+          "zrodzon – zrodzony, urodzony",
+          "przeto – dlatego"
+        ]
+      },
+      "questions": [
+        {
+          "id": "lektury-klasy-4-6-064-q1",
+          "type": "true_false",
+          "subtopic": "bajki-i-inne-konteksty",
+          "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Jagnię próbuje się bronić, pytając wilki o prawo, które pozwala im je zjeść.",
+              "answer": true
+            },
+            {
+              "text": "Wilki uzasadniają swój czyn tym, że jagnię wcześniej im zaszkodziło.",
+              "answer": false
+            }
+          ],
+          "explanation": "Pytanie „Jakim prawem?” to jedyna obrona słabszego – odwołanie do sprawiedliwości. Wilki nie zarzucają jagnięciu żadnej winy: wymieniają tylko to, że jest smaczne, słabe i samo w lesie, czyli powody, dla których mogą je zjeść bezkarnie.",
+          "difficulty": 2,
+          "tags": [
+            "informacje-wprost"
+          ],
+          "lektury": [
+            "bajki-krasickiego"
+          ]
+        },
+        {
+          "id": "lektury-klasy-4-6-064-q2",
+          "type": "single_choice",
+          "subtopic": "bajki-i-inne-konteksty",
+          "prompt": "Morał bajki *Jagnię i wilcy* najlepiej oddaje zdanie:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Silniejszy zawsze znajdzie pretekst, by skrzywdzić słabszego."
+            },
+            {
+              "id": "B",
+              "text": "Nie należy samotnie chodzić do lasu."
+            },
+            {
+              "id": "C",
+              "text": "Wilki to groźne drapieżniki, których trzeba unikać."
+            },
+            {
+              "id": "D",
+              "text": "Prawo zawsze chroni słabszych przed krzywdą."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Morał Krasicki umieścił w pierwszym wersie: kto pragnie zdobyczy, zawsze znajdzie „przyczynę”. Bajka jest alegorią – nie mówi o zwierzętach, lecz o ludziach i państwach, w których rządzi siła. Odpowiedzi B i C odczytują tekst dosłownie, a D przeczy jego sensowi.",
+          "difficulty": 2,
+          "tags": [
+            "moral",
+            "alegoria"
+          ],
+          "lektury": [
+            "bajki-krasickiego"
+          ]
+        },
+        {
+          "id": "lektury-klasy-4-6-064-q3",
+          "type": "single_choice",
+          "subtopic": "bajki-i-inne-konteksty",
+          "prompt": "Odpowiedź wilków *Smacznyś, słaby i w lesie!* pokazuje przede wszystkim, że",
+          "options": [
+            {
+              "id": "A",
+              "text": "wilki szanują prawo, ale tym razem są zbyt głodne."
+            },
+            {
+              "id": "B",
+              "text": "jedynym „prawem” wilków jest ich siła i bezkarność – wymieniają powody, dla których mogą zjeść jagnię, a nie dla których powinny."
+            },
+            {
+              "id": "C",
+              "text": "jagnię zgubiło się w lesie z własnej winy i samo jest odpowiedzialne za swój los."
+            },
+            {
+              "id": "D",
+              "text": "wilki żartują i za chwilę puszczą jagnię wolno."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Wilki odpowiadają na pytanie o prawo wyliczeniem okoliczności, które dają im przewagę: jagnię jest smaczne, słabe i nie ma obrońców. To ironiczna puenta – „prawem” okazuje się siła. Zwięzłe, urwane zdanie i natychmiastowe „Zjedli niezabawem” podkreślają bezwzględność. Odpowiedź C przerzuca winę na ofiarę, czego tekst nie sugeruje.",
+          "difficulty": 3,
+          "tags": [
+            "puenta",
+            "ironia"
+          ],
+          "lektury": [
+            "bajki-krasickiego"
+          ]
+        },
+        {
+          "id": "lektury-klasy-4-6-064-q4",
+          "type": "single_choice",
+          "subtopic": "bajki-i-inne-konteksty",
+          "prompt": "Stary czyżyk płacze, ponieważ",
+          "options": [
+            {
+              "id": "A",
+              "text": "w klatce brakuje mu pożywienia."
+            },
+            {
+              "id": "B",
+              "text": "pamięta wolność, której młody czyżyk nigdy nie zaznał."
+            },
+            {
+              "id": "C",
+              "text": "młody czyżyk go obraził."
+            },
+            {
+              "id": "D",
+              "text": "boi się, że ktoś otworzy klatkę."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Młody czyżyk urodził się w klatce i ceni wygody, bo nie zna niczego innego. Stary był kiedyś wolny i wie, co stracił – dlatego żadne wygody nie zastąpią mu wolności. Słowo *wybaczę* pokazuje, że stary rozumie niewiedzę młodego. Bajkę odczytuje się też jako obraz utraty wolności przez cały naród.",
+          "difficulty": 2,
+          "tags": [
+            "wolnosc",
+            "postawy-bohaterow"
+          ],
+          "lektury": [
+            "bajki-krasickiego"
+          ]
+        },
+        {
+          "id": "lektury-klasy-4-6-064-q5",
+          "type": "open_answer",
+          "subtopic": "bajki-i-inne-konteksty",
+          "prompt": "Wyjaśnij, co łączy obie bajki, choć opowiadają o różnych sytuacjach. Odwołaj się do obu utworów.",
+          "modelAnswer": "W obu bajkach słabszy traci coś najcenniejszego z powodu przewagi silniejszego: jagnię traci życie, bo wilki są silniejsze, a stary czyżyk – wolność, bo ktoś zamknął go w klatce. Obie są alegoriami: zwierzęta przedstawiają ludzi, a krótka historia prowadzi do ogólnej prawdy o krzywdzie i niesprawiedliwości.",
+          "rubric": [
+            {
+              "text": "Nazwałam wspólną cechę obu bajek (np. krzywda słabszych, utrata czegoś najcenniejszego, alegoria, morał o ludziach).",
+              "points": 1
+            },
+            {
+              "text": "Odwołałam się do konkretnych elementów obu bajek (jagnię i wilki, stary i młody czyżyk).",
+              "points": 1
+            }
+          ],
+          "explanation": "Pytanie o to, co łączy dwa teksty, wymaga uogólnienia i dowodów z obu. Odpowiedź opisująca tylko jedną bajkę albo streszczająca obie osobno, bez wskazania wspólnego elementu, nie spełnia polecenia.",
+          "difficulty": 3,
+          "tags": [
+            "porownanie-tekstow",
+            "alegoria"
+          ],
+          "lektury": [
+            "bajki-krasickiego"
+          ]
+        }
+      ],
+      "explanation": "Dwie czterowersowe bajki Krasickiego mówią o krzywdzie słabszych: o prawie silniejszego i o wolności, której nie zastąpi żadna wygoda.",
+      "difficulty": 3,
+      "tags": [
+        "bajka",
+        "krasicki"
+      ],
+      "lektury": [
+        "bajki-krasickiego"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-065",
+      "type": "single_choice",
+      "subtopic": "bajki-i-inne-konteksty",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nW noweli *Katarynka* Bolesława Prusa przemiana pana Tomasza następuje, gdy",
+      "options": [
+        {
+          "id": "A",
+          "text": "sąsiedzi skarżą się na hałas z podwórza."
+        },
+        {
+          "id": "B",
+          "text": "zauważa, że muzyka katarynki przynosi radość niewidomej dziewczynce z kamienicy naprzeciwko."
+        },
+        {
+          "id": "C",
+          "text": "dostaje w prezencie katarynkę i sam zaczyna na niej grać."
+        },
+        {
+          "id": "D",
+          "text": "lekarz zaleca mu słuchanie muzyki dla zdrowia."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pan Tomasz nienawidził katarynek i nie wpuszczał kataryniarzy na podwórze. Gdy zobaczył, jak niewidoma dziewczynka ożywia się, słysząc nawet fałszującą katarynkę, zrozumiał, że to dla niej jedyna radość. Współczucie okazało się silniejsze niż przyzwyczajenia – dlatego *Katarynka* jest dobrym przykładem do tez o przemianie i o pomaganiu innym.",
+      "difficulty": 2,
+      "tags": [
+        "katarynka",
+        "przemiana-bohatera"
+      ],
+      "lektury": [
+        "katarynka"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-066",
+      "type": "true_false",
+      "subtopic": "bajki-i-inne-konteksty",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Staś Tarkowski w powieści *W pustyni i w puszczy* odmawia zmiany wiary, choć grozi mu za to śmierć.",
+          "answer": true
+        },
+        {
+          "text": "Nel Rawlison jest młodszą siostrą Stasia.",
+          "answer": false
+        },
+        {
+          "text": "Staś przez całą wędrówkę przez Afrykę czuje się odpowiedzialny za Nel.",
+          "answer": true
+        }
+      ],
+      "explanation": "Staś nie zgadza się przyjąć islamu, mimo że od tego zależy jego życie – to przykład wierności zasadom. Nel jest córką przyjaciela ojca Stasia, a nie jego siostrą. Opieka nad nią sprawia, że czternastoletni chłopiec szybko dojrzewa.",
+      "difficulty": 2,
+      "tags": [
+        "w-pustyni-i-w-puszczy",
+        "bohaterowie"
+      ],
+      "lektury": [
+        "w-pustyni-i-w-puszczy"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-067",
+      "type": "matching",
+      "subtopic": "bajki-i-inne-konteksty",
+      "prompt": "Do każdej bajki Ignacego Krasickiego dobierz jej morał. Jeden morał nie pasuje do żadnej bajki.",
+      "answer": {
+        "1": "B",
+        "2": "A",
+        "3": "C",
+        "4": "D"
+      },
+      "leftTitle": "Bajka",
+      "rightTitle": "Morał",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Kruk i lis*"
+        },
+        {
+          "id": "2",
+          "text": "*Szczur i kot*"
+        },
+        {
+          "id": "3",
+          "text": "*Przyjaciele*"
+        },
+        {
+          "id": "4",
+          "text": "*Jagnię i wilcy*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "Pycha prowadzi do zguby."
+        },
+        {
+          "id": "B",
+          "text": "Pochlebca zyskuje kosztem tego, kto lubi być chwalony."
+        },
+        {
+          "id": "C",
+          "text": "Na wielu przyjaciół nie można liczyć w potrzebie."
+        },
+        {
+          "id": "D",
+          "text": "Silniejszy zawsze znajdzie pretekst, by skrzywdzić słabszego."
+        },
+        {
+          "id": "E",
+          "text": "Pracowitość zawsze zostaje nagrodzona."
+        }
+      ],
+      "explanation": "Lis pochlebstwami skłania kruka do otwarcia dzioba i zdobywa ser. Szczur, dumny z tego, że kadzidło w świątyni „pali się dla niego”, staje się łupem kota. Zając z *Przyjaciół* ma wielu przyjaciół, ale żaden mu nie pomaga, gdy gonią go psy. Wilki zjadają jagnię, bo są silniejsze. Morał o pracowitości nie pasuje do żadnej z tych bajek.",
+      "difficulty": 2,
+      "tags": [
+        "bajka",
+        "moral"
+      ],
+      "lektury": [
+        "bajki-krasickiego"
+      ]
+    },
+    {
+      "id": "lektury-klasy-4-6-068",
+      "type": "open_answer",
+      "subtopic": "bajki-i-inne-konteksty",
+      "prompt": "Uzasadnij tezę *Warto pomagać innym, nawet obcym ludziom*, odwołując się do przypowieści o miłosiernym Samarytaninie oraz do noweli *Katarynka* Bolesława Prusa. Zakończ wywód wnioskiem.",
+      "modelAnswer": "W przypowieści o miłosiernym Samarytaninie rannemu nie pomagają ani kapłan, ani lewita, lecz obcy Samarytanin: opatruje go, zawozi do gospody i płaci za opiekę. Pomaga, choć nic go z rannym nie łączy. W *Katarynce* pan Tomasz, który nie znosił katarynek, pozwala kataryniarzom grać na podwórzu, bo widzi, że muzyka cieszy niewidomą dziewczynkę z kamienicy naprzeciwko – choć nawet jej nie zna. Oba przykłady pokazują, że pomoc obcemu nie wymaga wiele, a może przynieść komuś ocalenie lub jedyną radość.",
+      "rubric": [
+        {
+          "text": "Opisałam trafną sytuację z przypowieści o miłosiernym Samarytaninie.",
+          "points": 1
+        },
+        {
+          "text": "Opisałam trafną sytuację z *Katarynki*.",
+          "points": 1
+        },
+        {
+          "text": "Sformułowałam wniosek łączący oba przykłady z tezą.",
+          "points": 1
+        }
+      ],
+      "explanation": "Utwory z kontekstów – przypowieść, *Katarynka* – świetnie nadają się na „inny utwór literacki”. Najważniejsze, by pokazać, że w obu historiach pomagający i potrzebujący są sobie obcy – to właśnie dowodzi tezy. Wniosek nie może być tylko powtórzeniem tezy.",
+      "difficulty": 3,
+      "tags": [
+        "pomoc-innym",
+        "argumentacja"
+      ],
+      "lektury": [
+        "biblia",
+        "katarynka"
+      ]
+    }
+  ],
+  "lektury": [
+    {
+      "id": "chlopcy-z-placu-broni",
+      "title": "Chłopcy z Placu Broni",
+      "author": "Ferenc Molnár",
+      "status": "obowiazkowa-calosc",
+      "rodzaj": "epika",
+      "gatunek": "powieść obyczajowa dla młodzieży",
+      "kontekst": "Powieść węgierskiego pisarza ukazywała się w odcinkach od 1906 roku, a jako książka w 1907. Pokazuje Budapeszt końca XIX wieku, szybko rosnące miasto, w którym dzieci walczą o skrawek wolnej przestrzeni.",
+      "czasAkcji": "wiosna 1889 roku",
+      "miejsceAkcji": "Budapeszt: Plac Broni (parcela przy tartaku), Ogród Botaniczny, szkoła, dom Nemeczka",
+      "bohaterowie": [
+        {
+          "name": "Ernest Nemeczek",
+          "description": "Najmłodszy i najsłabszy członek grupy, jedyny szeregowiec. Wierny, honorowy i odważny – mimo choroby staje do bitwy i przesądza o zwycięstwie, a potem umiera."
+        },
+        {
+          "name": "Janosz Boka",
+          "description": "Wódz Chłopców z Placu Broni. Rozważny, sprawiedliwy i dojrzały ponad wiek; planuje obronę placu i potrafi przebaczyć."
+        },
+        {
+          "name": "Gereb",
+          "description": "Członek grupy, który z zazdrości o przywództwo Boki zdradza i przechodzi do Czerwonych Koszul. Później żałuje i zostaje przyjęty z powrotem."
+        },
+        {
+          "name": "Feri Acz",
+          "description": "Wódz Czerwonych Koszul. Silny i ambitny, ale honorowy – docenia odwagę Nemeczka."
+        },
+        {
+          "name": "Czonakosz",
+          "description": "Wesoły, bezpośredni przyjaciel Boki, towarzyszy mu w wyprawie do Ogrodu Botanicznego."
+        },
+        {
+          "name": "Bracia Pastorowie",
+          "description": "Członkowie Czerwonych Koszul, którzy zabierają Nemeczkowi szklane kulki i wrzucają go do wody."
+        },
+        {
+          "name": "Kolnay i Barabasz",
+          "description": "Członkowie grupy Boki, wiecznie skłóceni koledzy; ich ciągłe sprzeczki wnoszą do powieści humor."
+        }
+      ],
+      "planWydarzen": [
+        "Bracia Pastorowie zabierają Nemeczkowi szklane kulki, co rozpala konflikt z Czerwonymi Koszulami.",
+        "Feri Acz zabiera z placu chorągiewkę chłopców.",
+        "Chłopcy z Placu Broni wybierają na wodza Bokę, a Gereb ponosi porażkę w wyborach.",
+        "Boka, Czonakosz i Nemeczek wyprawiają się na wyspę w Ogrodzie Botanicznym i widzą Gereba wśród Czerwonych Koszul; Nemeczek, ukryty w wodzie, przemarza.",
+        "Nemeczek sam wraca do Ogrodu Botanicznego, zostaje schwytany, odmawia przejścia na stronę wroga i zostaje wrzucony do stawu.",
+        "Czerwone Koszule wypowiadają wojnę o plac, a Boka przygotowuje obronę.",
+        "Skruszony Gereb prosi o przebaczenie i zostaje przyjęty z powrotem.",
+        "Nemeczek ciężko choruje na zapalenie płuc.",
+        "W czasie bitwy chory Nemeczek przybiega na plac i przewraca Feriego Acza, co przesądza o zwycięstwie.",
+        "Nemeczek umiera, a Związek Kitowców oddaje mu honor, zapisując jego nazwisko wielkimi literami.",
+        "Boka dowiaduje się, że na Placu Broni stanie kamienica, i po raz pierwszy rozumie, czym jest dorosłe życie."
+      ],
+      "problematyka": [
+        "Wartość człowieka nie zależy od jego pozycji w grupie – najmniejszy okazuje się największym bohaterem.",
+        "Honor, lojalność i wierność zasadom, nawet za cenę upokorzenia.",
+        "Zdrada, skrucha i przebaczenie (Gereb).",
+        "Przywództwo i odpowiedzialność za grupę (Boka).",
+        "Gorzkie zderzenie dziecięcego świata z obojętnością dorosłych (plac zostaje zabudowany)."
+      ],
+      "motifs": [
+        {
+          "motif": "poswiecenie",
+          "argument": "Prawdziwe poświęcenie polega na oddaniu czegoś cennego dla wspólnego dobra, bez oczekiwania nagrody.",
+          "example": "Nemeczek, chory na zapalenie płuc, wymyka się z domu i przybiega na Plac Broni w czasie bitwy. Przewraca Feriego Acza, co przesądza o zwycięstwie, ale choroba się pogłębia i chłopiec umiera."
+        },
+        {
+          "motif": "wiernosc-zasadom",
+          "argument": "Człowiek wierny swoim zasadom nie zmienia ich pod presją ani w zamian za korzyści.",
+          "example": "Schwytany w Ogrodzie Botanicznym Nemeczek odmawia przejścia do Czerwonych Koszul, choć proponuje mu to sam Feri Acz. Woli zostać wrzucony do wody, niż zdradzić swoich."
+        },
+        {
+          "motif": "przyjazn",
+          "argument": "Przyjaźń wymaga lojalności także wtedy, gdy przyjaciele nas nie doceniają.",
+          "example": "Koledzy lekceważą Nemeczka i każą mu salutować jako jedynemu szeregowcowi, a mimo to on pozostaje im wierny do końca i oddaje za nich zdrowie."
+        },
+        {
+          "motif": "wina-i-kara",
+          "argument": "Kto szczerze żałuje swojej winy, zasługuje na drugą szansę.",
+          "example": "Gereb, który z zazdrości zdradził grupę, przychodzi z prośbą o przebaczenie. Boka i chłopcy przyjmują go z powrotem, dając mu szansę naprawienia błędu."
+        },
+        {
+          "motif": "odpowiedzialnosc",
+          "argument": "Dobry przywódca myśli o całej grupie i bierze na siebie odpowiedzialność za jej los.",
+          "example": "Boka rozważnie planuje obronę placu, wyznacza zadania, zachowuje spokój i nie szuka osobistej chwały. Jako pierwszy rozumie też, jak wiele kosztowało zwycięstwo."
+        },
+        {
+          "motif": "odwaga-i-bohaterstwo",
+          "argument": "Odwaga nie zależy od siły fizycznej ani wieku.",
+          "example": "Najsłabszy w grupie Nemeczek samotnie zakrada się do obozu wroga i z narażeniem zdrowia pokazuje, że nie boi się silniejszych przeciwników."
+        }
+      ],
+      "pulapki": [
+        "Nemeczek nie ginie w bitwie – umiera później z powodu choroby.",
+        "Feri Acz jest wodzem Czerwonych Koszul, a nie członkiem grupy Boki.",
+        "Na końcu powieści plac nie zostaje ocalony na zawsze – ma na nim stanąć kamienica.",
+        "Zdrajcą jest Gereb, nie Czonakosz ani bracia Pastorowie (ci od początku należą do Czerwonych Koszul)."
+      ]
+    },
+    {
+      "id": "hobbit",
+      "title": "Hobbit, czyli tam i z powrotem",
+      "author": "J.R.R. Tolkien",
+      "status": "obowiazkowa-calosc",
+      "rodzaj": "epika",
+      "gatunek": "powieść fantasy",
+      "kontekst": "Powieść wydana w 1937 roku przez profesora z Oksfordu, badacza dawnych języków i uczestnika I wojny światowej. Jest wprowadzeniem do świata *Władcy Pierścieni*; w Polsce znana głównie w przekładzie Marii Skibniewskiej.",
+      "czasAkcji": "baśniowa przeszłość wymyślonego świata (Śródziemia); wyprawa trwa około roku",
+      "miejsceAkcji": "dom Bilba, Rivendell, Góry Mgliste, Mroczna Puszcza, Miasto na Jeziorze, Samotna Góra",
+      "bohaterowie": [
+        {
+          "name": "Bilbo Baggins",
+          "description": "Hobbit, początkowo wygodny domator przywiązany do spokoju. W czasie wyprawy staje się sprytny, odważny, samodzielny i uczciwy."
+        },
+        {
+          "name": "Gandalf",
+          "description": "Czarodziej, który wybiera Bilba na uczestnika wyprawy i wierzy w niego bardziej niż sam Bilbo; pojawia się w chwilach największego zagrożenia."
+        },
+        {
+          "name": "Thorin Dębowa Tarcza",
+          "description": "Przywódca krasnoludów, dumny i odważny, ale ogarnięty chciwością; przed śmiercią żałuje i godzi się z Bilbem."
+        },
+        {
+          "name": "Smaug",
+          "description": "Smok, który zagarnął skarb krasnoludów w Samotnej Górze; uosobienie chciwości, pychy i niszczycielskiej siły."
+        },
+        {
+          "name": "Gollum",
+          "description": "Samotne, nieszczęśliwe stworzenie z podziemnego jeziora, opętane pragnieniem posiadania pierścienia."
+        },
+        {
+          "name": "Bard",
+          "description": "Łucznik z Miasta na Jeziorze, który zabija Smauga; rozsądny, sprawiedliwy, upomina się o należną mieszkańcom część skarbu."
+        },
+        {
+          "name": "Beorn",
+          "description": "Potężny człowiek, który potrafi zmieniać się w niedźwiedzia; gości wyprawę i pomaga w Bitwie Pięciu Armii."
+        },
+        {
+          "name": "Elrond",
+          "description": "Pan Rivendell, mądry elf, który odczytuje tajemne znaki na mapie krasnoludów."
+        }
+      ],
+      "planWydarzen": [
+        "Gandalf i trzynastu krasnoludów zjawiają się u Bilba i wciągają go w wyprawę po skarb strzeżony przez Smauga.",
+        "Dzięki podstępowi Gandalfa trolle, które schwytały wędrowców, zamieniają się o świcie w kamień.",
+        "W Rivendell Elrond odczytuje na mapie ukryte znaki wskazujące tajne wejście do Samotnej Góry.",
+        "W Górach Mglistych Bilbo, oddzielony od towarzyszy, znajduje pierścień i wygrywa z Gollumem zawody w zagadki.",
+        "Wędrowców osaczonych przez wargów i gobliny ratują orły, a potem gości ich Beorn.",
+        "W Mrocznej Puszczy Bilbo ratuje krasnoludy z sieci pająków, a następnie uwalnia je z więzienia Króla Elfów, ukrywając w beczkach.",
+        "Wyprawa dociera do Miasta na Jeziorze, gdzie zostaje przyjęta z nadzieją.",
+        "Krasnoludy otwierają tajne drzwi, a Bilbo samotnie schodzi do smoka i podczas rozmowy dostrzega nieosłonięte miejsce na jego piersi.",
+        "Rozwścieczony Smaug atakuje Miasto na Jeziorze i ginie od czarnej strzały Barda.",
+        "Thorin odmawia podzielenia się skarbem, więc Bilbo oddaje Arcyklejnot Bardowi i Królowi Elfów, aby zapobiec wojnie.",
+        "W Bitwie Pięciu Armii krasnoludy, ludzie i elfy walczą wspólnie przeciw goblinom i wargom.",
+        "Śmiertelnie ranny Thorin godzi się z Bilbem i docenia jego mądrość.",
+        "Bilbo wraca do domu, w którym właśnie wyprzedawano jego rzeczy, bo uznano go za zmarłego."
+      ],
+      "problematyka": [
+        "Przemiana bohatera: wędrówka jako droga do dojrzałości i poznania samego siebie.",
+        "Odwaga, która nie wymaga siły – spryt, rozsądek i odpowiedzialność.",
+        "Niszcząca siła chciwości (Smaug, Thorin, Gollum).",
+        "Wartość przyjaźni, współpracy i pojednania.",
+        "Uczciwość ważniejsza od zysku – Bilbo rezygnuje z części skarbu dla pokoju."
+      ],
+      "motifs": [
+        {
+          "motif": "przemiana-bohatera",
+          "argument": "Trudne doświadczenia mogą odmienić człowieka i odsłonić w nim siłę, której sam się nie spodziewał.",
+          "example": "Bilbo na początku wyprawy tęskni za domem i nie wierzy w siebie, a w Mrocznej Puszczy samodzielnie ratuje krasnoludy z sieci pająków i z więzienia elfów. Z bagażu wyprawy staje się jej faktycznym przywódcą."
+        },
+        {
+          "motif": "odwaga-i-bohaterstwo",
+          "argument": "Prawdziwa odwaga polega na działaniu mimo strachu, a nie na braku strachu.",
+          "example": "Bilbo boi się smoka, a mimo to sam schodzi w głąb Samotnej Góry i rozmawia ze Smaugiem. Dzięki tej rozmowie odkrywa jego słaby punkt, co później pozwala Bardowi zabić smoka."
+        },
+        {
+          "motif": "chciwosc-i-egoizm",
+          "argument": "Chciwość zaślepia człowieka i sprawia, że przestaje on liczyć się z innymi.",
+          "example": "Thorin po odzyskaniu skarbu odmawia pomocy mieszkańcom zniszczonego Miasta na Jeziorze i jest gotów walczyć z ludźmi i elfami. Dopiero umierając, przyznaje, że złoto było mniej ważne niż przyjaźń."
+        },
+        {
+          "motif": "odpowiedzialnosc",
+          "argument": "Odpowiedzialny człowiek potrafi poświęcić własny interes, aby zapobiec krzywdzie wielu ludzi.",
+          "example": "Bilbo oddaje Bardowi i Królowi Elfów Arcyklejnot, który Thorin cenił najbardziej, aby skłonić strony do porozumienia. Wie, że narazi się na gniew przyjaciela, ale chce zapobiec wojnie."
+        },
+        {
+          "motif": "podroz",
+          "argument": "Podróż jest nie tylko poznawaniem świata, ale także poznawaniem samego siebie.",
+          "example": "Podtytuł *tam i z powrotem* pokazuje, że Bilbo wraca do tego samego domu, ale jako inny hobbit: odważniejszy i mądrzejszy, choć sąsiedzi uważają go odtąd za dziwaka."
+        },
+        {
+          "motif": "konflikt-i-zgoda",
+          "argument": "Wspólne zagrożenie może pogodzić dawnych wrogów.",
+          "example": "Krasnoludy, ludzie i elfy, skłóceni o skarb, stają ramię w ramię, gdy nadciągają gobliny i wargowie. W Bitwie Pięciu Armii spór o złoto traci znaczenie."
+        }
+      ],
+      "pulapki": [
+        "Smauga zabija Bard, a nie Bilbo, Thorin ani Gandalf.",
+        "Krasnoludów jest trzynastu; Bilbo jest czternastym uczestnikiem wyprawy.",
+        "Arcyklejnot oddaje Bard i Królowi Elfów Bilbo – nie kradnie go dla siebie.",
+        "Gollum nie towarzyszy wyprawie – Bilbo spotyka go tylko raz, w Górach Mglistych."
+      ]
+    },
+    {
+      "id": "opowiesci-z-narnii",
+      "title": "Opowieści z Narnii. Lew, czarownica i stara szafa",
+      "author": "C.S. Lewis",
+      "status": "obowiazkowa-calosc",
+      "rodzaj": "epika",
+      "gatunek": "powieść fantasy",
+      "kontekst": "Powieść wydana w 1950 roku, pierwsza opublikowana część siedmiotomowego cyklu; polski przekład Andrzeja Polkowskiego. Lewis, przyjaciel Tolkiena, w czasie II wojny światowej przyjmował w swoim domu dzieci ewakuowane z Londynu – tak też zaczyna się powieść.",
+      "czasAkcji": "czas II wojny światowej (w Anglii); w Narnii – okres panowania Białej Czarownicy i lata rządów rodzeństwa",
+      "miejsceAkcji": "dom Profesora na angielskiej wsi; Narnia (las z latarnią, dom Bobrów, zamek Czarownicy, Kamienny Stół, zamek nad morzem)",
+      "bohaterowie": [
+        {
+          "name": "Łucja",
+          "description": "Najmłodsza z rodzeństwa, pierwsza odkrywa Narnię. Prawdomówna, ufna i wrażliwa, najbliżej związana z Aslanem."
+        },
+        {
+          "name": "Edmund",
+          "description": "Złośliwy, zazdrosny o starszego brata; zdradza rodzeństwo dla obietnic Czarownicy, potem żałuje, przemienia się i dzielnie walczy."
+        },
+        {
+          "name": "Piotr",
+          "description": "Najstarszy, odpowiedzialny za rodzeństwo; dojrzewa do roli przywódcy, pokonuje wilka Maugrima i prowadzi armię Aslana."
+        },
+        {
+          "name": "Zuzanna",
+          "description": "Rozsądna i ostrożna starsza siostra, towarzyszy Łucji przy Aslanie w noc jego śmierci."
+        },
+        {
+          "name": "Aslan",
+          "description": "Wielki lew, prawowity władca Narnii; dobry, sprawiedliwy i budzący respekt, dobrowolnie oddaje życie za Edmunda."
+        },
+        {
+          "name": "Biała Czarownica",
+          "description": "Okrutna samozwańcza królowa Narnii, która sprowadziła wieczną zimę i zamienia przeciwników w kamień."
+        },
+        {
+          "name": "Pan Tumnus",
+          "description": "Faun, który miał wydać Łucję Czarownicy, ale z litości pozwala jej odejść; za to zostaje zamieniony w posąg."
+        },
+        {
+          "name": "Państwo Bobrowie",
+          "description": "Gościnni i odważni mieszkańcy Narnii, którzy prowadzą dzieci do Aslana."
+        },
+        {
+          "name": "Profesor",
+          "description": "Stary uczony, u którego mieszkają dzieci; jako jedyny dorosły poważnie traktuje opowieść Łucji."
+        }
+      ],
+      "planWydarzen": [
+        "Rodzeństwo Pevensie zostaje wysłane z Londynu na wieś, do domu Profesora.",
+        "Łucja przez szafę trafia do zaśnieżonej Narnii i poznaje fauna Tumnusa, który z litości nie wydaje jej Czarownicy.",
+        "Edmund dostaje się do Narnii, ulega Czarownicy, która częstuje go zaczarowanymi słodyczami (w zależności od przekładu: rachatłukum lub ptasie mleczko), i obiecuje przyprowadzić do niej rodzeństwo.",
+        "Cała czwórka trafia do Narnii; dowiaduje się, że Tumnus został aresztowany, i z pomocą Bobrów poznaje przepowiednię o Aslanie.",
+        "Edmund ucieka do Czarownicy, ale zamiast nagrody spotyka go okrucieństwo.",
+        "Zima zaczyna ustępować, a Święty Mikołaj wręcza dzieciom dary.",
+        "Piotr broni Zuzanny i zabija wilka Maugrima, a oddział Aslana uwalnia Edmunda.",
+        "Czarownica żąda wydania zdrajcy, więc Aslan dobrowolnie oddaje za niego życie na Kamiennym Stole.",
+        "O świcie Aslan powraca do życia i przywraca życie posągom w zamku Czarownicy.",
+        "W bitwie Edmund niszczy różdżkę Czarownicy i zostaje ciężko ranny, a Aslan pokonuje Czarownicę.",
+        "Rodzeństwo zostaje koronowane na władców Narnii.",
+        "Po latach, w pogoni za Białym Jeleniem, wracają przez szafę do Anglii, gdzie nie upłynęła nawet chwila."
+      ],
+      "problematyka": [
+        "Zdrada, wina i odkupienie – przemiana Edmunda.",
+        "Ofiara z miłości: Aslan oddaje życie za winnego.",
+        "Walka dobra ze złem; zło kusi łatwymi przyjemnościami.",
+        "Odwaga i dorastanie do odpowiedzialności (Piotr, Łucja).",
+        "Wiara w prawdę mimo niedowierzania innych (Łucja)."
+      ],
+      "motifs": [
+        {
+          "motif": "przemiana-bohatera",
+          "argument": "Nawet ktoś, kto popełnił poważny błąd, może się zmienić, jeśli zrozumie swoją winę.",
+          "example": "Edmund zdradza rodzeństwo dla obietnic Białej Czarownicy, ale gdy poznaje jej okrucieństwo, żałuje. W bitwie z narażeniem życia niszczy różdżkę Czarownicy, a po latach zostaje nazwany Sprawiedliwym."
+        },
+        {
+          "motif": "poswiecenie",
+          "argument": "Największym dowodem miłości jest poświęcenie się za kogoś, kto na to nie zasłużył.",
+          "example": "Aslan dobrowolnie oddaje życie na Kamiennym Stole, aby Czarownica nie zabiła zdrajcy Edmunda. Jego ofiara zostaje nagrodzona – lew powraca do życia."
+        },
+        {
+          "motif": "dobro-i-zlo",
+          "argument": "Zło często kusi łatwymi przyjemnościami, ale w końcu zawsze żąda zapłaty.",
+          "example": "Czarownica przekupuje Edmunda słodyczami i obietnicą władzy. Gdy chłopiec do niej przychodzi, traktuje go jak więźnia, a potem chce go zabić."
+        },
+        {
+          "motif": "rodzina",
+          "argument": "Rodzina potrafi wybaczyć i walczyć o każdego swojego członka.",
+          "example": "Piotr, Zuzanna i Łucja nie zostawiają Edmunda, choć ich zdradził – wyruszają do Aslana, by go ratować. Po jego uwolnieniu nikt mu nie wypomina winy."
+        },
+        {
+          "motif": "wina-i-kara",
+          "argument": "Zło wyrządzone innym obraca się w końcu przeciw sprawcy.",
+          "example": "Biała Czarownica, która zamieniała mieszkańców Narnii w kamień i trzymała kraj w wiecznej zimie, zostaje pokonana przez Aslana, a ożywione posągi walczą przeciw niej."
+        },
+        {
+          "motif": "odwaga-i-bohaterstwo",
+          "argument": "Odwaga często rodzi się wtedy, gdy trzeba bronić bliskich.",
+          "example": "Piotr, choć jest tylko chłopcem i boi się, staje do walki z wilkiem Maugrimem, który zaatakował Zuzannę, i zwycięża."
+        }
+      ],
+      "pulapki": [
+        "Pierwsza do Narnii trafia Łucja, a nie Edmund.",
+        "Aslan oddaje życie za Edmunda, a nie za Piotra czy Tumnusa.",
+        "Po powrocie z Narnii dzieci są znów dziećmi, a w Anglii nie minął żaden czas.",
+        "Tumnus nie jest sługą Czarownicy do końca – z litości pozwala Łucji odejść i za to zostaje ukarany."
+      ]
+    },
+    {
+      "id": "akademia-pana-kleksa",
+      "title": "Akademia pana Kleksa",
+      "author": "Jan Brzechwa",
+      "status": "obowiazkowa-calosc",
+      "rodzaj": "epika",
+      "gatunek": "powieść fantastyczna (baśniowa)",
+      "kontekst": "Powieść wydana w 1946 roku, tuż po II wojnie światowej. Brzechwa, autor znanych wierszy dla dzieci, stworzył szkołę marzeń, w której nauka rozwija wyobraźnię zamiast tłumić ją przymusem.",
+      "czasAkcji": "nieokreślony czas baśniowy; opowieść obejmuje kilka miesięcy pobytu Adasia w Akademii, aż do Wigilii",
+      "miejsceAkcji": "Akademia na końcu ulicy Czekoladowej, park otoczony murem z furtkami do bajek, Psi Raj, sny Adasia",
+      "bohaterowie": [
+        {
+          "name": "Adaś Niezgódka",
+          "description": "Dwunastoletni narrator, rudy i niezdarny, ale wrażliwy i obdarzony wyobraźnią; zostaje pomocnikiem pana Kleksa."
+        },
+        {
+          "name": "Pan Ambroży Kleks",
+          "description": "Dyrektor Akademii, czarodziej i nauczyciel: zabawny, roztargniony, pełen niezwykłych umiejętności; zmniejsza się nocą i powiększa pompką."
+        },
+        {
+          "name": "Mateusz",
+          "description": "Uczony szpak, który wymawia tylko końcówki wyrazów; według jego opowieści był królewiczem zamienionym w ptaka."
+        },
+        {
+          "name": "Filip",
+          "description": "Golibroda niechętny panu Kleksowi i jego uczniom; konstruktor mechanicznej lalki Alojzego."
+        },
+        {
+          "name": "Alojzy",
+          "description": "Lalka zbudowana przez Filipa, udająca chłopca; szybko się uczy, ale jest złośliwa, pozbawiona uczuć i niszczy Akademię."
+        },
+        {
+          "name": "Anatol",
+          "description": "Prawdziwy syn Filipa, brat Alojzego, przyjęty razem z nim do Akademii."
+        }
+      ],
+      "planWydarzen": [
+        "Adaś Niezgódka od kilku miesięcy uczy się w Akademii pana Kleksa, do której przyjmowani są tylko chłopcy o imionach na literę A.",
+        "Szpak Mateusz opowiada swoją historię: był królewiczem, a by ocalić życie przed zemstą wilków, zamienił się w ptaka.",
+        "Uczniowie poznają niezwykłe lekcje: kleksografię, przędzenie liter i leczenie chorych sprzętów.",
+        "Adaś uczy się latać i trafia do Psiego Raju, gdzie spotyka swojego psa Reksa.",
+        "Uczniowie zwiedzają fabrykę dziur i dziurek.",
+        "Adaś śni sen o siedmiu szklankach.",
+        "Golibroda Filip przyprowadza do Akademii synów: Anatola i Alojzego – mechaniczną lalkę.",
+        "Alojzy niszczy przyjęcie, na którym pan Kleks opowiada o tym, co jego oko zobaczyło na Księżycu.",
+        "Alojzy rozbija tablice z mądrością doktora Paj-Chi-Wo, a pan Kleks rozbiera go na części.",
+        "Akademia kończy działalność, a pan Kleks maleje i okazuje się guzikiem od czapki."
+      ],
+      "problematyka": [
+        "Wartość wyobraźni i twórczego myślenia.",
+        "Wizja idealnej szkoły, w której nauka łączy się z zabawą.",
+        "Konflikt dobra (pan Kleks) i zła (Filip, Alojzy); zło sztuczne i bezduszne.",
+        "Dzieciństwo jako czas marzeń, który musi się skończyć."
+      ],
+      "motifs": [
+        {
+          "motif": "sila-wyobrazni-i-ksiazek",
+          "argument": "Wyobraźnia jest równie ważna jak wiedza, bo pozwala tworzyć rzeczy nowe.",
+          "example": "Pan Kleks uczy kleksografii i przędzenia liter – przedmiotów, które rozwijają twórcze myślenie. Uczniowie z kleksów tworzą obrazy, a ze słów – nowe światy."
+        },
+        {
+          "motif": "nauka-i-szkola",
+          "argument": "Najlepiej uczymy się wtedy, gdy nauka sprawia radość i budzi ciekawość.",
+          "example": "W Akademii lekcja geografii jest grą w piłkę, a wycieczka prowadzi do fabryki dziur i dziurek. Adaś, wcześniej niezdarny i nieśmiały, staje się zaufanym pomocnikiem pana Kleksa."
+        },
+        {
+          "motif": "dobro-i-zlo",
+          "argument": "Zło pozbawione uczuć potrafi w krótkim czasie zniszczyć to, co budowano latami.",
+          "example": "Mechaniczny Alojzy, który uczy się wszystkiego, ale niczego nie czuje, rozbija tablice z mądrością doktora Paj-Chi-Wo i doprowadza do upadku Akademii."
+        },
+        {
+          "motif": "przyjazn",
+          "argument": "Przyjaźń może połączyć istoty bardzo do siebie niepodobne.",
+          "example": "Adaś zaprzyjaźnia się ze szpakiem Mateuszem i z samym panem Kleksem, który powierza mu swoje tajemnice i robi go swoim pomocnikiem."
+        },
+        {
+          "motif": "dojrzewanie",
+          "argument": "Dorastanie oznacza pożegnanie z dzieciństwem i jego magią.",
+          "example": "Na końcu powieści Akademia znika, a pan Kleks zmienia się w guzik. Adaś musi opuścić świat baśni – to obraz końca dzieciństwa."
+        }
+      ],
+      "pulapki": [
+        "Narratorem jest Adaś Niezgódka, a nie pan Kleks ani Mateusz.",
+        "Alojzy to lalka zbudowana przez Filipa, a nie zaczarowany chłopiec.",
+        "Mateusz mówi tylko końcówkami wyrazów – to jego znak rozpoznawczy.",
+        "Mateusza zamieniono w ptaka w związku z zemstą wilków, nie z winy Filipa."
+      ]
+    },
+    {
+      "id": "kajko-i-kokosz",
+      "title": "Kajko i Kokosz. Szkoła latania",
+      "author": "Janusz Christa",
+      "status": "obowiazkowa-calosc",
+      "rodzaj": "epika",
+      "gatunek": "komiks",
+      "kontekst": "Komiks drukowany w 1975 roku w czasopiśmie „Świat Młodych”, pierwszy album serii wydany jako osobna książka. Christa stworzył humorystyczny świat stylizowany na dawną Słowiańszczyznę.",
+      "czasAkcji": "legendarne czasy słowiańskie",
+      "miejsceAkcji": "gród Mirmiłowo i okoliczne lasy, chata Jagi, Wyższa Szkoła Latania na Łysej Górze",
+      "bohaterowie": [
+        {
+          "name": "Kajko",
+          "description": "Niski, sprytny i pomysłowy wojownik; zwykle to on wymyśla rozwiązanie kłopotów."
+        },
+        {
+          "name": "Kokosz",
+          "description": "Silny, łakomy i chełpliwy wojownik, leniwy, ale odważny w potrzebie; siostrzeniec Jagi."
+        },
+        {
+          "name": "Mirmił",
+          "description": "Kasztelan Mirmiłowa, próżny, łatwowierny i marzący o lataniu; na końcu zyskuje przydomek Waleczny."
+        },
+        {
+          "name": "Lubawa",
+          "description": "Stanowcza żona Mirmiła, która nie zgadza się na jego wyjazd."
+        },
+        {
+          "name": "Jaga",
+          "description": "Czarownica, ciotka Kokosza i żona Łamignata; próbuje uczyć Mirmiła latania i pomaga bronić grodu."
+        },
+        {
+          "name": "Łamignat",
+          "description": "Dawny zbój, osłabiony mąż Jagi; dzięki magicznej fujarce odzyskuje siłę i broni grodu."
+        },
+        {
+          "name": "Krwawy Hegemon",
+          "description": "Przebiegły wódz zbójcerzy; przebrany za kupca, podstępem wywabia Mirmiła z grodu, aby go zdobyć."
+        }
+      ],
+      "planWydarzen": [
+        "Jaga daje osłabionemu Łamignatowi magiczną fujarkę, która przywraca mu siłę.",
+        "Mirmił, Kajko i Kokosz po polowaniu nie zostają wpuszczeni do grodu po zmroku z powodu zakazu wydanego przez samego Mirmiła.",
+        "W lesie napadają ich najpierw Łamignat, wypróbowujący fujarkę, a potem zbójcerze.",
+        "Hegemon, przebrany za kupca, rozbudza w Mirmile marzenie o lataniu na miotle.",
+        "Lekcje latania u Jagi kończą się wypadkami i zniszczeniem jej chaty.",
+        "Mirmił z Kajkiem i Kokoszem wyrusza do Wyższej Szkoły Latania na Łysej Górze.",
+        "Kajko i Kokosz nocą latają na skradzionych miotłach i niszczą dach szkoły, a Mirmił płaci za szkody.",
+        "Mirmił kończy kurs, otrzymuje dyplom i nabywa latający kufer oraz magiczną maść do latania; kufer rozbija się w drodze powrotnej.",
+        "Pod nieobecność Mirmiła zbójcerze oblegają gród, którego bronią Łamignat, Jaga i mieszkańcy; fujarka w rękach Hegemona nie działa.",
+        "Bohaterowie smarują pień drzewa resztką maści i, lecąc na nim, rozbijają wojsko Hegemona.",
+        "Na uczcie po zwycięstwie Mirmił otrzymuje przydomek Waleczny."
+      ],
+      "problematyka": [
+        "Spryt i współpraca skuteczniejsze niż przemoc.",
+        "Marzenia, które mogą zostać wykorzystane przez innych, ale też dodać skrzydeł.",
+        "Przyjaźń i lojalność wobec bliskich mimo ich wad.",
+        "Humor jako sposób pokazania ludzkich słabości (próżność, łakomstwo, łatwowierność)."
+      ],
+      "motifs": [
+        {
+          "motif": "przyjazn",
+          "argument": "Prawdziwi przyjaciele pomagają nawet wtedy, gdy ktoś kieruje się kaprysem.",
+          "example": "Kajko i Kokosz uważają marzenie Mirmiła o lataniu za dziwactwo, a mimo to towarzyszą mu w drodze na Łysą Górę i chronią go przed niebezpieczeństwami."
+        },
+        {
+          "motif": "marzenia-i-cele",
+          "argument": "Marzenia mogą zostać wykorzystane przez innych, dlatego trzeba je realizować z rozwagą.",
+          "example": "Hegemon, przebrany za kupca, wykorzystuje pragnienie Mirmiła, by wywabić go z grodu. Mimo to kurs latania daje bohaterom maść, dzięki której ratują Mirmiłowo."
+        },
+        {
+          "motif": "dobro-i-zlo",
+          "argument": "Siła zdobyta podstępem i przemocą nie daje trwałego zwycięstwa.",
+          "example": "Hegemon odbiera Łamignatowi magiczną fujarkę, ale w jego rękach instrument nie działa. Zbójcerze przegrywają z obrońcami, którzy działają razem."
+        },
+        {
+          "motif": "konflikt-i-zgoda",
+          "argument": "Wspólne zagrożenie jednoczy ludzi, którzy na co dzień się różnią.",
+          "example": "Gród bronią razem mieszkańcy, czarownica Jaga i dawny zbój Łamignat, a ostateczne zwycięstwo przynosi powrót Mirmiła, Kajka i Kokosza na latającym pniu."
+        }
+      ],
+      "pulapki": [
+        "Jaga nie jest wrogiem bohaterów – to ciotka Kokosza.",
+        "Szkoła latania nie jest pomysłem Kajka i Kokosza, lecz częścią podstępu Hegemona.",
+        "Przydomek Waleczny Mirmił otrzymuje na uczcie po zwycięstwie.",
+        "To Kajko jest mały i sprytny, a Kokosz – duży, silny i łakomy; nie zamieniaj ich cech."
+      ]
+    },
+    {
+      "id": "mity-greckie",
+      "title": "Mity greckie",
+      "author": "tradycja starożytnej Grecji (w szkole zwykle w opracowaniu Jana Parandowskiego)",
+      "status": "kontekst",
+      "rodzaj": "epika",
+      "gatunek": "mit",
+      "kontekst": "Mity powstawały w starożytnej Grecji i wyjaśniały początki świata, zjawiska przyrody oraz ludzkie losy. Polscy uczniowie poznają je najczęściej z *Mitologii* Jana Parandowskiego (1924). Wiele z nich dało początek frazeologizmom.",
+      "czasAkcji": "czas mityczny – od powstania świata do epoki herosów",
+      "miejsceAkcji": "Olimp, ziemia (Grecja, Kreta, Kaukaz), morze i podziemne królestwo Hadesa",
+      "bohaterowie": [
+        {
+          "name": "Prometeusz",
+          "description": "Tytan, dobroczyńca ludzi; wykrada bogom ogień i za to zostaje przykuty do skały na Kaukazie, gdzie orzeł wyjada mu wątrobę."
+        },
+        {
+          "name": "Syzyf",
+          "description": "Przebiegły król Koryntu, który oszukiwał bogów; skazany na wieczne wtaczanie głazu, który stacza się tuż przed szczytem."
+        },
+        {
+          "name": "Demeter i Kora (Persefona)",
+          "description": "Bogini urodzaju i jej córka porwana przez Hadesa; rozpacz matki i powroty córki tłumaczą pory roku."
+        },
+        {
+          "name": "Dedal i Ikar",
+          "description": "Genialny wynalazca i jego syn; uciekają z Krety na skrzydłach z piór i wosku, a Ikar ginie, bo nie słucha ojca."
+        },
+        {
+          "name": "Herakles",
+          "description": "Najsilniejszy z herosów, syn Zeusa; wykonuje dwanaście prac, uwalnia też Prometeusza."
+        },
+        {
+          "name": "Tezeusz i Ariadna",
+          "description": "Ateński bohater, który zabija Minotaura w labiryncie dzięki nici podarowanej przez kreteńską królewnę Ariadnę; potem porzuca ją na wyspie Naksos."
+        },
+        {
+          "name": "Orfeusz",
+          "description": "Śpiewak, który schodzi do podziemi po zmarłą żonę Eurydykę i traci ją, bo wbrew zakazowi się odwraca."
+        }
+      ],
+      "planWydarzen": [
+        "Powstanie świata: z Chaosu wyłaniają się Gaja i Uranos, a władzę po Kronosie, który pożerał swoje dzieci, przejmuje uratowany przez matkę Zeus.",
+        "Prometeusz wykrada bogom ogień dla ludzi i zostaje za to przykuty do skały na Kaukazie.",
+        "Syzyf za oszukiwanie bogów zostaje skazany w podziemiu na wtaczanie głazu, który zawsze spada.",
+        "Hades porywa Korę, a rozpaczająca Demeter sprawia, że ziemia przestaje rodzić; odtąd córka część roku spędza w podziemiu, co tłumaczy pory roku.",
+        "Dedal buduje skrzydła z piór i wosku, by uciec z synem z Krety; Ikar wzlatuje zbyt wysoko i spada do morza.",
+        "Herakles wykonuje dwanaście prac, m.in. pokonuje lwa nemejskiego, hydrę lernejską i oczyszcza stajnie Augiasza.",
+        "Tezeusz z pomocą nici Ariadny zabija Minotaura i wychodzi z labiryntu, a potem porzuca Ariadnę.",
+        "Orfeusz wyprowadza Eurydykę z podziemi, ale odwraca się przed wyjściem i traci ją na zawsze."
+      ],
+      "problematyka": [
+        "Poświęcenie dla dobra innych i jego cena (Prometeusz).",
+        "Kara za pychę, oszustwo i nieposłuszeństwo (Syzyf, Ikar).",
+        "Miłość rodzicielska i małżeńska silniejsza niż śmierć (Demeter, Orfeusz).",
+        "Odwaga, wytrwałość i pomoc w pokonaniu zła (Herakles, Tezeusz, Ariadna)."
+      ],
+      "motifs": [
+        {
+          "motif": "poswiecenie",
+          "argument": "Prawdziwy dobroczyńca gotów jest ponieść cierpienie, by pomóc innym.",
+          "example": "Prometeusz wykrada bogom ogień, choć wie, że Zeus go ukarze. Przykuty do skały cierpi męki, ale ludzie dzięki ogniowi mogą się ogrzać i rozwijać."
+        },
+        {
+          "motif": "wina-i-kara",
+          "argument": "Nieposłuszeństwo i brawura mogą prowadzić do tragedii.",
+          "example": "Ikar nie słucha ostrzeżeń ojca i wzlatuje zbyt wysoko. Słońce roztapia wosk, skrzydła się rozpadają, a chłopiec spada do morza."
+        },
+        {
+          "motif": "nadzieja-i-wytrwalosc",
+          "argument": "Wytrwałość ma sens nawet wtedy, gdy wysiłek wydaje się daremny.",
+          "example": "Syzyf wciąż na nowo wtacza głaz, który zawsze się stacza. Jego los stał się symbolem daremnego trudu, ale bywa też odczytywany jako obraz człowieka, który się nie poddaje."
+        },
+        {
+          "motif": "milosc",
+          "argument": "Miłość potrafi przezwyciężyć największe przeszkody, ale wymaga zaufania.",
+          "example": "Orfeusz schodzi do podziemi, by odzyskać Eurydykę, i swoją pieśnią wzrusza Hadesa. Traci ją jednak, bo nie wytrzymuje i odwraca się przed wyjściem."
+        },
+        {
+          "motif": "rodzina",
+          "argument": "Miłość matki do dziecka jest siłą, która może zmienić cały świat.",
+          "example": "Demeter po porwaniu Kory pogrąża się w rozpaczy, a ziemia przestaje rodzić. Dopiero powrót córki sprawia, że przyroda budzi się do życia – tak mit tłumaczy pory roku."
+        },
+        {
+          "motif": "pomoc-innym",
+          "argument": "Pomoc drugiej osoby bywa kluczem do zwycięstwa.",
+          "example": "Tezeusz nie wyszedłby z labiryntu bez kłębka nici od Ariadny. Wyrażenie *nić Ariadny* oznacza dziś sposób wyjścia z trudnej sytuacji."
+        }
+      ],
+      "pulapki": [
+        "Ogień ukradł Prometeusz, a nie Syzyf.",
+        "Ikar ginie w morzu, gdy słońce roztapia wosk – nie spala się w słońcu.",
+        "Nić dała Tezeuszowi Ariadna, nie Dedal ani Fedra.",
+        "Kora i Persefona to ta sama postać."
+      ]
+    },
+    {
+      "id": "biblia",
+      "title": "Biblia",
+      "author": "księgi Starego i Nowego Testamentu (różni autorzy)",
+      "status": "kontekst",
+      "rodzaj": "epika",
+      "gatunek": "księga religijna; opowieść biblijna, przypowieść",
+      "kontekst": "Biblia to zbiór ksiąg świętych dla Żydów i chrześcijan, jeden z fundamentów kultury europejskiej. Na egzaminie można odwoływać się m.in. do opisu stworzenia świata z Księgi Rodzaju oraz do przypowieści z Ewangelii.",
+      "czasAkcji": "początek świata (Księga Rodzaju); czasy działalności Jezusa (przypowieści)",
+      "miejsceAkcji": "stwarzany świat i raj; w przypowieściach – Palestyna, m.in. droga z Jerozolimy do Jerycha",
+      "bohaterowie": [
+        {
+          "name": "Bóg Stwórca",
+          "description": "Stwarza świat w sześć dni i człowieka na swój obraz; siódmego dnia odpoczywa."
+        },
+        {
+          "name": "Adam i Ewa",
+          "description": "Pierwsi ludzie, którym Bóg powierza ziemię i jej mieszkańców."
+        },
+        {
+          "name": "Słudzy z przypowieści o talentach",
+          "description": "Dwaj pomnażają powierzone pieniądze i zostają nagrodzeni; trzeci ze strachu zakopuje talent i zostaje ukarany."
+        },
+        {
+          "name": "Miłosierny Samarytanin",
+          "description": "Przybysz z pogardzanego ludu, który jako jedyny zatrzymuje się przy napadniętym, opatruje go i opłaca jego pobyt w gospodzie."
+        },
+        {
+          "name": "Kapłan i lewita",
+          "description": "Ludzie pobożni z urzędu, którzy obojętnie mijają rannego."
+        }
+      ],
+      "planWydarzen": [
+        "Pierwszego dnia Bóg stwarza światło i oddziela je od ciemności.",
+        "W kolejnych dniach powstają sklepienie niebios, ląd, morza i rośliny, a potem słońce, księżyc i gwiazdy.",
+        "Piątego dnia Bóg stwarza ryby i ptaki, a szóstego – zwierzęta lądowe i człowieka na swój obraz.",
+        "Siódmego dnia Bóg odpoczywa i błogosławi ten dzień.",
+        "Bóg tworzy człowieka z prochu ziemi i tchnie w niego życie, a potem stwarza kobietę, by nie był sam.",
+        "W przypowieści o talentach pan rozlicza sług: nagradza tych, którzy pomnożyli pieniądze, i karze tego, który zakopał talent.",
+        "W przypowieści o miłosiernym Samarytaninie rannego mijają kapłan i lewita, a pomaga mu dopiero Samarytanin.",
+        "W przypowieści o siewcy ziarno wydaje plon tylko wtedy, gdy pada na żyzną glebę.",
+        "W przypowieści o pannach roztropnych i nierozsądnych na ucztę weselną wchodzą tylko te, które zabrały zapas oliwy do lamp."
+      ],
+      "problematyka": [
+        "Sens istnienia świata i godność człowieka stworzonego na obraz Boga.",
+        "Odpowiedzialność za otrzymane zdolności (talenty).",
+        "Miłość bliźniego bez względu na pochodzenie (Samarytanin).",
+        "Przezorność i czujność (panny roztropne)."
+      ],
+      "motifs": [
+        {
+          "motif": "pomoc-innym",
+          "argument": "Bliźnim jest każdy człowiek w potrzebie, niezależnie od pochodzenia.",
+          "example": "Napadniętego na drodze do Jerycha mijają kapłan i lewita, a pomaga mu obcy Samarytanin: opatruje rany, wiezie go do gospody i płaci za opiekę."
+        },
+        {
+          "motif": "odpowiedzialnosc",
+          "argument": "Każdy jest odpowiedzialny za rozwijanie zdolności, które otrzymał.",
+          "example": "W przypowieści o talentach słudzy, którzy pomnożyli powierzone pieniądze, zostają nagrodzeni, a ten, który ze strachu zakopał swój talent, zostaje ukarany."
+        },
+        {
+          "motif": "marzenia-i-cele",
+          "argument": "Przyszłość zależy od tego, jak wykorzystamy to, co dostaliśmy.",
+          "example": "Dwaj pierwsi słudzy z przypowieści o talentach podejmują ryzyko i pomnażają majątek pana. Ich los zależy od ich własnej pracy, a nie od wielkości początkowej sumy."
+        },
+        {
+          "motif": "dobro-i-zlo",
+          "argument": "Dobro wymaga czynu – sama pobożność czy pozycja nie wystarczą.",
+          "example": "Kapłan i lewita, ludzie religijni z urzędu, przechodzą obojętnie obok rannego. Przypowieść pokazuje, że o dobroci świadczy działanie Samarytanina, nie stanowisko."
+        }
+      ],
+      "pulapki": [
+        "Samarytanin nie jest kapłanem ani lewitą – to oni nie pomagają.",
+        "Słudzy otrzymali pięć, dwa i jeden talent; ukarany zostaje ten z jednym talentem, nie dlatego, że go stracił, lecz dlatego, że go zakopał.",
+        "Człowiek zostaje stworzony szóstego dnia, a siódmego Bóg odpoczywa."
+      ]
+    }
+  ]
+}

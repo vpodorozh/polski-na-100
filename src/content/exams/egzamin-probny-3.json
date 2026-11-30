@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "kind": "exam",
+  "id": "egzamin-probny-3",
+  "title": "Egzamin próbny nr 3",
+  "description": "Najtrudniejszy arkusz: fragment Zemsty i tekst popularnonaukowy o psychologii zemsty, 18 zadań za 25 punktów oraz wypracowanie (rozprawka ze wskazaną lekturą albo opowiadanie z dodatkowymi wymaganiami).",
+  "durationMinutes": 150,
+  "passages": [
+    {
+      "id": "egzamin-probny-3-tekst-1",
+      "kind": "dramat",
+      "title": "Zemsta (fragment aktu IV, scena 5)",
+      "author": "Aleksander Fredro",
+      "source": "Aleksander Fredro, Zemsta, akt IV, scena 5 (tekst według Wolnych Lektur)",
+      "text": "**CZEŚNIK** (*do Dyndalskiego*)\nSiadaj waść tu – zmaczaj pióro,\nBędziesz pisał po mym słowie.\n\n**DYNDALSKI**\nStawiam tytle niezbyt skoro (1).\n\n**CZEŚNIK**\nWłaśnie babskiej trzeba ręki.\nŻycie w zakład, gaszka złowię (2) –\nDobrze będzie.\n\n**DYNDALSKI** (*usiadłszy bokiem do widzów naprzeciwko Cześnika i wkładając okulary*)\nBogu dzięki!\n\n**CZEŚNIK**\nTeraz trzeba pisać właśnie\nJakby Klara do Wacława.\n\n**DYNDALSKI**\nO! o!\n\n**CZEŚNIK**\nNo, cóż: o, o – ?\n\n**DYNDALSKI** (*podnosząc się*)\nJaśnie\nPanie, wszak to despekt dla niej.\n\n**CZEŚNIK**\nCo się waszeć o to pyta!\nMaczaj pióro – pisz i kwita.\n\n[…]\n\n**CZEŚNIK** (*po krótkim myśleniu*)\nTylko że to, mocium panie,\nAby udać, trzeba sztuki.\nOwe brednie, banialuki,\nTo miłosne świegotanie…\n(*myśli*)\nJak tu zacząć, mocium panie?\n\n**DYNDALSKI** (*podnosząc się*)\nCnym afektem ulubiony (3)…\n\n**CZEŚNIK**\nO… o… o… o!… Jak od żony –\nA tu trzeba pół, ćwierć słowa,\nNi tak, ni siak – niby owa:\n„I chciałabym, i boję się”.\nO! – już wiesz – no! – na tym sztuka…\nLecz nie waści w tym nauka.\nPisz waść:\n\n[…]\n\n**CZEŚNIK** (*dyktuje*)\nBardzo proszę… mocium panie…\nMocium panie… me wezwanie…\nMocium panie, wziąć w sposobie,\nMocium panie… wziąć w sposobie,\nJako ufność ku osobie…\nMocium panie, waszmość pana;\nKtóra, lubo mało znana…\nKtóra, lubo mało znana…\n\n[…]\n\n**CZEŚNIK**\nCzytaj waść.\n(*Dyndalski obciera pot aż po karku.*)\nNo! jak tam było?\n\n**DYNDALSKI** (*czyta*)\nBardzo proszę, mocium panie,\nMocium panie, me wezwanie,\nMocium panie, wziąć w sposobie,\nMocium…\n\n**CZEŚNIK** (*wyrywa i drze papier*)\nNiech cię czarci chwycą\nZ taką pustą mózgownicą!\n„Mocium panie” – cymbał pisze!\n\n**DYNDALSKI**\nJaśnie pana własne słowo.\n\n**CZEŚNIK**\nMilcz, waść! – przepisz to de novo,\n„Mocium panie” opuść wszędzie.\n\n**DYNDALSKI** (*chcąc zbierać kawałki*)\nZ tych kawałków trudno będzie.\n\n**CZEŚNIK**\nPisz de novo – pisz, powiadam –\nMózgu we łbie za trzy grosze!\nSiadaj! – siadaj, mówię.\n\n**DYNDALSKI**\nSiadam.\n\n**CZEŚNIK**\nI powtarzaj.\n(*dyktuje*)\nBardzo proszę,\nMoć…\n(*zatyka sobie usta*)\n\n**DYNDALSKI** (*powtarzając napisane*)\nMoć.\n\n**CZEŚNIK** (*zrywając się*)\nCo, moć? cóż moć znaczy?\nZ tym hebesem nie pomoże;\nTrzeba zrobić to inaczej.",
+      "footnotes": [
+        "stawiam tytle niezbyt skoro – piszę niezbyt szybko (tytle – dawne znaki skrótu stawiane nad wyrazami; skoro – szybko).",
+        "gaszka złowię – złapię młodzika (gaszek – młody, wystrojony elegant; tu o Wacławie).",
+        "cnym afektem ulubiony – darzony szlachetnym uczuciem (dawny, napuszony zwrot listowny)."
+      ]
+    },
+    {
+      "id": "egzamin-probny-3-tekst-2",
+      "kind": "nieliteracki",
+      "title": "Czy zemsta naprawdę jest słodka?",
+      "source": "Tekst autorski przygotowany na potrzeby aplikacji",
+      "numberParagraphs": true,
+      "text": "„Zemsta jest słodka” – głosi znane powiedzenie. Wielu z nas wierzy, że odpłacenie krzywdzicielowi pięknym za nadobne przyniesie ulgę i przywróci sprawiedliwość. Psychologowie od lat sprawdzają, czy to przekonanie ma oparcie w faktach. Wyniki ich badań są zaskakujące.\n\nW jednym z eksperymentów uczestnicy grali w grę, w której opłacało się współpracować. Jeden z graczy – podstawiony przez badaczy – oszukiwał i zgarniał pieniądze pozostałych. Części uczestników umożliwiono ukaranie go, reszcie nie. Ci, którzy mogli się zemścić, przewidywali, że poczują się dzięki temu lepiej. Tymczasem po zakończeniu gry to właśnie oni oceniali swoje samopoczucie gorzej niż osoby pozbawione takiej możliwości.\n\nSkąd ta różnica? Badacze zauważyli, że osoby, które ukarały oszusta, dłużej o nim myślały. Zemsta nie zamknęła sprawy, lecz ją przedłużyła: uczestnicy wciąż rozpamiętywali, co się wydarzyło, i zastanawiali się, czy kara była wystarczająca. Ci, którzy nie mieli wyboru, szybciej uznali, że to tylko gra, i zajęli się czymś innym.\n\nNie znaczy to, że pragnienie odwetu jest nienaturalne. Obserwacje pracy mózgu pokazują, że już samo planowanie ukarania krzywdziciela pobudza obszary związane z odczuwaniem przyjemności, podobnie jak oczekiwanie na nagrodę. Zemsta kusi więc obietnicą satysfakcji – tyle że ta obietnica rzadko się spełnia.\n\nGroźniejsze jest jednak co innego. W innym badaniu pary uczestników na zmianę naciskały sobie nawzajem palec za pomocą specjalnego urządzenia. Każdy miał oddać dokładnie z taką siłą, z jaką sam został przed chwilą naciśnięty. Okazało się, że z każdą kolejką nacisk wyraźnie rósł, choć obie strony były przekonane, że odpowiadają tylko „tym samym”. Ból zadany nam wydaje się bowiem silniejszy niż ten, który sami zadajemy. Tak powstaje spirala odwetu: każda strona sądzi, że jedynie wyrównuje rachunki, a konflikt narasta.\n\nTa prawidłowość pomaga zrozumieć, dlaczego spory sąsiedzkie – o miedzę, płot czy gałęzie przechodzące na drugą stronę – potrafią ciągnąć się latami, a nawet przechodzić z pokolenia na pokolenie. Dlatego coraz częściej korzysta się z pomocy mediatorów, czyli osób bezstronnych, które pomagają skłóconym stronom wysłuchać się nawzajem i samodzielnie wypracować porozumienie. Mediator nie wydaje wyroku i nie rozstrzyga, kto ma rację.\n\nWyjście z błędnego koła wymaga odwagi, bo pierwszy krok w stronę zgody łatwo pomylić ze słabością. Badania nad przebaczeniem pokazują jednak, że korzysta na nim przede wszystkim ten, kto przebacza: rzadziej wraca myślami do krzywdy i lepiej radzi sobie ze stresem. Przebaczyć nie znaczy przy tym zapomnieć ani udawać, że nic się nie stało. Znaczy – przestać pozwalać, by krzywda wyznaczała nam każdy następny ruch."
+    }
+  ],
+  "tasks": [
+    {
+      "number": "1",
+      "passageId": "egzamin-probny-3-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z01",
+        "type": "true_false",
+        "subtopic": "czytanie-tekst-literacki",
+        "prompt": "Na podstawie przytoczonego fragmentu *Zemsty* oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+        "statements": [
+          {
+            "text": "Cześnik chce, aby list wyglądał tak, jakby napisała go Klara.",
+            "answer": true
+          },
+          {
+            "text": "Dyndalski od początku z zapałem popiera podstęp swojego pana.",
+            "answer": false
+          }
+        ],
+        "explanation": "Cześnik mówi wprost: *trzeba pisać właśnie / Jakby Klara do Wacława*, a nawet uznaje, że potrzebna jest *babska ręka*. Dyndalski nie popiera pomysłu – protestuje (*O! o!*) i zauważa, że to *despekt*, czyli ujma dla Klary. Pisze tylko dlatego, że Cześnik ucina dyskusję rozkazem.",
+        "difficulty": 1,
+        "tags": [
+          "informacje-wprost",
+          "zemsta"
+        ],
+        "lektury": [
+          "zemsta"
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "passageId": "egzamin-probny-3-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z02",
+        "type": "single_choice",
+        "subtopic": "czytanie-komizm",
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nKomizm przytoczonej sceny wynika przede wszystkim z tego, że",
+        "options": [
+          {
+            "id": "A",
+            "text": "Dyndalski celowo ośmiesza swojego pana, przekręcając dyktowane słowa."
+          },
+          {
+            "id": "B",
+            "text": "Klara niespodziewanie wchodzi do komnaty i przerywa pisanie listu."
+          },
+          {
+            "id": "C",
+            "text": "Cześnik obwinia sługę o błąd, który sam popełnia, bezwiednie powtarzając swoje ulubione powiedzonko."
+          },
+          {
+            "id": "D",
+            "text": "list jest pisany po łacinie, a Dyndalski nie zna tego języka."
+          }
+        ],
+        "answer": "C",
+        "explanation": "Cześnik dyktuje *mocium panie* niemal w każdym wersie, a potem wścieka się, że Dyndalski to zapisał – choć sługa wiernie oddał *Jaśnie pana własne słowo*. To połączenie komizmu słownego (natrętne powiedzonko) i sytuacyjnego. Dyndalski nie działa celowo (A) – jest wierny i bezradny; łacińskie wtręty (*de novo*) pojawiają się w mowie Cześnika, ale list jest pisany po polsku (D).",
+        "difficulty": 2,
+        "tags": [
+          "komizm-slowny",
+          "komizm-sytuacyjny"
+        ],
+        "lektury": [
+          "zemsta"
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "passageId": "egzamin-probny-3-tekst-1",
+      "points": 2,
+      "exercise": {
+        "id": "egzamin-probny-3-z03",
+        "type": "open_answer",
+        "subtopic": "lektura-zemsta",
+        "prompt": "Cześnik chce podstępem zwabić Wacława do swojej części zamku. Na podstawie znajomości całej *Zemsty* wyjaśnij, na czym miała polegać zemsta Cześnika na Rejencie, i wyjaśnij, dlaczego jej skutek okazał się inny, niż zamierzał Cześnik.",
+        "modelAnswer": "Cześnik chciał zmusić Wacława, by od razu ożenił się z Klarą. W ten sposób pokrzyżowałby plany Rejenta, który postanowił ożenić syna z bogatą Podstoliną – narzeczoną Cześnika.\n\nCześnik nie wiedział jednak, że Wacław i Klara od dawna się kochają. „Kara”, którą wymyślił, spełniła więc marzenie młodych, a ich ślub doprowadził w końcu do pojednania skłóconych sąsiadów. Zemsta obróciła się w zgodę.",
+        "rubric": [
+          {
+            "text": "Wyjaśniłam plan Cześnika: zmusić Wacława do natychmiastowego ślubu z Klarą, by pokrzyżować plan Rejenta (ślub syna z Podstoliną).",
+            "points": 1
+          },
+          {
+            "text": "Wyjaśniłam, że skutek był inny, bo Wacław i Klara się kochali – zemsta spełniła ich pragnienie i doprowadziła do zgody między Cześnikiem a Rejentem.",
+            "points": 1
+          }
+        ],
+        "explanation": "To zadanie sprawdza znajomość całej lektury, a nie tylko fragmentu – takie zadania należą na egzaminie do najtrudniejszych. Kluczem jest ironia losu: Cześnik działa w złości, ale nieświadomie robi dokładnie to, czego pragną młodzi. Częsty błąd rzeczowy: Klara nie jest córką Cześnika, lecz jego synowicą (bratanicą), a Podstolina to bogata wdowa, która najpierw miała poślubić Cześnika.",
+        "difficulty": 3,
+        "tags": [
+          "ironia-losu",
+          "znajomosc-calej-lektury"
+        ],
+        "lektury": [
+          "zemsta"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 10.2"
+      }
+    },
+    {
+      "number": "4",
+      "passageId": "egzamin-probny-3-tekst-1",
+      "points": 2,
+      "scoring": "proportional",
+      "exercise": {
+        "id": "egzamin-probny-3-z04",
+        "type": "matching",
+        "subtopic": "jezyk-slownictwo",
+        "prompt": "Przyporządkuj wyrazom i wyrażeniom z tekstu ich współczesne znaczenia. Wykorzystaj kontekst, w jakim zostały użyte. Dwa znaczenia zostały podane dodatkowo.",
+        "leftTitle": "Wyraz lub wyrażenie z tekstu",
+        "rightTitle": "Znaczenie",
+        "left": [
+          {
+            "id": "1",
+            "text": "*wszak to despekt dla niej*"
+          },
+          {
+            "id": "2",
+            "text": "*przepisz to de novo*"
+          },
+          {
+            "id": "3",
+            "text": "*pisz i kwita*"
+          },
+          {
+            "id": "4",
+            "text": "*Z tym hebesem nie pomoże*"
+          }
+        ],
+        "right": [
+          {
+            "id": "A",
+            "text": "od nowa"
+          },
+          {
+            "id": "B",
+            "text": "ujma, obraza"
+          },
+          {
+            "id": "C",
+            "text": "tępak, głupiec"
+          },
+          {
+            "id": "D",
+            "text": "i koniec, bez dyskusji"
+          },
+          {
+            "id": "E",
+            "text": "w pośpiechu"
+          },
+          {
+            "id": "F",
+            "text": "pochwała, uznanie"
+          }
+        ],
+        "answer": {
+          "1": "B",
+          "2": "A",
+          "3": "D",
+          "4": "C"
+        },
+        "explanation": "*Despekt* (z łaciny) to ujma – Dyndalski uważa, że udawanie listu od panny jej uwłacza. *De novo* to łacińskie „od nowa”. *I kwita* znaczy „i na tym koniec” – Cześnik ucina dyskusję. *Hebes* (z łac. ‘tępy’) to obelżywe określenie głupca, co potwierdza wcześniejsze *Mózgu we łbie za trzy grosze*. Wtręty łacińskie i archaizmy charakteryzują język staropolskiej szlachty.",
+        "difficulty": 3,
+        "tags": [
+          "archaizmy",
+          "zapozyczenia-lacinskie",
+          "znaczenie-z-kontekstu"
+        ],
+        "lektury": [
+          "zemsta"
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "passageId": "egzamin-probny-3-tekst-1",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z05",
+        "type": "true_false",
+        "subtopic": "czytanie-dramat",
+        "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+        "statements": [
+          {
+            "text": "Didaskalia informują między innymi o zachowaniu postaci, np. o tym, że Cześnik niszczy list.",
+            "answer": true
+          },
+          {
+            "text": "Postacie mówią prozą, a wierszem rymowanym zapisany jest tylko dyktowany list.",
+            "answer": false
+          }
+        ],
+        "explanation": "Didaskalia (tekst poboczny) opisują ruchy i zachowania postaci: *wyrywa i drze papier*, *zatyka sobie usta*, *obciera pot aż po karku*. Cała *Zemsta* jest napisana wierszem – ośmiozgłoskowcem o zmiennym układzie rymów (*pióro – skoro*, *słowie – złowię*, *pyta – kwita*), nie tylko dyktowany list.",
+        "difficulty": 2,
+        "tags": [
+          "didaskalia",
+          "budowa-dramatu"
+        ],
+        "lektury": [
+          "zemsta"
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "passageId": "egzamin-probny-3-tekst-1",
+      "points": 2,
+      "exercise": {
+        "id": "egzamin-probny-3-z06",
+        "type": "open_answer",
+        "subtopic": "czytanie-charakterystyka",
+        "prompt": "Na podstawie przytoczonego fragmentu przedstaw dwie cechy charakteru Cześnika. Każdą z nich uzasadnij, odwołując się do zachowania lub słów bohatera.",
+        "modelAnswer": "Cześnik jest porywczy i wybuchowy: gdy Dyndalski odczytuje list pełen słów „mocium panie”, Cześnik wyrywa mu kartkę, drze ją i obrzuca sługę wyzwiskami („Niech cię czarci chwycą”, „cymbał”).\n\nJest też apodyktyczny i nie liczy się ze zdaniem innych: gdy Dyndalski ostrzega, że udawanie listu od Klary to dla niej ujma, Cześnik ucina rozmowę rozkazem: „Maczaj pióro – pisz i kwita”.",
+        "rubric": [
+          {
+            "text": "Podałam pierwszą cechę Cześnika i uzasadniłam ją zachowaniem lub słowami bohatera z fragmentu.",
+            "points": 1
+          },
+          {
+            "text": "Podałam drugą, inną cechę i również uzasadniłam ją odwołaniem do fragmentu.",
+            "points": 1
+          }
+        ],
+        "altAnswers": [
+          "Inne trafne cechy: brak samokrytycyzmu (obwinia sługę za własne powiedzonko), mściwość (cały list ma służyć zemście), przebiegłość (wymyśla podstęp z listem), zarozumiałość (*Lecz nie waści w tym nauka*)."
+        ],
+        "explanation": "Za każdą cechę punkt przysługuje tylko wtedy, gdy jest poparta konkretną sytuacją lub cytatem z fragmentu. Dwie cechy bliskoznaczne (np. *porywczy* i *wybuchowy*) liczą się jako jedna. Nie należy też opierać się wyłącznie na wiedzy spoza fragmentu – polecenie mówi: *na podstawie przytoczonego fragmentu*.",
+        "difficulty": 2,
+        "tags": [
+          "charakterystyka",
+          "cytat-jako-dowod"
+        ],
+        "lektury": [
+          "zemsta"
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "passageId": "egzamin-probny-3-tekst-1",
+      "points": 2,
+      "exercise": {
+        "id": "egzamin-probny-3-z07",
+        "type": "open_answer",
+        "subtopic": "jezyk-mowa-zalezna",
+        "prompt": "Przekształć wypowiedź Cześnika z mowy niezależnej na mowę zależną. Zachowaj sens wypowiedzi.\n\nCześnik powiedział do Dyndalskiego: „Siadaj tu, zmaczaj pióro, bo będziesz pisał po moim słowie”.\n\nUwaga: w ocenie będzie brana pod uwagę poprawność językowa i interpunkcyjna.",
+        "modelAnswer": "Cześnik kazał Dyndalskiemu, żeby usiadł i zmaczał pióro, bo będzie pisał po jego słowie.",
+        "rubric": [
+          {
+            "text": "Zamieniłam tryb rozkazujący na zdanie podrzędne ze spójnikiem *żeby* lub *aby* i zmieniłam formy osoby oraz zaimki (*będzie pisał*, *po jego słowie*); nie użyłam dwukropka ani cudzysłowu.",
+            "points": 1
+          },
+          {
+            "text": "Moje zdanie jest poprawne językowo i interpunkcyjnie (m.in. przecinek przed *żeby*/*aby* i przed *bo*).",
+            "points": 1
+          }
+        ],
+        "altAnswers": [
+          "Cześnik polecił Dyndalskiemu, aby tam usiadł i zmaczał pióro, ponieważ będzie pisał po jego słowie.",
+          "Cześnik powiedział Dyndalskiemu, żeby usiadł, zmaczał pióro, bo będzie pisał to, co on mu podyktuje."
+        ],
+        "explanation": "W mowie zależnej rozkaz wyrażamy zdaniem podrzędnym z *żeby*/*aby* (*kazał, żeby usiadł*), a formy 2. osoby zamieniamy na 3. osobę. Zaimek *moim* musi się zmienić na *jego* – zostawienie *po moim słowie* sugerowałoby, że mówi narrator. Typowe błędy: pozostawienie trybu rozkazującego (*kazał, że siadaj*), brak przecinka przed spójnikiem, cudzysłów w mowie zależnej.",
+        "difficulty": 3,
+        "tags": [
+          "mowa-zalezna",
+          "przeksztalcanie-zdan"
+        ],
+        "lektury": [
+          "zemsta"
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z08",
+        "type": "single_choice",
+        "subtopic": "jezyk-imieslowy",
+        "prompt": "W którym zdaniu poprawnie użyto imiesłowowego równoważnika zdania? Wybierz właściwą odpowiedź spośród podanych.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Dyktując list, Cześnik kilka razy powtórzył swoje ulubione powiedzonko."
+          },
+          {
+            "id": "B",
+            "text": "Pisząc list, Dyndalskiemu drżała ręka."
+          },
+          {
+            "id": "C",
+            "text": "Wróciwszy do zamku, Wacława czekała niespodzianka."
+          },
+          {
+            "id": "D",
+            "text": "Czytając list na głos, pióro wypadło Dyndalskiemu z ręki."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Imiesłowowy równoważnik zdania jest poprawny tylko wtedy, gdy wykonawca czynności wyrażonej imiesłowem jest ten sam co podmiot zdania. W A dyktuje i powtarza Cześnik. W B podmiotem jest *ręka* (to nie ręka pisze), w C – *niespodzianka* (to nie ona wróciła), w D – *pióro* (to nie ono czyta). Takie błędy CKE wskazuje jako jedne z najczęstszych w wypracowaniach.",
+        "difficulty": 2,
+        "tags": [
+          "imieslowowy-rownowaznik-zdania",
+          "blad-skladniowy"
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z09",
+        "type": "inline_choice",
+        "subtopic": "jezyk-ortografia",
+        "prompt": "Wybierz poprawny zapis w każdym miejscu.",
+        "text": "Cześnik, {{1}} sobie sprawy z własnych przywar, obwiniał Dyndalskiego. Rejent udawał pokorę, choć w głębi duszy {{2}} sąsiada. Ich spór wynikał z dawnej {{3}}. Papkin, przekonany, że został otruty, skarżył się, że bardzo {{4}}.",
+        "gaps": [
+          {
+            "id": "1",
+            "options": [
+              "niezdając",
+              "nie zdając"
+            ],
+            "answer": "nie zdając"
+          },
+          {
+            "id": "2",
+            "options": [
+              "nienawidził",
+              "nie nawidził"
+            ],
+            "answer": "nienawidził"
+          },
+          {
+            "id": "3",
+            "options": [
+              "nie chęci",
+              "niechęci"
+            ],
+            "answer": "niechęci"
+          },
+          {
+            "id": "4",
+            "options": [
+              "nie domaga",
+              "niedomaga"
+            ],
+            "answer": "niedomaga"
+          }
+        ],
+        "explanation": "*Nie* z imiesłowami przysłówkowymi piszemy rozdzielnie (*nie zdając*). *Nienawidzić* to czasownik, który bez *nie-* nie występuje, więc piszemy go łącznie. *Niechęć* to rzeczownik – *nie* z rzeczownikami piszemy łącznie. Pułapka w ostatniej luce: *niedomagać* (= chorować, źle się czuć) to osobny czasownik pisany łącznie, a *nie domagać się* (= nie żądać) to zaprzeczenie czasownika *domagać się* – w zdaniu nie ma *się* i chodzi o złe samopoczucie.",
+        "difficulty": 3,
+        "tags": [
+          "nie-z-czasownikami",
+          "nie-z-rzeczownikami",
+          "nie-z-imieslowami-przyslowkowymi"
+        ],
+        "lektury": [
+          "zemsta"
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "points": 2,
+      "exercise": {
+        "id": "egzamin-probny-3-z10",
+        "type": "open_answer",
+        "subtopic": "lektura-dziady",
+        "stimulus": {
+          "kind": "opis_obrazu",
+          "title": "Obraz inspirowany lekturą – opis",
+          "text": "Obraz przedstawia nocą wnętrze starej, ciemnej kaplicy. Pośrodku stoi siwy starzec w długiej szacie, z uniesioną ręką; wokół niego, w blasku ognia płonącego w kotle, tłoczą się wieśniacy, a na stole przed nim leżą jadło i dzbanek. W otworze okna widać upiorną, wychudzoną postać o płonących oczach i rozczochranych włosach, z których sypią się iskry. Postać wyciąga ręce w stronę stołu. Nad nią krąży stado czarnych ptaków – kruków i sów – z rozpostartymi skrzydłami i szponami skierowanymi ku niej."
+        },
+        "prompt": "Opis przedstawia obraz inspirowany jedną z lektur obowiązkowych. Podaj tytuł tej lektury. Wyjaśnij, dlaczego postać widoczna w oknie nie może otrzymać pomocy, o którą prosi. Odwołaj się do jednej sytuacji, o której opowiadają w utworze ptaki.",
+        "modelAnswer": "To scena z *Dziadów cz. II* Adama Mickiewicza – zjawia się Widmo Złego Pana.\n\nZły Pan prosi o jedzenie i picie (choćby dwa ziarnka pszenicy), ale nie może ich dostać, bo za życia nie znał litości dla swoich poddanych. Kruk przypomina, że kiedyś, głodny od trzech dni, zerwał w pańskim ogrodzie kilka jabłek, a Pan kazał go za to dotkliwie wychłostać. Dawni poddani, zamienieni w nocne ptaki, wyrywają teraz Panu każdy kęs. Zgodnie z przesłaniem tej sceny: „kto nie był ni razu człowiekiem, temu człowiek nic nie pomoże”.",
+        "rubric": [
+          {
+            "text": "Podałam tytuł: *Dziady cz. II* (część II *Dziadów*) Adama Mickiewicza.",
+            "points": 1
+          },
+          {
+            "text": "Wyjaśniłam, że Zły Pan nie może otrzymać pomocy, bo za życia był okrutny i nie okazywał litości poddanym, i podałam zgodny z utworem przykład (Kruk albo Sowa).",
+            "points": 1
+          }
+        ],
+        "altAnswers": [
+          "Przykład Sowy: w wigilię, w największy mróz, kobieta z małym dzieckiem prosiła Pana o pomoc pod bramą dworu, ale Pan kazał hajdukowi ją wypędzić – zamarzła wraz z dzieckiem na drodze."
+        ],
+        "explanation": "Zadanie łączy przekład intersemiotyczny (rozpoznanie sceny po opisie: Guślarz, kaplica, upiór w oknie, nocne ptaki) ze znajomością lektury. Uwaga na pomyłki: Widmo Złego Pana to duch ciężki – w *Dziadach cz. II* duchami lekkimi są Józio i Rózia (potrzebują goryczy), a duchem pośrednim – pasterka Zosia, która nie zaznała miłości.",
+        "difficulty": 2,
+        "tags": [
+          "tekst-kultury",
+          "przeklad-intersemiotyczny",
+          "wina-i-kara"
+        ],
+        "lektury": [
+          "dziady-cz-2"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 9"
+      }
+    },
+    {
+      "number": "11",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z11",
+        "type": "open_answer",
+        "subtopic": "lektura-chlopcy-z-placu-broni",
+        "prompt": "W *Chłopcach z Placu Broni* Ferenca Molnára chłopcy toczą z Czerwonymi Koszulami wojnę o plac. Wyjaśnij, na czym polega gorzka ironia zakończenia powieści w odniesieniu do tego sporu.",
+        "modelAnswer": "Chłopcy z Placu Broni wygrali wojnę z Czerwonymi Koszulami, a Nemeczek przypłacił obronę placu chorobą i śmiercią. Na końcu Boka dowiaduje się jednak, że na placu ma stanąć dom – miejsce, o które tak zaciekle walczono, i tak zostanie chłopcom odebrane. Walka i ofiara okazują się w pewnym sensie daremne.",
+        "rubric": [
+          {
+            "text": "Wyjaśniłam, że plac, o który walczono (i za który życie oddał Nemeczek), i tak przepadnie, bo ma na nim zostać zbudowany dom – walka okazała się daremna.",
+            "points": 1
+          }
+        ],
+        "explanation": "Ironia polega na rozdźwięku między ogromnym zaangażowaniem chłopców a ostatecznym skutkiem sporu: plac stracą nie w wyniku bitwy, lecz decyzji dorosłych. Sama informacja, że Nemeczek umarł, nie wystarcza – trzeba wskazać, że przedmiot sporu i tak przepadnie.",
+        "difficulty": 3,
+        "tags": [
+          "ironia",
+          "zakonczenie-lektury",
+          "konflikt"
+        ],
+        "lektury": [
+          "chlopcy-z-placu-broni"
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "passageId": "egzamin-probny-3-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z12",
+        "type": "single_choice",
+        "subtopic": "czytanie-tekst-nieliteracki",
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nGłównym celem autora tekstu jest",
+        "options": [
+          {
+            "id": "A",
+            "text": "udowodnienie, że ludzie z natury nie odczuwają potrzeby zemsty."
+          },
+          {
+            "id": "B",
+            "text": "szczegółowe opisanie zasad gry wykorzystanej w jednym z eksperymentów."
+          },
+          {
+            "id": "C",
+            "text": "zachęcenie czytelników do udziału w badaniach psychologicznych."
+          },
+          {
+            "id": "D",
+            "text": "przedstawienie wyników badań, które podważają przekonanie, że zemsta przynosi ulgę."
+          }
+        ],
+        "answer": "D",
+        "explanation": "Tekst zaczyna się od powiedzenia *zemsta jest słodka*, a kolejne akapity przytaczają badania, które temu przeczą: mszczący się czują się gorzej, a odwet prowadzi do eskalacji konfliktu. Odpowiedź A jest sprzeczna z akapitem 4. (*pragnienie odwetu* nie jest *nienaturalne*), a B dotyczy tylko jednego szczegółu, nie celu całego tekstu.",
+        "difficulty": 2,
+        "tags": [
+          "cel-tekstu",
+          "glowna-mysl"
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "passageId": "egzamin-probny-3-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z13",
+        "type": "true_false",
+        "subtopic": "czytanie-tekst-nieliteracki",
+        "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+        "statements": [
+          {
+            "text": "Uczestnicy, którzy ukarali oszusta, oceniali po grze swoje samopoczucie lepiej niż pozostali.",
+            "answer": false
+          },
+          {
+            "text": "Uczestnicy eksperymentu opisanego w akapicie 5. celowo naciskali mocniej, niż sami zostali naciśnięci.",
+            "answer": false
+          },
+          {
+            "text": "Według autora przebaczenie nie jest równoznaczne z zapomnieniem krzywdy.",
+            "answer": true
+          }
+        ],
+        "explanation": "Mszczący się oceniali swoje samopoczucie gorzej (akapit 2.). W akapicie 5. nacisk rósł, choć uczestnicy byli przekonani, że oddają *tym samym* – przyczyną nie była złośliwość, lecz to, że własny ból odczuwamy silniej niż cudzy. Trzecie stwierdzenie wynika z akapitu 7.: *Przebaczyć nie znaczy przy tym zapomnieć*.",
+        "difficulty": 3,
+        "tags": [
+          "informacje-wprost",
+          "wnioskowanie"
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "passageId": "egzamin-probny-3-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z14",
+        "type": "open_answer",
+        "subtopic": "czytanie-slownictwo-w-tekscie",
+        "stimulus": {
+          "kind": "haslo_slownikowe",
+          "title": "Hasło słownikowe",
+          "text": "**spirala** 1. linia krzywa zataczająca coraz szersze kręgi wokół jednego punktu. 2. *przen.* proces, w którym każde kolejne zjawisko wywołuje następne, silniejsze od poprzedniego: *spirala cen*, *spirala przemocy*.",
+          "source": "Hasło opracowane na potrzeby zadania"
+        },
+        "prompt": "Na podstawie hasła słownikowego i akapitu 5. wyjaśnij, dlaczego autor użył określenia *spirala odwetu*.",
+        "modelAnswer": "Autor użył tego określenia, bo – jak w drugim znaczeniu słowa *spirala* – każda odpowiedź na krzywdę wywołuje następną, silniejszą: w eksperymencie nacisk rósł z każdą kolejką, bo każdy oddawał mocniej, niż sądził. Konflikt sam się nakręca i coraz bardziej narasta.",
+        "rubric": [
+          {
+            "text": "Wyjaśniłam, że każdy kolejny odwet jest silniejszy od poprzedniego i wywołuje następny (konflikt narasta), i odniosłam to do znaczenia przenośnego hasła lub do eksperymentu z akapitu 5.",
+            "points": 1
+          }
+        ],
+        "explanation": "Trzeba wybrać właściwe, przenośne znaczenie wyrazu (2.) i pokazać, jak opisuje ono zjawisko z akapitu 5. Odpowiedź ograniczona do „bo konflikt się kręci w kółko” odwołuje się do znaczenia dosłownego i pomija najważniejsze: wzrost siły każdej kolejnej reakcji.",
+        "difficulty": 2,
+        "tags": [
+          "znaczenie-przenosne",
+          "haslo-slownikowe"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 4"
+      }
+    },
+    {
+      "number": "15",
+      "passageId": "egzamin-probny-3-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z15",
+        "type": "open_answer",
+        "subtopic": "czytanie-relacje-miedzy-akapitami",
+        "prompt": "Wyjaśnij, jaki związek zachodzi między treścią akapitów 2. i 3.",
+        "modelAnswer": "Akapit 2. opisuje zaskakujący wynik eksperymentu – osoby, które się zemściły, czuły się gorzej – a akapit 3. wyjaśnia przyczynę tego wyniku: mszczący się dłużej rozpamiętywali krzywdę.",
+        "rubric": [
+          {
+            "text": "Nazwałam związek: akapit 3. wyjaśnia przyczynę wyniku opisanego w akapicie 2. (skutek – przyczyna).",
+            "points": 1
+          }
+        ],
+        "explanation": "Sygnałem relacji jest pytanie otwierające akapit 3.: *Skąd ta różnica?*. Odpowiedź musi nazwać relację (wyjaśnienie przyczyny), a nie tylko streścić oba akapity. Określenie „akapit 3. rozwija akapit 2.” jest zbyt ogólne, jeśli nie wskazuje, na czym to rozwinięcie polega.",
+        "difficulty": 2,
+        "tags": [
+          "zwiazek-akapitow",
+          "przyczyna-skutek"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 14"
+      }
+    },
+    {
+      "number": "16",
+      "passageId": "egzamin-probny-3-tekst-2",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z16",
+        "type": "single_choice",
+        "subtopic": "jezyk-frazeologia",
+        "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWyrażenie *odpłacić pięknym za nadobne* (akapit 1.) oznacza",
+        "options": [
+          {
+            "id": "A",
+            "text": "odwdzięczyć się komuś za okazaną życzliwość."
+          },
+          {
+            "id": "B",
+            "text": "odpowiedzieć komuś tym samym, zwykle przykrością za przykrość."
+          },
+          {
+            "id": "C",
+            "text": "zapłacić za coś więcej, niż było to warte."
+          },
+          {
+            "id": "D",
+            "text": "przebaczyć komuś mimo doznanej krzywdy."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Frazeologizm *odpłacić (się) pięknym za nadobne* oznacza zrewanżowanie się w taki sam sposób, jak ktoś nas potraktował – najczęściej złem za zło. Jego znaczenie jest ironiczne, dlatego odpowiedź A, odczytująca słowa *piękny* i *nadobny* dosłownie, jest pułapką. W tekście wyrażenie stoi obok słów *krzywdziciel* i *zemsta*, co potwierdza znaczenie B.",
+        "difficulty": 2,
+        "tags": [
+          "frazeologizm",
+          "znaczenie-przenosne"
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "points": 1,
+      "exercise": {
+        "id": "egzamin-probny-3-z17",
+        "type": "insert_punctuation",
+        "subtopic": "jezyk-interpunkcja",
+        "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+        "text": "Spór o mur{,} który dzielił zamek na dwie części{,} ciągnął się od dawna. Gdyby nie miłość młodych{,} sąsiedzi pewnie nigdy by się nie pogodzili.",
+        "explanation": "Zdanie podrzędne przydawkowe wtrącone w środek zdania nadrzędnego (*który dzielił zamek na dwie części*) oddzielamy przecinkami z obu stron – drugi przecinek, po wyrazie *części*, uczniowie najczęściej pomijają. Wyrażenie *Gdyby nie miłość młodych* pełni funkcję zdania warunkowego, dlatego oddzielamy je przecinkiem. Wyraz *pewnie* nie jest tu wtrąceniem, więc nie wymaga przecinków.",
+        "difficulty": 3,
+        "tags": [
+          "przecinek",
+          "wtracenie",
+          "zdanie-podrzedne"
+        ],
+        "lektury": [
+          "zemsta"
+        ],
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+      }
+    },
+    {
+      "number": "18",
+      "points": 3,
+      "exercise": {
+        "id": "egzamin-probny-3-z18",
+        "type": "open_answer",
+        "subtopic": "forma-uzytkowa",
+        "prompt": "Szkolny klub mediatorów organizuje warsztaty *Jak rozwiązywać konflikty bez zemsty?*. Zredaguj ogłoszenie o tych warsztatach. Zachęć do udziału w nich, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do tematyki warsztatów.\n\nUwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.",
+        "modelAnswer": "**OGŁOSZENIE**\n\nUczniowie klas siódmych i ósmych!\n\nW środę 22 kwietnia o godz. 14.30 w sali nr 12 odbędą się warsztaty *Jak rozwiązywać konflikty bez zemsty?*.\n\nPrzyjdźcie, a nauczycie się, jak rozmawiać z kimś, kto Was zranił, tak aby kłótnia nie zamieniła się w wojnę – przekonacie się, że zgoda wymaga więcej odwagi niż odwet. Na zajęciach poćwiczycie też w scenkach, jak spokojnie wyrażać swoje zdanie, co przyda się Wam choćby podczas egzaminu ustnego czy rozmowy kwalifikacyjnej do liceum.\n\nKlub Mediatorów Rówieśniczych",
+        "rubric": [
+          {
+            "text": "Moje ogłoszenie zawiera wszystkie pięć elementów: kto ogłasza, do kogo się zwraca, co ogłasza, kiedy i gdzie odbędą się warsztaty.",
+            "points": 1
+          },
+          {
+            "text": "Użyłam dwóch różnych argumentów zachęcających do udziału, a co najmniej jeden z nich dotyczy tematyki warsztatów (rozwiązywania konfliktów bez odwetu).",
+            "points": 1
+          },
+          {
+            "text": "W całym tekście mam łącznie nie więcej niż dwa błędy językowe, ortograficzne i interpunkcyjne.",
+            "points": 1
+          }
+        ],
+        "explanation": "W 2026 roku punkt za poprawność ogłoszenia zdobyło tylko 29% zdających – sprawdź szczególnie przecinki przed *że*, *który*, *a*, *aby* i *co* oraz pisownię *nie* z różnymi częściami mowy. Argument „będzie fajnie” nie nawiązuje do tematyki i nie jest wystarczający; dwa argumenty muszą być różne, a nie powtórzone innymi słowami.",
+        "difficulty": 3,
+        "tags": [
+          "ogloszenie",
+          "argumentowanie"
+        ],
+        "minWords": 40,
+        "source": "na podstawie arkusza CKE, maj 2026, zad. 17"
+      }
+    }
+  ],
+  "essayTopics": [
+    {
+      "id": "egzamin-probny-3-temat-1",
+      "form": "rozprawka",
+      "prompt": "Napisz rozprawkę, w której rozważysz, czy łatwiej jest rozpocząć konflikt, czy go zakończyć. W argumentacji odwołaj się do *Zemsty* Aleksandra Fredry oraz do innego utworu literackiego.",
+      "requirements": [
+        "Napisałam rozprawkę: postawiłam tezę albo hipotezę, przedstawiłam argumenty z przykładami i sformułowałam wniosek.",
+        "Rozważam, czy łatwiej jest rozpocząć konflikt, czy go zakończyć – cała praca dotyczy tego problemu.",
+        "Odwołałam się do *Zemsty* Aleksandra Fredry.",
+        "Odwołałam się do innego utworu literackiego."
+      ],
+      "lekturaRule": "wskazana",
+      "requiredLektura": "zemsta",
+      "needsSecondWork": true,
+      "motifs": [
+        "konflikt-i-zgoda",
+        "wladza-i-ambicja",
+        "odpowiedzialnosc"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "zemsta",
+          "why": "Spór o zrujnowany mur wybucha z drobnego powodu i szybko się zaognia, a kończy się dopiero dzięki ślubowi Klary i Wacława – i to wbrew intencjom Cześnika."
+        },
+        {
+          "lektura": "pan-tadeusz",
+          "why": "Kłótnia o zamek Horeszków podsycana przez Gerwazego prowadzi do zajazdu, a pojednanie rodów wymaga skruchy Jacka Soplicy, przebaczenia i zaręczyn Tadeusza z Zosią."
+        },
+        {
+          "lektura": "chlopcy-z-placu-broni",
+          "why": "Wrogość narasta od drobnych zaczepek – odebrania kulek, zabrania chorągiewki z placu – a zakończenie wojny wymaga honoru i szacunku dla przeciwnika – jak w postawie Feriego Acza wobec Nemeczka."
+        },
+        {
+          "lektura": "balladyna",
+          "why": "Rywalizacja sióstr przeradza się w zbrodnię, a każda kolejna zbrodnia pociąga za sobą następne – konfliktu nie da się już zakończyć."
+        }
+      ],
+      "planHints": [
+        "Temat wymaga rozważenia problemu: możesz postawić tezę (np. „Zakończyć konflikt jest znacznie trudniej niż go zacząć”) albo hipotezę, którą zweryfikujesz w zakończeniu.",
+        "Argument 1: konflikt łatwo rozpocząć, bo wystarczy drobny pretekst i urażona duma (przykład: spór o mur w *Zemście*).",
+        "Argument 2: zakończenie sporu wymaga pokory i przyznania się do błędu, na co strony długo nie potrafią się zdobyć (przykład: Cześnik i Rejent; Soplicowie i Horeszkowie).",
+        "Rozważ kontrargument: czasem jeden gest (ślub, przeprosiny, uznanie zasług przeciwnika) kończy wieloletni spór – i wyjaśnij, dlaczego to wyjątek albo dlaczego ten gest jest trudny.",
+        "Zakończenie musi zawierać wniosek – potwierdzenie tezy albo rozstrzygnięcie hipotezy."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "egzamin-probny-3-temat-2",
+      "form": "opowiadanie",
+      "prompt": "Napisz opowiadanie o tym, jak wspólnie z bohaterem wybranej lektury obowiązkowej pomogłeś/pomogłaś zakończyć spór, który wydawał się nie do rozwiązania. W opowiadaniu zastosuj retrospekcję, a puentę sformułuj w postaci przysłowia lub związku frazeologicznego. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.",
+      "requirements": [
+        "Napisałam opowiadanie: narracja jest konsekwentna, a wydarzenia ułożone w logicznym porządku.",
+        "Wspólnie z bohaterem lektury obowiązkowej pomagam zakończyć spór, który wydawał się nie do rozwiązania.",
+        "Zastosowałam retrospekcję.",
+        "Puenta ma postać przysłowia lub związku frazeologicznego.",
+        "Wykorzystałam wiedzę o lekturze twórczo i bez błędów rzeczowych."
+      ],
+      "lekturaRule": "wybrana-obowiazkowa",
+      "needsSecondWork": false,
+      "motifs": [
+        "konflikt-i-zgoda",
+        "pomoc-innym",
+        "przyjazn"
+      ],
+      "suggestedLektury": [
+        {
+          "lektura": "maly-ksiaze",
+          "why": "Mały Książę wie, że „dobrze widzi się tylko sercem” – może pomóc skłóconym zobaczyć w sobie nawzajem coś więcej niż przeciwnika."
+        },
+        {
+          "lektura": "kamienie-na-szaniec",
+          "why": "Zośka, Rudy lub Alek – wychowani w harcerskiej solidarności – mogą pomóc pogodzić przyjaciół, pokazując, że wspólny cel jest ważniejszy niż urazy."
+        },
+        {
+          "lektura": "opowiesci-z-narnii",
+          "why": "Piotr, Zuzanna lub Łucja znają cenę przebaczenia – po zdradzie Edmunda rodzeństwo musiało się pojednać."
+        },
+        {
+          "lektura": "akademia-pana-kleksa",
+          "why": "Pan Kleks i jego niezwykłe wynalazki dają szansę na zaskakujące, fantastyczne rozwiązanie sporu."
+        }
+      ],
+      "planHints": [
+        "Wymagane elementy są w poleceniu: retrospekcja (powrót do przeszłości, np. do początku sporu) i puenta-przysłowie – zaplanuj je przed pisaniem.",
+        "Przykładowe puenty: „Zgoda buduje, niezgoda rujnuje”, „mądry Polak po szkodzie”, „podać sobie ręce”, „zakopać topór wojenny”.",
+        "Zadbaj o co najmniej sześć elementów twórczych, np. opis miejsca, charakterystykę bohatera w działaniu, dialog, zwrot akcji, punkt kulminacyjny, retrospekcję i puentę.",
+        "Spór musi naprawdę wydawać się nie do rozwiązania – pokaż wcześniejsze nieudane próby pogodzenia stron.",
+        "Bohater lektury działa zgodnie ze swoim charakterem; jego wiedza i doświadczenia z lektury są kluczem do rozwiązania."
+      ],
+      "difficulty": 3
+    }
+  ]
+}

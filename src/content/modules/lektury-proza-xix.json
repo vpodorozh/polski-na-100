@@ -1,0 +1,3500 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "lektury-proza-xix",
+  "title": "Lektury: Opowieść wigilijna, Latarnik, Quo vadis, Syzyfowe prace",
+  "description": "Proza XIX wieku: przemiana Scrooge’a, tęsknota Skawińskiego, Rzym Nerona i rusyfikacja w gimnazjum w Klerykowie – bohaterowie, problematyka i argumenty do wypracowania.",
+  "area": "lektury",
+  "order": 10,
+  "subtopics": [
+    {
+      "id": "opowiesc-wigilijna",
+      "title": "Opowieść wigilijna"
+    },
+    {
+      "id": "latarnik",
+      "title": "Latarnik"
+    },
+    {
+      "id": "quo-vadis",
+      "title": "Quo vadis"
+    },
+    {
+      "id": "syzyfowe-prace",
+      "title": "Syzyfowe prace"
+    },
+    {
+      "id": "gatunki-i-konteksty",
+      "title": "Gatunki i konteksty"
+    },
+    {
+      "id": "rozpoznawanie-fragmentow",
+      "title": "Rozpoznawanie fragmentów"
+    },
+    {
+      "id": "argumentacja-z-lektury",
+      "title": "Argumentacja z lektury"
+    }
+  ],
+  "theory": [
+    {
+      "id": "lektury-proza-xix-t01",
+      "subtopic": "opowiesc-wigilijna",
+      "title": "Opowieść wigilijna – najważniejsze o utworze",
+      "body": "## Geneza\nCharles Dickens wydał *Opowieść wigilijną* w 1843 roku w Londynie. Anglia przeżywała wtedy rewolucję przemysłową: obok bogacących się kupców żyły rzesze nędzarzy, dzieci pracowały w fabrykach, a biednych zamykano w przytułkach (domach pracy) i więzieniach za długi. Dickens znał tę biedę z autopsji – jego ojciec trafił do więzienia za długi, a kilkunastoletni Karol pracował w wytwórni pasty do butów.\n\n## Gatunek\nTo **opowiadanie z elementami fantastyki** (często nazywane po prostu opowieścią): ma jeden główny wątek – przemianę Ebenezera Scrooge’a – i wyraźny morał, co zbliża je do przypowieści. Realistyczny Londyn spotyka się tu ze światem duchów.\n\n## Kompozycja\nUtwór dzieli się na pięć części (w przekładach: strofy lub kolędy). Po wizycie ducha Marleya przychodzą kolejno trzy duchy: **Minionych**, **Obecnych** i **Przyszłych Świąt Bożego Narodzenia**. Wszystko dzieje się w ciągu jednej nocy wigilijnej.\n\n## Sens tytułu\nWigilia to czas, w którym ludzie powinni okazywać sobie życzliwość – a Scrooge właśnie wtedy odkrywa, że jego życie jest puste. Oryginalny tytuł (*A Christmas Carol*) znaczy dosłownie „kolęda”: opowieść ma być jak pieśń, która przypomina o wartościach świąt.",
+      "pitfalls": [
+        "Nazwy duchów i rozdziałów różnią się w przekładach (np. Duch Minionych Świąt, Duch Wigilijnej Przeszłości) – w wypracowaniu wystarczy opisać, co dany duch pokazał.",
+        "Marley nie jest jednym z trzech duchów – to zmarły wspólnik, który ich wizytę zapowiada."
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-t02",
+      "subtopic": "opowiesc-wigilijna",
+      "title": "Opowieść wigilijna – problematyka i motywy",
+      "body": "## Przemiana bohatera\nScrooge przechodzi drogę od skąpca, który zbywa święta lekceważącym okrzykiem (w oryginale: *Bah! Humbug!*), do człowieka hojnego i serdecznego. Przemiana jest wiarygodna, bo ma przyczyny:\n1. **Wspomnienia** – samotne dzieciństwo, siostra Fan, radosny bal u Fezziwiga, utracona narzeczona Bella przypominają mu, jaki był dawniej.\n2. **Współczucie** – w domu Cratchitów zaczyna się troszczyć o chorego Tima.\n3. **Lęk przed samotną śmiercią** – widzi, że po jego śmierci nikt nie płacze, a ludzie rozkradają jego rzeczy.\n\n## Najważniejsze motywy\n- **chciwość i samotność** – pieniądze odcięły Scrooge’a od ludzi;\n- **odpowiedzialność za innych** – łańcuch Marleya to kara za obojętność na cudzą biedę;\n- **rodzina** – ubodzy Cratchitowie są szczęśliwsi niż bogaty Scrooge;\n- **nadzieja** – nigdy nie jest za późno na zmianę.\n\n## Jak użyć w wypracowaniu\nScrooge pasuje do tez: *Każdy może się zmienić*, *Warto pomagać innym*, *Pieniądze nie dają szczęścia*, *To, jakimi jesteśmy ludźmi, zależy od nas samych*.",
+      "pitfalls": [
+        "Nie pisz, że Scrooge zmienił się „ze strachu przed karą” – to tylko jedna z przyczyn; ważniejsze jest odzyskanie wrażliwości na innych.",
+        "Mały Tim nie umiera – jego śmierć to tylko wizja przyszłości, którą przemiana Scrooge’a odwraca."
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-t03",
+      "subtopic": "latarnik",
+      "title": "Latarnik – najważniejsze o utworze",
+      "body": "## Geneza\nHenryk Sienkiewicz napisał nowelę po podróży do Ameryki (1876–1878). Utwór jest „osnuty na wypadku rzeczywistym”, o którym pisał w korespondencji z Ameryki J. Horain.\n\n## Bohater\nSkawiński to stary polski tułacz: walczył w powstaniu listopadowym, w Hiszpanii, w legii francuskiej, na Węgrzech i w wojnie secesyjnej, imał się dziesiątek zajęć, ale los ciągle go wyganiał. Posada latarnika w Aspinwall koło Panamy ma być jego „portem”.\n\n## Gatunek: nowela\n- jeden wątek, mało postaci, zwarta akcja;\n- wyraźny **punkt kulminacyjny**: lektura *Pana Tadeusza* i sen o ojczyźnie, przez który Skawiński nie zapala latarni;\n- **motyw sokoła** (przedmiot, wokół którego skupia się akcja): przesłana z Nowego Jorku polska książka;\n- zaskakujące, smutne zakończenie – bohater znów rusza w świat, przyciskając książkę do piersi.\n\n## Sens tytułu\nTytuł nazywa funkcję bohatera, a zarazem zapowiada konflikt: obowiązek latarnika (czuwanie nad światłem) zderza się z tęsknotą za ojczyzną. Latarnia – miejsce samotności – staje się też symbolem ostatniego schronienia tułacza.",
+      "pitfalls": [
+        "Skawiński nie zostaje zwolniony za pijaństwo ani lenistwo – zapomina o latarni, bo zatapia się w lekturze i we wspomnieniach.",
+        "Książka nie była prezentem od konsula: przysłało ją polskie Towarzystwo w Nowym Jorku, któremu Skawiński wcześniej wysłał połowę pensji."
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-t04",
+      "subtopic": "quo-vadis",
+      "title": "Quo vadis – najważniejsze o utworze",
+      "body": "## Geneza i kontekst\nHenryk Sienkiewicz napisał *Quo vadis* w latach 1894–1896, gdy Polski nie było na mapie. Powieść przyniosła mu światową sławę (w 1905 r. otrzymał Nagrodę Nobla). Czytelnicy pod zaborami odczytywali ją jako opowieść o tym, że **duch i wiara są silniejsze niż przemoc** – słabi chrześcijanie pokonują potężne cesarstwo, tak jak zniewolony naród może przetrwać zaborców.\n\n## Gatunek: powieść historyczna\n- akcja w Rzymie w latach 60. I wieku n.e., za panowania Nerona (pożar Rzymu, prześladowania chrześcijan);\n- obok postaci fikcyjnych (Winicjusz, Ligia) występują historyczne (Neron, Petroniusz, apostołowie Piotr i Paweł);\n- wiele wątków, szerokie tło obyczajowe (uczty, igrzyska, życie dworu).\n\n## Sens tytułu\nŁacińskie *Quo vadis, Domine?* znaczy: *Dokąd idziesz, Panie?*. Tak pyta apostoł Piotr Chrystusa, którego spotyka na drodze Appijskiej, uciekając z Rzymu. Odpowiedź – Chrystus idzie do Rzymu, by dać się ukrzyżować po raz drugi – skłania Piotra do powrotu do prześladowanych wiernych. Tytuł pyta więc także każdego bohatera i czytelnika: dokąd zmierzasz, jaki wybór podejmujesz?",
+      "pitfalls": [
+        "To nie Ursus wypowiada słowa *Quo vadis, Domine?*, lecz apostoł Piotr.",
+        "Petroniusz nie zostaje stracony przez katów – sam wybiera śmierć w Cumae (otwiera sobie żyły), a umiera razem z nim Eunice."
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-t05",
+      "subtopic": "quo-vadis",
+      "title": "Quo vadis – bohaterowie i problematyka",
+      "body": "## Dwa światy\n| Rzym Nerona | Chrześcijanie |\n|---|---|\n| przepych, uczty, okrucieństwo | ubóstwo, pokora, miłosierdzie |\n| władza oparta na strachu | siła płynąca z wiary i przebaczenia |\n| Neron, Tygellinus, Poppea | Piotr, Paweł, Ligia, Ursus |\n\n## Najważniejsi bohaterowie\n- **Winicjusz** – młody patrycjusz i żołnierz; najpierw chce zdobyć Ligię siłą, potem pod wpływem miłości i nauki chrześcijan staje się łagodny i przyjmuje chrzest. To główny przykład **przemiany bohatera**.\n- **Petroniusz** – „arbiter elegancji”, wujek Winicjusza, estetyk i sceptyk; ceni piękno, gardzi złym gustem Nerona. Umiera dumnie, z własnej woli.\n- **Neron** – okrutny cesarz i próżny „artysta”; podpala Rzym, a winą obarcza chrześcijan.\n- **Chilon Chilonides** – zdrajca, który po przebaczeniu udzielonym mu przez Glauka publicznie oskarża Nerona i umiera jako chrześcijanin.\n\n## Problematyka\nmiłość zmieniająca człowieka, wiara i męczeństwo, władza i jej nadużycie, przebaczenie, wierność zasadom.",
+      "pitfalls": [
+        "Ligia nie jest Rzymianką: to córka króla Ligów, zakładniczka wychowana w domu Aulusa Plaucjusza i Pomponii Grecyny.",
+        "Ligię na arenie ratuje Ursus, który skręca kark turowi – Winicjusz nie walczy na arenie, tylko błaga lud o łaskę, pokazując blizny wojenne."
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-t06",
+      "subtopic": "syzyfowe-prace",
+      "title": "Syzyfowe prace – najważniejsze o utworze",
+      "body": "## Geneza i kontekst\nStefan Żeromski ogłosił powieść pod koniec XIX wieku (1897–1898) pod pseudonimem Maurycy Zych. Ma ona cechy autobiograficzne: autor uczył się w gimnazjum w Kielcach, które w powieści nosi nazwę **Kleryków**. Akcja toczy się w zaborze rosyjskim po upadku powstania styczniowego, gdy władze prowadziły w szkołach **rusyfikację** – zakaz mówienia po polsku, nauka po rosyjsku, kontrola i donosy.\n\n## Gatunek\nPowieść o dojrzewaniu (z elementami powieści obyczajowej i psychologicznej): śledzimy Marcina Borowicza od szkółki w Owczarach przez kolejne klasy gimnazjum aż do matury.\n\n## Sens tytułu\nTytuł nawiązuje do mitu o Syzyfie, który w nieskończoność wtacza głaz pod górę. **Syzyfowa praca** to wysiłek daremny. Taka jest rusyfikacja: choć zaborca latami przerabia polskich chłopców na Rosjan, młodzież – jak Marcin po recytacji Zygiera – odzyskuje polską tożsamość. Głaz zawsze spada.\n\n## Najważniejsze sceny\n- wizyta Jaczmieniewa w szkółce w Owczarach;\n- recytacja *Reduty Ordona* przez Bernarda Zygiera na lekcji języka polskiego;\n- Marcin ratuje Andrzeja Radka przed wydaleniem z gimnazjum;\n- tajne spotkania samokształceniowe ósmoklasistów.",
+      "pitfalls": [
+        "Akcja dzieje się w zaborze rosyjskim, nie pruskim – to rusyfikacja, nie germanizacja.",
+        "Na egzaminie obowiązują fragmenty, ale znajomość głównych zdarzeń (Zygier, Radek, Biruta) jest potrzebna do rozpoznania bohatera i sytuacji."
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-t07",
+      "subtopic": "syzyfowe-prace",
+      "title": "Syzyfowe prace – rusyfikacja i dojrzewanie",
+      "body": "## Etapy dojrzewania Marcina Borowicza\n1. **Dzieciństwo** – w szkółce w Owczarach uczy się czytać po rosyjsku i przygotowuje do egzaminu do gimnazjum.\n2. **Gimnazjum i osamotnienie** – po śmierci matki chłopiec zostaje bez oparcia, słabnie w nauce.\n3. **Rusyfikacja** – Marcin działa w kółku literatury rosyjskiej, zachęcanym przez inspektora; szydzi z „Polszy” i uważa to za oznakę dojrzałości.\n4. **Przełom** – recytacja *Reduty Ordona* przez Zygiera budzi w nim wspomnienie powstańca, o którym opowiadał strzelec Noga. Marcin odkrywa, że coś mu odebrano.\n5. **Odrodzenie** – udział w tajnym samokształceniu, miłość do „Biruty”, przyjaźń z Radkiem.\n\n## Bohaterowie do argumentacji\n- **Andrzej Radek** – syn ubogiego fornala; dzięki uporowi i pomocy guwernera Paluszkiewicza zdobywa wykształcenie. Przykład do tez o wytrwałości i awansie przez naukę.\n- **Bernard Zygier** – odważny uczeń, który na lekcji recytuje zakazany utwór. Przykład patriotyzmu i odwagi.\n\n## Motywy\nszkoła i nauka, patriotyzm, wolność, dojrzewanie, przyjaźń, przemiana bohatera.",
+      "pitfalls": [
+        "Rusyfikacja Marcina nie była zdradą świadomą – to skutek nacisku szkoły i chęci wyróżnienia się; dlatego jego przemiana jest tak przekonująca."
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-t08",
+      "subtopic": "gatunki-i-konteksty",
+      "title": "Opowiadanie, nowela, powieść – jak rozpoznać gatunek",
+      "body": "Wszystkie cztery utwory to **epika**: jest narrator, fabuła i bohaterowie. Różnią się gatunkiem.\n\n| Cecha | Nowela | Opowiadanie | Powieść |\n|---|---|---|---|\n| wątki | jeden | zwykle jeden | wiele |\n| akcja | zwarta, z wyraźnym punktem kulminacyjnym | swobodniejsza | rozbudowana |\n| przykład | *Latarnik* | *Opowieść wigilijna* | *Quo vadis*, *Syzyfowe prace* |\n\n## Rodzaje powieści w tym module\n- **historyczna** (*Quo vadis*) – przedstawia odległą epokę, łączy postaci historyczne i fikcyjne;\n- **o dojrzewaniu** z cechami autobiograficznymi (*Syzyfowe prace*).\n\n## Narrator\nWe wszystkich utworach narrator jest **trzecioosobowy**. W *Opowieści wigilijnej* jest wyraźnie obecny: zwraca się do czytelnika, komentuje i żartuje. W *Latarniku* i *Syzyfowych pracach* często przybliża myśli bohatera (np. sen Skawińskiego, przeżycia Marcina).\n\n## Konteksty historyczne\n- *Latarnik* – Wielka Emigracja po powstaniu listopadowym, tułaczka Polaków po świecie;\n- *Quo vadis* – Rzym Nerona; dla Polaków pod zaborami: wiara i duch zwyciężają przemoc;\n- *Syzyfowe prace* – zabór rosyjski po powstaniu styczniowym, rusyfikacja szkół;\n- *Opowieść wigilijna* – wiktoriańska Anglia i nędza epoki przemysłowej.",
+      "pitfalls": [
+        "*Opowieść wigilijna* ma elementy fantastyczne (duchy), ale nie jest baśnią ani balladą – to proza z wyraźnym morałem.",
+        "Nie myl *Quo vadis* z epopeją – to powieść historyczna."
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-t09",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "title": "Jak rozpoznać lekturę po fragmencie",
+      "body": "Na egzaminie lektura bywa podana we fragmencie bez tytułu albo opisana obrazem (plakat, ilustracja). Szukaj **sygnałów**:\n\n- **imiona i nazwy miejsc**: Aspinwall, Falconbridge → *Latarnik*; Kleryków, Owczary, Borowicz → *Syzyfowe prace*; Petroniusz, cezar, augustianie → *Quo vadis*; kantor, Cratchit, duchy → *Opowieść wigilijna*;\n- **rekwizyty**: polska książka i latarnia; łańcuch z kasetek i kłódek; tur i arena; szkolny mundur, dziennik, „język urzędowy”;\n- **realia epoki**: tuniki, toga, triclinium – starożytny Rzym; lekcja po rosyjsku – zabór rosyjski;\n- **język**: archaizmy u Sienkiewicza i Żeromskiego (*poczęły*, *rzekł*, *jeno*), wtrącenia łacińskie w *Quo vadis*.\n\n## Odpowiedź w formacie CKE\nGdy polecenie każe **wyjaśnić związek** ilustracji z lekturą, podaj:\n1. tytuł i bohatera,\n2. konkretną sytuację z utworu,\n3. element obrazu, który do niej odsyła (np. „mewy wokół starca – Skawiński karmił mewy”).\n\nSamo „to jest *Latarnik*” daje zwykle tylko część punktów.",
+      "pitfalls": [
+        "Nie rozpoznawaj lektury „po jednym słowie”: motyw latarni występuje też w *Opowieści wigilijnej* (Duch Obecnych Świąt pokazuje latarników)."
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-t10",
+      "subtopic": "argumentacja-z-lektury",
+      "title": "Jak zrobić z lektury argument",
+      "body": "Egzaminator nagradza **funkcjonalne** użycie lektury, a nie streszczenie. Schemat akapitu:\n\n1. **Argument** – zdanie ogólne, bez lektury: *Miłość potrafi zmienić człowieka.*\n2. **Przykład** – konkretna sytuacja: *Winicjusz z „Quo vadis” najpierw chciał zdobyć Ligię siłą, ale pielęgnowany przez chrześcijan, którym wyrządził krzywdę, zaczął rozumieć ich naukę i stał się łagodny.*\n3. **Wniosek cząstkowy** – powrót do tezy: *Miłość do Ligii otworzyła go na inne wartości, więc to ona zapoczątkowała jego przemianę.*\n\n## Bank przykładów z tego modułu\n| Teza | Przykład |\n|---|---|\n| Każdy może się zmienić | Scrooge, Winicjusz, Chilon |\n| Tęsknota za ojczyzną nie mija | Skawiński |\n| Warto walczyć o swoją tożsamość | Zygier, Marcin Borowicz |\n| Wytrwałość prowadzi do celu | Andrzej Radek, Skawiński |\n| Władza deprawuje | Neron |\n| Warto pomagać innym | Scrooge po przemianie, Marcin ratujący Radka |\n\n## Stanowisko + uzasadnienie\nW zadaniu „Czy zgadzasz się…?” zacznij od jasnego *Tak/Nie*, potem podaj sytuację z całego utworu, a nie tylko z fragmentu.",
+      "pitfalls": [
+        "Sam fakt, że w utworze pojawia się słowo z tezy (np. „ojczyzna”), nie czyni z niego dobrego przykładu – przykład musi dowodzić tezy.",
+        "Nie myl argumentu z przykładem: zdanie o bohaterze to przykład, a nie argument."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lektury-proza-xix-001",
+      "type": "ordering",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Uporządkuj wydarzenia z *Opowieści wigilijnej* w kolejności, w jakiej następują w utworze.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Scrooge widzi na zaniedbanym grobie własne nazwisko."
+        },
+        {
+          "id": "b",
+          "text": "Duch Marleya zapowiada przybycie trzech duchów."
+        },
+        {
+          "id": "c",
+          "text": "Scrooge ogląda świąteczny bal wydany przez Fezziwiga."
+        },
+        {
+          "id": "d",
+          "text": "Scrooge posyła Cratchitom ogromnego indyka."
+        },
+        {
+          "id": "e",
+          "text": "Scrooge odwiedza z duchem dom Cratchitów i dowiaduje się o chorobie Tima."
+        },
+        {
+          "id": "f",
+          "text": "Scrooge odmawia datku dwóm panom zbierającym pieniądze dla ubogich."
+        }
+      ],
+      "answer": [
+        "f",
+        "b",
+        "c",
+        "e",
+        "a",
+        "d"
+      ],
+      "explanation": "Utwór zaczyna się w kantorze w wigilię (odmowa datku), wieczorem przychodzi Marley. Kolejność duchów odpowiada kolejności czasów: najpierw przeszłość (bal u Fezziwiga), potem teraźniejszość (Cratchitowie), na końcu przyszłość (grób). Indyk to już pierwszy czyn przemienionego Scrooge’a w poranek Bożego Narodzenia.",
+      "difficulty": 2,
+      "tags": [
+        "plan-wydarzen",
+        "kolejnosc-zdarzen"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-002",
+      "type": "matching",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Przyporządkuj każdemu zjawisku to, co robi lub pokazuje ono Scrooge’owi. Jedna odpowiedź nie pasuje do żadnego zjawiska.",
+      "leftTitle": "Zjawisko",
+      "rightTitle": "Co robi lub pokazuje",
+      "left": [
+        {
+          "id": "1",
+          "text": "Duch Marleya"
+        },
+        {
+          "id": "2",
+          "text": "Duch Minionych Świąt"
+        },
+        {
+          "id": "3",
+          "text": "Duch Obecnych Świąt"
+        },
+        {
+          "id": "4",
+          "text": "Duch Przyszłych Świąt"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "pokazuje świąteczny obiad u Cratchitów i zabawę u Freda"
+        },
+        {
+          "id": "B",
+          "text": "w milczeniu wskazuje grób z nazwiskiem Scrooge’a"
+        },
+        {
+          "id": "C",
+          "text": "pokazuje samotnego chłopca w szkole i bal u Fezziwiga"
+        },
+        {
+          "id": "D",
+          "text": "przychodzi skuty łańcuchem i ostrzega przed losem, który sam sobie zgotował"
+        },
+        {
+          "id": "E",
+          "text": "zabiera Scrooge’a do kantoru, by policzył z nim zyski z całego roku"
+        }
+      ],
+      "answer": {
+        "1": "D",
+        "2": "C",
+        "3": "A",
+        "4": "B"
+      },
+      "explanation": "Marley jest ostrzeżeniem – dźwiga łańcuch wykuty z własnej chciwości. Trzy duchy pokazują kolejno przeszłość (dzieciństwo, Fezziwig), teraźniejszość (Cratchitowie, Fred) i przyszłość (grób); ostatni duch w ogóle się nie odzywa. Żaden duch nie zajmuje się zyskami – utwór pokazuje, że pieniądze nie są w życiu najważniejsze.",
+      "difficulty": 2,
+      "tags": [
+        "duchy",
+        "kompozycja"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-003",
+      "type": "matching",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Przyporządkuj postaciom z *Opowieści wigilijnej* odpowiednie czyny. Jedna odpowiedź nie pasuje do żadnej postaci.",
+      "leftTitle": "Postać",
+      "rightTitle": "Czyn",
+      "left": [
+        {
+          "id": "1",
+          "text": "Fred"
+        },
+        {
+          "id": "2",
+          "text": "Bob Cratchit"
+        },
+        {
+          "id": "3",
+          "text": "Fezziwig"
+        },
+        {
+          "id": "4",
+          "text": "Bella"
+        },
+        {
+          "id": "5",
+          "text": "Mały Tim"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "wznosi toast za zdrowie Scrooge’a, choć żona się temu sprzeciwia"
+        },
+        {
+          "id": "B",
+          "text": "zrywa zaręczyny, bo przegrała z miłością do pieniędzy"
+        },
+        {
+          "id": "C",
+          "text": "mimo odmów co roku zaprasza wuja na święta"
+        },
+        {
+          "id": "D",
+          "text": "urządza dla pracowników radosny bal wigilijny"
+        },
+        {
+          "id": "E",
+          "text": "chory chłopiec, którego los najmocniej porusza Scrooge’a"
+        },
+        {
+          "id": "F",
+          "text": "chodzi po kantorach i zbiera datki na ubogich"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "D",
+        "4": "B",
+        "5": "E"
+      },
+      "explanation": "Fred to życzliwy siostrzeniec, który nie rezygnuje z wuja. Cratchit, choć źle opłacany, wznosi toast za swojego pracodawcę. Fezziwig to wzór dobrego szefa, Bella – dawna narzeczona, a Tim – chory syn Cratchitów. Datki zbierają dwaj nieznani z imienia panowie, a nie żadna z wymienionych postaci.",
+      "difficulty": 1,
+      "tags": [
+        "bohaterowie"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-004",
+      "type": "true_false",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Marley zmarł siedem lat przed wydarzeniami opisanymi w utworze.",
+          "answer": true
+        },
+        {
+          "text": "Łańcuch, który dźwiga duch Marleya, jest karą za obojętność na los innych – Marley sam go sobie „wykuł” za życia.",
+          "answer": true
+        },
+        {
+          "text": "Duch Marleya przychodzi, aby zemścić się na Scrooge’u za przejęcie majątku spółki.",
+          "answer": false
+        }
+      ],
+      "explanation": "Marley nie żyje od siedmiu lat i przychodzi nie z zemstą, lecz z ostrzeżeniem: chce, by przyjaciel uniknął jego losu. Łańcuch z kasetek, kluczy i kłódek to symbol – składa się z ogniw, które Marley wykuwał każdym dniem życia poświęconym tylko pieniądzom.",
+      "difficulty": 2,
+      "tags": [
+        "marley",
+        "symbol"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-005",
+      "type": "true_false",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Duch Minionych Świąt pokazuje Scrooge’owi, jak jako chłopiec spędzał święta samotnie w szkole.",
+          "answer": true
+        },
+        {
+          "text": "Scrooge sam zerwał zaręczyny z Bellą, ponieważ była zbyt uboga.",
+          "answer": false
+        },
+        {
+          "text": "Widząc bal u Fezziwiga, Scrooge zaczyna rozumieć, że od pracodawcy zależy szczęście jego pracowników.",
+          "answer": true
+        }
+      ],
+      "explanation": "Wspomnienia z przeszłości przypominają Scrooge’owi, że kiedyś był wrażliwy i samotny. To Bella zwolniła go z danego słowa, bo zobaczyła, że pieniądze stały się dla niego ważniejsze niż ona – nie odwrotnie. Po balu u Fezziwiga Scrooge mówi, że chętnie zamieniłby teraz słowo ze swoim pisarzem: to pierwszy sygnał przemiany.",
+      "difficulty": 2,
+      "tags": [
+        "duch-minionych-swiat",
+        "przemiana"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-006",
+      "type": "true_false",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Duch Obecnych Świąt zabiera Scrooge’a wyłącznie do domu Cratchitów.",
+          "answer": false
+        },
+        {
+          "text": "Wśród scen pokazanych przez Ducha Obecnych Świąt jest świąteczny wieczór dwóch latarników na samotnej latarni morskiej.",
+          "answer": true
+        },
+        {
+          "text": "Spod szaty Ducha Obecnych Świąt wyłania się dwoje wynędzniałych dzieci – Niewiedza i Nędza.",
+          "answer": true
+        }
+      ],
+      "explanation": "Duch Obecnych Świąt pokazuje wiele miejsc: dom Cratchitów, przyjęcie u Freda, a także górników, latarników i marynarzy, którzy świętują w trudnych warunkach. Dzieci ukryte pod jego szatą to alegoria – Niewiedza (w niektórych przekładach: Ciemnota) i Nędza są „dziećmi” społeczeństwa, które nie dba o ubogich.",
+      "difficulty": 3,
+      "tags": [
+        "duch-obecnych-swiat",
+        "alegoria"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-007",
+      "type": "single_choice",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Duch Obecnych Świąt powtarza Scrooge’owi jego własne słowa z wigilijnego popołudnia: skoro biedni wolą umrzeć, niech umierają i zmniejszą nadwyżkę ludności. Duch przypomina mu je w chwili, gdy Scrooge",
+      "options": [
+        {
+          "id": "A",
+          "text": "odmawia wejścia do ubogiego domu Cratchitów."
+        },
+        {
+          "id": "B",
+          "text": "z troską pyta, czy Mały Tim będzie żył."
+        },
+        {
+          "id": "C",
+          "text": "śmieje się z zabaw na przyjęciu u Freda."
+        },
+        {
+          "id": "D",
+          "text": "przypomina sobie samotne dzieciństwo."
+        }
+      ],
+      "answer": "B",
+      "explanation": "To ironia sytuacyjna: słowa wypowiedziane o abstrakcyjnych „biednych” wracają do Scrooge’a, gdy dotyczą konkretnego dziecka, które polubił. Bohater zawstydzony rozumie, że „nadwyżka ludności” to tacy ludzie jak Tim. Odpowiedzi A i C są fałszywe – Scrooge chętnie ogląda Cratchitów i bawi się razem z gośćmi Freda.",
+      "difficulty": 3,
+      "tags": [
+        "ironia",
+        "maly-tim"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-008",
+      "type": "single_choice",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nOstatecznym wstrząsem, po którym Scrooge przysięga zmienić swoje życie, jest",
+      "options": [
+        {
+          "id": "A",
+          "text": "groźba Marleya, że Scrooge trafi do więzienia za długi."
+        },
+        {
+          "id": "B",
+          "text": "rozmowa z Fredem, który zarzuca mu skąpstwo."
+        },
+        {
+          "id": "C",
+          "text": "widok własnego nazwiska na zaniedbanym grobie, po scenach pokazujących obojętność ludzi wobec jego śmierci."
+        },
+        {
+          "id": "D",
+          "text": "wiadomość, że Bob Cratchit zamierza odejść z pracy."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kulminacją wizji przyszłości jest grób: Scrooge rozumie, że samotny bogacz, z którego śmierci wszyscy się cieszą albo którą lekceważą, to on sam. Wtedy pada na kolana i obiecuje czcić święta przez cały rok. Marley nie grozi więzieniem (A), a rozmowy z Fredem (B) ani odejścia Cratchita (D) w tej części nie ma.",
+      "difficulty": 2,
+      "tags": [
+        "punkt-kulminacyjny",
+        "duch-przyszlych-swiat"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-009",
+      "type": "single_choice",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nGdy w wigilię do kantoru przychodzą dwaj panowie zbierający datki na ubogich, Scrooge",
+      "options": [
+        {
+          "id": "A",
+          "text": "zapewnia, że da hojny datek zaraz po świętach."
+        },
+        {
+          "id": "B",
+          "text": "odsyła ich do swojego siostrzeńca, bo ten jest bogatszy."
+        },
+        {
+          "id": "C",
+          "text": "wyrzuca ich, grożąc wezwaniem policji."
+        },
+        {
+          "id": "D",
+          "text": "pyta, czy nie ma już więzień i przytułków, i odmawia datku."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Scrooge uważa, że płaci podatki na więzienia i przytułki (domy pracy), więc nie czuje się odpowiedzialny za biednych. Ta scena pokazuje jego bezduszność i zarazem zapowiada finał – po przemianie spotyka jednego z tych panów i obiecuje mu bardzo hojny datek. Scrooge nikomu nie grozi policją (C), a jego siostrzeniec nie jest bogaty (B).",
+      "difficulty": 2,
+      "tags": [
+        "ekspozycja",
+        "chciwosc"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-010",
+      "type": "fill_blank",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Uzupełnij tekst. W każdą lukę wpisz imię lub nazwisko odpowiedniej postaci z *Opowieści wigilijnej*.",
+      "text": "Wspólnikiem Scrooge’a był zmarły przed siedmioma laty {{1}}. W kantorze pracuje ubogi pisarz Bob {{2}}, ojciec chorego Tima. Siostrzeniec Scrooge’a, {{3}}, co roku zaprasza wuja na święta, a dawny pracodawca bohatera, pan {{4}}, urządzał dla pracowników radosny bal.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Marley",
+            "Jakub Marley",
+            "Jacob Marley"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "Cratchit"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Fred"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "Fezziwig"
+          ]
+        }
+      ],
+      "explanation": "Te cztery postacie tworzą „mapę” życia Scrooge’a: Marley to jego przestroga, Cratchit i Fred – ludzie, których krzywdzi obojętnością, a Fezziwig – wzór dobrego pracodawcy z młodości. Na egzaminie mylenie imion bohaterów to błąd rzeczowy, który obniża ocenę za kompetencje literackie.",
+      "difficulty": 1,
+      "tags": [
+        "bohaterowie",
+        "imiona"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-011",
+      "type": "inline_choice",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Wybierz właściwe uzupełnienia, tak aby tekst zgadzał się z treścią lektury.",
+      "text": "Rankiem w Boże Narodzenie Scrooge posyła Cratchitom {{1}}, a ofiarodawca pozostaje {{2}}. Spotkanemu na ulicy panu, który zbierał datki dla ubogich, obiecuje {{3}}. Po południu idzie na obiad do {{4}}, a następnego dnia {{5}} Bobowi Cratchitowi pensję.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "gęś",
+            "ogromnego indyka",
+            "koszyk pomarańczy"
+          ],
+          "answer": "ogromnego indyka"
+        },
+        {
+          "id": "2",
+          "options": [
+            "przedstawiony z nazwiska",
+            "nieznany"
+          ],
+          "answer": "nieznany"
+        },
+        {
+          "id": "3",
+          "options": [
+            "hojny datek",
+            "pracę w kantorze",
+            "zaproszenie na kolację"
+          ],
+          "answer": "hojny datek"
+        },
+        {
+          "id": "4",
+          "options": [
+            "Fezziwiga",
+            "Belli",
+            "Freda"
+          ],
+          "answer": "Freda"
+        },
+        {
+          "id": "5",
+          "options": [
+            "obniża",
+            "podnosi",
+            "wypłaca z góry"
+          ],
+          "answer": "podnosi"
+        }
+      ],
+      "explanation": "Wszystkie czyny Scrooge’a po przemianie są odwróceniem jego wcześniejszych zachowań: dawniej odmówił datku – teraz daje hojnie; odrzucił zaproszenie Freda – teraz sam do niego idzie; skąpił Cratchitowi – teraz podnosi mu pensję. Indyka posyła anonimowo, bo nie chce wdzięczności, tylko radości obdarowanych.",
+      "difficulty": 2,
+      "tags": [
+        "przemiana",
+        "zakonczenie"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-012",
+      "type": "find_error",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "W streszczeniu napisanym przez ucznia są trzy błędy rzeczowe. Zaznacz je.",
+      "text": "Duch Marleya, wspólnika zmarłego [[trzy lata|siedem lat]] temu, zapowiedział przybycie trzech duchów. Duch Minionych Świąt pokazał Scrooge’owi rozstanie z Bellą, jego dawną [[żoną|narzeczoną]]. W wizji przyszłości bohater zobaczył żałobę Cratchitów po śmierci [[Freda|Tima]].",
+      "explanation": "Marley nie żyje od siedmiu lat. Bella była narzeczoną Scrooge’a – nigdy się nie pobrali, bo zerwała zaręczyny. Cratchitowie w wizji przyszłości opłakują Małego Tima, a Fred to siostrzeniec Scrooge’a, który w ogóle nie należy do rodziny Cratchitów. Takie pomyłki w wypracowaniu to błędy rzeczowe.",
+      "difficulty": 2,
+      "tags": [
+        "bledy-rzeczowe"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-013",
+      "type": "multiple_choice",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Które zachowania Scrooge’a świadczą o tym, że przeszedł przemianę? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Śmieje się i życzy przechodniom wesołych świąt."
+        },
+        {
+          "id": "B",
+          "text": "Nasuwa na głowę Ducha Minionych Świąt kaptur-gasidło, by zgasić jego światło."
+        },
+        {
+          "id": "C",
+          "text": "Udaje surowego wobec spóźnionego Cratchita, po czym podnosi mu pensję."
+        },
+        {
+          "id": "D",
+          "text": "Odmawia dwóm panom datku na ubogich."
+        },
+        {
+          "id": "E",
+          "text": "Idzie na świąteczny obiad do siostrzeńca."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explanation": "Przemianę widać w zachowaniach z ostatniej części utworu: radość, życzliwość wobec obcych, hojność wobec pracownika i pojednanie z rodziną. Gaszenie Ducha Minionych Świąt (B) to ucieczka przed bolesnymi wspomnieniami, a odmowa datku (D) pochodzi z początku utworu i pokazuje dawnego Scrooge’a.",
+      "difficulty": 3,
+      "tags": [
+        "przemiana",
+        "charakterystyka"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-014",
+      "type": "open_answer",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Wyjaśnij, dlaczego przemiana Scrooge’a jest przekonująca, a nie nagła i niewiarygodna. Podaj dwie przyczyny przemiany i odwołaj się do konkretnych sytuacji z utworu.",
+      "modelAnswer": "Przemiana Scrooge’a przebiega stopniowo i ma wyraźne przyczyny. Po pierwsze, Duch Minionych Świąt przypomina mu, że kiedyś był wrażliwym, samotnym chłopcem i że stracił Bellę przez miłość do pieniędzy – Scrooge zaczyna żałować swoich wyborów. Po drugie, w domu Cratchitów po raz pierwszy martwi się o kogoś innego: pyta, czy Mały Tim przeżyje. Wreszcie wizja samotnej śmierci i zaniedbanego grobu pokazuje mu, dokąd prowadzi jego życie. Rankiem zmienia się więc człowiek, który przez całą noc dojrzewał do tej decyzji.",
+      "rubric": [
+        {
+          "text": "Podałam co najmniej dwie różne przyczyny przemiany (np. wspomnienia, współczucie dla Tima, lęk przed samotną śmiercią).",
+          "points": 1
+        },
+        {
+          "text": "Każdą przyczynę połączyłam z konkretną sytuacją z utworu (np. rozstanie z Bellą, wizyta u Cratchitów, grób).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, że przemiana dokonuje się etapami, a nie w jednej chwili.",
+          "points": 1
+        }
+      ],
+      "explanation": "W zadaniach o przemianie bohatera egzaminator sprawdza, czy rozumiesz jej przyczyny, a nie tylko znasz stan „przed” i „po”. U Dickensa każdy duch dodaje jeden element: pamięć, współczucie i lęk. Odpowiedź „bo przestraszył się duchów” jest zbyt powierzchowna.",
+      "difficulty": 3,
+      "tags": [
+        "przemiana",
+        "przyczyna-i-skutek"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-015",
+      "type": "single_choice",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nScena balu u Fezziwiga jest w utworze ważna przede wszystkim dlatego, że",
+      "options": [
+        {
+          "id": "A",
+          "text": "uświadamia Scrooge’owi, że pracodawca może dawać ludziom szczęście niewielkim kosztem – i skłania go do pomyślenia o własnym pisarzu."
+        },
+        {
+          "id": "B",
+          "text": "pokazuje, jak bardzo Scrooge lubił dawniej tańczyć."
+        },
+        {
+          "id": "C",
+          "text": "wyjaśnia, skąd Scrooge wziął pieniądze na założenie kantoru."
+        },
+        {
+          "id": "D",
+          "text": "przedstawia pierwsze spotkanie Scrooge’a z Marleyem."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Fezziwig wydał na bal niewiele, a jego pracownicy byli szczęśliwi – Scrooge sam to zauważa i od razu myśli o Bobie Cratchicie. Scena działa na zasadzie kontrastu: dawny dobry szef kontra obecny Scrooge. Odpowiedź B dotyczy szczegółu, a nie funkcji sceny; C i D nie mają oparcia w tekście.",
+      "difficulty": 3,
+      "tags": [
+        "funkcja-sceny",
+        "kontrast"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-016",
+      "type": "flashcard",
+      "subtopic": "opowiesc-wigilijna",
+      "prompt": "Scrooge – etapy przemiany: od kogo do kogo i dzięki czemu?",
+      "back": "Od samotnego skąpca do hojnego, serdecznego człowieka.\n\n1. ostrzeżenie Marleya\n2. wspomnienia: samotne dzieciństwo, Bella\n3. współczucie: Cratchitowie, Mały Tim\n4. lęk przed samotną śmiercią: grób\n5. czyny: indyk, datek, obiad u Freda, podwyżka dla Boba",
+      "difficulty": 2,
+      "tags": [
+        "przemiana",
+        "powtorka"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-017",
+      "type": "reading",
+      "subtopic": "latarnik",
+      "prompt": "Przeczytaj tekst i wykonaj zadania.",
+      "passage": {
+        "kind": "epika",
+        "title": "Latarnik (fragment)",
+        "author": "Henryk Sienkiewicz",
+        "source": "Henryk Sienkiewicz, Latarnik, cz. III (tekst według Wolnych Lektur, z pominięciami)",
+        "text": "Pewnego razu, gdy łódź przywiozła wodę i zapasy żywności, Skawiński, zeszedłszy w godzinę później z wieży, spostrzegł, że prócz zwykłego ładunku jest jeszcze jedna paczka więcej. Na wierzchu paczki były marki pocztowe Stanów Zjednoczonych i wyraźny adres „Skawiński Esq.”, wypisany na grubym żaglowym płótnie. Rozciekawiony starzec przeciął płótno i ujrzał książki: wziął jedną do ręki, spojrzał i położył na powrót, przy czym ręce poczęły mu drżeć mocno. Przysłonił oczy, jakby im nie wierząc; zdawało mu się, że śni – książka była polska. Co to miało znaczyć?! Kto mu mógł przysłać książkę? W pierwszej chwili zapomniał widocznie, iż jeszcze na początku swej latarniczej kariery przeczytał pewnego razu w pożyczonym od konsula *Heraldzie* o zawiązaniu polskiego Towarzystwa w New Yorku i że zaraz przesłał Towarzystwu połowę swej miesięcznej pensji, z którą zresztą nie miał co robić na wieży. Towarzystwo wywdzięczając się przysyłało książki. […] Polskie książki w Aspinwall, na jego wieży, wśród jego samotności, była to dla niego jakaś nadzwyczajność, jakieś tchnienie dawnych czasów, cud jakiś. […]\n\nSpojrzał: były to wiersze. Na wierzchu stał wypisany wielkimi literami tytuł, pod spodem zaś imię autora. Imię to nie było Skawińskiemu obce; wiedział, że należy ono do wielkiego poety […]. Zdało mu się teraz, że na jego samotnej skale poczyna się dziać coś uroczystego. Jakoż była to chwila wielkiego spokoju i ciszy. […] Ocean był ukołysany. Nadbrzeżne fale zaledwie bełkotały z cicha, rozpływając się łagodnie po piaskach. […] Nagle wśród tego spokoju natury rozległ się drżący głos starego, który czytał głośno, by się samemu lepiej rozumieć:\n\nLitwo, ojczyzno moja, ty jesteś jak zdrowie!\nIle cię trzeba cenić, ten tylko się dowie,\nKto cię stracił. Dziś piękność twą w całej ozdobie\nWidzę i opisuję, bo tęsknię po tobie…\n\nSkawińskiemu zabrakło głosu. Litery poczęły mu skakać do oczu; w piersi coś urwało się i szło na kształt fali od serca wyżej i wyżej, tłumiąc głos, ściskając za gardło…"
+      },
+      "questions": [
+        {
+          "id": "lektury-proza-xix-017-q1",
+          "type": "true_false",
+          "subtopic": "latarnik",
+          "prompt": "Na podstawie fragmentu oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Skawiński od razu domyślił się, kto i dlaczego przysłał mu paczkę.",
+              "answer": false
+            },
+            {
+              "text": "Książki były wyrazem wdzięczności za pieniądze, które bohater wcześniej przekazał polskiemu Towarzystwu.",
+              "answer": true
+            }
+          ],
+          "explanation": "Narrator mówi wprost, że w pierwszej chwili starzec zapomniał o swoim datku i uznał przesyłkę za cud. Dopiero dalej wyjaśnia, że Towarzystwo „wywdzięczając się” przysyłało książki – bo Skawiński wysłał mu połowę pensji.",
+          "difficulty": 2,
+          "tags": [
+            "informacje-wprost"
+          ],
+          "lektury": [
+            "latarnik"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-017-q2",
+          "type": "single_choice",
+          "subtopic": "latarnik",
+          "prompt": "Opis spokojnego oceanu i cicho bełkoczących fal tuż przed lekturą służy przede wszystkim",
+          "options": [
+            {
+              "id": "A",
+              "text": "zapowiedzi burzy, w której rozbije się łódź."
+            },
+            {
+              "id": "B",
+              "text": "pokazaniu, że bohater zaniedbuje obowiązki."
+            },
+            {
+              "id": "C",
+              "text": "podkreśleniu uroczystego, niemal świątecznego charakteru tej chwili."
+            },
+            {
+              "id": "D",
+              "text": "przedstawieniu krajobrazu Litwy, o której czyta Skawiński."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Narrator sam mówi, że na skale „poczyna się dziać coś uroczystego”, a cisza natury przygotowuje wejście poezji – kontrast ciszy i drżącego głosu starca wzmacnia wzruszenie. Opis dotyczy wybrzeża w Aspinwall, nie Litwy (D), a w tym momencie nic nie zapowiada burzy (A) – łódź rozbije się później, bo latarnia nie zostanie zapalona.",
+          "difficulty": 2,
+          "tags": [
+            "funkcja-opisu",
+            "nastroj"
+          ],
+          "lektury": [
+            "latarnik"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-017-q3",
+          "type": "single_choice",
+          "subtopic": "latarnik",
+          "prompt": "Wyrażenie *Litery poczęły mu skakać do oczu* oznacza, że",
+          "options": [
+            {
+              "id": "A",
+              "text": "Skawiński miał słaby wzrok i potrzebował okularów."
+            },
+            {
+              "id": "B",
+              "text": "wzruszenie i łzy nie pozwalały bohaterowi spokojnie czytać."
+            },
+            {
+              "id": "C",
+              "text": "książka była wydrukowana nieczytelną czcionką."
+            },
+            {
+              "id": "D",
+              "text": "bohater czytał bardzo szybko i niedokładnie."
+            }
+          ],
+          "answer": "B",
+          "explanation": "To przenośnia: litery nie „skaczą” naprawdę, lecz rozmazują się i drgają przed oczami człowieka, którego ogarnia płacz. Potwierdza to dalsza część zdania – coś „ściska go za gardło”. Wyraz *poczęły* to archaizm znaczący *zaczęły*.",
+          "difficulty": 3,
+          "tags": [
+            "przenosnia",
+            "archaizm"
+          ],
+          "lektury": [
+            "latarnik"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-017-q4",
+          "type": "fill_blank",
+          "subtopic": "latarnik",
+          "prompt": "Zastąp podkreślone archaizmy z fragmentu ich współczesnymi odpowiednikami. W każdą lukę wpisz jeden wyraz.",
+          "text": "ręce __poczęły__ mu drżeć → ręce {{1}} mu drżeć\n\nzapomniał widocznie, __iż__ jeszcze na początku… → zapomniał widocznie, {{2}} jeszcze na początku…",
+          "blanks": [
+            {
+              "id": "1",
+              "accepted": [
+                "zaczęły"
+              ]
+            },
+            {
+              "id": "2",
+              "accepted": [
+                "że"
+              ]
+            }
+          ],
+          "explanation": "Sienkiewicz używa słownictwa dawnego, które dziś brzmi książkowo lub archaicznie: *począć* to *zacząć*, a spójnik *iż* to dawniejszy i bardziej oficjalny odpowiednik *że*. Rozpoznawanie archaizmów pomaga w zadaniach o języku fragmentu.",
+          "difficulty": 2,
+          "tags": [
+            "archaizm",
+            "slownictwo"
+          ],
+          "lektury": [
+            "latarnik"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-017-q5",
+          "type": "open_answer",
+          "subtopic": "latarnik",
+          "prompt": "Wyjaśnij, dlaczego lektura początku *Pana Tadeusza* tak silnie poruszyła Skawińskiego. Odwołaj się do słów inwokacji i do losów bohatera.",
+          "modelAnswer": "Inwokacja mówi, że ojczyznę naprawdę docenia dopiero ten, kto ją stracił, a poeta pisze z tęsknoty. Skawiński od około czterdziestu lat tułał się po świecie i nie słyszał polskiej mowy, więc słowa poety opisywały jego własne doświadczenie. Lektura obudziła uśpioną tęsknotę – dlatego zabrakło mu głosu, a potem rzucił się na ziemię i płakał.",
+          "rubric": [
+            {
+              "text": "Odwołałam się do treści inwokacji (ojczyznę ceni ten, kto ją stracił; poeta tęskni).",
+              "points": 1
+            },
+            {
+              "text": "Powiązałam ją z losem Skawińskiego (wieloletnia tułaczka, rozłąka z krajem i językiem).",
+              "points": 1
+            }
+          ],
+          "explanation": "Dobra odpowiedź łączy dwa teksty: słowa Mickiewicza o utracie ojczyzny i biografię bohatera. Samo stwierdzenie, że „Skawiński był patriotą”, nie wyjaśnia, dlaczego akurat ten wiersz tak mocno nim wstrząsnął.",
+          "difficulty": 2,
+          "tags": [
+            "tesknota",
+            "intertekstualnosc"
+          ],
+          "lektury": [
+            "latarnik"
+          ]
+        }
+      ],
+      "explanation": "Fragment pokazuje punkt zwrotny noweli: polska książka przysłana na samotną wyspę budzi w starym tułaczu uśpioną miłość do ojczyzny.",
+      "difficulty": 3,
+      "tags": [
+        "fragment",
+        "pan-tadeusz"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-018",
+      "type": "ordering",
+      "subtopic": "latarnik",
+      "prompt": "Uporządkuj wydarzenia z *Latarnika* w kolejności chronologicznej.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Skawiński nie zapala latarni, a łódź rozbija się na mieliźnie."
+        },
+        {
+          "id": "b",
+          "text": "Konsul Falconbridge przyjmuje starego Polaka na posadę latarnika."
+        },
+        {
+          "id": "c",
+          "text": "Bohater czyta inwokację *Pana Tadeusza* i we śnie wraca do rodzinnej wsi."
+        },
+        {
+          "id": "d",
+          "text": "Starzec odpływa do Nowego Jorku, przyciskając do piersi książkę."
+        },
+        {
+          "id": "e",
+          "text": "Skawiński zżywa się z wieżą, karmi mewy i coraz rzadziej bywa w mieście."
+        },
+        {
+          "id": "f",
+          "text": "Na wysepkę przychodzi paczka z polskimi książkami."
+        }
+      ],
+      "answer": [
+        "b",
+        "e",
+        "f",
+        "c",
+        "a",
+        "d"
+      ],
+      "explanation": "Nowela ma prostą, zwartą fabułę: przyjęcie na posadę, okres spokoju i oddalania się od świata, przesyłka z książkami, lektura i sen (punkt kulminacyjny), zaniedbanie obowiązku i jego skutek, a na końcu ponowna tułaczka. Zwróć uwagę, że okres spokoju poprzedza nadejście książek – to on czyni wstrząs tak silnym.",
+      "difficulty": 2,
+      "tags": [
+        "plan-wydarzen"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-019",
+      "type": "true_false",
+      "subtopic": "latarnik",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Skawiński brał udział w powstaniu listopadowym.",
+          "answer": true
+        },
+        {
+          "text": "W Stanach Zjednoczonych walczył po stronie południowców.",
+          "answer": false
+        },
+        {
+          "text": "Zanim został latarnikiem, był m.in. kopaczem złota w Australii i harpunnikiem na wielorybniku.",
+          "answer": true
+        }
+      ],
+      "explanation": "Pierwszy krzyż Skawiński dostał „w roku trzydziestym”, czyli w powstaniu listopadowym. W Ameryce bił się „przeciw południowcom”, a więc po stronie Północy. Jego tułaczka obejmuje dziesiątki zajęć na kilku kontynentach – to podkreśla, jak bardzo potrzebował wreszcie spokoju.",
+      "difficulty": 2,
+      "tags": [
+        "biografia-bohatera",
+        "tulaczka"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-020",
+      "type": "true_false",
+      "subtopic": "latarnik",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Z czasem Skawiński przestał czytać gazety i bywać w mieście – świat zaczynał się i kończył dla niego na wysepce.",
+          "answer": true
+        },
+        {
+          "text": "Na wieży tęsknota za krajem stale w nim rosła, aż stała się nie do zniesienia.",
+          "answer": false
+        }
+      ],
+      "explanation": "Narrator podkreśla, że stary „zobojętniał dla świata”, a jego nostalgia „przeszła w rezygnację”. Tęsknota była więc uśpiona, a nie rosnąca – i właśnie dlatego polska książka działa na bohatera jak przebudzenie (część III zaczyna się słowami „Ale nadeszło przebudzenie”).",
+      "difficulty": 3,
+      "tags": [
+        "samotnosc",
+        "tesknota"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-021",
+      "type": "single_choice",
+      "subtopic": "latarnik",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nKonsul Falconbridge przyjął Skawińskiego na posadę przede wszystkim dlatego, że",
+      "options": [
+        {
+          "id": "A",
+          "text": "Skawiński przedstawił świadectwo ukończenia szkoły morskiej."
+        },
+        {
+          "id": "B",
+          "text": "Skawiński jako jedyny kandydat znał język hiszpański."
+        },
+        {
+          "id": "C",
+          "text": "Falconbridge znał bohatera z czasów wojny secesyjnej."
+        },
+        {
+          "id": "D",
+          "text": "musiał szybko znaleźć następcę, a gorąca prośba uczciwego starca go wzruszyła."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Następcę trzeba było znaleźć w ciągu dwunastu godzin, a chętnych brakowało. Skawiński „podobał się” konsulowi od pierwszego wejrzenia, a jego błagalna prośba wzruszyła człowieka o „dobrym, prostym sercu”. Bohater pokazał ordery i papier z wojny, a nie świadectwa szkolne (A); konsul wcześniej go nie znał (C).",
+      "difficulty": 2,
+      "tags": [
+        "motywacja-postaci"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-022",
+      "type": "single_choice",
+      "subtopic": "latarnik",
+      "prompt": "Zapytany, czyja ręka go prześladuje, Skawiński tajemniczo wskazuje na Gwiazdę Polarną. W kontekście losów bohatera gest ten najczęściej odczytuje się jako aluzję do",
+      "options": [
+        {
+          "id": "A",
+          "text": "zaborcy z północy – Rosji, przez którą bohater musiał opuścić kraj po powstaniu."
+        },
+        {
+          "id": "B",
+          "text": "przesądów marynarzy, którzy kierują się gwiazdami."
+        },
+        {
+          "id": "C",
+          "text": "Ameryki Północnej, gdzie zaczęły się jego kłopoty."
+        },
+        {
+          "id": "D",
+          "text": "Boga, który karze go za grzechy młodości."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Gwiazda Polarna wskazuje północ. Dla polskiego czytelnika XIX wieku było jasne, że to od strony północnej, z Rosji, przyszła klęska powstania, która wypędziła Skawińskiego na tułaczkę. Pisząc w warunkach cenzury, Sienkiewicz posłużył się aluzją zamiast nazwy. Kłopoty bohatera nie zaczęły się w Ameryce (C) – zaczęły się po roku 1831.",
+      "difficulty": 3,
+      "tags": [
+        "aluzja",
+        "kontekst-historyczny"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-023",
+      "type": "single_choice",
+      "subtopic": "latarnik",
+      "prompt": "Skawiński, prosząc o posadę, mówi: *jestem jak statek, który jeśli nie wejdzie do portu, to zatonie…* W tym porównaniu port oznacza",
+      "options": [
+        {
+          "id": "A",
+          "text": "miasto Aspinwall, w którym bohater chce otworzyć warsztat."
+        },
+        {
+          "id": "B",
+          "text": "powrót do ojczyzny po latach tułaczki."
+        },
+        {
+          "id": "C",
+          "text": "stałe, spokojne miejsce, w którym tułacz mógłby wreszcie odpocząć."
+        },
+        {
+          "id": "D",
+          "text": "statek, którym Skawiński przypłynął do Panamy."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Chwilę wcześniej Skawiński mówi o posadzie: *tu już będziesz siedział, to jest twój port*. Port to więc latarnia – miejsce spokoju po burzliwym życiu. Odpowiedź B kusi, bo bohater tęskni za krajem, ale w tej scenie nie marzy o powrocie, tylko o odpoczynku; ojczyzna powróci do niego dopiero w książce.",
+      "difficulty": 2,
+      "tags": [
+        "porownanie",
+        "symbol"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-024",
+      "type": "multiple_choice",
+      "subtopic": "latarnik",
+      "prompt": "Które cytaty z noweli świadczą o przywiązaniu Skawińskiego do ojczyzny? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "„Latarnik powinien lubić siedzieć na miejscu.”"
+        },
+        {
+          "id": "B",
+          "text": "„Biedne stare serce! Na tej wieży strażniczej i na drugiej półkuli biło jeszcze dla kraju…”"
+        },
+        {
+          "id": "C",
+          "text": "„Jaka ta ziemia kochana, śliczna w różowych blaskach jutrzni! Oj, jedyna, jedyna!”"
+        },
+        {
+          "id": "D",
+          "text": "„Jestem bardzo znużony i skołatany. Dużo, widzicie, przeszedłem.”"
+        },
+        {
+          "id": "E",
+          "text": "„On po prostu tym wielkim płaczem przepraszał tę ukochaną, oddaloną…”"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "Cytat B to komentarz narratora o sercu, które „biło dla kraju”, C pochodzi ze snu o rodzinnej wsi, a w E „ukochaną, oddaloną” jest ojczyzna, którą bohater przeprasza za to, że zaczął o niej zapominać. Zdanie A wypowiada konsul, a D wyraża zmęczenie tułaczką, nie uczucie do kraju.",
+      "difficulty": 3,
+      "tags": [
+        "patriotyzm",
+        "cytaty"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-025",
+      "type": "open_answer",
+      "subtopic": "latarnik",
+      "prompt": "Czy Skawiński zasłużył na utratę posady? Zajmij stanowisko i uzasadnij je, odwołując się do utworu.",
+      "modelAnswer": "Uważam, że zwolnienie było zgodne z zasadami, ale bohater nie zasługuje na potępienie. Konsul od początku uprzedzał, że za każde uchybienie grozi dymisja, a niezapalona latarnia spowodowała rozbicie łodzi – mogli zginąć ludzie. Jednocześnie Skawiński przez wiele miesięcy był wzorowym latarnikiem, a zawiódł tylko raz, gdy po czterdziestu latach tułaczki polska książka obudziła w nim tęsknotę. Jego wina wynikała z miłości do ojczyzny, a nie z lekceważenia obowiązków.",
+      "rubric": [
+        {
+          "text": "Jasno zajęłam stanowisko (tak, nie albo „tak, ale…” – wyraźnie sformułowane).",
+          "points": 1
+        },
+        {
+          "text": "Uzasadniłam je co najmniej jednym faktem z utworu (np. ostrzeżenie konsula, rozbicie łodzi, wcześniejsza sumienność bohatera, przyczyna zaniedbania).",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Tak – latarnik odpowiada za życie żeglarzy, a konsul uprzedzał, że każde uchybienie oznacza dymisję. Łódź z San Geromo rozbiła się na mieliźnie i tylko szczęściem nikt nie zginął.",
+        "Nie – przez długi czas Skawiński był sumiennym latarnikiem, a zawiódł jeden raz, wstrząśnięty lekturą po czterdziestu latach rozłąki z ojczyzną; konsul mógł okazać mu wyrozumiałość."
+      ],
+      "explanation": "W zadaniach typu „zajmij stanowisko” CKE przyznaje punkt za jasne stanowisko i punkt za uzasadnienie opartym na faktach z utworu. Każde stanowisko jest dopuszczalne, jeśli wynika z treści noweli – błędem jest tylko brak decyzji albo uzasadnienie wymyślonym zdarzeniem (np. że ktoś zginął).",
+      "difficulty": 3,
+      "tags": [
+        "stanowisko",
+        "obowiazek"
+      ],
+      "lektury": [
+        "latarnik"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 10.2"
+    },
+    {
+      "id": "lektury-proza-xix-026",
+      "type": "fill_blank",
+      "subtopic": "latarnik",
+      "prompt": "Uzupełnij informacje o *Latarniku*. W każdą lukę wpisz jeden lub dwa wyrazy.",
+      "text": "Akcja noweli rozgrywa się w {{1}} niedaleko Panamy. Posadę latarnika daje bohaterowi konsul {{2}}, a o zwolnieniu informuje go strażnik portowy {{3}}. Książki, które odmieniają los bohatera, przysyła polskie Towarzystwo z {{4}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Aspinwall"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "Falconbridge",
+            "Izaak Falconbridge"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Johns"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "Nowego Jorku",
+            "New Yorku",
+            "Nowego Yorku"
+          ]
+        }
+      ],
+      "explanation": "Egzotyczne realia (Aspinwall, Panama, amerykański konsul) podkreślają, jak daleko od ojczyzny znalazł się bohater. Tym mocniej działa polska książka, która „przepłynęła ocean i znalazła go”. Nazwy te pomagają też rozpoznać *Latarnika* we fragmencie.",
+      "difficulty": 1,
+      "tags": [
+        "realia",
+        "bohaterowie"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-027",
+      "type": "reading",
+      "subtopic": "quo-vadis",
+      "prompt": "Przeczytaj tekst i wykonaj zadania.",
+      "passage": {
+        "kind": "epika",
+        "title": "Quo vadis (fragment)",
+        "author": "Henryk Sienkiewicz",
+        "source": "Henryk Sienkiewicz, Quo vadis, rozdz. 70 (tekst według Wolnych Lektur, z pominięciami)",
+        "text": "O brzasku następnego dnia dwie ciemne postaci posuwały się drogą Appijską ku równinom Kampanii.\n\nJedną z nich był Nazariusz, drugą Piotr Apostoł, który opuszczał Rzym i męczonych w nim współwyznawców. […]\n\nPotem słońce wychyliło się przez przełęcz gór, ale zarazem dziwny widok uderzył oczy Apostoła. Oto wydało mu się, iż złocisty krąg, zamiast wznosić się wyżej i wyżej na niebie, zsunął się ze wzgórz i toczy się po drodze.\n\nWówczas Piotr zatrzymał się i rzekł:\n\n– Widzisz tę jasność, która zbliża się ku nam?\n\n– Nie widzę nic – odpowiedział Nazariusz. […]\n\nI począł patrzeć ze zdziwieniem na Apostoła.\n\n– Rabbi! Co ci jest? – zawołał z niepokojem.\n\nA z rąk Piotra kostur podróżny wysunął się na ziemię, oczy patrzyły nieruchomie przed siebie, usta były otwarte, w twarzy malowało się zdumienie, radość, zachwyt.\n\nNagle rzucił się na kolana z wyciągniętymi przed się ramionami, a z ust jego wyrwał się okrzyk:\n\n– Chryste! Chryste!…\n\nI przypadł głową do ziemi, jakby całował czyjeś stopy.\n\nDługo trwało milczenie, po czym w ciszy ozwały się przerywane łkaniem słowa starca:\n\n– Quo vadis, Domine?…\n\nI nie słyszał odpowiedzi Nazariusz, lecz do uszu Piotrowych doszedł głos smutny i słodki, który rzekł:\n\n– Gdy ty opuszczasz lud mój, do Rzymu idę, by mnie ukrzyżowano raz wtóry.\n\nApostoł leżał na ziemi, z twarzą w prochu, bez ruchu i słowa. Nazariuszowi wydało się już, że omdlał lub umarł, ale on powstał wreszcie, drżącymi rękoma podniósł kij pielgrzymi i nic nie mówiąc zawrócił ku siedmiu wzgórzom miasta.\n\nPacholę zaś, widząc to, powtórzyło jak echo:\n\n– Quo vadis, Domine?…\n\n– Do Rzymu – odrzekł cicho Apostoł.\n\nI wrócił.\n\n[…] A Piotr zrozumiał, że ni cezar, ni wszystkie jego legie nie zmogą prawdy żywej, że nie zaleją jej ni łzy, ni krew i że teraz dopiero zaczyna się jej zwycięstwo."
+      },
+      "questions": [
+        {
+          "id": "lektury-proza-xix-027-q1",
+          "type": "true_false",
+          "subtopic": "quo-vadis",
+          "prompt": "Na podstawie fragmentu oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Piotr opuszczał Rzym, pozostawiając w nim prześladowanych współwyznawców.",
+              "answer": true
+            },
+            {
+              "text": "Nazariusz również ujrzał postać Chrystusa i usłyszał jego słowa.",
+              "answer": false
+            }
+          ],
+          "explanation": "Narrator mówi wprost, że Piotr „opuszczał Rzym i męczonych w nim współwyznawców”. Nazariusz nie widzi jasności („Nie widzę nic”) i nie słyszy odpowiedzi – widzenie jest przeznaczone tylko dla apostoła.",
+          "difficulty": 2,
+          "tags": [
+            "informacje-wprost"
+          ],
+          "lektury": [
+            "quo-vadis"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-027-q2",
+          "type": "single_choice",
+          "subtopic": "quo-vadis",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPiotr postanawia wrócić do Rzymu, ponieważ",
+          "options": [
+            {
+              "id": "A",
+              "text": "pretorianie zagrodzili mu drogę do Kampanii."
+            },
+            {
+              "id": "B",
+              "text": "zrozumiał, że jego miejsce jest przy prześladowanych wiernych, za których Chrystus gotów jest cierpieć ponownie."
+            },
+            {
+              "id": "C",
+              "text": "Nazariusz przekonał go, że ucieczka jest tchórzostwem."
+            },
+            {
+              "id": "D",
+              "text": "chciał zabrać z miasta Ligię i Winicjusza."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Odpowiedź Chrystusa – idzie do Rzymu, by dać się ukrzyżować „raz wtóry”, skoro Piotr opuszcza Jego lud – zawstydza apostoła. Piotr wraca z własnego wyboru, bez słowa. Nazariusz o nic go nie prosi, tylko powtarza pytanie (C), a we fragmencie nie ma mowy o pretorianach na drodze (A).",
+          "difficulty": 2,
+          "tags": [
+            "motywacja-postaci"
+          ],
+          "lektury": [
+            "quo-vadis"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-027-q3",
+          "type": "single_choice",
+          "subtopic": "quo-vadis",
+          "prompt": "Słowa *I wrócił.* tworzą we fragmencie osobny, jednozdaniowy akapit. Takie wyodrębnienie krótkiego zdania",
+          "options": [
+            {
+              "id": "A",
+              "text": "świadczy o pośpiechu narratora, który chce szybko zakończyć scenę."
+            },
+            {
+              "id": "B",
+              "text": "jest błędem w zapisie dialogu."
+            },
+            {
+              "id": "C",
+              "text": "wprowadza retrospekcję, czyli powrót do wcześniejszych zdarzeń."
+            },
+            {
+              "id": "D",
+              "text": "podkreśla wagę i stanowczość decyzji Piotra."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Po długich, rozbudowanych zdaniach opisujących widzenie krótkie *I wrócił.* brzmi jak uderzenie – zatrzymuje uwagę czytelnika na decyzji, która przesądzi o męczeństwie Piotra. To świadomy zabieg kompozycyjny, a nie błąd (B). Czasownik *wrócił* dotyczy powrotu do Rzymu, a nie powrotu narracji do przeszłości (C).",
+          "difficulty": 3,
+          "tags": [
+            "kompozycja",
+            "akapit"
+          ],
+          "lektury": [
+            "quo-vadis"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-027-q4",
+          "type": "open_answer",
+          "subtopic": "quo-vadis",
+          "prompt": "Wyjaśnij, jak scena przedstawiona we fragmencie tłumaczy tytuł powieści.",
+          "modelAnswer": "Tytuł pochodzi od pytania *Quo vadis, Domine?* (*Dokąd idziesz, Panie?*), które Piotr zadaje Chrystusowi, uciekając z Rzymu. Odpowiedź, że Chrystus idzie do Rzymu, by dać się ukrzyżować po raz drugi, skłania apostoła do powrotu i przyjęcia męczeństwa. Tytuł staje się więc pytaniem o wybór drogi – także dla innych bohaterów i dla czytelnika.",
+          "rubric": [
+            {
+              "text": "Objaśniłam znaczenie słów *Quo vadis, Domine?* i wskazałam, kto je wypowiada.",
+              "points": 1
+            },
+            {
+              "text": "Wyjaśniłam, jaką decyzję podejmuje Piotr i dlaczego tytuł dotyczy wyboru drogi.",
+              "points": 1
+            }
+          ],
+          "explanation": "Wyjaśniając sens tytułu, podaj jego znaczenie dosłowne (przekład łaciny, sytuacja) i przenośne (pytanie o wybór drogi życiowej). Często pomijany błąd: przypisanie tych słów Winicjuszowi lub Ligii.",
+          "difficulty": 2,
+          "tags": [
+            "sens-tytulu"
+          ],
+          "lektury": [
+            "quo-vadis"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-027-q5",
+          "type": "single_choice",
+          "subtopic": "quo-vadis",
+          "prompt": "Ostatnie zdanie fragmentu (*A Piotr zrozumiał, że ni cezar, ni wszystkie jego legie nie zmogą prawdy żywej…*) pokazuje, że narrator",
+          "options": [
+            {
+              "id": "A",
+              "text": "jest jednym z bohaterów i opowiada w pierwszej osobie."
+            },
+            {
+              "id": "B",
+              "text": "przedstawia wydarzenia wyłącznie z perspektywy Nazariusza."
+            },
+            {
+              "id": "C",
+              "text": "zna myśli postaci i ocenia wydarzenia z perspektywy kogoś, kto zna ich dalszy ciąg."
+            },
+            {
+              "id": "D",
+              "text": "nie ujawnia żadnych przeżyć wewnętrznych bohaterów."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Narrator trzecioosobowy wie, co „zrozumiał” Piotr, i zapowiada, że „teraz dopiero zaczyna się” zwycięstwo prawdy – to wiedza narratora wszechwiedzącego. Perspektywa Nazariusza (B) jest wyraźnie ograniczona: on nie widzi ani nie słyszy Chrystusa, a we fragmencie poznajemy przecież odpowiedź.",
+          "difficulty": 2,
+          "tags": [
+            "narrator"
+          ],
+          "lektury": [
+            "quo-vadis"
+          ]
+        }
+      ],
+      "explanation": "Fragment przedstawia scenę, od której pochodzi tytuł powieści: uciekający z Rzymu Piotr spotyka Chrystusa i wraca do prześladowanych wiernych.",
+      "difficulty": 3,
+      "tags": [
+        "fragment",
+        "sens-tytulu"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-028",
+      "type": "ordering",
+      "subtopic": "quo-vadis",
+      "prompt": "Uporządkuj wydarzenia z *Quo vadis* w kolejności, w jakiej następują w powieści.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ursus ratuje na arenie Ligię przywiązaną do rogów tura."
+        },
+        {
+          "id": "b",
+          "text": "Winicjusz, ranny podczas próby porwania Ligii, jest pielęgnowany przez chrześcijan."
+        },
+        {
+          "id": "c",
+          "text": "Na uczcie u Nerona pijany Winicjusz napastuje Ligię."
+        },
+        {
+          "id": "d",
+          "text": "Petroniusz umiera w Cumae, a wraz z nim Eunice."
+        },
+        {
+          "id": "e",
+          "text": "Rzym płonie, a Winicjusz prosi apostoła Piotra o chrzest."
+        },
+        {
+          "id": "f",
+          "text": "Chilon publicznie oskarża Nerona o podpalenie miasta."
+        }
+      ],
+      "answer": [
+        "c",
+        "b",
+        "e",
+        "f",
+        "a",
+        "d"
+      ],
+      "explanation": "Wątek miłosny zaczyna się na uczcie u cezara; po nieudanym porwaniu Winicjusz poznaje chrześcijan od środka. Pożar Rzymu jest punktem zwrotnym – po nim następują prześladowania: najpierw płonące pochodnie w ogrodach (wtedy Chilon oskarża Nerona), potem igrzyska z turem. Śmierć Petroniusza zamyka główną akcję przed epilogiem.",
+      "difficulty": 2,
+      "tags": [
+        "plan-wydarzen"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-029",
+      "type": "matching",
+      "subtopic": "quo-vadis",
+      "prompt": "Przyporządkuj postaciom z *Quo vadis* ich opisy. Jeden opis nie pasuje do żadnej postaci z lewej kolumny.",
+      "leftTitle": "Postać",
+      "rightTitle": "Opis",
+      "left": [
+        {
+          "id": "1",
+          "text": "Petroniusz"
+        },
+        {
+          "id": "2",
+          "text": "Ursus"
+        },
+        {
+          "id": "3",
+          "text": "Chilon Chilonides"
+        },
+        {
+          "id": "4",
+          "text": "Akte"
+        },
+        {
+          "id": "5",
+          "text": "Pomponia Grecyna"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "wyzwolenica i dawna ukochana Nerona, życzliwa Ligii w pałacu cezara"
+        },
+        {
+          "id": "B",
+          "text": "„arbiter elegancji”, wujek Winicjusza"
+        },
+        {
+          "id": "C",
+          "text": "olbrzymi Lig, wierny opiekun Ligii"
+        },
+        {
+          "id": "D",
+          "text": "żona Aulusa Plaucjusza, przybrana matka Ligii"
+        },
+        {
+          "id": "E",
+          "text": "grecki filozof-oszust, który za pieniądze odnajduje Ligię"
+        },
+        {
+          "id": "F",
+          "text": "prefekt pretorianów i zawzięty wróg Petroniusza"
+        }
+      ],
+      "answer": {
+        "1": "B",
+        "2": "C",
+        "3": "E",
+        "4": "A",
+        "5": "D"
+      },
+      "explanation": "Petroniusz to wyrafinowany doradca cezara w sprawach smaku, Ursus – siłacz i opiekun Ligii, Chilon – donosiciel, który dopiero na końcu się zmienia. Akte pomaga Ligii na uczcie, a Pomponia wychowała ją jak córkę. Opis F pasuje do Tygellina, którego nie ma w lewej kolumnie.",
+      "difficulty": 2,
+      "tags": [
+        "bohaterowie"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-030",
+      "type": "true_false",
+      "subtopic": "quo-vadis",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Na początku powieści Winicjusz chce zdobyć Ligię, nie licząc się z jej wolą.",
+          "answer": true
+        },
+        {
+          "text": "Chrześcijanie, na których Winicjusz napadł, opatrzyli jego rany i opiekowali się nim.",
+          "answer": true
+        },
+        {
+          "text": "Winicjusz poprosił o chrzest dopiero po uratowaniu Ligii na arenie.",
+          "answer": false
+        }
+      ],
+      "explanation": "Winicjusz zaczyna jako rzymski patrycjusz, który uważa, że wolno mu wziąć to, czego pragnie. Miłosierdzie chrześcijan (opieka po napaści) jest dla niego wstrząsem i początkiem przemiany. O chrzest prosi apostoła Piotra jeszcze w czasie pożaru Rzymu, czyli dużo wcześniej niż igrzyska.",
+      "difficulty": 2,
+      "tags": [
+        "przemiana",
+        "winicjusz"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-031",
+      "type": "single_choice",
+      "subtopic": "quo-vadis",
+      "prompt": "W pożegnalnym liście do Nerona Petroniusz pisze, że do śmierci nie skłoniły go zbrodnie cezara, lecz to, że nie może dłużej słuchać jego śpiewu i wierszy. Taki list przede wszystkim",
+      "options": [
+        {
+          "id": "A",
+          "text": "dowodzi, że Petroniusz pochwalał zbrodnie cezara."
+        },
+        {
+          "id": "B",
+          "text": "jest ukrytą pod żartem prośbą o łaskę."
+        },
+        {
+          "id": "C",
+          "text": "ośmiesza Nerona w tym, z czego był najbardziej dumny – jako artystę – i pokazuje niezależność Petroniusza wobec tyrana."
+        },
+        {
+          "id": "D",
+          "text": "zawiera życzliwe rady, jak poprawić wiersze cezara."
+        }
+      ],
+      "answer": "C",
+      "explanation": "List jest ironiczny: wyliczenie zbrodni (zabójstwo matki, żony, brata, spalenie Rzymu) Petroniusz zbywa jako „zwykłe” postępki tyrana, a za nieznośne uznaje dopiero jego śpiew. W ten sposób uderza w najczulszy punkt próżnego Nerona. Odpowiedź A bierze ironię dosłownie, a B pomija fakt, że Petroniusz już podjął decyzję o śmierci.",
+      "difficulty": 3,
+      "tags": [
+        "ironia",
+        "petroniusz"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-032",
+      "type": "single_choice",
+      "subtopic": "quo-vadis",
+      "prompt": "Co sprawiło, że Chilon Chilonides publicznie oskarżył Nerona o podpalenie Rzymu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Płonący na słupie Glaukus, którego Chilon wcześniej zdradził, przebaczył mu."
+        },
+        {
+          "id": "B",
+          "text": "Neron odmówił mu obiecanej nagrody za wydanie chrześcijan."
+        },
+        {
+          "id": "C",
+          "text": "Winicjusz zagroził mu śmiercią."
+        },
+        {
+          "id": "D",
+          "text": "Petroniusz zapłacił mu za wystąpienie przeciw cezarowi."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Chilon wielokrotnie skrzywdził Glauka: zdradził go, pozbawił rodziny, a w końcu wydał na śmierć. Gdy w ogrodach cezara zawołał „Glauku! W imię Chrystusa! Przebacz!”, męczennik odpowiedział „Przebaczam!”. Ten akt miłosierdzia całkowicie odmienił Greka – po raz pierwszy postąpił odważnie, choć wiedział, że zapłaci życiem.",
+      "difficulty": 2,
+      "tags": [
+        "przebaczenie",
+        "przemiana"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-033",
+      "type": "open_answer",
+      "subtopic": "quo-vadis",
+      "prompt": "Wyjaśnij, jak zmienia się Winicjusz pod wpływem miłości do Ligii. Opisz bohatera na początku i na końcu powieści, podając po jednym przykładzie jego zachowania, oraz wskaż przyczynę przemiany.",
+      "modelAnswer": "Na początku Winicjusz jest porywczym, dumnym patrycjuszem, który uważa, że wszystko mu się należy: chce zdobyć Ligię siłą i próbuje ją porwać z pomocą siłacza Krotona. Miłość do Ligii i dobroć chrześcijan, którzy pielęgnują go po tej napaści, sprawiają, że zaczyna panować nad gniewem i poznaje naukę Chrystusa. W końcu przyjmuje chrzest, a na arenie nie grozi, lecz pokornie błaga lud o łaskę dla Ligii.",
+      "rubric": [
+        {
+          "text": "Opisałam Winicjusza z początku powieści i podałam przykład jego zachowania (np. próba porwania Ligii).",
+          "points": 1
+        },
+        {
+          "text": "Opisałam Winicjusza po przemianie i podałam przykład (np. chrzest, panowanie nad gniewem, prośba o łaskę na arenie).",
+          "points": 1
+        },
+        {
+          "text": "Wskazałam przyczynę przemiany (miłość do Ligii, dobroć i przebaczenie chrześcijan).",
+          "points": 1
+        }
+      ],
+      "explanation": "Przemiana bohatera to jeden z najczęstszych motywów w tematach wypracowań. Pełna odpowiedź ma trzy części: stan wyjściowy, przyczyna, stan końcowy – każdy poparty konkretem z utworu.",
+      "difficulty": 2,
+      "tags": [
+        "przemiana",
+        "charakterystyka"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-034",
+      "type": "fill_blank",
+      "subtopic": "quo-vadis",
+      "prompt": "Uzupełnij tekst. W każdą lukę wpisz jeden lub dwa wyrazy zgodnie z treścią powieści.",
+      "text": "Ligia była córką króla {{1}}, wychowywaną w domu Aulusa Plaucjusza i Pomponii Grecyny. Jej opiekun, olbrzym {{2}}, uratował ją na arenie, skręcając kark {{3}}. Słynne pytanie *Quo vadis, Domine?* zadał na drodze Appijskiej apostoł {{4}}.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Ligów"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "Ursus"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "turowi"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "Piotr",
+            "Piotr Apostoł",
+            "święty Piotr",
+            "św. Piotr"
+          ]
+        }
+      ],
+      "explanation": "Ligia i Ursus pochodzą z plemienia Ligów, które czytelnicy kojarzyli z ziemiami późniejszej Polski – dlatego ich zwycięstwo na arenie miało dla Polaków wymowę symboliczną. Pytanie z tytułu zadaje Piotr, a nie Winicjusz czy Ligia.",
+      "difficulty": 2,
+      "tags": [
+        "realia",
+        "bohaterowie"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-035",
+      "type": "multiple_choice",
+      "subtopic": "quo-vadis",
+      "prompt": "Które cechy i czyny charakteryzują Nerona w powieści? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uważa się za wielkiego artystę i oczekuje zachwytów nad swoim śpiewem."
+        },
+        {
+          "id": "B",
+          "text": "Winą za pożar Rzymu obarcza chrześcijan."
+        },
+        {
+          "id": "C",
+          "text": "Ginie w bitwie, broniąc Rzymu przed zbuntowanymi legionami."
+        },
+        {
+          "id": "D",
+          "text": "Na arenie ulega żądaniu tłumu, bo boi się utraty jego poparcia."
+        },
+        {
+          "id": "E",
+          "text": "Z litości uwalnia Ligię, zanim jeszcze lud zażąda łaski."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Neron jest próżny (A), okrutny i cyniczny – szuka kozła ofiarnego (B) – a przy tym tchórzliwy: daje znak łaski dopiero wtedy, gdy widzi gniew tłumu i pretorianów (D). Nie ginie w walce: w epilogu ucieka z Rzymu i umiera w willi Faona. Litość (E) jest mu obca.",
+      "difficulty": 2,
+      "tags": [
+        "neron",
+        "charakterystyka"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-036",
+      "type": "flashcard",
+      "subtopic": "quo-vadis",
+      "prompt": "*Quo vadis* – sens tytułu",
+      "back": "Łac. *Quo vadis, Domine?* – *Dokąd idziesz, Panie?* Tak pyta Piotr, uciekając z Rzymu, Chrystusa spotkanego na drodze Appijskiej. Chrystus idzie do Rzymu, by dać się ukrzyżować ponownie; Piotr wraca i ginie męczeńsko. Tytuł to pytanie o wybór drogi życiowej.",
+      "difficulty": 1,
+      "tags": [
+        "sens-tytulu",
+        "powtorka"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-037",
+      "type": "reading",
+      "subtopic": "syzyfowe-prace",
+      "prompt": "Przeczytaj tekst i wykonaj zadania.",
+      "passage": {
+        "kind": "epika",
+        "title": "Syzyfowe prace (fragment)",
+        "author": "Stefan Żeromski",
+        "source": "Stefan Żeromski, Syzyfowe prace, rozdz. XV (tekst według Wolnych Lektur, z pominięciami)",
+        "text": "Oszołomiony belfer, pragnąc co tchu przerwać ten wykład, rzucił pytanie:\n\n– Umiesz pan może co na pamięć?\n\n– Tak, umiem to i owo.\n\n– Proszę powiedzieć.\n\nZygier złożył książkę, przez chwilę się namyślał i wnet zaczął mówić głosem nie donośnym, ale dźwięczącym jak szlachetny metal:\n\nNam strzelać nie kazano. Wstąpiłem na działo…\n\nUsłyszawszy te wyrazy, Sztetter zerwał się na równe nogi i zaczął machać rękami, ale Zygier nie umilkł. Jakby odepchnięty jego wzrokiem nauczyciel siadł na swym krześle, podparł głowę rękoma i nie spuszczał oka z szybek we drzwiach. W klasie stała się cisza. Wszystkie oczy skierowały się na wypowiadającego „wiersze polskie”. […]\n\nNauczyciel syknął i zaczął wstrząsać głową. Wtedy „Figa”-Walecki wylazł ze swej ławki, zbliżył się do drzwi, wspiął na palce i spoglądając uważnie w korytarz, machnął ręką na Zygiera, żeby gadał dalej. Nie była to już recytacja utworu wielkiego poety, lecz oskarżenie uczniaka polskiego zamknięte w zdarzeniach bitwy. Był to własny jego utwór, własna mowa. […] Jedni z nich słuchali wyprostowani, inni wstali z ławek i zbliżyli się do mówcy. Borowicz siedział zgarbiony, podparłszy pięścią brodę i rozpalone oczy wlepił w Zygiera. […]\n\nBorowicz zamknął oczy. Znalazł już wszystko. To ten sam żołnierz, o którym mówił mu przed laty strzelec Noga na pagórku pod lasem. Ten sam, zabity nahajami, leżący w skrwawionej mogile pod świerkiem. Serce Marcina szarpnęło się nagle, jakby chciało wydrzeć się z piersi, ciałem jego potrząsało wewnętrzne łkanie. Ścisnął mocno zęby, żeby z krzykiem nie szlochać. Zdawało mu się, że nie wytrzyma, że skona z żalu. Sztetter siedział na swym miejscu wyprostowany. Powieki jego były jak zwykle przymknięte, tylko teraz kiedy niekiedy wymykała się spod nich łza i płynęła po bladej twarzy."
+      },
+      "questions": [
+        {
+          "id": "lektury-proza-xix-037-q1",
+          "type": "true_false",
+          "subtopic": "syzyfowe-prace",
+          "prompt": "Na podstawie fragmentu oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+          "statements": [
+            {
+              "text": "Nauczyciel próbował przerwać recytację, ale Zygier mówił dalej.",
+              "answer": true
+            },
+            {
+              "text": "Sztetter natychmiast wyprowadził Zygiera z klasy i zaprowadził do dyrektora.",
+              "answer": false
+            }
+          ],
+          "explanation": "Sztetter „zerwał się na równe nogi i zaczął machać rękami”, ale Zygier nie umilkł, a nauczyciel – „jakby odepchnięty jego wzrokiem” – usiadł. Na końcu fragmentu Sztetter płacze: w głębi duszy przeżywa recytację tak samo jak uczniowie, choć boi się konsekwencji.",
+          "difficulty": 2,
+          "tags": [
+            "informacje-wprost"
+          ],
+          "lektury": [
+            "syzyfowe-prace"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-037-q2",
+          "type": "single_choice",
+          "subtopic": "syzyfowe-prace",
+          "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWalecki („Figa”) podchodzi do drzwi i obserwuje korytarz, ponieważ",
+          "options": [
+            {
+              "id": "A",
+              "text": "chce wyjść z klasy przed dzwonkiem."
+            },
+            {
+              "id": "B",
+              "text": "wzywa inspektora, by ukarał Zygiera."
+            },
+            {
+              "id": "C",
+              "text": "boi się, że nauczyciel wywoła go do odpowiedzi."
+            },
+            {
+              "id": "D",
+              "text": "pilnuje, czy nie nadchodzi nikt z przełożonych, i daje Zygierowi znak, by mówił dalej."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Walecki „spoglądając uważnie w korytarz, machnął ręką na Zygiera, żeby gadał dalej” – staje na czatach, by chronić kolegę. To ważny szczegół: nawet „Figa”, który trzymał się z dala od zebrań kółka literackiego, solidaryzuje się z Zygierem. Nauczyciel też co chwilę zerka na szybki w drzwiach – wszyscy boją się donosu.",
+          "difficulty": 2,
+          "tags": [
+            "solidarnosc",
+            "motywacja-postaci"
+          ],
+          "lektury": [
+            "syzyfowe-prace"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-037-q3",
+          "type": "single_choice",
+          "subtopic": "syzyfowe-prace",
+          "prompt": "Recytacja wywołuje w Marcinie tak silne przeżycie, ponieważ",
+          "options": [
+            {
+              "id": "A",
+              "text": "Marcin po raz pierwszy w życiu słyszy jakikolwiek wiersz po polsku."
+            },
+            {
+              "id": "B",
+              "text": "przypomina sobie powstańca, o którym opowiadał mu strzelec Noga, i nagle rozumie sens tamtej historii."
+            },
+            {
+              "id": "C",
+              "text": "boi się, że zostanie ukarany razem z Zygierem."
+            },
+            {
+              "id": "D",
+              "text": "zazdrości Zygierowi podziwu kolegów."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Narrator pisze: *Znalazł już wszystko. To ten sam żołnierz, o którym mówił mu przed laty strzelec Noga*. Dziecięce wspomnienie łączy się z wierszem i Marcin pojmuje, czym była walka o wolność. Odpowiedź A to przesada – Marcin znał polską mowę z domu rodzinnego; nowe jest zrozumienie, a nie samo brzmienie wiersza.",
+          "difficulty": 3,
+          "tags": [
+            "przelom",
+            "dojrzewanie"
+          ],
+          "lektury": [
+            "syzyfowe-prace"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-037-q4",
+          "type": "single_choice",
+          "subtopic": "syzyfowe-prace",
+          "prompt": "W zdaniu *zaczął mówić głosem nie donośnym, ale dźwięczącym jak szlachetny metal* zastosowano porównanie, które",
+          "options": [
+            {
+              "id": "A",
+              "text": "podkreśla siłę i szlachetność słów Zygiera mimo jego spokojnego tonu."
+            },
+            {
+              "id": "B",
+              "text": "ośmiesza Zygiera jako ucznia, który popisuje się przed klasą."
+            },
+            {
+              "id": "C",
+              "text": "informuje, że Zygier śpiewał zamiast recytować."
+            },
+            {
+              "id": "D",
+              "text": "opisuje dźwięk szkolnego dzwonka, który przerywa lekcję."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Porównanie z „szlachetnym metalem” (np. złotem, srebrem, ale też spiżem dzwonów) nadaje głosowi wartość i powagę. Kontrast *nie donośnym, ale dźwięczącym* pokazuje, że siła recytacji płynie z treści i przekonania, a nie z krzyku.",
+          "difficulty": 2,
+          "tags": [
+            "porownanie",
+            "srodki-stylistyczne"
+          ],
+          "lektury": [
+            "syzyfowe-prace"
+          ]
+        },
+        {
+          "id": "lektury-proza-xix-037-q5",
+          "type": "open_answer",
+          "subtopic": "syzyfowe-prace",
+          "prompt": "Narrator mówi, że recytacja Zygiera była *oskarżeniem uczniaka polskiego zamkniętym w zdarzeniach bitwy*. Wyjaśnij, kogo i o co oskarża ten uczeń.",
+          "modelAnswer": "Zygier nie tylko recytuje wiersz, ale wykorzystuje go, by zaprotestować przeciw rusyfikacji. Oskarża zaborcę i rosyjską szkołę, która zakazuje polskiej mowy i przerabia polskich chłopców na Rosjan, a pośrednio także kolegów, którzy pogodzili się z utratą tożsamości. Opis bohaterskiej obrony reduty staje się wyrzutem i przypomnieniem, o co walczyli przodkowie.",
+          "rubric": [
+            {
+              "text": "Wskazałam, kogo oskarża Zygier (zaborcę, rosyjską szkołę; ewentualnie obojętnych kolegów).",
+              "points": 1
+            },
+            {
+              "text": "Wyjaśniłam, o co oskarża (rusyfikacja, odbieranie języka i pamięci narodowej) i że wiersz staje się protestem.",
+              "points": 1
+            }
+          ],
+          "explanation": "Kluczem jest zauważenie, że *Reduta Ordona* opowiada o walce z Rosją, a recytuje ją uczeń w rosyjskiej szkole. Wiersz o dawnej bitwie mówi więc także o teraźniejszości – o walce o język i tożsamość.",
+          "difficulty": 3,
+          "tags": [
+            "interpretacja",
+            "rusyfikacja"
+          ],
+          "lektury": [
+            "syzyfowe-prace"
+          ]
+        }
+      ],
+      "explanation": "Fragment przedstawia recytację *Reduty Ordona* na lekcji języka polskiego – moment, który odmienia stosunek Marcina Borowicza do polskości.",
+      "difficulty": 3,
+      "tags": [
+        "fragment",
+        "reduta-ordona"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-038",
+      "type": "ordering",
+      "subtopic": "syzyfowe-prace",
+      "prompt": "Uporządkuj wydarzenia z *Syzyfowych prac* w kolejności chronologicznej.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Zygier recytuje na lekcji *Redutę Ordona*."
+        },
+        {
+          "id": "b",
+          "text": "Marcin uczy się w szkółce w Owczarach u Wiechowskiego."
+        },
+        {
+          "id": "c",
+          "text": "Radek pociesza Marcina po wyjeździe Biruty."
+        },
+        {
+          "id": "d",
+          "text": "Marcin zakłada kółko literatury rosyjskiej i szydzi z polskości."
+        },
+        {
+          "id": "e",
+          "text": "Marcin wstawia się u inspektora za Radkiem, któremu grozi wydalenie."
+        },
+        {
+          "id": "f",
+          "text": "Umiera matka Marcina."
+        }
+      ],
+      "answer": [
+        "b",
+        "f",
+        "d",
+        "e",
+        "a",
+        "c"
+      ],
+      "explanation": "Powieść śledzi Marcina od dzieciństwa: szkółka w Owczarach, pierwsze lata gimnazjum i śmierć matki, potem okres rusyfikacji (kółko w klasie piątej), pomoc Radkowi (klasa szósta), przełom w klasie siódmej (recytacja Zygiera) i zakończenie po maturze. Kolejność pokazuje drogę od ulegania zaborcy do odzyskania tożsamości.",
+      "difficulty": 2,
+      "tags": [
+        "plan-wydarzen",
+        "dojrzewanie"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-039",
+      "type": "matching",
+      "subtopic": "syzyfowe-prace",
+      "prompt": "Przyporządkuj postaciom z *Syzyfowych prac* czyny, które je charakteryzują. Jeden czyn nie pasuje do żadnej z wymienionych postaci.",
+      "leftTitle": "Postać",
+      "rightTitle": "Czyn",
+      "left": [
+        {
+          "id": "1",
+          "text": "Bernard Zygier"
+        },
+        {
+          "id": "2",
+          "text": "Andrzej Radek"
+        },
+        {
+          "id": "3",
+          "text": "Ferdynand Wiechowski"
+        },
+        {
+          "id": "4",
+          "text": "Jaczmieniew"
+        },
+        {
+          "id": "5",
+          "text": "Sztetter"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "drży przed wizytacją w szkółce w Owczarach"
+        },
+        {
+          "id": "B",
+          "text": "płacze w milczeniu, słuchając zakazanej recytacji"
+        },
+        {
+          "id": "C",
+          "text": "recytuje na lekcji *Redutę Ordona*"
+        },
+        {
+          "id": "D",
+          "text": "zarzuca nauczycielowi wiejskiemu polską propagandę"
+        },
+        {
+          "id": "E",
+          "text": "bije prześladującego go kolegę i omal nie zostaje wydalony"
+        },
+        {
+          "id": "F",
+          "text": "zakłada w gimnazjum kółko literatury rosyjskiej"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "E",
+        "3": "A",
+        "4": "D",
+        "5": "B"
+      },
+      "explanation": "Zygier to odważny patriota, Radek – dumny syn fornala, który nie znosi drwin z jego chłopskiej mowy. Wiechowski i Sztetter to nauczyciele złamani przez system, a Jaczmieniew – urzędnik rusyfikacji. Kółko literatury rosyjskiej (F) założył Marcin Borowicz, którego nie ma w lewej kolumnie.",
+      "difficulty": 2,
+      "tags": [
+        "bohaterowie"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-040",
+      "type": "true_false",
+      "subtopic": "syzyfowe-prace",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Andrzej Radek pochodził z rodziny ubogiego fornala.",
+          "answer": true
+        },
+        {
+          "text": "Czytać nauczył go Paluszkiewicz, guwerner z dworu, któremu chłopiec wcześniej dokuczał.",
+          "answer": true
+        },
+        {
+          "text": "Do gimnazjum Radek dostał się dzięki protekcji bogatego dziedzica, który opłacał jego naukę.",
+          "answer": false
+        }
+      ],
+      "explanation": "Radek urodził się w czworakach jako syn biednego fornala i jako mały chłopiec razem z innymi wyśmiewał guwernera Paluszkiewicza. To jednak Paluszkiewicz nauczył go czytać i postarał się o jego dalszą naukę. W Klerykowie Radek utrzymywał się sam – z korepetycji – a nie z łaski dziedzica.",
+      "difficulty": 2,
+      "tags": [
+        "radek",
+        "awans-spoleczny"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-041",
+      "type": "true_false",
+      "subtopic": "syzyfowe-prace",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Podczas wizytacji w Owczarach Jaczmieniew zarzucił Wiechowskiemu, że dzieci czytają lepiej po polsku niż po rosyjsku, i nazwał to polską propagandą.",
+          "answer": true
+        },
+        {
+          "text": "Jaczmieniew był bezmyślnym urzędnikiem, który nigdy nie interesował się oświatą ludu.",
+          "answer": false
+        }
+      ],
+      "explanation": "Narrator pokazuje Jaczmieniewa w sposób złożony: w młodości był zapalonym działaczem oświaty ludowej, studiował szkolnictwo w Szwajcarii i innych krajach. Z czasem stał się narzędziem rusyfikacji – i sam w drodze powrotnej płacze nad utraconymi ideałami. To typowy dla Żeromskiego obraz człowieka uwikłanego w system.",
+      "difficulty": 3,
+      "tags": [
+        "rusyfikacja",
+        "charakterystyka"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-042",
+      "type": "single_choice",
+      "subtopic": "syzyfowe-prace",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nTytuł *Syzyfowe prace*",
+      "options": [
+        {
+          "id": "A",
+          "text": "nawiązuje do mitu o Syzyfie i oznacza daremny wysiłek zaborcy, który próbuje wynarodowić polską młodzież."
+        },
+        {
+          "id": "B",
+          "text": "opisuje ciężką pracę chłopów w majątku Borowiczów."
+        },
+        {
+          "id": "C",
+          "text": "oznacza naukę łaciny, którą uczniowie musieli w kółko powtarzać."
+        },
+        {
+          "id": "D",
+          "text": "odnosi się do kary, jaką Zygier poniósł za recytację."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Syzyf za karę wtaczał pod górę głaz, który zawsze spadał. Podobnie rusyfikacja: choć szkoła latami przerabia uczniów na lojalnych poddanych cara, jedna recytacja wystarcza, by Marcin odzyskał polskość. Odpowiedź C kusi, bo uczniowie rzeczywiście „wkuwali”, ale tytuł dotyczy sensu całej powieści, a nie jednego przedmiotu.",
+      "difficulty": 2,
+      "tags": [
+        "sens-tytulu",
+        "mit"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-043",
+      "type": "single_choice",
+      "subtopic": "syzyfowe-prace",
+      "prompt": "Które wyjaśnienie najtrafniej oddaje przyczynę, dla której Marcin Borowicz na pewien czas uległ rusyfikacji?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pochodził z rodziny rosyjskiej i nie znał języka polskiego."
+        },
+        {
+          "id": "B",
+          "text": "Został do tego zmuszony groźbą natychmiastowego wydalenia ze szkoły."
+        },
+        {
+          "id": "C",
+          "text": "Osamotniony po śmierci matki i ambitny, dał się uwieść szkole, która zachęcała do podziwu dla kultury rosyjskiej i szyderstwa z „Polszy”."
+        },
+        {
+          "id": "D",
+          "text": "Chciał w ten sposób pomóc ojcu w prowadzeniu majątku."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Żeromski pokazuje rusyfikację jako proces powolny i podstępny: Marcin nie zostaje zmuszony groźbą (B), tylko zachęcony – inspektor wspiera kółko literatury rosyjskiej, a chłopiec chce być „dojrzały” i wyróżniony. Brak oparcia po śmierci matki ułatwia szkole przejęcie nad nim wpływu.",
+      "difficulty": 3,
+      "tags": [
+        "rusyfikacja",
+        "przyczyna-i-skutek"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-044",
+      "type": "open_answer",
+      "subtopic": "syzyfowe-prace",
+      "prompt": "Podaj dwa sposoby rusyfikacji polskiej młodzieży przedstawione w *Syzyfowych pracach* i do każdego dołącz przykład z utworu.",
+      "modelAnswer": "Po pierwsze, w gimnazjum zakazano mówienia po polsku, a język polski traktowano jak obcy, nieważny przedmiot – na lekcji u Sztettera teksty tłumaczono na „język urzędowy”, czyli rosyjski. Po drugie, władze kontrolowały nauczycieli i zachęcały uczniów do podziwu dla Rosji: Jaczmieniew podczas wizytacji w Owczarach zarzucał Wiechowskiemu polską propagandę, a inspektor wspierał kółko literatury rosyjskiej, na którym uczniowie szydzili z Polski.",
+      "rubric": [
+        {
+          "text": "Podałam dwa różne sposoby rusyfikacji (np. zakaz języka polskiego, nauka po rosyjsku, kontrola nauczycieli, wizytacje, zachęcanie do kultury rosyjskiej).",
+          "points": 1
+        },
+        {
+          "text": "Do każdego sposobu dołączyłam konkretny przykład z powieści.",
+          "points": 1
+        }
+      ],
+      "explanation": "Rusyfikacja w powieści działa zarówno przez zakazy i strach, jak i przez „uwodzenie” – nagradzanie tych, którzy podziwiają Rosję. Dobra odpowiedź pokazuje dwa różne mechanizmy, a nie dwa przykłady tego samego.",
+      "difficulty": 2,
+      "tags": [
+        "rusyfikacja",
+        "kontekst-historyczny"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-045",
+      "type": "inline_choice",
+      "subtopic": "syzyfowe-prace",
+      "prompt": "Wybierz właściwe uzupełnienia, tak aby informacje o *Syzyfowych pracach* były prawdziwe.",
+      "text": "Akcja *Syzyfowych prac* rozgrywa się w zaborze {{1}}, kilkanaście lat po powstaniu {{2}}. Gimnazjum w Klerykowie Żeromski wzorował na szkole w {{3}}, do której sam uczęszczał. Tytuł powieści nawiązuje do mitu o {{4}}.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "pruskim",
+            "rosyjskim",
+            "austriackim"
+          ],
+          "answer": "rosyjskim"
+        },
+        {
+          "id": "2",
+          "options": [
+            "listopadowym",
+            "styczniowym"
+          ],
+          "answer": "styczniowym"
+        },
+        {
+          "id": "3",
+          "options": [
+            "Krakowie",
+            "Warszawie",
+            "Kielcach"
+          ],
+          "answer": "Kielcach"
+        },
+        {
+          "id": "4",
+          "options": [
+            "Prometeuszu",
+            "Syzyfie",
+            "Ikarze"
+          ],
+          "answer": "Syzyfie"
+        }
+      ],
+      "explanation": "Po upadku powstania styczniowego (1863–1864) władze rosyjskie zaostrzyły rusyfikację, zwłaszcza w szkołach. Żeromski opisał własne doświadczenia z gimnazjum w Kielcach. W zaborze pruskim prowadzono germanizację, a w austriackim Polacy mieli autonomię i polskie szkoły – dlatego te odpowiedzi nie pasują.",
+      "difficulty": 1,
+      "tags": [
+        "kontekst-historyczny"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-046",
+      "type": "find_error",
+      "subtopic": "syzyfowe-prace",
+      "prompt": "We fragmencie uczniowskiej pracy są trzy błędy rzeczowe. Zaznacz je.",
+      "text": "W *Syzyfowych pracach* Bernard Zygier recytuje na lekcji „[[Pana Tadeusza|Redutę Ordona]]”. Słuchając go, Marcin Borowicz przypomina sobie opowieść strzelca [[Wiechowskiego|Nogi]] o zabitym powstańcu. Później zakochuje się w „Birucie”, czyli Annie [[Radek|Stogowskiej]].",
+      "explanation": "Zygier recytuje *Redutę Ordona* – utwór o walce z Rosjanami; *Pana Tadeusza* czyta Skawiński w *Latarniku*. Historię powstańca opowiedział Marcinowi strzelec Szymon Noga, a Wiechowski był nauczycielem w Owczarach. „Biruta” to Anna Stogowska; Radek to przyjaciel Marcina.",
+      "difficulty": 2,
+      "tags": [
+        "bledy-rzeczowe"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-047",
+      "type": "matching",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Przyporządkuj każdemu utworowi jego gatunek. Jeden gatunek nie pasuje do żadnego utworu.",
+      "leftTitle": "Utwór",
+      "rightTitle": "Gatunek",
+      "left": [
+        {
+          "id": "1",
+          "text": "*Opowieść wigilijna*"
+        },
+        {
+          "id": "2",
+          "text": "*Latarnik*"
+        },
+        {
+          "id": "3",
+          "text": "*Quo vadis*"
+        },
+        {
+          "id": "4",
+          "text": "*Syzyfowe prace*"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "nowela"
+        },
+        {
+          "id": "B",
+          "text": "powieść historyczna"
+        },
+        {
+          "id": "C",
+          "text": "ballada"
+        },
+        {
+          "id": "D",
+          "text": "powieść o dojrzewaniu z elementami autobiograficznymi"
+        },
+        {
+          "id": "E",
+          "text": "opowiadanie z elementami fantastycznymi"
+        }
+      ],
+      "answer": {
+        "1": "E",
+        "2": "A",
+        "3": "B",
+        "4": "D"
+      },
+      "explanation": "Wszystkie cztery utwory to proza epicka. *Latarnik* to krótka, zwarta nowela z jednym wątkiem; *Opowieść wigilijna* – opowiadanie, w którym realistyczny Londyn spotyka się z duchami. Obie powieści są wielowątkowe: *Quo vadis* przedstawia dawną epokę, a *Syzyfowe prace* – dorastanie bohatera wzorowane na przeżyciach autora. Ballada to gatunek liryczno-epicki pisany wierszem, np. *Świtezianka*.",
+      "difficulty": 1,
+      "tags": [
+        "gatunki-literackie"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna",
+        "latarnik",
+        "quo-vadis",
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-048",
+      "type": "matching",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Przyporządkuj elementom kompozycji noweli odpowiednie fragmenty fabuły *Latarnika*. Jeden fragment fabuły nie pasuje do żadnego elementu.",
+      "leftTitle": "Element noweli",
+      "rightTitle": "Fragment fabuły",
+      "left": [
+        {
+          "id": "1",
+          "text": "motyw sokoła (przedmiot, wokół którego skupia się akcja)"
+        },
+        {
+          "id": "2",
+          "text": "punkt kulminacyjny"
+        },
+        {
+          "id": "3",
+          "text": "zakończenie"
+        },
+        {
+          "id": "4",
+          "text": "ekspozycja (wprowadzenie)"
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "Skawiński, zatopiony w lekturze i wspomnieniach, nie zapala latarni."
+        },
+        {
+          "id": "B",
+          "text": "polska książka przysłana z Nowego Jorku"
+        },
+        {
+          "id": "C",
+          "text": "Skawiński odpływa do Nowego Jorku, przyciskając książkę do piersi."
+        },
+        {
+          "id": "D",
+          "text": "zaginięcie poprzedniego latarnika i rozmowa Skawińskiego z konsulem"
+        },
+        {
+          "id": "E",
+          "text": "Skawiński karmi mewy i zbiera muszle na ławicach."
+        }
+      ],
+      "answer": {
+        "1": "B",
+        "2": "A",
+        "3": "C",
+        "4": "D"
+      },
+      "explanation": "Nowela ma wyraźną kompozycję: ekspozycja przedstawia sytuację i bohatera, motyw sokoła (książka) skupia akcję, a punkt kulminacyjny to chwila największego napięcia – zaniedbanie obowiązku pod wpływem lektury. Zakończenie zamyka los bohatera. Karmienie mew to obraz z okresu spokojnego życia na wieży, a nie element budowy noweli.",
+      "difficulty": 2,
+      "tags": [
+        "nowela",
+        "kompozycja"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-049",
+      "type": "single_choice",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Dlaczego *Quo vadis* było dla polskich czytelników pod zaborami czymś więcej niż powieścią o starożytnym Rzymie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Opowiadało historię Polski, zmieniając tylko imiona bohaterów na rzymskie."
+        },
+        {
+          "id": "B",
+          "text": "Pokazywało, że słabi i prześladowani mogą duchowo zwyciężyć potężne imperium, co dawało nadzieję zniewolonemu narodowi."
+        },
+        {
+          "id": "C",
+          "text": "Zostało napisane na zamówienie władz carskich."
+        },
+        {
+          "id": "D",
+          "text": "Zawierało ukryte instrukcje, jak przygotować powstanie."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Losy chrześcijan, którzy bez broni przetrwali prześladowania Nerona, czytelnicy odnosili do sytuacji Polaków pod zaborami: moralna siła zwycięża przemoc. Ligia i Ursus pochodzą z plemienia Ligów, kojarzonego z ziemiami późniejszej Polski. Odpowiedź A jest przesadą – powieść naprawdę dotyczy Rzymu, a odniesienia do Polski są tylko pośrednie.",
+      "difficulty": 2,
+      "tags": [
+        "kontekst-historyczny",
+        "powiesc-historyczna"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-050",
+      "type": "true_false",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Skawiński należy do pokolenia emigrantów, którzy opuścili kraj po upadku powstania listopadowego.",
+          "answer": true
+        },
+        {
+          "text": "Akcja *Syzyfowych prac* toczy się w zaborze pruskim, gdzie polskie dzieci zmuszano do nauki po niemiecku.",
+          "answer": false
+        },
+        {
+          "text": "*Opowieść wigilijna* krytykuje nędzę i obojętność wobec ubogich w XIX-wiecznej Anglii.",
+          "answer": true
+        }
+      ],
+      "explanation": "Skawiński walczył w 1830 roku, a potem tułał się po świecie jak wielu uczestników Wielkiej Emigracji. *Syzyfowe prace* opisują rusyfikację w zaborze rosyjskim (Kleryków to Kielce). Dickens pokazuje biedę epoki przemysłowej: przytułki, głodne dzieci, Niewiedzę i Nędzę spod szaty ducha.",
+      "difficulty": 1,
+      "tags": [
+        "kontekst-historyczny"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna",
+        "latarnik",
+        "quo-vadis",
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-051",
+      "type": "single_choice",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nNarrator *Opowieści wigilijnej*",
+      "options": [
+        {
+          "id": "A",
+          "text": "jest jednym z bohaterów – pisarzem w kantorze Scrooge’a."
+        },
+        {
+          "id": "B",
+          "text": "opowiada w pierwszej osobie o własnej przemianie."
+        },
+        {
+          "id": "C",
+          "text": "ukrywa swoją obecność i nigdy nie ocenia postaci."
+        },
+        {
+          "id": "D",
+          "text": "jest trzecioosobowy, ale wyraźnie obecny: zwraca się do czytelnika i komentuje zdarzenia, często z humorem."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Narrator nie jest postacią (A, B) – opowiada o Scrooge’u w trzeciej osobie. Od pierwszych zdań daje jednak o sobie znać: przekonuje czytelnika, że Marley na pewno nie żył, żartuje i ocenia bohatera. Dzięki temu opowieść brzmi jak gawęda snuta przy wigilijnym stole.",
+      "difficulty": 2,
+      "tags": [
+        "narrator",
+        "narracja"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-052",
+      "type": "open_answer",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Wyjaśnij, jaką funkcję pełnią elementy fantastyczne (duchy) w realistycznie przedstawionym świecie *Opowieści wigilijnej*. Podaj dwie funkcje i zilustruj każdą przykładem.",
+      "modelAnswer": "Po pierwsze, duchy pozwalają pokazać Scrooge’owi to, czego w zwykłym życiu by nie zobaczył: własne dzieciństwo, cudze domy w tej samej chwili i swoją przyszłość. Dzięki temu bohater w jedną noc zrozumiał skutki swoich wyborów – np. zobaczył wigilię Cratchitów i własny zaniedbany grób. Po drugie, fantastyka nadaje utworowi charakter przypowieści i podkreśla morał: łańcuch Marleya to symbol chciwości, a dzieci Niewiedza i Nędza to alegoria krzywd społecznych. Realistyczny Londyn sprawia, że ten morał dotyczy prawdziwego świata.",
+      "rubric": [
+        {
+          "text": "Podałam pierwszą funkcję fantastyki (np. duchy pokazują przeszłość, teraźniejszość i przyszłość, umożliwiają przemianę w jedną noc).",
+          "points": 1
+        },
+        {
+          "text": "Podałam drugą, inną funkcję (np. nadają utworowi charakter przypowieści, wzmacniają morał lub krytykę społeczną).",
+          "points": 1
+        },
+        {
+          "text": "Każdą funkcję zilustrowałam przykładem z utworu.",
+          "points": 1
+        }
+      ],
+      "explanation": "Pytanie o funkcję zawsze wymaga odpowiedzi „po co?”, a nie „co?”. Wyliczenie duchów to opis, a nie funkcja. Dobra odpowiedź pokazuje, co dzięki fantastyce zyskują bohater (przemiana) i czytelnik (wyraźny morał, symbol, alegoria).",
+      "difficulty": 3,
+      "tags": [
+        "fantastyka",
+        "funkcja",
+        "przypowiesc"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-053",
+      "type": "multiple_choice",
+      "subtopic": "gatunki-i-konteksty",
+      "prompt": "Które cechy noweli można wskazać w *Latarniku*? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "liczne wątki poboczne i dziesiątki bohaterów"
+        },
+        {
+          "id": "B",
+          "text": "jeden wątek główny"
+        },
+        {
+          "id": "C",
+          "text": "narracja pierwszoosobowa, prowadzona przez Skawińskiego"
+        },
+        {
+          "id": "D",
+          "text": "wyraźny punkt kulminacyjny"
+        },
+        {
+          "id": "E",
+          "text": "motyw sokoła – przedmiot, wokół którego skupia się akcja"
+        },
+        {
+          "id": "F",
+          "text": "akcja obejmująca losy kilku pokoleń"
+        }
+      ],
+      "answer": [
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": "*Latarnik* ma jeden wątek (los Skawińskiego), trzy postacie, punkt kulminacyjny (lektura i niezapalona latarnia) i motyw sokoła (książka). Narrator jest trzecioosobowy – choć często oddaje myśli bohatera, nie jest nim. Wielowątkowość i losy pokoleń to cechy powieści, nie noweli.",
+      "difficulty": 2,
+      "tags": [
+        "nowela",
+        "cechy-gatunku"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-054",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przeczytaj wypowiedź bohatera lektury obowiązkowej. Kto ją wypowiada i w jakiej sytuacji?",
+      "stimulus": {
+        "kind": "cytat",
+        "text": "– Rozumie się! Przecież to nasz język ojczysty…"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Skawiński w rozmowie z konsulem Falconbridge’em."
+        },
+        {
+          "id": "B",
+          "text": "Marcin Borowicz podczas egzaminu wstępnego do gimnazjum."
+        },
+        {
+          "id": "C",
+          "text": "Bernard Zygier zapytany przez nauczyciela, czy chce chodzić na lekcje języka polskiego."
+        },
+        {
+          "id": "D",
+          "text": "Andrzej Radek po bójce z Tymkiewiczem."
+        }
+      ],
+      "answer": "C",
+      "explanation": "To odpowiedź Zygiera z *Syzyfowych prac* na pierwszej lekcji u Sztettera. W szkole, w której polski był przedmiotem dodatkowym i traktowanym jak obcy, takie zdanie było odważną deklaracją. Skawiński (A) w rozmowie z konsulem mówi tylko krótko „Jestem Polak” – o języku nie wspomina.",
+      "difficulty": 1,
+      "tags": [
+        "rozpoznawanie-cytatu"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-055",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przeczytaj fragment lektury. Jakie „świadectwa” pokazuje za chwilę bohater i co one o nim mówią?",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Fragment utworu",
+        "text": "– Czy służyliście kiedy? Czy macie świadectwa uczciwej służby rządowej?\n\nStary człowiek wyciągnął z zanadrza spłowiały jedwabny szmat, podobny do strzępu starej chorągwi.",
+        "source": "Henryk Sienkiewicz, Latarnik"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Listy polecające od polskiego Towarzystwa w Nowym Jorku – świadczą o jego wykształceniu."
+        },
+        {
+          "id": "B",
+          "text": "Krzyże zdobyte w wielu wojnach i papier z wojny w Stanach – świadczą o odwadze i burzliwych losach żołnierza-tułacza."
+        },
+        {
+          "id": "C",
+          "text": "Dyplom szkoły morskiej – świadczy o tym, że zna się na obsłudze latarni."
+        },
+        {
+          "id": "D",
+          "text": "Polską książkę – świadczy o jego miłości do literatury."
+        }
+      ],
+      "answer": "B",
+      "explanation": "W jedwabnym szmacie, przypominającym strzęp chorągwi, Skawiński trzyma krzyże: z 1830 roku, hiszpański, z legii francuskiej, z Węgier, a z Ameryki – papier. To jego „świadectwa” uczciwości: całe życie walczył o wolność. Książka (D) przyjdzie dopiero później, a Towarzystwo (A) pojawi się w trzeciej części noweli.",
+      "difficulty": 2,
+      "tags": [
+        "rozpoznawanie-fragmentu",
+        "znajomosc-calosci"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-056",
+      "type": "matching",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przyporządkuj każdemu cytatowi lub opisowi lekturę, z której pochodzi. Jeden tytuł nie pasuje do żadnego fragmentu.",
+      "leftTitle": "Cytat lub opis",
+      "rightTitle": "Lektura",
+      "left": [
+        {
+          "id": "1",
+          "text": "„Bądź zdrów, lecz nie śpiewaj, zabijaj, lecz nie pisz wierszy…”"
+        },
+        {
+          "id": "2",
+          "text": "„Potrafię być i sumiennym latarnikiem.”"
+        },
+        {
+          "id": "3",
+          "text": "„Tymczasem Zygier odczytał i przetłumaczył na język urzędowy kilka strof wiersza…”"
+        },
+        {
+          "id": "4",
+          "text": "Zmarły wspólnik dźwiga łańcuch z kasetek na pieniądze, kluczy i kłódek, który sam wykuł za życia (opis sceny)."
+        }
+      ],
+      "right": [
+        {
+          "id": "A",
+          "text": "*Latarnik*"
+        },
+        {
+          "id": "B",
+          "text": "*Opowieść wigilijna*"
+        },
+        {
+          "id": "C",
+          "text": "*Quo vadis*"
+        },
+        {
+          "id": "D",
+          "text": "*Syzyfowe prace*"
+        },
+        {
+          "id": "E",
+          "text": "*Pan Tadeusz*"
+        }
+      ],
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "D",
+        "4": "B"
+      },
+      "explanation": "Cytat 1 to fragment pożegnalnego listu Petroniusza do Nerona. Cytat 2 wypowiada Skawiński do konsula, gdy ten chwali go jako walecznego żołnierza. Wyrażenie „język urzędowy” (czyli rosyjski) wskazuje na szkołę w zaborze rosyjskim – *Syzyfowe prace*. Łańcuch to atrybut ducha Marleya. *Pan Tadeusz* pojawia się w *Latarniku* jako czytana książka, ale żaden z fragmentów z niego nie pochodzi.",
+      "difficulty": 1,
+      "tags": [
+        "rozpoznawanie-cytatu"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna",
+        "latarnik",
+        "quo-vadis",
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-057",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Opisana sytuacja pochodzi z lektury obowiązkowej. Co bezpośrednio po niej robi bohater?",
+      "stimulus": {
+        "kind": "tekst",
+        "title": "Opis sytuacji",
+        "text": "Stary człowiek klęczy na zarośniętym cmentarzu przed kamieniem nagrobnym, na którym wyryto jego imię i nazwisko. Obok stoi milcząca postać okryta czarną szatą z kapturem i wskazuje grób ręką."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Przysięga, że zmieni swoje życie i będzie pamiętał o lekcjach przeszłości, teraźniejszości i przyszłości."
+        },
+        {
+          "id": "B",
+          "text": "Wraca do kantoru, by przeliczyć swoje pieniądze."
+        },
+        {
+          "id": "C",
+          "text": "Odwiedza po raz pierwszy dom Cratchitów."
+        },
+        {
+          "id": "D",
+          "text": "Spotyka ducha swojego wspólnika Marleya."
+        }
+      ],
+      "answer": "A",
+      "explanation": "To kulminacja wizyty Ducha Przyszłych Świąt w *Opowieści wigilijnej*. Scrooge błaga ducha i obiecuje, że będzie żył przeszłością, teraźniejszością i przyszłością, a duchy tych czasów nie opuszczą jego serca – po czym budzi się we własnym łóżku. Dom Cratchitów (C) i Marleya (D) widział wcześniej, więc te odpowiedzi łamią kolejność zdarzeń.",
+      "difficulty": 2,
+      "tags": [
+        "rozpoznawanie-sytuacji",
+        "kolejnosc-zdarzen"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-058",
+      "type": "open_answer",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przeczytaj opis plakatu. Wyjaśnij jego związek z lekturą obowiązkową: podaj tytuł utworu i odwołaj się do dwóch elementów plakatu.",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Plakat – opis",
+        "text": "Na granatowym tle stoi wysoka, biała wieża latarni morskiej na skalistej wysepce. Lampa na szczycie wieży jest ciemna. U stóp wieży, na piasku, siedzi siwy starzec w granatowym mundurze ze srebrnymi guzikami; trzyma na kolanach otwartą książkę i patrzy przed siebie zamglonym wzrokiem. Wokół niego krążą białe mewy. W oddali, na morzu, widać przechyloną łódź na mieliźnie. U góry plakatu biegnie napis wielkimi, złotymi literami: OJCZYZNA WOŁA ZAWSZE."
+      },
+      "modelAnswer": "Plakat nawiązuje do *Latarnika* Henryka Sienkiewicza. Ciemna lampa na szczycie wieży przypomina, że Skawiński, zaczytany w *Panu Tadeuszu* i pogrążony we wspomnieniach, nie zapalił latarni, a przechylona łódź na mieliźnie – że przez to łódź z San Geromo rozbiła się w nocy. Mewy wokół starca odsyłają do ptaków, które bohater codziennie karmił i które obudziły go, gdy leżał na ziemi po wybuchu płaczu.",
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury (*Latarnik*) i bohatera (Skawiński).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam związek co najmniej dwóch elementów plakatu z konkretnymi sytuacjami z utworu.",
+          "points": 1
+        }
+      ],
+      "explanation": "W zadaniach z tekstem ikonicznym CKE wymaga wskazania konkretnego elementu obrazu i powiązania go z konkretną sytuacją z lektury. Samo „plakat pasuje do *Latarnika*, bo jest latarnia” to za mało – motyw latarni pojawia się przecież także w *Opowieści wigilijnej*.",
+      "difficulty": 2,
+      "tags": [
+        "tekst-ikoniczny",
+        "przeklad-intersemiotyczny"
+      ],
+      "lektury": [
+        "latarnik"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 9"
+    },
+    {
+      "id": "lektury-proza-xix-059",
+      "type": "single_choice",
+      "subtopic": "rozpoznawanie-fragmentow",
+      "prompt": "Przeczytaj opis ilustracji do lektury obowiązkowej. Którą scenę przedstawia ilustracja i kim jest mężczyzna trzymający zwierzę?",
+      "stimulus": {
+        "kind": "opis_obrazu",
+        "title": "Ilustracja – opis",
+        "text": "Piaszczysta arena otoczona tysiącami widzów. Na środku olbrzymi, półnagi mężczyzna trzyma za rogi potężnego dzikiego byka; jego stopy zaryły się głęboko w piasek, mięśnie są napięte do granic. Do rogów zwierzęcia przywiązana jest omdlała, ciemnowłosa dziewczyna w białej szacie. W loży nad areną siedzi otyły władca w wieńcu, przykładający do oka szlachetny kamień."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Scenę z *Quo vadis*; mężczyzna to siłacz Kroton."
+        },
+        {
+          "id": "B",
+          "text": "Scenę z *Quo vadis*; mężczyzna to Winicjusz."
+        },
+        {
+          "id": "C",
+          "text": "Scenę z mitu o Tezeuszu; mężczyzna to Tezeusz walczący z Minotaurem."
+        },
+        {
+          "id": "D",
+          "text": "Scenę z *Quo vadis*; mężczyzna to Ursus."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ursus ratuje Ligię przywiązaną do rogów tura, skręcając zwierzęciu kark. Władca ze szlachetnym kamieniem przy oku to Neron, który patrzył przez szmaragd. Kroton (A) zginął wcześniej z rąk Ursusa, a Winicjusz (B) nie walczył na arenie – przeskoczył ogrodzenie dopiero po zwycięstwie Ursusa i błagał lud o łaskę.",
+      "difficulty": 1,
+      "tags": [
+        "tekst-ikoniczny",
+        "rozpoznawanie-sceny"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-060",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Podaj tytuł lektury obowiązkowej oraz imię bohatera, który swoim życiem dowodzi zasady *Nigdy nie jest za późno, by stać się lepszym człowiekiem*. Uzasadnij wybór, odwołując się do jednej sytuacji z utworu.",
+      "modelAnswer": "*Opowieść wigilijna* Charlesa Dickensa, Ebenezer Scrooge. Przez całe życie był skąpcem obojętnym na ludzi, a jako stary człowiek po nocy z duchami zmienił się: w Boże Narodzenie anonimowo posłał Cratchitom indyka, dał hojny datek na ubogich i poszedł na obiad do siostrzeńca. Udowodnił, że nawet w późnym wieku można stać się dobrym.",
+      "rubric": [
+        {
+          "text": "Podałam tytuł lektury i imię bohatera pasującego do zasady.",
+          "points": 1
+        },
+        {
+          "text": "Opisałam konkretną sytuację, która pokazuje, że bohater zmienił się na lepsze mimo wcześniejszego postępowania.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "*Quo vadis*, Winicjusz – z porywczego patrycjusza, który chciał porwać Ligię, staje się łagodnym chrześcijaninem i przyjmuje chrzest.",
+        "*Quo vadis*, Chilon Chilonides – donosiciel, który po przebaczeniu Glauka publicznie oskarża Nerona i umiera jako wyznawca Chrystusa."
+      ],
+      "explanation": "CKE przyznaje punkt za trafny wybór (tytuł i bohater) i punkt za sytuację, która rzeczywiście dowodzi zasady. Opis musi pokazywać zmianę: stan wcześniejszy i późniejszy. Samo „Scrooge się zmienił” bez przykładu nie wystarczy.",
+      "difficulty": 2,
+      "tags": [
+        "bohater-i-sytuacja",
+        "przemiana"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna",
+        "quo-vadis"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 15"
+    },
+    {
+      "id": "lektury-proza-xix-061",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Czy tytuł *Syzyfowe prace* trafnie oddaje sens powieści Żeromskiego? Zajmij stanowisko i uzasadnij je, odwołując się do znajomości całego utworu.",
+      "modelAnswer": "Tak, tytuł jest trafny. Syzyf w nieskończoność wtaczał pod górę głaz, który zawsze spadał – tak samo daremne okazują się wysiłki rosyjskiej szkoły, która chce zrobić z polskich chłopców lojalnych poddanych cara. Marcin Borowicz przez lata ulegał rusyfikacji, ale wystarczyła jedna recytacja *Reduty Ordona* przez Zygiera, by odzyskał poczucie polskości, a ósmoklasiści zaczęli potajemnie poznawać polską literaturę. Praca zaborcy przypomina więc pracę Syzyfa.",
+      "rubric": [
+        {
+          "text": "Zajęłam jasne stanowisko i odwołałam się do mitu o Syzyfie (daremny, bezskuteczny wysiłek).",
+          "points": 1
+        },
+        {
+          "text": "Uzasadniłam stanowisko sytuacją z całej powieści (np. przemiana Marcina po recytacji Zygiera, tajne samokształcenie uczniów).",
+          "points": 1
+        }
+      ],
+      "explanation": "W 2026 roku zadanie „stanowisko + uzasadnienie ze znajomości całej lektury” rozwiązało tylko 44% zdających. Najczęstszy błąd to uzasadnienie ogólnikiem („bo rusyfikacja była zła”) zamiast konkretnej sytuacji z utworu.",
+      "difficulty": 3,
+      "tags": [
+        "stanowisko",
+        "sens-tytulu"
+      ],
+      "lektury": [
+        "syzyfowe-prace"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 10.2"
+    },
+    {
+      "id": "lektury-proza-xix-062",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Sformułuj argument do tezy *Przebaczenie ma większą moc niż zemsta*. Zilustruj go przykładem z *Quo vadis* i dopisz wniosek.",
+      "modelAnswer": "Argument: przebaczenie może przemienić nawet tego, kto wyrządził największe zło.\n\nPrzykład: w *Quo vadis* Chilon zdradził lekarza Glauka i wydał chrześcijan na śmierć. Gdy płonący na słupie Glaukus odpowiedział mu „Przebaczam!”, wstrząśnięty Chilon publicznie oskarżył Nerona o podpalenie Rzymu, a potem sam zginął jako chrześcijanin.\n\nWniosek: przebaczenie zrobiło z tchórzliwego donosiciela człowieka odważnego – zemsta nigdy by tego nie osiągnęła.",
+      "rubric": [
+        {
+          "text": "Sformułowałam argument jako zdanie ogólne, bez odwołania do lektury.",
+          "points": 1
+        },
+        {
+          "text": "Podałam trafny przykład z *Quo vadis* (konkretny bohater i sytuacja).",
+          "points": 1
+        },
+        {
+          "text": "Dopisałam wniosek, który łączy przykład z tezą.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Przykład: chrześcijanie, na których napadł Winicjusz, zamiast się mścić, opatrzyli jego rany i pielęgnowali go – ich dobroć zapoczątkowała jego przemianę."
+      ],
+      "explanation": "Argument to ogólne uzasadnienie tezy, a przykład – konkretna sytuacja z utworu. Mylenie tych dwóch elementów to jeden z najczęstszych błędów w wypracowaniach. Wniosek cząstkowy pokazuje, że przykład naprawdę dowodzi tezy.",
+      "difficulty": 3,
+      "tags": [
+        "argument-przyklad-wniosek",
+        "przebaczenie"
+      ],
+      "lektury": [
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-063",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Teza: *Tęsknota za ojczyzną nie mija z upływem lat.* Zilustruj tę tezę przykładem z *Latarnika* i wyjaśnij, dlaczego ten przykład jej dowodzi.",
+      "modelAnswer": "Skawiński od około czterdziestu lat nie widział Polski i nie słyszał polskiej mowy. Na wieży tęsknota w nim przygasła, ale gdy przeczytał inwokację *Pana Tadeusza*, rzucił się na ziemię i zapłakał, a potem we śnie zobaczył rodzinną wieś. Ten przykład dowodzi tezy, bo pokazuje, że uczucie do ojczyzny było w bohaterze uśpione, a nie wygasłe – wystarczył polski wiersz, by powróciło z ogromną siłą.",
+      "rubric": [
+        {
+          "text": "Przywołałam konkretną sytuację z *Latarnika* (lektura *Pana Tadeusza*, płacz, sen o rodzinnej wsi).",
+          "points": 1
+        },
+        {
+          "text": "Wyjaśniłam, dlaczego przykład dowodzi tezy (tęsknota była uśpiona, nie wygasła, mimo czterdziestu lat tułaczki).",
+          "points": 1
+        }
+      ],
+      "explanation": "Dobry przykład nie tylko „pasuje do tematu”, ale udowadnia konkretną tezę. Tu kluczowy jest upływ czasu: czterdzieści lat rozłąki i chwilowa rezygnacja bohatera sprawiają, że jego wzruszenie jest mocnym dowodem.",
+      "difficulty": 2,
+      "tags": [
+        "przyklad",
+        "tesknota"
+      ],
+      "lektury": [
+        "latarnik"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-064",
+      "type": "open_answer",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Napisz akapit argumentacyjny (4–6 zdań) do tezy *Język ojczysty jest częścią naszej tożsamości*. Odwołaj się do dwóch lektur: *Latarnika* i *Syzyfowych prac*.",
+      "modelAnswer": "Język ojczysty to coś więcej niż narzędzie porozumiewania się – przechowuje pamięć o tym, kim jesteśmy. Skawiński w *Latarniku* przez czterdzieści lat nie słyszał polskiej mowy, a gdy przeczytał polski wiersz, poczuł się tak, jakby coś zawołało go po imieniu „głosem bardzo kochanym”. Z kolei w *Syzyfowych pracach* rosyjska szkoła zakazywała mówienia po polsku, bo zaborca wiedział, że odbierając język, odbiera tożsamość. Dlatego recytacja *Reduty Ordona* w ojczystym języku przywróciła Marcinowi Borowiczowi poczucie polskości. Oba przykłady pokazują, że kto zachowuje język, ten nie traci siebie.",
+      "rubric": [
+        {
+          "text": "Akapit zaczyna się od argumentu (zdania ogólnego), a nie od streszczenia lektury.",
+          "points": 1
+        },
+        {
+          "text": "Podałam trafny przykład z *Latarnika*.",
+          "points": 1
+        },
+        {
+          "text": "Podałam trafny przykład z *Syzyfowych prac*.",
+          "points": 1
+        },
+        {
+          "text": "Zakończyłam wnioskiem łączącym oba przykłady z tezą.",
+          "points": 1
+        }
+      ],
+      "minWords": 60,
+      "explanation": "Tak wygląda akapit, który w wypracowaniu daje punkty za pogłębioną argumentację: argument – dwa przykłady – wniosek. Dwa przykłady z różnych lektur pokazują to samo zjawisko z dwóch stron (tęsknota emigranta i walka zaborcy z językiem).",
+      "difficulty": 3,
+      "tags": [
+        "akapit-argumentacyjny",
+        "jezyk-ojczysty"
+      ],
+      "lektury": [
+        "latarnik",
+        "syzyfowe-prace"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-065",
+      "type": "ordering",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Uporządkuj zdania tak, aby utworzyły logiczny akapit rozprawki: teza – argument – przykład – wniosek.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Przykładem jest Ebenezer Scrooge z *Opowieści wigilijnej*: przez lata gromadził majątek, odpychając ludzi, a w wizji przyszłości nikt nie płakał po jego śmierci."
+        },
+        {
+          "id": "b",
+          "text": "Uważam, że pieniądze nie dają szczęścia."
+        },
+        {
+          "id": "c",
+          "text": "Widać więc, że bogactwo bez więzi z ludźmi jest nic niewarte – Scrooge stał się szczęśliwy dopiero wtedy, gdy zaczął dawać innym."
+        },
+        {
+          "id": "d",
+          "text": "Po pierwsze, majątek gromadzony kosztem bliskich prowadzi do samotności i pustki."
+        }
+      ],
+      "answer": [
+        "b",
+        "d",
+        "a",
+        "c"
+      ],
+      "explanation": "Teza otwiera wywód sformułowaniem *Uważam, że*. Argument (*Po pierwsze…*) to ogólne uzasadnienie, przykład (*Przykładem jest…*) – konkretna sytuacja z lektury, a wniosek (*Widać więc…*) wraca do tezy. Wyrażenia porządkujące to sygnały, które pomagają egzaminatorowi zobaczyć kompozycję.",
+      "difficulty": 2,
+      "tags": [
+        "kompozycja-rozprawki",
+        "argument-przyklad-wniosek"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "lektury-proza-xix-066",
+      "type": "single_choice",
+      "subtopic": "argumentacja-z-lektury",
+      "prompt": "Który przykład najlepiej dowodzi tezy *Patriotyzm wymaga odwagi*?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zygier recytuje na lekcji zakazany polski wiersz, choć jest pod stałym nadzorem i grozi mu kara."
+        },
+        {
+          "id": "B",
+          "text": "Skawiński płacze nad *Panem Tadeuszem*, bo tęskni za ojczyzną."
+        },
+        {
+          "id": "C",
+          "text": "Marcin Borowicz zdaje egzamin dojrzałości w rosyjskim gimnazjum."
+        },
+        {
+          "id": "D",
+          "text": "Petroniusz pisze do Nerona ironiczny list tuż przed śmiercią."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Teza ma dwa składniki: patriotyzm i odwagę – przykład musi zawierać oba. Zygier, wydalony już raz ze szkoły i obserwowany przez władze, ryzykuje, recytując *Redutę Ordona*. Skawiński (B) to przykład patriotyzmu, ale nie odwagi – to typowa pułapka „po słowie-kluczu”. Petroniusz (D) jest odważny, ale nie chodzi mu o ojczyznę.",
+      "difficulty": 3,
+      "tags": [
+        "dobor-przykladu",
+        "patriotyzm"
+      ],
+      "lektury": [
+        "syzyfowe-prace",
+        "latarnik",
+        "quo-vadis"
+      ]
+    }
+  ],
+  "lektury": [
+    {
+      "id": "opowiesc-wigilijna",
+      "title": "Opowieść wigilijna",
+      "author": "Charles Dickens",
+      "status": "obowiazkowa-calosc",
+      "rodzaj": "epika",
+      "gatunek": "opowiadanie z elementami fantastycznymi (opowieść o charakterze przypowieści)",
+      "kontekst": "Utwór wydany w Londynie w 1843 roku, w czasach rewolucji przemysłowej, gdy obok bogatych kupców żyły rzesze nędzarzy, a dzieci pracowały ponad siły. Dickens znał biedę z własnego dzieciństwa (ojciec w więzieniu za długi, praca chłopca w wytwórni pasty do butów), dlatego opowieść jest też apelem do sumienia bogatych.",
+      "czasAkcji": "XIX wiek; jedna noc wigilijna i poranek Bożego Narodzenia (wizje sięgają przeszłości i przyszłości)",
+      "miejsceAkcji": "Londyn: kantor i mieszkanie Scrooge’a, dom Cratchitów, dom Freda; w wizjach m.in. szkoła z dzieciństwa bohatera i magazyn Fezziwiga",
+      "bohaterowie": [
+        {
+          "name": "Ebenezer Scrooge",
+          "description": "Bogaty, skąpy i samotny kupiec, nieczuły na biedę innych. Pod wpływem wizyt duchów przechodzi przemianę i staje się hojny, serdeczny i radosny."
+        },
+        {
+          "name": "Jakub Marley",
+          "description": "Zmarły siedem lat wcześniej wspólnik Scrooge’a. Jako duch dźwiga łańcuch wykuty z własnej chciwości i ostrzega przyjaciela przed podobnym losem."
+        },
+        {
+          "name": "Bob Cratchit",
+          "description": "Ubogi, sumienny i cierpliwy pisarz w kantorze Scrooge’a. Mimo biedy jest kochającym ojcem i potrafi wznieść toast nawet za swojego chlebodawcę."
+        },
+        {
+          "name": "Mały Tim",
+          "description": "Najmłodszy, chory syn Cratchitów, pogodny i ufny. Jego los najmocniej porusza Scrooge’a."
+        },
+        {
+          "name": "Fred",
+          "description": "Siostrzeniec Scrooge’a, syn jego zmarłej siostry Fan. Życzliwy i wesoły, co roku zaprasza wuja na święta, choć ten go zbywa."
+        },
+        {
+          "name": "Fezziwig",
+          "description": "Dawny pracodawca młodego Scrooge’a, serdeczny i hojny; jego świąteczny bal pokazuje, ile szczęścia może dać dobry szef."
+        },
+        {
+          "name": "Bella",
+          "description": "Dawna narzeczona Scrooge’a. Zwalnia go z danego słowa, bo widzi, że miłość do pieniędzy wyparła w nim miłość do niej."
+        },
+        {
+          "name": "Trzy Duchy Świąt",
+          "description": "Duch Minionych, Obecnych i Przyszłych Świąt Bożego Narodzenia; każdy pokazuje Scrooge’owi inny wymiar jego życia, a ostatni milczy i tylko wskazuje."
+        }
+      ],
+      "planWydarzen": [
+        "W wigilię Scrooge odmawia datku na ubogich, zbywa zaproszenie siostrzeńca i niechętnie daje Cratchitowi wolny dzień.",
+        "Wieczorem w domu Scrooge’a zjawia się duch Marleya skuty łańcuchem i zapowiada wizytę trzech duchów.",
+        "Duch Minionych Świąt pokazuje samotne dzieciństwo Scrooge’a, siostrę Fan i bal u Fezziwiga.",
+        "Scrooge ogląda też scenę rozstania z Bellą, która odchodzi, bo przegrała z jego miłością do pieniędzy.",
+        "Duch Obecnych Świąt zabiera go do skromnego, ale radosnego domu Cratchitów i do wesołego przyjęcia u Freda.",
+        "Scrooge dowiaduje się, że Mały Tim umrze, jeśli nic się nie zmieni, a spod szaty ducha wyłaniają się dzieci – Niewiedza i Nędza.",
+        "Duch Przyszłych Świąt pokazuje śmierć bogacza, o którego nikt nie płacze, i ludzi sprzedających jego rzeczy.",
+        "Scrooge widzi żałobę Cratchitów po Timie, a na zaniedbanym grobie odczytuje własne nazwisko.",
+        "Bohater przysięga, że zmieni życie, i budzi się w poranek Bożego Narodzenia.",
+        "Anonimowo posyła Cratchitom ogromnego indyka i ofiarowuje hojny datek na ubogich.",
+        "Idzie na świąteczny obiad do Freda, gdzie zostaje serdecznie przyjęty.",
+        "Następnego dnia podnosi Cratchitowi pensję i staje się dla Tima drugim ojcem."
+      ],
+      "problematyka": [
+        "Przemiana człowieka: nawet zatwardziały egoista może się zmienić, jeśli zrozumie swoje błędy.",
+        "Chciwość i jej skutki: pieniądze odbierają Scrooge’owi bliskich i prowadzą do samotności.",
+        "Odpowiedzialność za innych: obojętność na biedę jest winą (łańcuch Marleya).",
+        "Wartość rodziny i wspólnoty: ubodzy Cratchitowie są szczęśliwsi od bogacza.",
+        "Krytyka społeczna: nędza dzieci i bezduszność instytucji w XIX-wiecznej Anglii."
+      ],
+      "motifs": [
+        {
+          "motif": "przemiana-bohatera",
+          "argument": "Nigdy nie jest za późno, by zmienić swoje życie na lepsze.",
+          "example": "Ebenezer Scrooge przez lata był skąpcem, ale po nocy z duchami zrozumiał swoje błędy. Rankiem w Boże Narodzenie posłał Cratchitom indyka, dał datek na ubogich i pogodził się z siostrzeńcem."
+        },
+        {
+          "motif": "chciwosc-i-egoizm",
+          "argument": "Chciwość prowadzi do samotności i niszczy relacje z ludźmi.",
+          "example": "Bella zerwała zaręczyny ze Scrooge’em, bo zrozumiała, że pieniądze stały się dla niego ważniejsze niż ona. W wizji przyszłości nikt nie opłakuje jego śmierci, a ludzie rozkradają jego rzeczy."
+        },
+        {
+          "motif": "pomoc-innym",
+          "argument": "Pomaganie innym daje więcej radości niż gromadzenie majątku.",
+          "example": "Po przemianie Scrooge wspiera rodzinę Cratchitów i staje się drugim ojcem dla Małego Tima. Narrator podkreśla, że bohater śmieje się i cieszy jak nigdy wcześniej."
+        },
+        {
+          "motif": "samotnosc",
+          "argument": "Samotność bywa skutkiem naszych własnych wyborów.",
+          "example": "Scrooge sam odpychał ludzi: odrzucał zaproszenia Freda i nie miał przyjaciół. Duch Minionych Świąt przypomina mu, że jako dziecko cierpiał z powodu samotności, a jako dorosły sam ją sobie wybrał."
+        },
+        {
+          "motif": "rodzina",
+          "argument": "Szczęście rodzinne nie zależy od bogactwa.",
+          "example": "Cratchitowie jedzą skromny świąteczny obiad, ale są razem, żartują i troszczą się o chorego Tima. Ich radość kontrastuje z pustym, zimnym domem bogatego Scrooge’a."
+        },
+        {
+          "motif": "odpowiedzialnosc",
+          "argument": "Każdy odpowiada za to, jak traktuje innych ludzi.",
+          "example": "Duch Marleya dźwiga łańcuch z kasetek i kłódek, który sam „wykuł” za życia, nie interesując się losem bliźnich. Teraz żałuje, że nie pomagał ludziom, i ostrzega przed tym Scrooge’a."
+        }
+      ],
+      "pulapki": [
+        "Fred to siostrzeniec Scrooge’a (syn jego siostry Fan), a nie syn ani brat.",
+        "Mały Tim nie umiera: jego śmierć to tylko wizja przyszłości, która się nie spełnia.",
+        "Marley nie jest jednym z trzech Duchów Świąt – to zmarły wspólnik, który ich wizytę zapowiada.",
+        "Bella była narzeczoną, a nie żoną Scrooge’a; to ona go zwolniła z danego słowa.",
+        "Wszystkie wizyty duchów mieszczą się w jednej nocy – Scrooge budzi się w poranek Bożego Narodzenia."
+      ]
+    },
+    {
+      "id": "latarnik",
+      "title": "Latarnik",
+      "author": "Henryk Sienkiewicz",
+      "status": "obowiazkowa-fragmenty",
+      "rodzaj": "epika",
+      "gatunek": "nowela",
+      "kontekst": "Nowela powstała po podróży Sienkiewicza do Ameryki (1876–1878) i jest oparta na prawdziwym zdarzeniu. Ukazuje los Polaków, którzy po powstaniu listopadowym musieli emigrować i tułali się po świecie, wciąż tęskniąc za krajem.",
+      "czasAkcji": "druga połowa XIX wieku; bohater od około czterdziestu lat nie widział ojczyzny",
+      "miejsceAkcji": "Aspinwall koło Panamy – latarnia morska na skalistej wysepce",
+      "bohaterowie": [
+        {
+          "name": "Skawiński",
+          "description": "Stary polski żołnierz i tułacz, uczciwy, pracowity i wytrwały, ale prześladowany przez nieszczęścia. Na wieży odnajduje spokój, a lektura *Pana Tadeusza* budzi w nim uśpioną tęsknotę za ojczyzną."
+        },
+        {
+          "name": "Izaak Falconbridge",
+          "description": "Konsul Stanów Zjednoczonych w Panamie, człowiek o „dobrym, prostym sercu”. Wzruszony prośbą starca przyjmuje go na posadę latarnika."
+        },
+        {
+          "name": "Johns",
+          "description": "Strażnik portowy, który przywozi wiadomości i z którym Skawiński czasem rozmawia; to on budzi starca po nocy, w której latarnia nie została zapalona."
+        }
+      ],
+      "planWydarzen": [
+        "Latarnik w Aspinwall ginie podczas burzy, a konsul Falconbridge musi w ciągu dwunastu godzin znaleźć następcę.",
+        "Zgłasza się stary Polak Skawiński, pokazuje ordery z wielu wojen i błaga o posadę.",
+        "Wzruszony konsul przyjmuje go, ostrzegając, że za każde uchybienie zostanie zwolniony.",
+        "Pierwszego wieczoru Skawiński wspomina swoje życie pełne tułaczki i nieszczęść.",
+        "Bohater sumiennie pełni służbę, oswaja mewy, a w niedziele chodzi do kościoła w mieście.",
+        "Z czasem coraz bardziej odcina się od świata i przestaje czytać gazety.",
+        "Pewnego dnia przychodzi paczka z polskimi książkami od Towarzystwa w Nowym Jorku.",
+        "Skawiński czyta *Pana Tadeusza*, płacze i we wspomnieniach przenosi się do rodzinnej wsi.",
+        "Zatopiony w marzeniach nie zapala wieczorem latarni.",
+        "Łódź z San Geromo rozbija się na mieliźnie, a Johns oznajmia starcowi, że traci posadę.",
+        "Kilka dni później Skawiński odpływa statkiem do Nowego Jorku, przyciskając do piersi książkę."
+      ],
+      "problematyka": [
+        "Tęsknota za ojczyzną, która nie wygasa mimo lat spędzonych na obczyźnie.",
+        "Los emigranta i tułacza po upadku powstania listopadowego.",
+        "Konflikt obowiązku i uczuć: miłość do ojczyzny zderza się z odpowiedzialnością za życie żeglarzy.",
+        "Siła literatury i języka ojczystego, które potrafią przywrócić człowiekowi tożsamość.",
+        "Samotność i potrzeba spokoju u schyłku życia."
+      ],
+      "motifs": [
+        {
+          "motif": "tesknota-za-ojczyzna",
+          "argument": "Tęsknota za ojczyzną może przetrwać dziesiątki lat na obczyźnie.",
+          "example": "Skawiński od czterdziestu lat nie widział Polski i sądził, że tęsknota w nim wygasła. Gdy przeczytał inwokację *Pana Tadeusza*, rzucił się na ziemię i zapłakał, a potem we śnie wrócił do rodzinnej wsi."
+        },
+        {
+          "motif": "sila-wyobrazni-i-ksiazek",
+          "argument": "Książka potrafi przenieść człowieka w inny świat i obudzić w nim uśpione uczucia.",
+          "example": "Lektura *Pana Tadeusza* przeniosła Skawińskiego w myślach z Panamy do polskiej wsi z młynem i stawami. Była tak silna, że zapomniał o obowiązku i nie zapalił latarni."
+        },
+        {
+          "motif": "nadzieja-i-wytrwalosc",
+          "argument": "Wytrwałość pozwala przetrwać nawet długie pasmo niepowodzeń.",
+          "example": "Skawiński był kopaczem złota, farmerem, kowalem i marynarzem, a każde przedsięwzięcie kończyło się klęską. Mimo to – jak mrówka – zaczynał od nowa i nie tracił nadziei."
+        },
+        {
+          "motif": "odpowiedzialnosc",
+          "argument": "Zaniedbanie obowiązku może mieć poważne skutki dla innych.",
+          "example": "Skawiński, zaczytany w *Panu Tadeuszu*, nie zapalił latarni i łódź z San Geromo rozbiła się na mieliźnie. Choć nikt nie zginął, starzec stracił posadę, o którą tak błagał."
+        },
+        {
+          "motif": "samotnosc",
+          "argument": "Długa samotność może oddalić człowieka od świata i od samego siebie.",
+          "example": "Na wieży Skawiński z czasem przestał bywać w mieście i czytać gazety, a tęsknota przeszła w nim w rezygnację. Dopiero polska książka obudziła go z tego półsnu."
+        },
+        {
+          "motif": "patriotyzm",
+          "argument": "Patriotyzm to także wierność językowi i kulturze narodu.",
+          "example": "Skawiński walczył o wolność w powstaniu listopadowym i na Węgrzech, a na obczyźnie wysłał połowę pensji polskiemu Towarzystwu w Nowym Jorku. Na końcu, tracąc wszystko, zabiera ze sobą tylko polską książkę."
+        }
+      ],
+      "cytaty": [
+        {
+          "text": "– Jestem Polak.\n– Coście robili dotąd?\n– Tułałem się.",
+          "comment": "Pierwsze słowa bohatera wobec konsula: tożsamość narodowa i tułaczka to dwie najważniejsze prawdy o nim."
+        },
+        {
+          "text": "Jestem jak statek, który jeśli nie wejdzie do portu, to zatonie…",
+          "comment": "Porównanie oddaje rozpaczliwą potrzebę spokoju; latarnia ma być „portem” po latach burz."
+        },
+        {
+          "text": "Biedne stare serce! Na tej wieży strażniczej i na drugiej półkuli biło jeszcze dla kraju…",
+          "comment": "Komentarz narratora: mimo odległości Skawiński wciąż jest związany z ojczyzną."
+        }
+      ],
+      "pulapki": [
+        "Skawiński nie walczył w wojnie secesyjnej po stronie Południa – walczył przeciw południowcom.",
+        "Książki nie przysłał konsul, lecz polskie Towarzystwo w Nowym Jorku, któremu bohater wysłał połowę pensji.",
+        "Z powodu niezapalonej latarni nikt nie zginął – łódź rozbiła się, ale wszyscy przeżyli.",
+        "Skawiński czyta *Pana Tadeusza* (inwokację), a nie *Dziady* ani *Redutę Ordona*."
+      ]
+    },
+    {
+      "id": "quo-vadis",
+      "title": "Quo vadis",
+      "author": "Henryk Sienkiewicz",
+      "status": "obowiazkowa-fragmenty",
+      "rodzaj": "epika",
+      "gatunek": "powieść historyczna",
+      "kontekst": "Powieść powstała w latach 1894–1896, gdy Polska była pod zaborami; w 1905 roku Sienkiewicz otrzymał Nagrodę Nobla. Czytelnicy widzieli w niej pocieszenie: słabi, prześladowani chrześcijanie duchowo pokonują potężne imperium, tak jak naród może przetrwać przemoc zaborców.",
+      "czasAkcji": "lata 60. I wieku n.e., panowanie Nerona (m.in. pożar Rzymu w 64 roku i prześladowanie chrześcijan)",
+      "miejsceAkcji": "Rzym (pałac cezara, domy patrycjuszy, cmentarz Ostrianum, amfiteatr), Ancjum, Cumae; w epilogu Sycylia",
+      "bohaterowie": [
+        {
+          "name": "Marek Winicjusz",
+          "description": "Młody patrycjusz i żołnierz, początkowo porywczy i przekonany, że może mieć wszystko, czego zapragnie. Z miłości do Ligii poznaje naukę Chrystusa, staje się łagodny i przyjmuje chrzest."
+        },
+        {
+          "name": "Ligia (Kallina)",
+          "description": "Córka króla Ligów, zakładniczka wychowana przez Aulusa Plaucjusza i Pomponię Grecynę. Łagodna, skromna i głęboko wierząca chrześcijanka."
+        },
+        {
+          "name": "Petroniusz",
+          "description": "Wujek Winicjusza, „arbiter elegancji” na dworze Nerona; wytworny, inteligentny, ironiczny estetyk. Umiera z własnej woli, drwiąc z Nerona w pożegnalnym liście."
+        },
+        {
+          "name": "Neron",
+          "description": "Cezar okrutny, tchórzliwy i próżny, uważający się za wielkiego artystę. Doprowadza do pożaru Rzymu, a winę zrzuca na chrześcijan."
+        },
+        {
+          "name": "Ursus",
+          "description": "Olbrzymi Lig o ogromnej sile, wierny opiekun Ligii i pokorny chrześcijanin. Na arenie ratuje ją, skręcając kark turowi."
+        },
+        {
+          "name": "Chilon Chilonides",
+          "description": "Grecki filozof-oszust i donosiciel, który wydaje chrześcijan. Po przebaczeniu od Glauka przechodzi przemianę i oskarża Nerona o podpalenie Rzymu."
+        },
+        {
+          "name": "Apostoł Piotr",
+          "description": "Przywódca rzymskich chrześcijan, łagodny i pełen miłości. Po spotkaniu z Chrystusem na drodze Appijskiej wraca do Rzymu i ginie męczeńską śmiercią."
+        },
+        {
+          "name": "Eunice",
+          "description": "Niewolnica, a potem wyzwolenica Petroniusza, która kocha go bezgranicznie i umiera razem z nim."
+        }
+      ],
+      "planWydarzen": [
+        "Winicjusz zakochuje się w Ligii, a Petroniusz sprawia, że cezar zabiera ją z domu Aulusów jako zakładniczkę.",
+        "Na uczcie u Nerona pijany Winicjusz napastuje Ligię; w drodze do jego domu Ursus i chrześcijanie ją uprowadzają.",
+        "Winicjusz z pomocą Chilona odnajduje Ligię na cmentarzu Ostrianum, gdzie naucza apostoł Piotr.",
+        "Próba porwania kończy się śmiercią siłacza Krotona z rąk Ursusa; ranny Winicjusz jest pielęgnowany przez chrześcijan.",
+        "Dobroć i przebaczenie chrześcijan zaczynają zmieniać Winicjusza, a Ligia, bojąc się swojego uczucia, odchodzi.",
+        "Wybucha pożar Rzymu; Winicjusz szuka Ligii w płonącym mieście i prosi Piotra o chrzest.",
+        "Neron obwinia chrześcijan, a Chilon pomaga ich wydać; zaczynają się masowe aresztowania.",
+        "W ogrodach cezara chrześcijanie płoną jako żywe pochodnie; po przebaczeniu Glauka Chilon publicznie oskarża Nerona.",
+        "Ligię przywiązaną do rogów tura ratuje na arenie Ursus, a lud wymusza na Neronie łaskę.",
+        "Piotr opuszcza Rzym, lecz po spotkaniu z Chrystusem na drodze Appijskiej wraca i ginie na krzyżu.",
+        "Zagrożony przez Tygellina Petroniusz urządza ucztę w Cumae i umiera wraz z Eunice.",
+        "W epilogu zbuntowane legiony obalają Nerona, który ginie w willi Faona, dokąd uciekł z miasta."
+      ],
+      "problematyka": [
+        "Starcie dwóch światów: zepsutego, okrutnego Rzymu i chrześcijaństwa opartego na miłości i przebaczeniu.",
+        "Przemiana człowieka pod wpływem miłości i wiary (Winicjusz, Chilon).",
+        "Władza absolutna i jej nadużycie (Neron).",
+        "Męczeństwo i wierność zasadom wobec prześladowań.",
+        "Pytanie o sens życia: estetyzm Petroniusza wobec wiary chrześcijan."
+      ],
+      "motifs": [
+        {
+          "motif": "przemiana-bohatera",
+          "argument": "Miłość może zmienić człowieka i jego hierarchię wartości.",
+          "example": "Winicjusz najpierw chciał zdobyć Ligię siłą i nawet próbował ją porwać. Gdy ranny został otoczony opieką przez chrześcijan, których skrzywdził, zaczął rozumieć ich naukę, nauczył się panować nad gniewem i przyjął chrzest."
+        },
+        {
+          "motif": "wladza-i-ambicja",
+          "argument": "Nieograniczona władza deprawuje człowieka.",
+          "example": "Neron, pewny swojej bezkarności, morduje bliskich, dopuszcza do pożaru Rzymu i każe torturować niewinnych chrześcijan. Uważa się za wielkiego artystę, a w końcu, opuszczony przez wszystkich, ginie w strachu."
+        },
+        {
+          "motif": "wiernosc-zasadom",
+          "argument": "Wierność zasadom wymaga odwagi, czasem nawet za cenę życia.",
+          "example": "Apostoł Piotr, choć zaczął uciekać z Rzymu, po spotkaniu z Chrystusem na drodze Appijskiej wrócił do prześladowanych wiernych i zginął na krzyżu. Chrześcijanie na arenie umierają ze śpiewem, nie wyrzekając się wiary."
+        },
+        {
+          "motif": "milosc",
+          "argument": "Prawdziwa miłość potrafi pokonać największe przeszkody.",
+          "example": "Winicjusz z miłości do Ligii zmienia całe swoje życie, a na arenie, gdy Ursus ratuje dziewczynę, pokazuje ludowi blizny z wojny i błaga o łaskę. Wzruszony tłum wymusza na Neronie ułaskawienie."
+        },
+        {
+          "motif": "wina-i-kara",
+          "argument": "Przebaczenie może zmienić nawet najgorszego człowieka.",
+          "example": "Chilon wydał chrześcijan, w tym lekarza Glauka, którego wcześniej skrzywdził. Gdy płonący Glaukus mu przebaczył, Chilon publicznie oskarżył Nerona o podpalenie Rzymu i zginął jako chrześcijanin."
+        },
+        {
+          "motif": "przyjazn",
+          "argument": "Przyjaciel pomaga nawet wtedy, gdy nie podziela naszych przekonań.",
+          "example": "Petroniusz nie rozumiał chrześcijaństwa, a jednak ryzykował dla Winicjusza: wstawiał się za Ligią i na arenie demonstracyjnie dawał znak łaski. Pisał też do siostrzeńca listy pełne troski."
+        },
+        {
+          "motif": "odwaga-i-bohaterstwo",
+          "argument": "Siła fizyczna jest najpiękniejsza, gdy służy obronie słabszych.",
+          "example": "Ursus, wierny opiekun Ligii, chwycił za rogi rozjuszonego tura, do którego przywiązano dziewczynę, i skręcił mu kark. Nie walczył o własne życie, lecz o jej ocalenie."
+        }
+      ],
+      "cytaty": [
+        {
+          "text": "– Quo vadis, Domine?…",
+          "comment": "Pytanie Piotra do Chrystusa na drodze Appijskiej (*Dokąd idziesz, Panie?*) – źródło tytułu i moment zwrotny w losach apostoła."
+        },
+        {
+          "text": "– Gdy ty opuszczasz lud mój, do Rzymu idę, by mnie ukrzyżowano raz wtóry.",
+          "comment": "Odpowiedź Chrystusa zawstydza Piotra i skłania go do powrotu – przywódca nie może opuścić prześladowanych."
+        },
+        {
+          "text": "Bądź zdrów, lecz nie śpiewaj, zabijaj, lecz nie pisz wierszy, truj, lecz nie tańcz, podpalaj, lecz nie graj na cytrze…",
+          "comment": "Fragment pożegnalnego listu Petroniusza: ironia zestawia zbrodnie Nerona z jego „grzechami” artystycznymi, by go ośmieszyć."
+        }
+      ],
+      "pulapki": [
+        "Słowa *Quo vadis, Domine?* wypowiada apostoł Piotr, a nie Winicjusz ani Ligia.",
+        "Ligię na arenie ratuje Ursus (skręca kark turowi), nie Winicjusz.",
+        "Petroniusz to wujek Winicjusza, a nie jego ojciec; umiera z własnej woli w Cumae.",
+        "Chilon jest Grekiem-donosicielem, a nie Rzymianinem ani apostołem; nie mylić go z Glaukiem."
+      ]
+    },
+    {
+      "id": "syzyfowe-prace",
+      "title": "Syzyfowe prace",
+      "author": "Stefan Żeromski",
+      "status": "obowiazkowa-fragmenty",
+      "rodzaj": "epika",
+      "gatunek": "powieść o dojrzewaniu (z elementami autobiograficznymi)",
+      "kontekst": "Powieść ukazała się pod koniec XIX wieku pod pseudonimem Maurycy Zych i opiera się na wspomnieniach Żeromskiego z gimnazjum w Kielcach. Przedstawia zabór rosyjski po upadku powstania styczniowego, kiedy szkoła miała zrobić z polskich dzieci lojalnych poddanych cara.",
+      "czasAkcji": "lata 70. i 80. XIX wieku, kilkanaście lat po powstaniu styczniowym",
+      "miejsceAkcji": "zabór rosyjski: szkółka w Owczarach, majątek Borowiczów w Gawronkach, gimnazjum w Klerykowie (czyli w Kielcach)",
+      "bohaterowie": [
+        {
+          "name": "Marcin Borowicz",
+          "description": "Syn zubożałego szlachcica z Gawronek; wrażliwy i ambitny, początkowo ulega rusyfikacji. Pod wpływem recytacji Zygiera odzyskuje poczucie polskości."
+        },
+        {
+          "name": "Andrzej (Jędrek) Radek",
+          "description": "Syn ubogiego fornala, uparty, pracowity i dumny; wykształcenie zdobywa dzięki guwernerowi Paluszkiewiczowi i własnej wytrwałości, utrzymując się z korepetycji."
+        },
+        {
+          "name": "Bernard Zygier",
+          "description": "Uczeń wydalony z gimnazjum w Warszawie za nieprawomyślność; odważny i świadomy patriota, który na lekcji polskiego recytuje *Redutę Ordona*."
+        },
+        {
+          "name": "Anna Stogowska („Biruta”)",
+          "description": "Uczennica gimnazjum żeńskiego, pierwsza miłość Marcina; córka lekarza wojskowego, która w końcu wyjeżdża z rodziną w głąb Rosji."
+        },
+        {
+          "name": "Ferdynand Wiechowski",
+          "description": "Nauczyciel szkółki w Owczarach, zastraszony urzędnik, który drży przed inspekcją i wbija dzieciom wiedzę po rosyjsku."
+        },
+        {
+          "name": "Jaczmieniew",
+          "description": "Dyrektor dyrekcji naukowej, który kiedyś był idealistą szerzącym oświatę; podczas wizytacji w Owczarach zarzuca Wiechowskiemu polską propagandę."
+        },
+        {
+          "name": "Sztetter",
+          "description": "Nauczyciel języka polskiego w gimnazjum, który pod presją władz uczy polskiego po rosyjsku; słuchając recytacji Zygiera, płacze."
+        }
+      ],
+      "planWydarzen": [
+        "Rodzice oddają małego Marcina do szkółki w Owczarach, gdzie uczy się czytać po rosyjsku.",
+        "Wizytacja Jaczmieniewa pokazuje, jak władze rozliczają nauczyciela z rusyfikacji dzieci.",
+        "Marcin zdaje egzamin do gimnazjum w Klerykowie i zamieszkuje na stancji.",
+        "Po śmierci matki chłopiec zostaje bez oparcia i coraz bardziej poddaje się szkolnej machinie.",
+        "Nowa dyrekcja zaostrza rusyfikację, a Marcin działa w kółku literatury rosyjskiej, szydząc z polskości.",
+        "Marcin pomaga Andrzejowi Radkowi uniknąć wydalenia ze szkoły po bójce z prześladowcą.",
+        "Na lekcji polskiego Zygier recytuje *Redutę Ordona*, co staje się dla Marcina przełomem.",
+        "Ósmoklasiści spotykają się potajemnie, by poznawać polską literaturę i historię.",
+        "Marcin zakochuje się w „Birucie” i zdaje egzamin dojrzałości.",
+        "Dowiaduje się, że Biruta wyjechała w głąb Rosji; w parku pociesza go Radek."
+      ],
+      "problematyka": [
+        "Rusyfikacja w szkole zaboru rosyjskiego i jej metody.",
+        "Dojrzewanie i kształtowanie się tożsamości narodowej młodego człowieka.",
+        "Daremność wynaradawiania – sens tytułu nawiązującego do mitu o Syzyfie.",
+        "Awans społeczny przez naukę (Radek) i różnice społeczne w szkole.",
+        "Przyjaźń, pierwsza miłość i rola autorytetów w życiu młodzieży."
+      ],
+      "motifs": [
+        {
+          "motif": "patriotyzm",
+          "argument": "Patriotyzm wymaga odwagi, zwłaszcza gdy za wierność ojczyźnie grozi kara.",
+          "example": "Bernard Zygier, mimo że był pod stałym nadzorem, na lekcji polskiego wyrecytował *Redutę Ordona*. Nauczyciel próbował go przerwać, ale Zygier nie umilkł, a jego słowa poruszyły całą klasę."
+        },
+        {
+          "motif": "dojrzewanie",
+          "argument": "Dojrzewanie to także odkrywanie, kim naprawdę jesteśmy.",
+          "example": "Marcin Borowicz przez lata ulegał rusyfikacji i uważał to za nowoczesność. Słuchając recytacji Zygiera, przypomniał sobie powstańca z opowieści strzelca Nogi i zrozumiał, że odebrano mu coś najcenniejszego."
+        },
+        {
+          "motif": "nauka-i-szkola",
+          "argument": "Szkoła może kształtować, ale może też łamać charaktery.",
+          "example": "W gimnazjum w Klerykowie zakazywano mówienia po polsku, a lekcje polskiego prowadzono po rosyjsku. Nauczyciele, jak Wiechowski czy Sztetter, żyli w strachu, a uczniów zachęcano do szydzenia z własnego narodu."
+        },
+        {
+          "motif": "nadzieja-i-wytrwalosc",
+          "argument": "Wytrwałość pozwala pokonać przeszkody wynikające z pochodzenia.",
+          "example": "Andrzej Radek, syn biednego fornala, uczył się nocami, utrzymywał się z korepetycji i znosił szyderstwa kolegów z jego chłopskiej mowy. Dotarł do ostatniej klasy gimnazjum."
+        },
+        {
+          "motif": "przyjazn",
+          "argument": "Prawdziwa przyjaźń zaczyna się od bezinteresownej pomocy.",
+          "example": "Marcin, nie znając Radka, poszedł do inspektora i wybłagał, by chłopca nie wyrzucono z gimnazjum. Na końcu powieści to Radek pociesza zrozpaczonego Marcina, ściskając mu dłoń."
+        },
+        {
+          "motif": "wolnosc",
+          "argument": "Wolności nie da się nikomu odebrać do końca, jeśli zachowa się pamięć i język.",
+          "example": "Mimo zakazów ósmoklasiści potajemnie czytają polską literaturę i poznają historię. Wysiłki zaborcy okazują się syzyfową pracą, bo młodzież odzyskuje polską tożsamość."
+        }
+      ],
+      "cytaty": [
+        {
+          "text": "– Rozumie się! Przecież to nasz język ojczysty…",
+          "comment": "Odpowiedź Zygiera na pytanie, czy chce chodzić na lekcje polskiego – śmiała deklaracja w szkole, gdzie polski był traktowany jak obcy przedmiot."
+        },
+        {
+          "text": "Nie była to już recytacja utworu wielkiego poety, lecz oskarżenie uczniaka polskiego zamknięte w zdarzeniach bitwy.",
+          "comment": "Narrator pokazuje, że recytacja *Reduty Ordona* stała się protestem przeciw rusyfikacji."
+        }
+      ],
+      "pulapki": [
+        "Akcja toczy się w zaborze rosyjskim, a gimnazjum w Klerykowie wzorowane jest na kieleckim.",
+        "Zygier recytuje *Redutę Ordona*, nie *Pana Tadeusza*; Skawiński z *Latarnika* czyta *Pana Tadeusza*.",
+        "Radek nie jest synem dziedzica – pochodzi z rodziny ubogiego fornala.",
+        "Marcin nie zostaje wyrzucony ze szkoły – zdaje maturę; to Radkowi groziło wydalenie."
+      ]
+    }
+  ]
+}

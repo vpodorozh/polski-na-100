@@ -1,0 +1,2530 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "ortografia-interpunkcja",
+  "title": "Ortografia i interpunkcja",
+  "description": "Pisownia trudnych wyrazów, „nie”, wielkie litery, końcówki oraz przecinki i inne znaki – z naciskiem na błędy, za które egzaminatorzy najczęściej odejmują punkty.",
+  "area": "jezykowe",
+  "order": 1,
+  "subtopics": [
+    {
+      "id": "u-o-rz-z-h-ch",
+      "title": "Pisownia ó/u, rz/ż, h/ch"
+    },
+    {
+      "id": "nie-z-czesciami-mowy",
+      "title": "„Nie” z różnymi częściami mowy"
+    },
+    {
+      "id": "pisownia-laczna-i-rozdzielna",
+      "title": "Pisownia łączna i rozdzielna"
+    },
+    {
+      "id": "wielka-i-mala-litera",
+      "title": "Wielka i mała litera"
+    },
+    {
+      "id": "nosowki-i-koncowki",
+      "title": "Samogłoski nosowe i końcówki"
+    },
+    {
+      "id": "zmiekczenia-i-dzwiecznosc",
+      "title": "Spółgłoski miękkie, dźwięczne i bezdźwięczne"
+    },
+    {
+      "id": "przecinek-w-zdaniu-pojedynczym",
+      "title": "Przecinek w zdaniu pojedynczym"
+    },
+    {
+      "id": "przecinek-w-zdaniu-zlozonym",
+      "title": "Przecinek w zdaniu złożonym"
+    },
+    {
+      "id": "przecinek-a-imieslowy",
+      "title": "Przecinek a imiesłowowy równoważnik zdania"
+    },
+    {
+      "id": "inne-znaki",
+      "title": "Dwukropek, średnik, nawias, cudzysłów, myślnik"
+    },
+    {
+      "id": "zapis-dialogu-i-cytatu",
+      "title": "Zapis dialogu i cytowanie"
+    },
+    {
+      "id": "bledy-w-wypracowaniu",
+      "title": "Korekta tekstu – błędy mieszane"
+    }
+  ],
+  "theory": [
+    {
+      "id": "ortografia-interpunkcja-t01",
+      "subtopic": "u-o-rz-z-h-ch",
+      "title": "Ó/u, rz/ż, h/ch – wymiana, końcówka albo pamięć",
+      "body": "## Krok 1: szukaj wymiany w wyrazie pokrewnym\n- **ó** – gdy wymienia się na *o*, *e* lub *a*: *wróg – wroga*, *przyjaciółka – przyjaciel*, *wrócić – wracać*.\n- **rz** – gdy wymienia się na *r*: *morze – morski*, *dobrze – dobry*.\n- **ż** – gdy wymienia się na *g*, *h*, *z*, *dz*: *książka – księga*, *drużyna – druh*, *wożę – wozić*, *pieniężny – pieniądz*.\n- **ch** – gdy wymienia się na *sz*: *mucha – musze*; **h** – gdy wymienia się na *ż*: *druh – drużyna*.\n\n## Krok 2: sprawdź zakończenie lub sąsiedztwo\n- *-ów*, *-ówka*, *-ówna* → **ó**: *Kraków*, *pocztówka*, *lodówka* (wyjątki: *skuwka*, *zasuwka*, *wsuwka*).\n- *-uje*, *-unek*, *-uch*, *-utki*, *-un*, *-uś* → **u**: *maluje*, *rysunek*, *leniuch*, *malutki*, *opiekun*, *tatuś*.\n- **rz** po *b, p, d, t, g, k, ch, j, w*: *brzeg*, *przygoda*, *drzewo*, *trzeba*, *grzyb*, *krzak*, *chrzan*, *spojrzeć*, *wrzos* (ale z *sz*: *pszczoła*, *pszenica*, *kształt*).\n- **ch** na końcu wyrazu: *dach*, *w domach*.\n\n## Krok 3: wyrazy do zapamiętania\n*bohater*, *wahać się*, *hojny*, *hałas*, *herbata*, *chór*, *rzeka*, *żaba*, *żuraw*.",
+      "pitfalls": [
+        "*Bohater* i *wahać się* nie mają wymiany, która podpowie pisownię – to wyrazy do zapamiętania. Zapisy *bochater* i *wachać się* to najczęstsze błędy w wypracowaniach.",
+        "Ó może „zniknąć” w odmianie: *Kraków*, ale *w Krakowie*, *do Krakowa* – bo ó wymienia się na o."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t02",
+      "subtopic": "nie-z-czesciami-mowy",
+      "title": "„Nie” – razem czy osobno?",
+      "body": "## Łącznie\n- z **rzeczownikami**: *nieporządek*, *nieprzyjaciel*;\n- z **przymiotnikami** i **przysłówkami odprzymiotnikowymi**: *niemiły*, *niedobrze*, *niezwykle*;\n- z **imiesłowami przymiotnikowymi**: *niezapowiedziany*, *nieprzeczytany*;\n- z wyrazami, które bez *nie* nie występują lub mają inne znaczenie: *nienawidzić*, *niechcący*, *nieraz* (= często), *niedługo*, *niejeden*, *niewiele*.\n\n## Rozdzielnie\n- z **czasownikami**: *nie wiem*, *nie było*, *nie ma*;\n- z **imiesłowami przysłówkowymi**: *nie wiedząc*, *nie zauważywszy*;\n- z **zaimkami** i **liczebnikami**: *nie ja*, *nie tak*, *nie dwa*;\n- z przysłówkami, które nie pochodzą od przymiotników: *nie zawsze*, *nie bardzo*, *nie tylko*, *nie dziś*;\n- w **wyraźnym przeciwstawieniu** z przymiotnikiem w stopniu równym: *zadanie nie trudne, lecz łatwe* (ale: *zadanie nietrudne, lecz podchwytliwe* – tu nie ma przeciwstawienia, obie cechy są prawdziwe);\n- w wyrażeniach: *nie lada*, *nie do wiary*.\n\n> Wskazówka: najpierw ustal część mowy – to rozstrzyga większość przypadków.",
+      "pitfalls": [
+        "Od 1 stycznia 2026 r. *nie* z imiesłowami przymiotnikowymi oraz z przymiotnikami i przysłówkami w stopniu wyższym i najwyższym piszemy zawsze łącznie. Do 2030 r. na egzaminie uznaje się też dawne zapisy – dlatego ćwiczenia w aplikacji omijają przypadki sporne.",
+        "*Niema* (przymiotnik: *niema scena*) i *nie ma* (czasownik: *nie ma czasu*) to dwa różne wyrazy – oba zapisy bywają poprawne, decyduje znaczenie.",
+        "*Niechcący* (= przypadkiem) piszemy łącznie, ale *nie chcąc* (imiesłów przysłówkowy) – rozdzielnie."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t03",
+      "subtopic": "pisownia-laczna-i-rozdzielna",
+      "title": "Wyrażenia przyimkowe, „by”, cząstki i przedrostki",
+      "body": "## Wyrażenia przyimkowe – zwykle rozdzielnie\n*na pewno*, *w ogóle*, *od razu*, *po prostu*, *na razie*, *na co dzień*, *z powrotem*, *przede wszystkim*, *poza tym*, *do widzenia*, *na pamięć*.\n\nAle łącznie: *naprawdę*, *wkrótce*, *naprzeciwko*, *w międzyczasie* (rzeczownik *międzyczas*) oraz przyimki złożone: *zza*, *spod*, *znad*, *sprzed*, *spoza*.\n\n## Cząstka *by*\n- **łącznie** z osobowymi formami czasownika: *poszedłbym*, *zrobiłabyś*, *należałoby*;\n- **rozdzielnie** z formami nieosobowymi i innymi wyrazami: *można by*, *trzeba by*, *zrobiono by*, *kto by*, *chętnie by*;\n- w spójnikach *aby*, *żeby*, *gdyby*, *jakby* cząstka jest częścią wyrazu.\n\n## Inne cząstki i przedrostki\n- *-że*, *-ż* łącznie: *chodźże*, *weźże*;\n- przedrostki łącznie: *antywirusowy*, *eksmistrz*, *przedwczoraj*.\n\n> Od 2026 r. przy cząstkach *super-*, *mini-*, *eko-*, *mega-* dopuszcza się zapis łączny lub rozdzielny (*minisłownik* i *mini słownik*), gdy drugi człon jest samodzielnym wyrazem.",
+      "pitfalls": [
+        "*Na prawdę* to błąd, gdy chodzi o *rzeczywiście* – piszemy *naprawdę*. Z kolei *napewno*, *wogóle*, *narazie*, *poprostu*, *odrazu* to błędy – te wyrażenia piszemy rozdzielnie.",
+        "*Należałoby* piszemy łącznie (bo *należało* to forma osobowa), ale *trzeba by* i *można by* – rozdzielnie.",
+        "Od 2026 r. *by* piszemy rozdzielnie po spójnikach takich jak *czy* (*czy by nie pojechać*). Ćwiczenia omijają ten przypadek, bo do 2030 r. uznawany jest też dawny zapis."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t04",
+      "subtopic": "wielka-i-mala-litera",
+      "title": "Wielka i mała litera",
+      "body": "## Wielką literą\n- imiona, nazwiska, pseudonimy: *Alek*, *Rudy*, *Zośka*;\n- **pierwszy wyraz tytułu** utworu (pozostałe – małą, chyba że są nazwami własnymi): *Kamienie na szaniec*, *Opowieść wigilijna*, *Syzyfowe prace*, *Quo vadis*, *Pan Tadeusz*;\n- nazwy narodowości i mieszkańców krajów oraz regionów: *Polak*, *Francuzka*, *Ślązak*, *Kaszubka*;\n- nazwy organizacji, instytucji: *Szare Szeregi*, *Armia Krajowa*;\n- nazwy świąt: *Wielkanoc*, *Boże Narodzenie*;\n- nazwy planet i ciał niebieskich w znaczeniu astronomicznym: *Ziemia krąży wokół Słońca*.\n\n## Małą literą\n- przymiotniki od nazw krajów: *polski*, *francuski*; wyrażenia *po polsku*, *po francusku*;\n- nazwy dni tygodnia i miesięcy: *sobota*, *kwiecień*;\n- nazwy wydarzeń historycznych: *powstanie warszawskie*, *bitwa pod Grunwaldem*, *akcja pod Arsenałem*, *druga wojna światowa*;\n- *ziemia* w znaczeniu ‘gleba, grunt’: *uprawiać ziemię*, *spaść na ziemię*.",
+      "pitfalls": [
+        "W tytule wielką literą piszemy tylko pierwszy wyraz: *Kamienie na szaniec*, nie *Kamienie na Szaniec*. W wypracowaniu pisanym odręcznie tytuł ujmujemy w cudzysłów.",
+        "Od 2026 r. nazwy mieszkańców miast i wsi piszemy wielką literą (*Warszawianin*). Do 2030 r. na egzaminie uznaje się też zapis małą literą, dlatego ćwiczenia tego nie sprawdzają."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t05",
+      "subtopic": "nosowki-i-koncowki",
+      "title": "Samogłoski nosowe i trudne końcówki",
+      "body": "## -ę czy -e?\n- 1. osoba liczby pojedynczej czasu teraźniejszego i przyszłego: **-ę** (*dziękuję*, *proponuję*, *chcę*, *mogę*, *wezmę*);\n- 3. osoba: **-e** (*on dziękuje*, *ona chce*, *on może*).\n\n## tę czy tą?\n- biernik (kogo? co?) – **tę**: *widzę tę książkę*, *kocham ojczyznę*;\n- narzędnik (z kim? z czym?) – **tą**: *idę z tą książką*.\n\n## -ą czy -om?\n- **-ą** – narzędnik liczby pojedynczej: *z mamą*, *z koleżanką*;\n- **-om** – celownik liczby mnogiej: *dziękuję nauczycielom*, *pomagam rodzicom*.\n\n## Czasowniki *wziąć*, *zacząć*\n*wziąłem*, *wziął*, *zacząłem* – **ą** przed *ł*; *wzięłam*, *wzięła*, *wzięli*, *zaczęła* – **ę** przed *l* i *ł* w formach żeńskich i mnogich. Bezokolicznik: *wziąć* (nigdy *wziąść*).\n\n## -ii, -i czy -ji?\n- **-ii** – po spółgłosce w wyrazach obcego pochodzenia na *-ia*: *chemia – chemii*, *Maria – Marii* (w rodzimych samo *-i*: *ziemia – ziemi*, *babcia – babci*);\n- **-ji** – po *c*, *s*, *z* w wyrazach na *-cja*, *-sja*, *-zja*: *lekcja – lekcji*, *poezja – poezji*;\n- **-i** – po samogłosce: *szyja – szyi*, *nadzieja – nadziei*.",
+      "pitfalls": [
+        "Formy *poszłem*, *wziełam*, *zaczoł* to błędy: poprawnie *poszedłem*, *wzięłam*, *zaczął*.",
+        "W wypracowaniu często pojawia się *dziękuje* zamiast *dziękuję* – sprawdź, czy mówisz o sobie (1. osoba → -ę)."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t06",
+      "subtopic": "zmiekczenia-i-dzwiecznosc",
+      "title": "Zmiękczenia oraz głoski dźwięczne i bezdźwięczne",
+      "body": "## Zmiękczenia\n- przed spółgłoską i na końcu wyrazu – kreska: *śnieg*, *ćma*, *kość*, *koń*, *jesień*;\n- przed samogłoską – litera *i*: *siano*, *ciocia*, *ziemia*, *niebo*, *dziecko*.\n\n## Utrata dźwięczności\nW wymowie głoska dźwięczna często brzmi jak bezdźwięczna: *ławka* [łafka], *żabka* [żapka], *wstążka* [wstąszka], *prośba* [proźba], *jabłko* [japko]. Pisownia zostaje taka jak w wyrazie podstawowym.\n\n## Jak sprawdzić?\nZnajdź formę, w której po trudnej głosce stoi samogłoska:\n- *ławka – ława*, *żabka – żaba*, *gwiazdka – gwiazda*;\n- *wstążka – wstęga* (wymiana g : ż), *książka – księga*;\n- *ząb – zęby*, *wróg – wroga*, *chleb – chleba*;\n- *prośba – prosić*.\n\n> Ta sama metoda działa przy ó, rz i ż – wymiana głosek w wyrazach pokrewnych to najważniejsze narzędzie ortografa.",
+      "pitfalls": [
+        "Nie zapisuj tego, co słyszysz: *łyszka*, *gwiaztka*, *proźba* to błędy. Zawsze szukaj formy z samogłoską po trudnej głosce."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t07",
+      "subtopic": "przecinek-w-zdaniu-pojedynczym",
+      "title": "Przecinek w zdaniu pojedynczym",
+      "body": "## Stawiamy przecinek\n- między członami **wyliczenia** bez spójnika: *książki, zeszyty, kredki*;\n- przed **powtórzonym spójnikiem**: *albo dziś, albo jutro*; *ani kawy, ani herbaty*; *zarówno dzieci, jak i dorośli*;\n- przy **wołaczu** (z obu stron, jeśli stoi w środku): *Kasiu, chodź!*; *Twoja propozycja, Kasiu, jest świetna.*;\n- przy **wtrąceniach i dopowiedzeniach** – zawsze dwa przecinki, gdy wtrącenie jest w środku: *Nasza wychowawczyni, pani Nowak, zaprosiła gościa.*;\n- przed *a*, *ale*, *lecz*, *czyli* łączącymi części zdania: *nie ten, lecz tamten*.\n\n## NIE stawiamy przecinka\n- po okoliczniku na początku zdania: *Pewnego dnia spotkałam…*, *Po długiej podróży dotarliśmy…*;\n- przed *jak*, *niż* w porównaniu bez orzeczenia: *szybki jak wiatr*, *wyższy niż brat*;\n- przed pojedynczymi *i*, *oraz*, *lub*, *albo*: *kredki oraz atlas*;\n- między podmiotem a orzeczeniem ani między czasownikiem a dopełnieniem: *Zabrałam książkę* (nie: *Zabrałam, książkę*).",
+      "pitfalls": [
+        "Najczęstszy błąd: przecinek po okoliczniku na początku zdania (*Pewnego dnia, spotkałem…*).",
+        "Wtrącenie w środku zdania wymaga dwóch przecinków – jeden przecinek to błąd."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t08",
+      "subtopic": "przecinek-w-zdaniu-zlozonym",
+      "title": "Przecinek między zdaniami składowymi",
+      "body": "## Zdania podrzędne – przecinek zawsze\nPrzed spójnikiem lub zaimkiem wprowadzającym zdanie podrzędne: *że*, *bo*, *ponieważ*, *aby*, *żeby*, *gdy*, *kiedy*, *jeśli*, *czy*, *który*, *gdzie*, *dlaczego*.\n\n> *Nie wiem, czy zdążę na autobus, który odjeżdża o siódmej.*\n\nJeśli zdanie podrzędne stoi na początku, przecinek stawiamy po nim: *Kiedy wróciłam, mama spała.*\n\n## Zdania współrzędne\n- **z przecinkiem** przed: *ale*, *lecz*, *a*, *więc*, *zatem*, *czyli*, *dlatego*;\n- **bez przecinka** przed pojedynczymi: *i*, *oraz*, *lub*, *albo*, *ani*.\n\n> *Było późno, więc poszłam spać.* / *Czytałam i słuchałam muzyki.*\n\nLiczy się to, czy jest drugie orzeczenie – bez niego nie ma zdania składowego (*Kupiłam chleb i mleko* – zdanie pojedyncze).",
+      "pitfalls": [
+        "Przecinek przed *który* stawiamy także wtedy, gdy zdanie z *który* jest bardzo krótkie: *książka, którą czytam*.",
+        "Przed *czy* stawiamy przecinek, gdy wprowadza zdanie podrzędne (*Nie wiem, czy przyjdzie*), ale nie wtedy, gdy znaczy *albo* (*dziś czy jutro*)."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t09",
+      "subtopic": "przecinek-w-zdaniu-zlozonym",
+      "title": "Spójniki złożone i zdania wtrącone",
+      "body": "## Spójniki złożone – jeden przecinek, przed całością\n*mimo że*, *chyba że*, *tylko że*, *zwłaszcza że*, *podczas gdy*:\n\n> *Poszliśmy na spacer, mimo że padało.* (nie: *mimo, że*)\n> *Wrócimy wcześniej, chyba że autobus się spóźni.*\n\nPrzy *dlatego że* przecinek można postawić przed *dlatego* albo przed *że* – w zadaniach na wstawianie przecinków lepiej szukać innych przykładów.\n\n## Zdanie wtrącone – przecinki z obu stron\n> *Książka, którą dostałam na urodziny, okazała się nudna.*\n\n## Przecinek przed *i* – kiedy jednak tak?\nGdy zamyka zdanie wtrącone albo równoważnik stojący przed *i*:\n\n> *Powiedziałam, że przyjdę, i dotrzymałam słowa.*\n\nTen przecinek nie należy do *i*, tylko zamyka zdanie *że przyjdę*. Stawiamy go także przed powtórzonym *i*: *i ty, i ja*.",
+      "pitfalls": [
+        "Zapis *mimo, że* to błąd – przecinek stoi przed *mimo*.",
+        "Zapomniany drugi przecinek po zdaniu wtrąconym to jeden z najczęstszych błędów w wypracowaniach."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t10",
+      "subtopic": "przecinek-a-imieslowy",
+      "title": "Imiesłowowy równoważnik zdania i przecinek",
+      "body": "## Zasada\nImiesłowowy równoważnik zdania (imiesłów przysłówkowy z określeniami: *-ąc*, *-wszy*, *-łszy*) **zawsze** oddzielamy przecinkiem:\n- na początku: *Wróciwszy ze szkoły, zjadłam obiad.*\n- w środku – z obu stron: *Mój brat, zobaczywszy mnie przy biurku, zaproponował pomoc.*\n- na końcu: *Siedziała przy oknie, przewracając kartki.*\n\n## Warunek poprawności\nWykonawca czynności z równoważnika musi być **podmiotem zdania**. Błędne: *Wchodząc do klasy, zadzwonił dzwonek* (dzwonek nie wchodził). Poprawne: *Wchodząc do klasy, usłyszałam dzwonek.*\n\n## Uwaga na imiesłowy przymiotnikowe\nImiesłów przymiotnikowy (*czytający*, *siedzący*, *przeczytany*) odmienia się jak przymiotnik i określa rzeczownik. W typowym użyciu nie wymaga przecinka: *Dziewczynka czytająca książkę nie zauważyła gościa.*\n\n## Przekształcanie\n*Gdy skończyła czytać, odłożyła książkę* → *Skończywszy czytać, odłożyła książkę* (czynność wcześniejsza → imiesłów uprzedni). *Kiedy szedł do szkoły, powtarzał wiersz* → *Idąc do szkoły, powtarzał wiersz* (czynność równoczesna → imiesłów współczesny).",
+      "pitfalls": [
+        "Równoważnik w środku zdania wymaga dwóch przecinków – także wtedy, gdy po nim stoi *i*.",
+        "Równoważnik z innym wykonawcą czynności niż podmiot to błąd składniowy, który egzaminatorzy CKE często wskazują w wypracowaniach."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t11",
+      "subtopic": "inne-znaki",
+      "title": "Dwukropek, średnik, nawias, cudzysłów, myślnik",
+      "body": "## Dwukropek\nzapowiada to, co następuje: wyliczenie poprzedzone wyrazem uogólniającym (*Zabierz trzy rzeczy: mapę, latarkę i kompas*), wyjaśnienie, cytat lub przytoczenie (*Mama zapytała: „Gdzie byłaś?”*).\n\n## Średnik\noddziela zdania składowe luźniej związane niż przy przecinku, ale mocniej niż przy kropce; porządkuje dłuższe wyliczenia.\n\n## Nawias\nzawiera informację dodatkową, którą można pominąć: *Adam Mickiewicz (1798–1855)*.\n\n## Cudzysłów\n- cytat i przytoczenie cudzych słów;\n- tytuł w tekście pisanym ręcznie: *„Zemsta” Fredry*;\n- ironia lub dystans: *nasz „punktualny” kolega*;\n- wyraz omawiany jako wyraz (w druku częściej kursywa).\n\n## Myślnik\n- w miejscu opuszczonego wyrazu: *Ola lubi matematykę, a Kuba – historię.*;\n- przed wyrazem podsumowującym wyliczenie: *Ojczyzna, honor, przyjaźń – to ważne wartości.*;\n- w zapisie dialogu;\n- dla zaskoczenia, wyróżnienia: *Wrócił – po dziesięciu latach.*",
+      "pitfalls": [
+        "Myślnik (–) to nie łącznik (-). Łącznik stoi wewnątrz wyrazu bez spacji (*biało-czerwony*), myślnik ma spacje z obu stron.",
+        "Dwukropek po czasowniku przed zwykłym wyliczeniem jest zbędny: *Kupiłam chleb, masło i ser*."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t12",
+      "subtopic": "zapis-dialogu-i-cytatu",
+      "title": "Zapis dialogu i cytowanie",
+      "body": "## Dialog\n- Każda wypowiedź nowej postaci – od nowej linii, po myślniku.\n- Komentarz narratora z czasownikiem mówienia (*powiedział*, *zapytała*, *odparł*) – po myślniku, **małą literą**, bez kropki przed nim:\n> *– Wracam jutro – powiedział tata.*\n- Pytajnik i wykrzyknik zostają przed myślnikiem:\n> *– Idziesz? – zapytała Ola.*\n- Komentarz, który **nie** dotyczy mówienia, to osobne zdanie: kropka po wypowiedzi, wielka litera po myślniku:\n> *– Wracam jutro. – Tata zamknął drzwi.*\n- Wypowiedź przerwana komentarzem i kontynuowana:\n> *– Pójdę – odpowiedział Kuba – ale dopiero po obiedzie.*\n\n## Cytat i mowa niezależna w tekście ciągłym\nPrzed przytoczeniem – dwukropek, przytoczenie w cudzysłowie, wielka litera. Kropka po cudzysłowie zamykającym:\n> *Mama powiedziała: „Wróć przed zmrokiem”.*",
+      "pitfalls": [
+        "Błąd: *– Wracam jutro. – powiedział tata.* Kropka przed komentarzem z czasownikiem mówienia jest zbędna.",
+        "W wypracowaniu dialog zapisujemy myślnikami, a nie cudzysłowem przy każdej kwestii."
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-t13",
+      "subtopic": "bledy-w-wypracowaniu",
+      "title": "Korekta własnego tekstu – lista kontrolna",
+      "body": "Na egzaminie ortografia i interpunkcja w wypracowaniu to aż 3 punkty (2 + 1), a w ogłoszeniu dopuszczalne są łącznie tylko dwa błędy. Zostaw 5 minut na czytanie pracy pod kątem typowych pułapek.\n\n## Ortografia – sprawdź\n1. *bohater*, *wahać się*, *spojrzeć*, *naprawdę*;\n2. *na pewno*, *w ogóle*, *od razu*, *po prostu*, *na razie*, *na co dzień*;\n3. *nie* z czasownikami i imiesłowami przysłówkowymi osobno (*nie wiedząc*);\n4. *-ę* w 1. osobie: *dziękuję*, *proponuję*, *chcę*;\n5. *chciałbym*, *poszłabym* – łącznie;\n6. tytuły: wielka litera tylko na początku (*„Kamienie na szaniec”*), nazwy dni i miesięcy małą literą.\n\n## Interpunkcja – sprawdź\n1. przecinek przed *że*, *który*, *bo*, *ponieważ*, *aby*, *czy*, *gdy*;\n2. przecinek przy imiesłowowym równoważniku zdania;\n3. dwa przecinki przy wtrąceniu i zdaniu wtrąconym;\n4. brak przecinka po *Pewnego dnia* i przed pojedynczym *i*;\n5. zapis dialogu: myślniki, mała litera po *– powiedział*.",
+      "pitfalls": [
+        "Ten sam błąd ortograficzny powtórzony w jednym wyrazie liczy się raz – ale dwa różne wyrazy to dwa błędy.",
+        "W 2026 r. punkt za ortografię w wypracowaniu zdobyło tylko 29% zdających, a za interpunkcję – 33%."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ortografia-interpunkcja-001",
+      "type": "inline_choice",
+      "subtopic": "u-o-rz-z-h-ch",
+      "prompt": "Uzupełnij tekst. W każdym miejscu wybierz poprawną literę lub dwuznak.",
+      "text": "Dziadek był człowiekiem {{1}}ojnym i nigdy się nie wa{{2}}ał, gdy ktoś potrzebował pomocy. Kiedy spoj{{3}}eliśmy na jego ogr{{4}}d, zobaczyliśmy gęste k{{5}}aki porzeczek.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "ch",
+            "h"
+          ],
+          "answer": "h"
+        },
+        {
+          "id": "2",
+          "options": [
+            "h",
+            "ch"
+          ],
+          "answer": "h"
+        },
+        {
+          "id": "3",
+          "options": [
+            "ż",
+            "rz"
+          ],
+          "answer": "rz"
+        },
+        {
+          "id": "4",
+          "options": [
+            "u",
+            "ó"
+          ],
+          "answer": "ó"
+        },
+        {
+          "id": "5",
+          "options": [
+            "rz",
+            "ż"
+          ],
+          "answer": "rz"
+        }
+      ],
+      "explanation": "*Hojny* i *wahać się* to wyrazy do zapamiętania – nie ma w nich wymiany, która uzasadniałaby *h*. W wyrazach *spojrzeć* i *krzaki* piszemy *rz*, bo stoi ono po spółgłoskach *j* i *k*. *Ogród* ma *ó*, ponieważ w innych formach wymienia się ono na *o*: *ogrodu*, *ogrodnik*.",
+      "difficulty": 2,
+      "tags": [
+        "h-ch",
+        "rz-po-spolglosce",
+        "wymiana-o-o"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-002",
+      "type": "find_error",
+      "subtopic": "u-o-rz-z-h-ch",
+      "prompt": "W zdaniu z uczniowskiego wypracowania są trzy błędy ortograficzne. Zaznacz błędnie zapisane wyrazy.",
+      "text": "Główny [[bochater|bohater]] noweli długo się [[wachał|wahał]], ale w końcu [[spojżał|spojrzał]] prawdzie w oczy i przyznał się do błędu.",
+      "explanation": "*Bohater* i *wahać się* piszemy przez *h* – to wyrazy do zapamiętania, bez wymiany. W *spojrzeć* po spółgłosce *j* piszemy *rz* (tak jak w *ujrzeć*). Wszystkie trzy błędy należą do najczęściej wskazywanych przez egzaminatorów.",
+      "difficulty": 1,
+      "tags": [
+        "h-ch",
+        "rz-po-spolglosce",
+        "bledy-typowe"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-003",
+      "type": "fill_blank",
+      "subtopic": "u-o-rz-z-h-ch",
+      "prompt": "Wpisz wskazane formy wyrazów. Każda z nich zawiera wymianę głosek, która uzasadnia pisownię wyróżnionej litery w pierwszym wyrazie.",
+      "text": "*dw__ó__r* → dopełniacz liczby pojedynczej: {{1}}\n\n*mo__rz__e* → przymiotnik: {{2}}\n\n*dru__h__* → rzeczownik oznaczający grupę harcerzy: {{3}}\n\n*mu__ch__a* → miejscownik liczby pojedynczej: o {{4}}",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "dworu"
+          ],
+          "placeholder": "kogo? czego?"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "morski"
+          ],
+          "placeholder": "jaki?"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "drużyna"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "musze"
+          ],
+          "placeholder": "o kim? o czym?"
+        }
+      ],
+      "explanation": "Wymiana głosek to najpewniejsza metoda: *ó* wymienia się na *o* (*dwór – dworu*), *rz* na *r* (*morze – morski*), *h* na *ż* (*druh – drużyna*), a *ch* na *sz* (*mucha – musze*). Gdy wymiany nie ma (*bohater*, *żaba*), pisownię trzeba zapamiętać.",
+      "difficulty": 2,
+      "tags": [
+        "wymiana-glosek",
+        "wyrazy-pokrewne"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-004",
+      "type": "single_choice",
+      "subtopic": "u-o-rz-z-h-ch",
+      "prompt": "W którym szeregu wszystkie wyrazy zapisano poprawnie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "rzeczka, wieżowiec, żółw, ołówek"
+        },
+        {
+          "id": "B",
+          "text": "góral, kożuch, bochater, druh"
+        },
+        {
+          "id": "C",
+          "text": "przygoda, wieżyć, ruch, mrówka"
+        },
+        {
+          "id": "D",
+          "text": "kłódka, malutki, rysónek, pióro"
+        }
+      ],
+      "answer": "A",
+      "explanation": "W szeregu A wszystko się zgadza: *rzeczka* (jak *rzeka*), *wieżowiec* (od *wieża*), *żółw* i *ołówek* (zakończenie *-ówek*). W B błędny jest *bochater* (poprawnie *bohater*), w C – *wieżyć* (*wierzyć*, bo *wiara*: rz wymienia się na r), w D – *rysónek* (zakończenie *-unek* piszemy przez *u*).",
+      "difficulty": 2,
+      "tags": [
+        "rz-z",
+        "u-o",
+        "zakonczenia"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-005",
+      "type": "true_false",
+      "subtopic": "u-o-rz-z-h-ch",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W wyrazie *rysunek* piszemy *u*, ponieważ jest to zakończenie *-unek*.",
+          "answer": true
+        },
+        {
+          "text": "Pisownię *ch* w wyrazie *chór* uzasadnia wymiana *ch* na *sz*.",
+          "answer": false
+        },
+        {
+          "text": "Pisownię *rz* w wyrazie *rzeka* można sprawdzić, znajdując wyraz pokrewny z *r*.",
+          "answer": false
+        },
+        {
+          "text": "Wyraz *żuraw* należy do wyrazów, których pisownię trzeba zapamiętać.",
+          "answer": true
+        }
+      ],
+      "explanation": "Zakończenie *-unek* zawsze piszemy przez *u* (*rysunek*, *pakunek*). W wyrazie *chór* nie ma wymiany *ch : sz* – to wyraz do zapamiętania. *Rzeka* nie ma wyrazu pokrewnego z *r* (*rzeczka*, *rzeczny* też mają *rz*), więc także jej pisownię trzeba zapamiętać – podobnie jak pisownię wyrazu *żuraw*.",
+      "difficulty": 2,
+      "tags": [
+        "zakonczenia",
+        "wyrazy-do-zapamietania"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-006",
+      "type": "inline_choice",
+      "subtopic": "u-o-rz-z-h-ch",
+      "prompt": "Uzupełnij tekst. W każdym miejscu wybierz *ó* albo *u*.",
+      "text": "Krak{{1}}w zachwycił mnie od pierwszego dnia. Kupiłam poczt{{2}}wkę z widokiem Wawelu, a młodszy brat, który godzinami mal{{3}}je, od razu zaczął szkicować. Jego najnowszy rys{{4}}nek wisi już na lod{{5}}wce.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "u",
+            "ó"
+          ],
+          "answer": "ó"
+        },
+        {
+          "id": "2",
+          "options": [
+            "ó",
+            "u"
+          ],
+          "answer": "ó"
+        },
+        {
+          "id": "3",
+          "options": [
+            "ó",
+            "u"
+          ],
+          "answer": "u"
+        },
+        {
+          "id": "4",
+          "options": [
+            "u",
+            "ó"
+          ],
+          "answer": "u"
+        },
+        {
+          "id": "5",
+          "options": [
+            "u",
+            "ó"
+          ],
+          "answer": "ó"
+        }
+      ],
+      "explanation": "Zakończenia *-ów* i *-ówka* piszemy przez *ó*: *Kraków*, *pocztówka*, *lodówka* (w nazwie miasta ó dodatkowo wymienia się na o: *Krakowa*). Zakończenia *-uje* i *-unek* piszemy przez *u*: *maluje*, *rysunek*.",
+      "difficulty": 1,
+      "tags": [
+        "zakonczenia",
+        "u-o"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-007",
+      "type": "inline_choice",
+      "subtopic": "u-o-rz-z-h-ch",
+      "prompt": "Uzupełnij tekst. W każdym miejscu wybierz *ó* albo *u*. Uwaga na wyjątki.",
+      "text": "Wieczorem zamknęłam furtkę na zas{{1}}wkę, wkręciłam nową żar{{2}}wkę w przedpokoju i znalazłam pod biurkiem zgubioną sk{{3}}wkę od pióra. Potem spięłam włosy ws{{4}}wką i zajęłam się nauką.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "ó",
+            "u"
+          ],
+          "answer": "u"
+        },
+        {
+          "id": "2",
+          "options": [
+            "u",
+            "ó"
+          ],
+          "answer": "ó"
+        },
+        {
+          "id": "3",
+          "options": [
+            "u",
+            "ó"
+          ],
+          "answer": "u"
+        },
+        {
+          "id": "4",
+          "options": [
+            "ó",
+            "u"
+          ],
+          "answer": "u"
+        }
+      ],
+      "explanation": "Zakończenie *-ówka* piszemy przez *ó* (*żarówka*), ale są wyjątki: *zasuwka*, *skuwka*, *wsuwka*. Te wyrazy pochodzą od czasowników *zasuwać*, *skuwać* i *wsuwać*, więc *u* należy do rdzenia, a nie do zakończenia.",
+      "difficulty": 3,
+      "tags": [
+        "zakonczenia",
+        "wyjatki",
+        "u-o"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-008",
+      "type": "find_error",
+      "subtopic": "u-o-rz-z-h-ch",
+      "prompt": "W tekście są trzy błędy ortograficzne. Zaznacz błędnie zapisane wyrazy.",
+      "text": "Nad [[żeką|rzeką]] przeleciał samotny [[żóraw|żuraw]], a mój młodszy brat aż [[krzykną|krzyknął]] z zachwytu.",
+      "explanation": "*Rzeka* i *żuraw* to wyrazy do zapamiętania – nie ma w nich wymiany, która podpowie pisownię *rz*, *ż* czy *u*. Forma czasu przeszłego od *krzyknąć* to *krzyknął* – w wymowie końcowe *ł* bywa niesłyszalne, ale w piśmie musi się pojawić.",
+      "difficulty": 2,
+      "tags": [
+        "wyrazy-do-zapamietania",
+        "rz-z",
+        "u-o"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-009",
+      "type": "inline_choice",
+      "subtopic": "nie-z-czesciami-mowy",
+      "prompt": "Wybierz poprawny zapis w każdym miejscu.",
+      "text": "Spóźniłam się {{1}}, bo {{2}}, że autobus odjeżdża wcześniej. {{3}} zmiany w rozkładzie, czekałam na przystanku pół godziny. Było to dla mnie bardzo {{4}} doświadczenie.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "nie chcący",
+            "niechcący"
+          ],
+          "answer": "niechcący"
+        },
+        {
+          "id": "2",
+          "options": [
+            "nie wiedziałam",
+            "niewiedziałam"
+          ],
+          "answer": "nie wiedziałam"
+        },
+        {
+          "id": "3",
+          "options": [
+            "Niezauważywszy",
+            "Nie zauważywszy"
+          ],
+          "answer": "Nie zauważywszy"
+        },
+        {
+          "id": "4",
+          "options": [
+            "nieprzyjemne",
+            "nie przyjemne"
+          ],
+          "answer": "nieprzyjemne"
+        }
+      ],
+      "explanation": "*Niechcący* (= przypadkiem) to przysłówek pisany łącznie. Z czasownikami (*nie wiedziałam*) i imiesłowami przysłówkowymi (*nie zauważywszy*) *nie* piszemy rozdzielnie. Z przymiotnikami w stopniu równym (*nieprzyjemne*) – łącznie.",
+      "difficulty": 2,
+      "tags": [
+        "nie-z-czasownikami",
+        "nie-z-imieslowami",
+        "nie-z-przymiotnikami"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-010",
+      "type": "find_error",
+      "subtopic": "nie-z-czesciami-mowy",
+      "prompt": "W tekście są trzy błędy w pisowni *nie*. Zaznacz błędnie zapisane fragmenty.",
+      "text": "To był [[nie zwykły|niezwykły]] dzień. [[Niewiedząc|Nie wiedząc]], co robić, poszłam do biblioteki, ale [[niebyło|nie było]] tam nikogo.",
+      "explanation": "*Niezwykły* to przymiotnik w stopniu równym – piszemy łącznie. *Nie wiedząc* to imiesłów przysłówkowy, a *nie było* – czasownik; w obu przypadkach *nie* piszemy rozdzielnie.",
+      "difficulty": 2,
+      "tags": [
+        "nie-z-czasownikami",
+        "nie-z-imieslowami",
+        "nie-z-przymiotnikami"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-011",
+      "type": "inline_choice",
+      "subtopic": "nie-z-czesciami-mowy",
+      "prompt": "Wybierz poprawny zapis w każdym miejscu.",
+      "text": "Wbrew obawom zadanie okazało się {{1}}, lecz całkiem łatwe. {{2}} jednak czytam polecenia dość uważnie, a w drugim zadaniu czekała {{3}} pułapka. {{4}} uczeń by się na niej pomylił.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "nietrudne",
+            "nie trudne"
+          ],
+          "answer": "nie trudne"
+        },
+        {
+          "id": "2",
+          "options": [
+            "Nie zawsze",
+            "Niezawsze"
+          ],
+          "answer": "Nie zawsze"
+        },
+        {
+          "id": "3",
+          "options": [
+            "nielada",
+            "nie lada"
+          ],
+          "answer": "nie lada"
+        },
+        {
+          "id": "4",
+          "options": [
+            "Nie jeden",
+            "Niejeden"
+          ],
+          "answer": "Niejeden"
+        }
+      ],
+      "explanation": "W wyraźnym przeciwstawieniu (*nie trudne, lecz całkiem łatwe* – jedną cechę odrzucamy, drugą podajemy w zamian) *nie* z przymiotnikiem piszemy rozdzielnie. Uwaga: w zdaniu *nietrudne, lecz podchwytliwe* przeciwstawienia nie ma (obie cechy są prawdziwe), więc pisownia byłaby łączna. *Zawsze* nie jest przysłówkiem odprzymiotnikowym, więc *nie zawsze* – osobno. *Nie lada* to stałe wyrażenie pisane rozdzielnie. *Niejeden* (= wielu) to osobny wyraz pisany łącznie – w przeciwieństwie do *nie jeden, lecz dwa*, gdzie chodzi o liczbę.",
+      "difficulty": 3,
+      "tags": [
+        "nie-przeciwstawienie",
+        "nie-z-przyslowkami",
+        "wyjatki"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-012",
+      "type": "multiple_choice",
+      "subtopic": "nie-z-czesciami-mowy",
+      "prompt": "Które wyrażenia zapisano poprawnie? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "nie ja"
+        },
+        {
+          "id": "B",
+          "text": "niepięć"
+        },
+        {
+          "id": "C",
+          "text": "nieprzyjaciel"
+        },
+        {
+          "id": "D",
+          "text": "nie dawno"
+        },
+        {
+          "id": "E",
+          "text": "nie śpiąc"
+        },
+        {
+          "id": "F",
+          "text": "nienawidzić"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ],
+      "explanation": "Z zaimkami (*nie ja*) i liczebnikami (*nie pięć*) *nie* piszemy osobno, więc B jest błędne. Z rzeczownikami – łącznie (*nieprzyjaciel*). *Niedawno* to przysłówek pisany łącznie, więc D jest błędne. *Nie śpiąc* to imiesłów przysłówkowy – rozdzielnie. *Nienawidzić* nie istnieje bez *nie*, dlatego piszemy łącznie.",
+      "difficulty": 3,
+      "tags": [
+        "nie-z-zaimkami",
+        "nie-z-liczebnikami",
+        "nie-z-rzeczownikami"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-013",
+      "type": "true_false",
+      "subtopic": "nie-z-czesciami-mowy",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W zdaniu *Aktorzy zagrali niemą scenę, porozumiewając się tylko gestami* wyraz *niemą* zapisano poprawnie.",
+          "answer": true
+        },
+        {
+          "text": "W zdaniu *Nie ma go w domu* wyrażenie *nie ma* piszemy rozdzielnie, ponieważ *ma* jest czasownikiem.",
+          "answer": true
+        },
+        {
+          "text": "Wyraz *niechcący* zawsze piszemy rozdzielnie, ponieważ zawiera imiesłów przysłówkowy.",
+          "answer": false
+        }
+      ],
+      "explanation": "*Niemy* (*niema*, *niemą*) to przymiotnik oznaczający ‘bez słów’ – piszemy go łącznie. *Nie ma* to czasownik z przeczeniem – rozdzielnie. *Niechcący* jest przysłówkiem (= przypadkiem), a nie imiesłowem, dlatego piszemy go łącznie; rozdzielnie zapisujemy imiesłów *nie chcąc*.",
+      "difficulty": 3,
+      "tags": [
+        "niema-nie-ma",
+        "niechcacy",
+        "nie-z-czasownikami"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-014",
+      "type": "open_answer",
+      "subtopic": "nie-z-czesciami-mowy",
+      "prompt": "Wyjaśnij, dlaczego w zdaniu *Nie wiedząc o niczym, gospodarz przyjął niezapowiedzianego gościa* wyrażenie *nie wiedząc* zapisano rozdzielnie, a wyraz *niezapowiedzianego* – łącznie. Nazwij części mowy.",
+      "modelAnswer": "*Nie wiedząc* to imiesłów przysłówkowy współczesny (zakończenie *-ąc*), a z imiesłowami przysłówkowymi *nie* piszemy rozdzielnie. *Niezapowiedzianego* to imiesłów przymiotnikowy bierny (odmienia się jak przymiotnik), a z imiesłowami przymiotnikowymi *nie* piszemy łącznie.",
+      "rubric": [
+        {
+          "text": "Nazwałam *nie wiedząc* imiesłowem przysłówkowym i podałam zasadę: z takimi imiesłowami *nie* piszemy rozdzielnie.",
+          "points": 1
+        },
+        {
+          "text": "Nazwałam *niezapowiedzianego* imiesłowem przymiotnikowym i podałam zasadę: z takimi imiesłowami *nie* piszemy łącznie.",
+          "points": 1
+        }
+      ],
+      "explanation": "Rozpoznanie rodzaju imiesłowu rozstrzyga pisownię: przysłówkowy (nieodmienny, *-ąc*, *-wszy*) – osobno, przymiotnikowy (odmienny, *-ący*, *-ny*, *-ty*) – razem. Od 2026 r. łączna pisownia z imiesłowami przymiotnikowymi obowiązuje bez wyjątków.",
+      "difficulty": 3,
+      "tags": [
+        "nie-z-imieslowami",
+        "uzasadnianie-pisowni"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-015",
+      "type": "fill_blank",
+      "subtopic": "nie-z-czesciami-mowy",
+      "prompt": "Połącz *nie* z wyrazem podanym w nawiasie i wpisz poprawny zapis w lukę.",
+      "text": "W pokoju brata zawsze panuje straszny {{1}} (*nie* + *porządek*). Przeczytałam {{2}} (*nie* + *dwa*), lecz trzy rozdziały. {{3}} (*nie* + *tak*) wyobrażałam sobie zakończenie. Ta odpowiedź jest {{4}} (*nie* + *poprawna*).",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "nieporządek"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "nie dwa"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Nie tak"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "niepoprawna"
+          ]
+        }
+      ],
+      "explanation": "*Nie* z rzeczownikami (*nieporządek*) i przymiotnikami w stopniu równym (*niepoprawna*) piszemy łącznie. Z liczebnikami (*nie dwa*) i zaimkami (*nie tak*) – rozdzielnie.",
+      "difficulty": 1,
+      "tags": [
+        "nie-z-rzeczownikami",
+        "nie-z-liczebnikami",
+        "nie-z-zaimkami"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-016",
+      "type": "inline_choice",
+      "subtopic": "pisownia-laczna-i-rozdzielna",
+      "prompt": "Wybierz poprawny zapis w każdym miejscu.",
+      "text": "{{1}} przyjdę na próbę, ale {{2}} muszę skończyć zadanie. {{3}} się nie stresuj – {{4}} zadzwoń, gdy dojedziesz.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "Napewno",
+            "Na pewno"
+          ],
+          "answer": "Na pewno"
+        },
+        {
+          "id": "2",
+          "options": [
+            "na razie",
+            "narazie"
+          ],
+          "answer": "na razie"
+        },
+        {
+          "id": "3",
+          "options": [
+            "Wogóle",
+            "W ogóle"
+          ],
+          "answer": "W ogóle"
+        },
+        {
+          "id": "4",
+          "options": [
+            "po prostu",
+            "poprostu"
+          ],
+          "answer": "po prostu"
+        }
+      ],
+      "explanation": "*Na pewno*, *na razie*, *w ogóle* i *po prostu* to wyrażenia przyimkowe – przyimek i wyraz, z którym się łączy, piszemy osobno. Zapisy łączne należą do najczęstszych błędów w wypracowaniach.",
+      "difficulty": 1,
+      "tags": [
+        "wyrazenia-przyimkowe",
+        "bledy-typowe"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-017",
+      "type": "find_error",
+      "subtopic": "pisownia-laczna-i-rozdzielna",
+      "prompt": "W tekście są cztery błędy w pisowni łącznej i rozdzielnej. Zaznacz błędnie zapisane fragmenty.",
+      "text": "[[W między czasie|W międzyczasie]] kot wyskoczył [[z pod|spod]] łóżka i [[na prawdę|naprawdę]] mnie przestraszył. Po chwili usłyszałam miauczenie [[z za|zza]] szafy.",
+      "explanation": "*W międzyczasie* zawiera rzeczownik *międzyczas*, pisany łącznie. *Spod* i *zza* to przyimki złożone – zawsze łącznie. *Naprawdę* (= rzeczywiście) to przysłówek pisany łącznie.",
+      "difficulty": 3,
+      "tags": [
+        "przyimki-zlozone",
+        "wyrazenia-przyimkowe"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-018",
+      "type": "inline_choice",
+      "subtopic": "pisownia-laczna-i-rozdzielna",
+      "prompt": "Wybierz poprawny zapis cząstki *by* w każdym miejscu.",
+      "text": "Chętnie {{1}} z wami do kina, ale mama twierdzi, że najpierw {{2}} posprzątać pokój. {{3}} pomyślał, że na jednej półce zmieści się tyle książek! Chyba {{4}} kupić drugą.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "poszła bym",
+            "poszłabym"
+          ],
+          "answer": "poszłabym"
+        },
+        {
+          "id": "2",
+          "options": [
+            "trzeba by",
+            "trzebaby"
+          ],
+          "answer": "trzeba by"
+        },
+        {
+          "id": "3",
+          "options": [
+            "Ktoby",
+            "Kto by"
+          ],
+          "answer": "Kto by"
+        },
+        {
+          "id": "4",
+          "options": [
+            "należało by",
+            "należałoby"
+          ],
+          "answer": "należałoby"
+        }
+      ],
+      "explanation": "*By* piszemy łącznie z osobowymi formami czasownika: *poszłabym*, *należałoby* (*należało* to forma 3. osoby). Rozdzielnie – z wyrazami, które nie są osobowymi formami czasownika: *trzeba by* (*trzeba* się nie odmienia przez osoby) i *kto by* (zaimek).",
+      "difficulty": 3,
+      "tags": [
+        "by-z-czasownikami",
+        "formy-nieosobowe"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-019",
+      "type": "single_choice",
+      "subtopic": "pisownia-laczna-i-rozdzielna",
+      "prompt": "Wskaż zdanie zapisane bezbłędnie.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Na codzień chodzę do szkoły pieszo."
+        },
+        {
+          "id": "B",
+          "text": "Przede wszystkim musisz się wyspać, a poza tym zjeść śniadanie."
+        },
+        {
+          "id": "C",
+          "text": "Spotkamy się na przeciwko kina zaraz po lekcjach."
+        },
+        {
+          "id": "D",
+          "text": "Napewno zdążysz, jeśli wyjdziesz od razu."
+        }
+      ],
+      "answer": "B",
+      "explanation": "*Przede wszystkim* i *poza tym* piszemy rozdzielnie – zdanie B jest poprawne. W A powinno być *na co dzień* (trzy wyrazy), w C – *naprzeciwko* (łącznie), w D – *na pewno* (rozdzielnie).",
+      "difficulty": 2,
+      "tags": [
+        "wyrazenia-przyimkowe"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-020",
+      "type": "fill_blank",
+      "subtopic": "pisownia-laczna-i-rozdzielna",
+      "prompt": "Połącz podane elementy i wpisz poprawny zapis w lukę.",
+      "text": "{{1}} (*chodź* + *że*) wreszcie, bo się spóźnimy! Na turnieju spotkaliśmy {{2}} (*eks* + *mistrza*) świata w szachach. Zainstaluj program {{3}} (*anty* + *wirusowy*). Wróciliśmy z wycieczki {{4}} (*przed* + *wczoraj*).",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Chodźże"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "eksmistrza"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "antywirusowy"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "przedwczoraj"
+          ]
+        }
+      ],
+      "explanation": "Cząstkę *-że* piszemy łącznie z wyrazem, do którego się odnosi: *chodźże*. Przedrostki *eks-*, *anty-*, *przed-* łączą się z wyrazem pisanym małą literą bez łącznika: *eksmistrz*, *antywirusowy*, *przedwczoraj*. Łącznik stawiamy dopiero przed wyrazem pisanym wielką literą.",
+      "difficulty": 3,
+      "tags": [
+        "czastki",
+        "przedrostki"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-021",
+      "type": "true_false",
+      "subtopic": "pisownia-laczna-i-rozdzielna",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "W wyrazie *zrobiłabyś* cząstkę *-byś* zapisano łącznie, ponieważ łączy się ona z osobową formą czasownika.",
+          "answer": true
+        },
+        {
+          "text": "W wyrażeniu *można by* cząstkę *by* należy zapisać łącznie, bo *można* jest czasownikiem w formie osobowej.",
+          "answer": false
+        }
+      ],
+      "explanation": "*Zrobiła* to osobowa forma czasownika, więc *zrobiłabyś* piszemy łącznie. *Można* (podobnie jak *trzeba*, *warto*) nie odmienia się przez osoby, dlatego *można by* piszemy osobno.",
+      "difficulty": 2,
+      "tags": [
+        "by-z-czasownikami"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-022",
+      "type": "flashcard",
+      "subtopic": "pisownia-laczna-i-rozdzielna",
+      "prompt": "Które wyrażenia uczniowie najczęściej błędnie piszą łącznie – a które rozdzielnie?",
+      "back": "**Rozdzielnie:** *na pewno, w ogóle, od razu, po prostu, na razie, na co dzień, z powrotem, przede wszystkim*.\n\n**Łącznie:** *naprawdę, wkrótce, naprzeciwko, w międzyczasie, zza, spod*.",
+      "difficulty": 1,
+      "tags": [
+        "wyrazenia-przyimkowe"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-023",
+      "type": "inline_choice",
+      "subtopic": "wielka-i-mala-litera",
+      "prompt": "Uczennica pisze odręcznie, więc tytuły ujmuje w cudzysłów. Wybierz poprawny zapis w każdym tytule.",
+      "text": "Przeczytałam już „Kamienie na {{1}}” i „Opowieść {{2}}”, a teraz kończę „Syzyfowe {{3}}”. Najdłużej czytałam „Quo {{4}}”.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "Szaniec",
+            "szaniec"
+          ],
+          "answer": "szaniec"
+        },
+        {
+          "id": "2",
+          "options": [
+            "wigilijną",
+            "Wigilijną"
+          ],
+          "answer": "wigilijną"
+        },
+        {
+          "id": "3",
+          "options": [
+            "Prace",
+            "prace"
+          ],
+          "answer": "prace"
+        },
+        {
+          "id": "4",
+          "options": [
+            "vadis",
+            "Vadis"
+          ],
+          "answer": "vadis"
+        }
+      ],
+      "explanation": "W tytułach utworów wielką literą piszemy tylko pierwszy wyraz (i ewentualne nazwy własne). Dlatego: *Kamienie na szaniec*, *Opowieść wigilijna*, *Syzyfowe prace*, *Quo vadis*. Zapis każdego wyrazu wielką literą to zwyczaj angielski, nie polski.",
+      "difficulty": 2,
+      "tags": [
+        "tytuly",
+        "wielka-litera"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec",
+        "opowiesc-wigilijna",
+        "syzyfowe-prace",
+        "quo-vadis"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-024",
+      "type": "find_error",
+      "subtopic": "wielka-i-mala-litera",
+      "prompt": "W zdaniu są trzy błędy w użyciu wielkiej i małej litery. Zaznacz błędnie zapisane fragmenty.",
+      "text": "W [[Sobotę|sobotę]] obejrzeliśmy film o [[Powstaniu Warszawskim|powstaniu warszawskim]], a wieczorem rozmawialiśmy z [[francuzem|Francuzem]], który świetnie mówi po polsku.",
+      "explanation": "Nazwy dni tygodnia piszemy małą literą. Nazwy wydarzeń historycznych także zapisujemy małą literą: *powstanie warszawskie*, *bitwa pod Grunwaldem*. Nazwy narodowości (*Francuz*, *Polak*) piszemy wielką literą, ale przymiotniki i wyrażenia od nich utworzone – małą (*po polsku*, *francuski*).",
+      "difficulty": 2,
+      "tags": [
+        "wydarzenia-historyczne",
+        "narodowosci",
+        "dni-tygodnia"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-025",
+      "type": "single_choice",
+      "subtopic": "wielka-i-mala-litera",
+      "prompt": "W którym zdaniu poprawnie zapisano wyraz *ziemia* / *Ziemia*?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rolnik od rana uprawiał Ziemię na polu za domem."
+        },
+        {
+          "id": "B",
+          "text": "Z kosmosu ziemia wygląda jak niebieska kula."
+        },
+        {
+          "id": "C",
+          "text": "Upuszczony talerz spadł na Ziemię i się rozbił."
+        },
+        {
+          "id": "D",
+          "text": "Ziemia obiega Słońce w ciągu roku."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Wielką literą piszemy nazwę planety (*Ziemia obiega Słońce*), więc poprawne jest D. W A i C chodzi o glebę lub podłoże – wtedy *ziemia* to rzeczownik pospolity pisany małą literą. W B mowa o planecie oglądanej z kosmosu, więc powinno być *Ziemia*.",
+      "difficulty": 2,
+      "tags": [
+        "nazwy-astronomiczne",
+        "wielka-litera"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-026",
+      "type": "inline_choice",
+      "subtopic": "wielka-i-mala-litera",
+      "prompt": "Wybierz poprawny zapis w każdym miejscu.",
+      "text": "Mój dziadek jest {{1}}, babcia – {{2}}, a w domu mówimy po {{3}}. Na kolację podano {{4}} ser, który przywiozła ciocia.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "ślązakiem",
+            "Ślązakiem"
+          ],
+          "answer": "Ślązakiem"
+        },
+        {
+          "id": "2",
+          "options": [
+            "Kaszubką",
+            "kaszubką"
+          ],
+          "answer": "Kaszubką"
+        },
+        {
+          "id": "3",
+          "options": [
+            "Polsku",
+            "polsku"
+          ],
+          "answer": "polsku"
+        },
+        {
+          "id": "4",
+          "options": [
+            "francuski",
+            "Francuski"
+          ],
+          "answer": "francuski"
+        }
+      ],
+      "explanation": "Nazwy mieszkańców regionów i członków grup etnicznych piszemy wielką literą: *Ślązak*, *Kaszubka*. Przymiotniki (*francuski*) i wyrażenia przyimkowe (*po polsku*) piszemy małą literą.",
+      "difficulty": 2,
+      "tags": [
+        "narodowosci",
+        "przymiotniki"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-027",
+      "type": "true_false",
+      "subtopic": "wielka-i-mala-litera",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Nazwy dni tygodnia i miesięcy piszemy małą literą (*poniedziałek*, *maj*).",
+          "answer": true
+        },
+        {
+          "text": "Nazwę organizacji *Szare Szeregi* piszemy wielką literą w obu członach.",
+          "answer": true
+        },
+        {
+          "text": "W środku zdania należy pisać *Bitwa pod Grunwaldem*, bo to nazwa własna.",
+          "answer": false
+        },
+        {
+          "text": "W tytule utworu każdy wyraz piszemy wielką literą, np. *Opowieść Wigilijna*.",
+          "answer": false
+        }
+      ],
+      "explanation": "Dni i miesiące piszemy małą literą. *Szare Szeregi* to nazwa organizacji – wielką literą każdy człon. Nazwy wydarzeń historycznych (*bitwa pod Grunwaldem*) zapisujemy małą literą. W tytułach wielka litera przysługuje tylko pierwszemu wyrazowi i nazwom własnym.",
+      "difficulty": 2,
+      "tags": [
+        "wielka-litera",
+        "tytuly",
+        "nazwy-organizacji"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-028",
+      "type": "fill_blank",
+      "subtopic": "wielka-i-mala-litera",
+      "prompt": "Wpisz w luki wyrazy podane w nawiasach, zapisując je wielką lub małą literą zgodnie z zasadami.",
+      "text": "Alek, Rudy i Zośka należeli do {{1}} (*szarych szeregów*). W książce opisano m.in. {{2}} (*akcję*) pod Arsenałem. Ponad rok później w {{3}} (*powstaniu warszawskim*) walczył batalion noszący pseudonim Zośki.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Szarych Szeregów"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "akcję"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "powstaniu warszawskim"
+          ]
+        }
+      ],
+      "caseSensitive": true,
+      "explanation": "*Szare Szeregi* to nazwa organizacji, więc oba człony piszemy wielką literą. *Akcja pod Arsenałem* i *powstanie warszawskie* to nazwy wydarzeń historycznych – zapisujemy je małą literą (wielką tylko nazwę własną w środku: *Arsenał*).",
+      "difficulty": 3,
+      "tags": [
+        "nazwy-organizacji",
+        "wydarzenia-historyczne"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-029",
+      "type": "open_answer",
+      "subtopic": "wielka-i-mala-litera",
+      "prompt": "W zdaniu z wypracowania są trzy błędy w użyciu wielkiej i małej litery. Przepisz zdanie poprawnie i uzasadnij jedną z poprawek.\n\n*W Piątek omawialiśmy „Pana tadeusza”, a w przyszłym tygodniu zaczniemy „Dziady Część II”.*",
+      "modelAnswer": "W piątek omawialiśmy „Pana Tadeusza”, a w przyszłym tygodniu zaczniemy „Dziady część II”.\n\nUzasadnienie: *piątek* piszemy małą literą, bo nazwy dni tygodnia nie są nazwami własnymi.",
+      "rubric": [
+        {
+          "text": "Poprawiłam wszystkie trzy błędy: *piątek*, *Pana Tadeusza* (imię to nazwa własna), *część* (w tytule wielką literą tylko pierwszy wyraz).",
+          "points": 1
+        },
+        {
+          "text": "Podałam zasadę, która uzasadnia jedną z poprawek.",
+          "points": 1
+        }
+      ],
+      "explanation": "W tytule *Pan Tadeusz* drugi wyraz jest imieniem, więc piszemy go wielką literą. W tytule *Dziady część II* wielka litera przysługuje tylko pierwszemu wyrazowi. Nazwy dni tygodnia zawsze piszemy małą literą.",
+      "difficulty": 2,
+      "tags": [
+        "tytuly",
+        "dni-tygodnia",
+        "uzasadnianie-pisowni"
+      ],
+      "lektury": [
+        "pan-tadeusz",
+        "dziady-cz-2"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-030",
+      "type": "inline_choice",
+      "subtopic": "nosowki-i-koncowki",
+      "prompt": "Wybierz poprawny zapis w każdym miejscu.",
+      "text": "Bardzo {{1}} za pomoc! {{2}}, żebyśmy jutro razem przeczytali {{3}} książkę. Mój brat mówi, że też {{4}} do nas dołączyć.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "dziękuje",
+            "dziękuję"
+          ],
+          "answer": "dziękuję"
+        },
+        {
+          "id": "2",
+          "options": [
+            "Proponuję",
+            "Proponuje"
+          ],
+          "answer": "Proponuję"
+        },
+        {
+          "id": "3",
+          "options": [
+            "tą",
+            "tę"
+          ],
+          "answer": "tę"
+        },
+        {
+          "id": "4",
+          "options": [
+            "chce",
+            "chcę"
+          ],
+          "answer": "chce"
+        }
+      ],
+      "explanation": "W 1. osobie liczby pojedynczej (*ja*) piszemy *-ę*: *dziękuję*, *proponuję*. W 3. osobie (*on*) – *-e*: *brat chce*. Zaimek *tę* stoi w bierniku (*przeczytamy kogo? co?*), a *tą* to forma narzędnika (*z tą książką*).",
+      "difficulty": 2,
+      "tags": [
+        "koncowka-e-e",
+        "te-ta"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-031",
+      "type": "find_error",
+      "subtopic": "nosowki-i-koncowki",
+      "prompt": "W tekście są trzy błędy ortograficzne i fleksyjne. Zaznacz błędnie zapisane wyrazy.",
+      "text": "Wczoraj [[wziełam|wzięłam]] udział w konkursie recytatorskim. Mój kolega też chciał [[wziąść|wziąć]] w nim udział, ale [[zaczoł|zaczął]] się denerwować i zrezygnował.",
+      "explanation": "W formach żeńskich i mnogich czasownika *wziąć* piszemy *ę* przed *ł* i *l*: *wzięłam*, *wzięli*. Bezokolicznik to *wziąć* – forma *wziąść* jest błędna. W rodzaju męskim przed *ł* piszemy *ą*: *zaczął*, *wziął*.",
+      "difficulty": 2,
+      "tags": [
+        "wziac",
+        "nosowki",
+        "blad-fleksyjny"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-032",
+      "type": "inline_choice",
+      "subtopic": "nosowki-i-koncowki",
+      "prompt": "Wybierz poprawną formę dopełniacza lub miejscownika w każdym miejscu.",
+      "text": "Na lekcji {{1}} rozmawialiśmy o {{2}} Skłodowskiej-Curie. Mimo zimna wyszłam ze szkoły bez szalika na {{3}}, pełna {{4}}, że wiosna jest już blisko.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "chemi",
+            "chemii",
+            "chemji"
+          ],
+          "answer": "chemii"
+        },
+        {
+          "id": "2",
+          "options": [
+            "Marji",
+            "Mari",
+            "Marii"
+          ],
+          "answer": "Marii"
+        },
+        {
+          "id": "3",
+          "options": [
+            "szyi",
+            "szyji",
+            "szyii"
+          ],
+          "answer": "szyi"
+        },
+        {
+          "id": "4",
+          "options": [
+            "nadzieji",
+            "nadziei",
+            "nadzieii"
+          ],
+          "answer": "nadziei"
+        }
+      ],
+      "explanation": "W wyrazach obcego pochodzenia zakończonych na spółgłoskę + *-ia* (*chemia*, *Maria*) w dopełniaczu i miejscowniku piszemy *-ii* (w rodzimych samo *-i*: *ziemia – ziemi*). Gdy przed *-ja* stoi samogłoska (*szyja*, *nadzieja*), piszemy samo *-i*: *szyi*, *nadziei*. Końcówkę *-ji* stosujemy tylko po *c*, *s*, *z* (*lekcji*, *poezji*).",
+      "difficulty": 3,
+      "tags": [
+        "koncowka-ii-i-ji"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-033",
+      "type": "single_choice",
+      "subtopic": "nosowki-i-koncowki",
+      "prompt": "W którym zdaniu nie ma błędu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Podziękowaliśmy nauczycielą za pomoc w przygotowaniu apelu."
+        },
+        {
+          "id": "B",
+          "text": "Rozdałam ulotki wszystkim uczniom i rodzicą."
+        },
+        {
+          "id": "C",
+          "text": "Pojechałam na wycieczkę z moją młodszą siostrą."
+        },
+        {
+          "id": "D",
+          "text": "Spotkałam się z koleżanką i jej mamom."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Końcówka *-om* to celownik liczby mnogiej (*komu? czemu?*): *nauczycielom*, *rodzicom* – w A i B jest błąd. Końcówka *-ą* to narzędnik liczby pojedynczej (*z kim? z czym?*): *z mamą* – błąd w D. W zdaniu C formy *z moją młodszą siostrą* są poprawne.",
+      "difficulty": 2,
+      "tags": [
+        "koncowka-a-om"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-034",
+      "type": "fill_blank",
+      "subtopic": "nosowki-i-koncowki",
+      "prompt": "Wpisz w luki podane czasowniki w odpowiedniej formie czasu przeszłego.",
+      "text": "Ola {{1}} (*wziąć*) parasol, ale Kuba go nie {{2}} (*wziąć*). Chłopcy {{3}} (*zacząć*) grać w piłkę. – Ja też {{4}} (*zacząć*) – powiedział Marek.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "wzięła"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "wziął"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "zaczęli"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "zacząłem"
+          ]
+        }
+      ],
+      "explanation": "Przed *ł* w formach męskich liczby pojedynczej piszemy *ą*: *wziął*, *zacząłem*. W formach żeńskich i w liczbie mnogiej – *ę*: *wzięła*, *zaczęli*. W wymowie te samogłoski brzmią podobnie, dlatego warto zapamiętać regułę.",
+      "difficulty": 2,
+      "tags": [
+        "wziac",
+        "zaczac",
+        "nosowki"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-035",
+      "type": "find_error",
+      "subtopic": "nosowki-i-koncowki",
+      "prompt": "W tekście są trzy błędy ortograficzne. Zaznacz błędnie zapisane wyrazy.",
+      "text": "Bardzo [[dziękuje|dziękuję]] za zaproszenie! Mój brat też [[chcę|chce]] przyjść, więc w sobotę przyjedziemy razem z [[mamom|mamą]].",
+      "explanation": "Gdy mówię o sobie (1. osoba), piszę *dziękuję* z *-ę*. O bracie (3. osoba) piszemy *chce* z *-e*. Po przyimku *z* (*z kim?*) potrzebny jest narzędnik: *z mamą*; końcówka *-om* to celownik liczby mnogiej (*mamom*).",
+      "difficulty": 2,
+      "tags": [
+        "koncowka-e-e",
+        "koncowka-a-om"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-036",
+      "type": "inline_choice",
+      "subtopic": "zmiekczenia-i-dzwiecznosc",
+      "prompt": "Wybierz poprawny zapis w każdym miejscu.",
+      "text": "Siostra złożyła {{1}} o przesunięcie terminu. W pudełku znalazłam starą wstą{{2}}kę, a na ła{{3}}ce w parku leżała czyjaś ksią{{4}}ka.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "proźbę",
+            "prośbę",
+            "prozbę"
+          ],
+          "answer": "prośbę"
+        },
+        {
+          "id": "2",
+          "options": [
+            "sz",
+            "ż"
+          ],
+          "answer": "ż"
+        },
+        {
+          "id": "3",
+          "options": [
+            "f",
+            "w"
+          ],
+          "answer": "w"
+        },
+        {
+          "id": "4",
+          "options": [
+            "ż",
+            "sz"
+          ],
+          "answer": "ż"
+        }
+      ],
+      "explanation": "Pisownię sprawdzamy w wyrazach pokrewnych: *prośba – prosić* (ś), *wstążka – wstęga* (g wymienia się na ż), *ławka – ława* (w), *książka – księga* (ż). W wymowie słyszymy głoski bezdźwięczne lub dźwięczne, ale w piśmie zostaje litera z wyrazu podstawowego.",
+      "difficulty": 2,
+      "tags": [
+        "utrata-dzwiecznosci",
+        "wymiana-glosek"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-037",
+      "type": "fill_blank",
+      "subtopic": "zmiekczenia-i-dzwiecznosc",
+      "prompt": "Wpisz wskazane formy. W każdej z nich po trudnej głosce stoi samogłoska, więc słychać, jak należy ją zapisać.",
+      "text": "*ząb* → mianownik liczby mnogiej: {{1}}\n\n*gwiazdka* → wyraz podstawowy: {{2}}\n\n*chleb* → dopełniacz liczby pojedynczej: {{3}}\n\n*wróg* → dopełniacz liczby pojedynczej: {{4}}",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "zęby"
+          ]
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "gwiazda"
+          ]
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "chleba"
+          ]
+        },
+        {
+          "id": "4",
+          "accepted": [
+            "wroga"
+          ]
+        }
+      ],
+      "explanation": "Na końcu wyrazu i przed spółgłoską bezdźwięczną głoski dźwięczne tracą dźwięczność: *ząb* [ząp], *gwiazdka* [gwiastka], *chleb* [chlep], *wróg* [wruk]. Forma, w której po tej głosce stoi samogłoska (*zęby*, *gwiazda*, *chleba*, *wroga*), pokazuje właściwą literę. *Wroga* przy okazji potwierdza też *ó* (wymiana ó : o).",
+      "difficulty": 2,
+      "tags": [
+        "utrata-dzwiecznosci",
+        "sprawdzanie-pisowni"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-038",
+      "type": "multiple_choice",
+      "subtopic": "zmiekczenia-i-dzwiecznosc",
+      "prompt": "Które wyrazy zapisano poprawnie? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "jabłko"
+        },
+        {
+          "id": "B",
+          "text": "łyszka"
+        },
+        {
+          "id": "C",
+          "text": "ciężki"
+        },
+        {
+          "id": "D",
+          "text": "gwiaztka"
+        },
+        {
+          "id": "E",
+          "text": "ławka"
+        },
+        {
+          "id": "F",
+          "text": "żapka"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explanation": "*Jabłko* (bo *jabłek*), *ciężki* (bo *ciężar*) i *ławka* (bo *ława*) zapisano poprawnie. Pozostałe wyrazy zapisano tak, jak się je wymawia: poprawnie *łyżka* (*łyżeczka*), *gwiazdka* (*gwiazda*), *żabka* (*żaba*).",
+      "difficulty": 2,
+      "tags": [
+        "utrata-dzwiecznosci"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-039",
+      "type": "single_choice",
+      "subtopic": "zmiekczenia-i-dzwiecznosc",
+      "prompt": "W którym szeregu wszystkie wyrazy zapisano poprawnie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "śnieg, ćma, kośćiół, niebo"
+        },
+        {
+          "id": "B",
+          "text": "jesień, ciąg, ćiasto, źle"
+        },
+        {
+          "id": "C",
+          "text": "niebo, koń, słońe, sień"
+        },
+        {
+          "id": "D",
+          "text": "sianko, ćwiczyć, gęś, źrebię"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Miękkość spółgłoski przed samogłoską oznaczamy literą *i* (*sianko*, *ciasto*, *kościół*, *słońce*), a przed spółgłoską i na końcu wyrazu – kreską (*ćwiczyć*, *gęś*, *źrebię*). Błędy: *kośćiół* (A), *ćiasto* (B), *słońe* (C – brak litery *c*: *słońce*).",
+      "difficulty": 1,
+      "tags": [
+        "zmiekczenia"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-040",
+      "type": "open_answer",
+      "subtopic": "zmiekczenia-i-dzwiecznosc",
+      "prompt": "W wyrazach *łyżka* i *babka* słyszymy [sz] i [p], a piszemy *ż* i *b*. Wyjaśnij, jak sprawdzić, że nie należy pisać *sz* i *p*. Podaj dla każdego wyrazu formę lub wyraz pokrewny.",
+      "modelAnswer": "Trzeba znaleźć formę lub wyraz pokrewny, w którym po trudnej głosce stoi samogłoska – wtedy głoska nie traci dźwięczności. *Łyżka* – *łyżeczka* (słychać ż), *babka* – *baba* (słychać b).",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam, że w wymowie głoski dźwięczne tracą dźwięczność przed spółgłoską bezdźwięczną, a sprawdzamy je w formie z samogłoską po trudnej głosce.",
+          "points": 1
+        },
+        {
+          "text": "Podałam poprawny wyraz pokrewny lub formę dla obu wyrazów (np. *łyżeczka*, *baba*).",
+          "points": 1
+        }
+      ],
+      "explanation": "To ta sama metoda co przy *ó* czy *rz*: szukamy wymiany w wyrazie pokrewnym. W pozycji przed samogłoską słychać prawdziwą głoskę, więc wiemy, jaką literę zapisać.",
+      "difficulty": 2,
+      "tags": [
+        "utrata-dzwiecznosci",
+        "uzasadnianie-pisowni"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-041",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-w-zdaniu-pojedynczym",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Drodzy koledzy{,} na wycieczkę zabierzcie wygodne buty{,} kurtkę przeciwdeszczową{,} prowiant i dobry humor.",
+      "explanation": "Wołacz (*Drodzy koledzy*) oddzielamy przecinkiem od reszty zdania. Między członami wyliczenia bez spójnika stawiamy przecinki, ale przed pojedynczym *i* (*prowiant i dobry humor*) przecinka nie ma.",
+      "difficulty": 1,
+      "tags": [
+        "wolacz",
+        "wyliczenie"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-042",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-w-zdaniu-pojedynczym",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Nasza wychowawczyni{,} pani Anna Nowak{,} zaprosiła do szkoły znanego podróżnika{,} autora książek o Arktyce.",
+      "explanation": "*Pani Anna Nowak* to dopowiedzenie wtrącone w środek zdania – wydzielamy je dwoma przecinkami. *Autora książek o Arktyce* to dopowiedzenie na końcu zdania, które dodatkowo określa podróżnika; oddzielamy je przecinkiem. Typowy błąd to postawienie tylko jednego przecinka przy wtrąceniu.",
+      "difficulty": 2,
+      "tags": [
+        "dopowiedzenie",
+        "wtracenie"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-043",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-w-zdaniu-pojedynczym",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Pewnego zimowego wieczoru w starym domu zarówno dzieci{,} jak i dorośli usiedli przy kominku. Nie było tam ani telewizora{,} ani radia{,} ani komputera.",
+      "explanation": "W konstrukcji *zarówno…, jak i…* przecinek stoi przed *jak i*. Przy powtórzonym spójniku *ani… ani… ani* przecinek stawiamy przed drugim i kolejnym *ani*. Pułapka: po okoliczniku na początku zdania (*Pewnego zimowego wieczoru*) przecinka nie stawiamy.",
+      "difficulty": 3,
+      "tags": [
+        "powtorzone-spojniki",
+        "brak-przecinka"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-044",
+      "type": "inline_choice",
+      "subtopic": "przecinek-w-zdaniu-pojedynczym",
+      "prompt": "Zdecyduj, czy w zaznaczonych miejscach potrzebny jest przecinek.",
+      "text": "Pewnego dnia{{1}} spotkałam w parku psa szybkiego{{2}} jak wiatr. Mamo{{3}} spójrz! Ten pies przyniósł mi patyk{{4}} piłkę i rękawiczkę.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            ",",
+            "(brak znaku)"
+          ],
+          "answer": "(brak znaku)"
+        },
+        {
+          "id": "2",
+          "options": [
+            "(brak znaku)",
+            ","
+          ],
+          "answer": "(brak znaku)"
+        },
+        {
+          "id": "3",
+          "options": [
+            ",",
+            "(brak znaku)"
+          ],
+          "answer": ","
+        },
+        {
+          "id": "4",
+          "options": [
+            "(brak znaku)",
+            ","
+          ],
+          "answer": ","
+        }
+      ],
+      "explanation": "Po okoliczniku na początku zdania (*Pewnego dnia*) nie stawiamy przecinka. Przed *jak* w porównaniu bez orzeczenia (*szybkiego jak wiatr*) też nie. Wołacz (*Mamo*) oddzielamy przecinkiem, a człony wyliczenia bez spójnika (*patyk, piłkę*) – również.",
+      "difficulty": 2,
+      "tags": [
+        "brak-przecinka",
+        "porownanie",
+        "wolacz"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-045",
+      "type": "single_choice",
+      "subtopic": "przecinek-w-zdaniu-pojedynczym",
+      "prompt": "Które zdanie zapisano zgodnie z zasadami interpunkcji?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Twoja propozycja, Kasiu, bardzo mi się podoba."
+        },
+        {
+          "id": "B",
+          "text": "Po długiej i męczącej podróży, wreszcie dotarliśmy do schroniska."
+        },
+        {
+          "id": "C",
+          "text": "Moja babcia, osoba niezwykle cierpliwa nauczyła mnie robić na drutach."
+        },
+        {
+          "id": "D",
+          "text": "Zabrałam ze sobą, książkę, latarkę i mapę."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Wołacz w środku zdania (*Kasiu*) wydzielamy z obu stron przecinkami – zdanie A jest poprawne. W B przecinek po okoliczniku na początku zdania jest zbędny. W C brakuje drugiego przecinka zamykającego dopowiedzenie (*…cierpliwa, nauczyła*). W D przecinek rozdziela czasownik i jego dopełnienie.",
+      "difficulty": 2,
+      "tags": [
+        "wolacz",
+        "wtracenie",
+        "zbedny-przecinek"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-046",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-w-zdaniu-pojedynczym",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Na biurku leżały książki{,} zeszyty{,} kredki oraz stary atlas{,} prezent od dziadka. W pokoju było cicho jak w bibliotece.",
+      "explanation": "Między członami wyliczenia bez spójnika stawiamy przecinki, ale przed pojedynczym *oraz* – nie. *Prezent od dziadka* to dopowiedzenie wyjaśniające, czym jest atlas, więc oddzielamy je przecinkiem. Przed *jak* w porównaniu bez orzeczenia (*cicho jak w bibliotece*) przecinka nie stawiamy.",
+      "difficulty": 2,
+      "tags": [
+        "wyliczenie",
+        "dopowiedzenie",
+        "porownanie"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-047",
+      "type": "open_answer",
+      "subtopic": "przecinek-w-zdaniu-pojedynczym",
+      "prompt": "Przepisz zdanie, wstawiając brakujące przecinki, i uzasadnij każdy z nich.\n\n*Wiktorze mój starszy brat uczeń technikum naprawił mi wczoraj rower.*",
+      "modelAnswer": "Wiktorze, mój starszy brat, uczeń technikum, naprawił mi wczoraj rower.\n\nPierwszy przecinek oddziela wołacz *Wiktorze*. Dwa kolejne wydzielają dopowiedzenie *uczeń technikum*, które jest wtrącone w środek zdania i wyjaśnia, kim jest brat.",
+      "rubric": [
+        {
+          "text": "Wstawiłam trzy przecinki: po *Wiktorze*, po *brat* i po *technikum*.",
+          "points": 1
+        },
+        {
+          "text": "Uzasadniłam je: wołacz oraz dopowiedzenie (wtrącenie) wydzielone z obu stron.",
+          "points": 1
+        }
+      ],
+      "explanation": "Wołacz zawsze oddzielamy przecinkiem. Dopowiedzenie w środku zdania wymaga dwóch przecinków – po *brat* i po *technikum*. Pominięcie przecinka zamykającego wtrącenie to częsty błąd.",
+      "difficulty": 3,
+      "tags": [
+        "wolacz",
+        "dopowiedzenie",
+        "uzasadnianie-interpunkcji"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-048",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-w-zdaniu-zlozonym",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Nie wiem{,} czy zdążę na autobus{,} który odjeżdża o siódmej. Mama mówi{,} że powinnam wyjść wcześniej.",
+      "explanation": "Przed wyrazami wprowadzającymi zdanie podrzędne stawiamy przecinek: przed *czy* (*nie wiem, czy…*), przed *który* i przed *że*.",
+      "difficulty": 1,
+      "tags": [
+        "zdanie-podrzedne",
+        "ktory",
+        "ze"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-049",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-w-zdaniu-zlozonym",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Chciałam pójść do kina{,} ale bilety były wyprzedane{,} więc zostałam w domu i obejrzałam film z bratem{,} który właśnie wrócił z obozu.",
+      "explanation": "Przed spójnikami *ale* i *więc*, które łączą zdania współrzędne, stawiamy przecinek. Przed pojedynczym *i* łączącym zdania współrzędne przecinka nie ma. Trzeci przecinek poprzedza zdanie podrzędne z *który*.",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-wspolrzedne",
+        "ale",
+        "wiec"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-050",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-w-zdaniu-zlozonym",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Poszliśmy na spacer{,} mimo że padał deszcz. Wrócimy wcześniej{,} chyba że autobus się spóźni. Ola czytała{,} podczas gdy jej brat grał na gitarze.",
+      "explanation": "Spójniki złożone *mimo że*, *chyba że*, *podczas gdy* traktujemy jako całość: przecinek stawiamy przed pierwszym wyrazem spójnika, a nie między jego członami. Zapis *mimo, że* jest błędny.",
+      "difficulty": 3,
+      "tags": [
+        "spojniki-zlozone",
+        "mimo-ze"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-051",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-w-zdaniu-zlozonym",
+      "prompt": "W poniższym tekście brakuje czterech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Książka{,} którą dostałam na urodziny{,} okazała się nudna. Powiedziałam bratu{,} że ją przeczytam{,} i dotrzymałam słowa.",
+      "explanation": "Zdanie wtrącone w środek (*którą dostałam na urodziny*) wydzielamy przecinkami z obu stron. W drugim zdaniu przecinek przed *i* zamyka zdanie podrzędne *że ją przeczytam*, wtrącone między dwa współrzędne orzeczenia (*powiedziałam* i *dotrzymałam*) – nie jest to przecinek „przed *i*”, lecz po zdaniu podrzędnym.",
+      "difficulty": 3,
+      "tags": [
+        "zdanie-wtracone",
+        "przecinek-przed-i"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-052",
+      "type": "inline_choice",
+      "subtopic": "przecinek-w-zdaniu-zlozonym",
+      "prompt": "Zdecyduj, czy w zaznaczonych miejscach potrzebny jest przecinek.",
+      "text": "Wieczorem lubię czytać{{1}} lub słuchać muzyki. Było już późno{{2}} więc poszłam spać. Brat jeszcze nie spał{{3}} lecz czytał komiks{{4}} i chichotał.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            ",",
+            "(brak znaku)"
+          ],
+          "answer": "(brak znaku)"
+        },
+        {
+          "id": "2",
+          "options": [
+            "(brak znaku)",
+            ","
+          ],
+          "answer": ","
+        },
+        {
+          "id": "3",
+          "options": [
+            ",",
+            "(brak znaku)"
+          ],
+          "answer": ","
+        },
+        {
+          "id": "4",
+          "options": [
+            "(brak znaku)",
+            ","
+          ],
+          "answer": "(brak znaku)"
+        }
+      ],
+      "explanation": "Przed pojedynczymi spójnikami *lub* i *i* przecinka nie stawiamy. Przed *więc* (wynikowe) i *lecz* (przeciwstawne) przecinek jest konieczny.",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-wspolrzedne",
+        "spojniki"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-053",
+      "type": "single_choice",
+      "subtopic": "przecinek-w-zdaniu-zlozonym",
+      "prompt": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nW zdaniu złożonym współrzędnie przecinka **nie** stawiamy przed pojedynczym spójnikiem",
+      "options": [
+        {
+          "id": "A",
+          "text": "*ale*."
+        },
+        {
+          "id": "B",
+          "text": "*więc*."
+        },
+        {
+          "id": "C",
+          "text": "*oraz*."
+        },
+        {
+          "id": "D",
+          "text": "*lecz*."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Spójniki łączne i rozłączne (*i*, *oraz*, *lub*, *albo*, *ani*) użyte pojedynczo nie wymagają przecinka. Przed spójnikami przeciwstawnymi (*ale*, *lecz*) i wynikowymi (*więc*, *zatem*) przecinek stawiamy zawsze.",
+      "difficulty": 1,
+      "tags": [
+        "zdanie-wspolrzedne",
+        "spojniki"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-054",
+      "type": "open_answer",
+      "subtopic": "przecinek-w-zdaniu-zlozonym",
+      "prompt": "Połącz trzy zdania pojedyncze w jedno wypowiedzenie wielokrotnie złożone. Użyj wyrazów *który* oraz *więc*. Zachowaj sens zdań i zadbaj o poprawną interpunkcję.\n\n*Ola znalazła na ławce portfel. Portfel należał do nauczyciela. Ola od razu zaniosła go do sekretariatu.*",
+      "modelAnswer": "Ola znalazła na ławce portfel, który należał do nauczyciela, więc od razu zaniosła go do sekretariatu.",
+      "rubric": [
+        {
+          "text": "Połączyłam wszystkie trzy zdania w jedno wypowiedzenie, użyłam *który* i *więc* i zachowałam sens.",
+          "points": 1
+        },
+        {
+          "text": "Postawiłam przecinek przed *który* i przed *więc* i nie zrobiłam innych błędów interpunkcyjnych.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Portfel, który Ola znalazła na ławce, należał do nauczyciela, więc od razu zaniosła go do sekretariatu."
+      ],
+      "explanation": "Zdanie z *który* zastępuje powtórzony rzeczownik *portfel*, a *więc* wprowadza skutek. Przecinek stoi przed *który* (zdanie podrzędne) i przed *więc* (zdanie współrzędne wynikowe). W wersji alternatywnej zdanie z *który* jest wtrącone, więc potrzebuje przecinków z obu stron.",
+      "difficulty": 3,
+      "tags": [
+        "laczenie-zdan",
+        "zdanie-wielokrotnie-zlozone"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 8.2"
+    },
+    {
+      "id": "ortografia-interpunkcja-055",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-w-zdaniu-zlozonym",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Chętnie pojadę na obóz{,} zwłaszcza że będą tam moi przyjaciele. Rodzice się zgodzili{,} tylko że muszę sama zarobić na kieszonkowe{,} które wydam na miejscu.",
+      "explanation": "Przy spójnikach złożonych *zwłaszcza że* i *tylko że* przecinek stawiamy przed pierwszym członem, a nie przed *że*. Trzeci przecinek poprzedza zdanie podrzędne wprowadzone przez *które*.",
+      "difficulty": 3,
+      "tags": [
+        "spojniki-zlozone",
+        "ktory"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-056",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-a-imieslowy",
+      "prompt": "W poniższym tekście brakuje czterech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Wróciwszy ze szkoły{,} zjadłam obiad. Odrabiając lekcje{,} słuchałam muzyki. Mój brat{,} zobaczywszy mnie przy biurku{,} zaproponował pomoc.",
+      "explanation": "Imiesłowowy równoważnik zdania zawsze oddzielamy przecinkiem: na początku zdania – po nim, w środku – z obu stron (*Mój brat, zobaczywszy mnie przy biurku, zaproponował pomoc*).",
+      "difficulty": 2,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-057",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-a-imieslowy",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Czytająca książkę dziewczynka nie zauważyła wchodzącego nauczyciela. Siedziała przy oknie{,} uśmiechając się do siebie{,} i przewracała kartki. Skończywszy rozdział{,} zamknęła książkę.",
+      "explanation": "Równoważniki *uśmiechając się do siebie* i *Skończywszy rozdział* wydzielamy przecinkami; pierwszy stoi między dwoma orzeczeniami, więc przecinek zamykający pojawia się także przed *i*. Pułapka: *czytająca* i *wchodzącego* to imiesłowy przymiotnikowe, które określają rzeczowniki – w tym zdaniu nie wymagają przecinków.",
+      "difficulty": 3,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "imieslow-przymiotnikowy"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-058",
+      "type": "single_choice",
+      "subtopic": "przecinek-a-imieslowy",
+      "prompt": "Które zdanie z imiesłowowym równoważnikiem zdania jest poprawne?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wchodząc do klasy, zadzwonił dzwonek."
+        },
+        {
+          "id": "B",
+          "text": "Przeczytawszy list, Ola się rozpłakała."
+        },
+        {
+          "id": "C",
+          "text": "Czytając lekturę, ogarnęło mnie wzruszenie."
+        },
+        {
+          "id": "D",
+          "text": "Wracając ze szkoły, zaczął padać deszcz."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Równoważnik jest poprawny tylko wtedy, gdy jego wykonawca jest podmiotem zdania. W B list czyta i płacze ta sama osoba – Ola. W A dzwonek nie wchodzi do klasy, w C wzruszenie nie czyta lektury, a w D deszcz nie wraca ze szkoły – to błędy składniowe często popełniane w wypracowaniach.",
+      "difficulty": 2,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "blad-skladniowy"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-059",
+      "type": "inline_choice",
+      "subtopic": "przecinek-a-imieslowy",
+      "prompt": "Zdecyduj, czy w zaznaczonych miejscach potrzebny jest przecinek.",
+      "text": "Tylko uczeń{{1}} siedzący w pierwszej ławce{{2}} podniósł rękę. Podniósłszy rękę{{3}} czekał cierpliwie na swoją kolej. Nauczycielka spojrzała na niego{{4}} uśmiechając się życzliwie.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "(brak znaku)",
+            ","
+          ],
+          "answer": "(brak znaku)"
+        },
+        {
+          "id": "2",
+          "options": [
+            ",",
+            "(brak znaku)"
+          ],
+          "answer": "(brak znaku)"
+        },
+        {
+          "id": "3",
+          "options": [
+            "(brak znaku)",
+            ","
+          ],
+          "answer": ","
+        },
+        {
+          "id": "4",
+          "options": [
+            ",",
+            "(brak znaku)"
+          ],
+          "answer": ","
+        }
+      ],
+      "explanation": "*Siedzący w pierwszej ławce* to imiesłów przymiotnikowy, który wskazuje, o którego ucznia chodzi – nie oddzielamy go przecinkami. *Podniósłszy rękę* i *uśmiechając się życzliwie* to imiesłowowe równoważniki zdania (imiesłowy przysłówkowe), więc oddzielamy je przecinkiem.",
+      "difficulty": 3,
+      "tags": [
+        "imieslow-przymiotnikowy",
+        "imieslowowy-rownowaznik-zdania"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-060",
+      "type": "fill_blank",
+      "subtopic": "przecinek-a-imieslowy",
+      "prompt": "Przekształć zdania złożone tak, aby zawierały imiesłowowy równoważnik zdania. W każdą lukę wpisz brakujące wyrazy.",
+      "text": "*Gdy Ola skończyła czytać, odłożyła książkę na półkę.* → {{1}} czytać, Ola odłożyła książkę na półkę.\n\n*Kiedy Kuba szedł do szkoły, powtarzał wiersz.* → {{2}} do szkoły, Kuba powtarzał wiersz.\n\n*Ponieważ Ola nie znała drogi, zapytała przechodnia.* → {{3}} drogi, Ola zapytała przechodnia.",
+      "blanks": [
+        {
+          "id": "1",
+          "accepted": [
+            "Skończywszy"
+          ],
+          "placeholder": "imiesłów"
+        },
+        {
+          "id": "2",
+          "accepted": [
+            "Idąc"
+          ],
+          "placeholder": "imiesłów"
+        },
+        {
+          "id": "3",
+          "accepted": [
+            "Nie znając"
+          ],
+          "placeholder": "nie + imiesłów"
+        }
+      ],
+      "explanation": "Czynność wcześniejsza (*skończyła*, potem *odłożyła*) wymaga imiesłowu uprzedniego: *skończywszy*. Czynności równoczesne – imiesłowu współczesnego: *idąc*, *nie znając*. Z imiesłowami przysłówkowymi *nie* piszemy rozdzielnie. Po każdym równoważniku stoi przecinek.",
+      "difficulty": 3,
+      "tags": [
+        "przeksztalcanie-zdan",
+        "imieslow-uprzedni",
+        "imieslow-wspolczesny"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-061",
+      "type": "open_answer",
+      "subtopic": "przecinek-a-imieslowy",
+      "prompt": "Wyjaśnij, dlaczego zdanie *Patrząc przez okno, padał śnieg* jest błędne. Zapisz je poprawnie.",
+      "modelAnswer": "Wykonawcą czynności wyrażonej w imiesłowowym równoważniku zdania musi być podmiot zdania. Tutaj podmiotem jest *śnieg*, a śnieg nie może patrzeć przez okno.\n\nPoprawnie: *Patrząc przez okno, widziałam padający śnieg.*",
+      "rubric": [
+        {
+          "text": "Wyjaśniłam, że podmiot zdania (*śnieg*) nie jest wykonawcą czynności z równoważnika.",
+          "points": 1
+        },
+        {
+          "text": "Zapisałam poprawne zdanie – z równoważnikiem i właściwym podmiotem albo jako zdanie złożone – i postawiłam przecinek.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "Kiedy patrzyłam przez okno, padał śnieg.",
+        "Patrząc przez okno, zobaczyłem, że pada śnieg."
+      ],
+      "explanation": "To błąd składniowy, który egzaminatorzy CKE wskazują w wypracowaniach. Można go poprawić na dwa sposoby: zmienić podmiot (*Patrząc przez okno, widziałam…*) albo zamienić równoważnik na zdanie podrzędne (*Kiedy patrzyłam przez okno, padał śnieg*).",
+      "difficulty": 2,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "blad-skladniowy"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-062",
+      "type": "insert_punctuation",
+      "subtopic": "przecinek-a-imieslowy",
+      "prompt": "W poniższym tekście brakuje trzech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Usłyszawszy dzwonek{,} uczniowie wybiegli na korytarz. Nauczyciel{,} widząc zamieszanie{,} poprosił o spokój.",
+      "explanation": "*Usłyszawszy dzwonek* to imiesłowowy równoważnik na początku zdania – oddzielamy go przecinkiem. *Widząc zamieszanie* stoi w środku zdania, więc wydzielamy go przecinkami z obu stron.",
+      "difficulty": 2,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-063",
+      "type": "inline_choice",
+      "subtopic": "inne-znaki",
+      "prompt": "Wybierz znak interpunkcyjny, który należy wstawić w każdym miejscu.",
+      "text": "Na wycieczkę zabierz trzy rzeczy{{1}} mapę, latarkę i kompas. Ja wolę góry, a ty{{2}} morze.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            ";",
+            ":",
+            ","
+          ],
+          "answer": ":"
+        },
+        {
+          "id": "2",
+          "options": [
+            "–",
+            ":",
+            ";"
+          ],
+          "answer": "–"
+        }
+      ],
+      "explanation": "Dwukropek zapowiada wyliczenie, gdy poprzedza je wyraz uogólniający (*trzy rzeczy*). Myślnik w zdaniu *a ty – morze* zastępuje opuszczony czasownik (*wolisz*), który łatwo domyślić się z poprzedniej części.",
+      "difficulty": 2,
+      "tags": [
+        "dwukropek",
+        "myslnik"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-064",
+      "type": "single_choice",
+      "subtopic": "inne-znaki",
+      "prompt": "W którym zdaniu cudzysłów sygnalizuje ironię?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Babcia zawsze powtarza: „Gdzie kucharek sześć, tam nie ma co jeść”."
+        },
+        {
+          "id": "B",
+          "text": "Wczoraj wypożyczyłam z biblioteki „Latarnika” Sienkiewicza."
+        },
+        {
+          "id": "C",
+          "text": "Nasz „punktualny” kolega znowu spóźnił się pół godziny."
+        },
+        {
+          "id": "D",
+          "text": "Wyraz „bohater” piszemy przez *h*."
+        }
+      ],
+      "answer": "C",
+      "explanation": "W zdaniu C kolega, który spóźnia się pół godziny, nie jest punktualny – cudzysłów sygnalizuje, że słowo zostało użyte przekornie, w odwrotnym znaczeniu. W A cudzysłów oznacza przytoczenie (przysłowie), w B – tytuł utworu w tekście pisanym ręcznie, w D – wyraz omawiany jako wyraz.",
+      "difficulty": 2,
+      "tags": [
+        "cudzyslow",
+        "ironia"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-065",
+      "type": "true_false",
+      "subtopic": "inne-znaki",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Średnik oddziela zdania składowe luźniej związane ze sobą niż przy przecinku, ale mocniej niż przy kropce.",
+          "answer": true
+        },
+        {
+          "text": "W nawiasie można umieścić informację dodatkową, np. daty życia autora.",
+          "answer": true
+        },
+        {
+          "text": "Dwukropek stawiamy przed każdym wyliczeniem, nawet gdy nie poprzedza go żaden wyraz zapowiadający.",
+          "answer": false
+        }
+      ],
+      "explanation": "Średnik to znak „pośredni” między przecinkiem a kropką. Nawias mieści informacje, które można pominąć bez utraty sensu. Dwukropek przed wyliczeniem jest uzasadniony zwłaszcza wtedy, gdy zapowiada je wyraz uogólniający (*trzy rzeczy:*). Zwykłe wyliczenie po czasowniku (*Kupiłam chleb, masło i ser*) dwukropka nie wymaga.",
+      "difficulty": 2,
+      "tags": [
+        "srednik",
+        "nawias",
+        "dwukropek"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-066",
+      "type": "multiple_choice",
+      "subtopic": "inne-znaki",
+      "prompt": "W których zdaniach myślnik zastosowano poprawnie? Zaznacz wszystkie poprawne odpowiedzi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ola lubi matematykę, a Kuba – historię."
+        },
+        {
+          "id": "B",
+          "text": "Przyjaźń, honor, ojczyzna – to wartości, którym bohaterowie *Kamieni na szaniec* pozostali wierni."
+        },
+        {
+          "id": "C",
+          "text": "Mój młodszy – brat nie lubi deserów."
+        },
+        {
+          "id": "D",
+          "text": "Nie wiedziałam – czy zdążę na pociąg."
+        },
+        {
+          "id": "E",
+          "text": "– Wróć przed zmrokiem – poprosiła mama."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "E"
+      ],
+      "explanation": "Myślnik zastępuje opuszczony wyraz (A: *Kuba lubi historię*), stoi przed wyrazem podsumowującym wyliczenie (B: *to*) i rozpoczyna kwestie dialogu oraz oddziela komentarz narratora (E). W C myślnik bez uzasadnienia rozdziela przymiotnik i rzeczownik, który on określa (*młodszy brat*), a w D zastępuje przecinek, który powinien stać przed *czy*.",
+      "difficulty": 3,
+      "tags": [
+        "myslnik"
+      ],
+      "lektury": [
+        "kamienie-na-szaniec"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-067",
+      "type": "open_answer",
+      "subtopic": "inne-znaki",
+      "prompt": "Wyjaśnij, jaką funkcję pełnią nawias i dwukropek w zdaniu:\n\n*Nasza drużyna (najmłodsza w całym turnieju) miała tylko jeden cel: dotrzeć do finału.*",
+      "modelAnswer": "Nawias zawiera informację dodatkową o drużynie – można ją pominąć, a zdanie nadal będzie zrozumiałe. Dwukropek zapowiada wyjaśnienie: po nim dowiadujemy się, jaki był ten jeden cel.",
+      "rubric": [
+        {
+          "text": "Napisałam, że nawias mieści informację dodatkową, którą można pominąć.",
+          "points": 1
+        },
+        {
+          "text": "Napisałam, że dwukropek zapowiada wyjaśnienie (rozwinięcie) tego, co zostało zapowiedziane przed nim.",
+          "points": 1
+        }
+      ],
+      "explanation": "Funkcje znaków najlepiej opisywać przez to, co dzieje się z treścią: nawias – dodatek, który można pominąć; dwukropek – zapowiedź wyliczenia, wyjaśnienia lub przytoczenia.",
+      "difficulty": 2,
+      "tags": [
+        "nawias",
+        "dwukropek",
+        "funkcja-znaku"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-068",
+      "type": "flashcard",
+      "subtopic": "inne-znaki",
+      "prompt": "Myślnik – cztery najważniejsze funkcje",
+      "back": "1. zastępuje opuszczony wyraz: *Ola lubi góry, a Kuba – morze.*\n2. stoi przed wyrazem podsumowującym wyliczenie: *Honor, przyjaźń – to ważne wartości.*\n3. rozpoczyna kwestie w dialogu.\n4. wyróżnia, zaskakuje: *Wrócił – po dziesięciu latach.*",
+      "difficulty": 1,
+      "tags": [
+        "myslnik"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-069",
+      "type": "inline_choice",
+      "subtopic": "zapis-dialogu-i-cytatu",
+      "prompt": "Wybierz poprawny znak w każdym miejscu dialogu.",
+      "text": "{{1}} Czy pójdziesz ze mną do biblioteki{{2}} – zapytała Ola.\n– Pójdę{{3}} – odpowiedział Kuba{{4}} – ale dopiero po obiedzie.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            "„",
+            "–"
+          ],
+          "answer": "–"
+        },
+        {
+          "id": "2",
+          "options": [
+            ".",
+            "?"
+          ],
+          "answer": "?"
+        },
+        {
+          "id": "3",
+          "options": [
+            ",",
+            "(brak znaku)",
+            "."
+          ],
+          "answer": "(brak znaku)"
+        },
+        {
+          "id": "4",
+          "options": [
+            "(brak znaku)",
+            ",",
+            "."
+          ],
+          "answer": "(brak znaku)"
+        }
+      ],
+      "explanation": "Kwestię dialogu rozpoczynamy myślnikiem, nie cudzysłowem. Pytajnik zostaje na końcu wypowiedzi przed komentarzem narratora. Przed komentarzem z czasownikiem mówienia (*odpowiedział*) nie stawiamy kropki ani przecinka. Gdy wypowiedź po komentarzu jest kontynuowana, po *Kuba* stoi tylko myślnik, a dalszy ciąg zaczynamy małą literą.",
+      "difficulty": 2,
+      "tags": [
+        "zapis-dialogu",
+        "myslnik"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-070",
+      "type": "single_choice",
+      "subtopic": "zapis-dialogu-i-cytatu",
+      "prompt": "Który fragment dialogu zapisano poprawnie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "– Wracam jutro. – powiedział tata."
+        },
+        {
+          "id": "B",
+          "text": "– Wracam jutro – Tata zamknął za sobą drzwi."
+        },
+        {
+          "id": "C",
+          "text": "– Wracam jutro – Powiedział tata."
+        },
+        {
+          "id": "D",
+          "text": "– Wracam jutro – powiedział tata."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Komentarz narratora z czasownikiem mówienia (*powiedział*) zapisujemy po myślniku małą literą, bez kropki po wypowiedzi – poprawne jest D. W A kropka przed komentarzem jest zbędna, a w C wielka litera jest błędna. W B komentarz nie dotyczy mówienia, więc powinien być osobnym zdaniem: *– Wracam jutro. – Tata zamknął za sobą drzwi.*",
+      "difficulty": 3,
+      "tags": [
+        "zapis-dialogu",
+        "komentarz-narratora"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-071",
+      "type": "true_false",
+      "subtopic": "zapis-dialogu-i-cytatu",
+      "prompt": "Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+      "statements": [
+        {
+          "text": "Gdy komentarz narratora nie dotyczy mówienia, wypowiedź postaci kończymy kropką, a komentarz zaczynamy wielką literą.",
+          "answer": true
+        },
+        {
+          "text": "W dialogu każdą wypowiedź nowej postaci zaczynamy od nowej linii i od myślnika.",
+          "answer": true
+        },
+        {
+          "text": "Gdy przytaczamy cudze słowa w cudzysłowie po czasowniku *powiedziała*, dwukropek przed cudzysłowem jest zbędny.",
+          "answer": false
+        }
+      ],
+      "explanation": "Komentarz, który opisuje czynność inną niż mówienie, jest osobnym zdaniem – stąd kropka i wielka litera. Każda nowa kwestia zaczyna się od nowej linii i myślnika. Przytoczenie w cudzysłowie poprzedzamy dwukropkiem: *Mama powiedziała: „Wróć przed zmrokiem”.*",
+      "difficulty": 2,
+      "tags": [
+        "zapis-dialogu",
+        "przytoczenie"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-072",
+      "type": "open_answer",
+      "subtopic": "zapis-dialogu-i-cytatu",
+      "prompt": "Zapisz poniższą wymianę zdań w formie dialogu (mowa niezależna). Zadbaj o poprawną interpunkcję i zapis komentarzy narratora.\n\n*Ola zapytała Kubę, czy przeczytał już lekturę. Kuba odpowiedział, że jeszcze nie, ale przeczyta ją w weekend.*",
+      "modelAnswer": "– Przeczytałeś już lekturę? – zapytała Ola.\n– Jeszcze nie – odpowiedział Kuba. – Ale przeczytam ją w weekend.",
+      "rubric": [
+        {
+          "text": "Każdą kwestię zapisałam w nowej linii, po myślniku, i zmieniłam formy na 1. i 2. osobę (*przeczytałeś*, *przeczytam*).",
+          "points": 1
+        },
+        {
+          "text": "Komentarze narratora z czasownikiem mówienia zapisałam małą literą po myślniku, bez kropki przed nimi, a pytanie zakończyłam pytajnikiem.",
+          "points": 1
+        }
+      ],
+      "altAnswers": [
+        "– Przeczytałeś już lekturę? – zapytała Ola.\n– Jeszcze nie – odpowiedział Kuba – ale przeczytam ją w weekend."
+      ],
+      "explanation": "Przekształcając mowę zależną w niezależną, zmieniamy osobę czasownika i usuwamy spójniki *czy*, *że*. Obie wersje drugiej kwestii są poprawne: po komentarzu można zacząć nowe zdanie (kropka i wielka litera) albo kontynuować wypowiedź (myślnik i mała litera).",
+      "difficulty": 3,
+      "tags": [
+        "mowa-niezalezna",
+        "zapis-dialogu"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-073",
+      "type": "inline_choice",
+      "subtopic": "zapis-dialogu-i-cytatu",
+      "prompt": "Wybierz poprawny zapis w każdym miejscu.",
+      "text": "Kiedy Ola weszła do kuchni, mama powiedziała{{1}} „Czekamy na ciebie od godziny”.\n– Byłam w bibliotece – wyjaśniła Ola. – {{2}} oddać książkę na czas.\n– Nic się nie stało{{3}} – Mama uśmiechnęła się i wróciła do gotowania.",
+      "gaps": [
+        {
+          "id": "1",
+          "options": [
+            ",",
+            ":"
+          ],
+          "answer": ":"
+        },
+        {
+          "id": "2",
+          "options": [
+            "zapomniałam",
+            "Zapomniałam"
+          ],
+          "answer": "Zapomniałam"
+        },
+        {
+          "id": "3",
+          "options": [
+            "(brak znaku)",
+            "."
+          ],
+          "answer": "."
+        }
+      ],
+      "explanation": "Przytoczenie w cudzysłowie poprzedzamy dwukropkiem. Gdy po komentarzu narratora zakończonym kropką zaczyna się nowe zdanie wypowiedzi, piszemy je wielką literą (*Zapomniałam*). Komentarz *Mama uśmiechnęła się…* nie dotyczy mówienia, więc jest osobnym zdaniem: wypowiedź kończymy kropką, a komentarz zaczynamy wielką literą.",
+      "difficulty": 3,
+      "tags": [
+        "zapis-dialogu",
+        "przytoczenie",
+        "komentarz-narratora"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-074",
+      "type": "find_error",
+      "subtopic": "bledy-w-wypracowaniu",
+      "prompt": "W akapicie z rozprawki są cztery błędy ortograficzne. Zaznacz błędnie zapisane fragmenty.",
+      "text": "Moim zdaniem Ebenezer Scrooge to [[bochater|bohater]], który [[naprawde|naprawdę]] się zmienił. Na początku był [[nie uprzejmy|nieuprzejmy]] dla wszystkich i [[wogóle|w ogóle]] nie myślał o biednych. Dopiero po nocy pełnej niezwykłych odwiedzin zrozumiał, że pieniądze nie dają szczęścia.",
+      "explanation": "*Bohater* – przez *h* (wyraz do zapamiętania). *Naprawdę* kończy się na *-ę*. *Nieuprzejmy* to przymiotnik w stopniu równym – *nie* piszemy łącznie. *W ogóle* to wyrażenie przyimkowe pisane rozdzielnie.",
+      "difficulty": 3,
+      "tags": [
+        "bledy-typowe",
+        "korekta"
+      ],
+      "lektury": [
+        "opowiesc-wigilijna"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-075",
+      "type": "find_error",
+      "subtopic": "bledy-w-wypracowaniu",
+      "prompt": "We fragmencie przemówienia są cztery błędy ortograficzne. Zaznacz błędnie zapisane fragmenty.",
+      "text": "[[Chciała bym|Chciałabym]] przekonać was, że warto pomagać innym. [[Dziękuje|Dziękuję]] wszystkim, którzy w [[Kwietniu|kwietniu]] zbierali karmę dla zwierząt ze schroniska. Każdy z was [[napewno|na pewno]] pamięta radość, z jaką nas tam przywitano.",
+      "explanation": "Cząstkę *-bym* piszemy łącznie z osobową formą czasownika: *chciałabym*. W 1. osobie: *dziękuję*. Nazwy miesięcy piszemy małą literą. *Na pewno* – rozdzielnie, jak inne wyrażenia przyimkowe.",
+      "difficulty": 3,
+      "tags": [
+        "bledy-typowe",
+        "korekta",
+        "przemowienie"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-076",
+      "type": "insert_punctuation",
+      "subtopic": "bledy-w-wypracowaniu",
+      "prompt": "W poniższym tekście brakuje czterech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Drodzy rówieśnicy{,} chcę was dziś przekonać{,} że prawdziwa przyjaźń wymaga odwagi. Przyjaciel{,} który milczy w trudnej chwili{,} zawodzi zaufanie drugiej osoby.",
+      "explanation": "Zwrot do adresatów (wołacz) oddzielamy przecinkiem. Przed *że* stoi przecinek, bo wprowadza zdanie podrzędne. Zdanie *który milczy w trudnej chwili* jest wtrącone w środek zdania nadrzędnego – wydzielamy je przecinkami z obu stron.",
+      "difficulty": 2,
+      "tags": [
+        "wolacz",
+        "zdanie-wtracone",
+        "przemowienie"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-077",
+      "type": "insert_punctuation",
+      "subtopic": "bledy-w-wypracowaniu",
+      "prompt": "W poniższym tekście brakuje pięciu przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Pisząc rozprawkę{,} pamiętaj{,} że argument to nie to samo co przykład. Argument jest ogólnym twierdzeniem{,} a przykład{,} czyli konkretna sytuacja z lektury{,} tylko go ilustruje.",
+      "explanation": "Imiesłowowy równoważnik (*Pisząc rozprawkę*) oddzielamy przecinkiem, a przed *że* stawiamy przecinek. Przed *a* łączącym przeciwstawne zdania – także. Dopowiedzenie wprowadzone przez *czyli* jest wtrącone w środek zdania, więc wydzielamy je z obu stron. Pułapka: przed *co* w wyrażeniu *to samo co* przecinka nie ma.",
+      "difficulty": 3,
+      "tags": [
+        "imieslowowy-rownowaznik-zdania",
+        "dopowiedzenie",
+        "korekta"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    },
+    {
+      "id": "ortografia-interpunkcja-078",
+      "type": "open_answer",
+      "subtopic": "bledy-w-wypracowaniu",
+      "prompt": "Przepisz akapit z opowiadania, poprawiając wszystkie błędy ortograficzne i interpunkcyjne.\n\n*Kiedy wróciliśmy z wycieczki byliśmy bardzo zmęczeni. Kuba wachał się czy opowiedzieć o przygodzie w lesie, ale wiedział że i tak wszyscy się dowiedzą. To napewno był najdziwniejszy dzień wakacji.*",
+      "modelAnswer": "Kiedy wróciliśmy z wycieczki, byliśmy bardzo zmęczeni. Kuba wahał się, czy opowiedzieć o przygodzie w lesie, ale wiedział, że i tak wszyscy się dowiedzą. To na pewno był najdziwniejszy dzień wakacji.",
+      "rubric": [
+        {
+          "text": "Poprawiłam oba błędy ortograficzne: *wahał* i *na pewno*.",
+          "points": 1
+        },
+        {
+          "text": "Wstawiłam trzy brakujące przecinki: po *wycieczki*, przed *czy* i przed *że*.",
+          "points": 1
+        },
+        {
+          "text": "Nie wprowadziłam żadnych nowych błędów (np. przecinka przed *ale* nie usunęłam, nie dodałam zbędnych przecinków).",
+          "points": 1
+        }
+      ],
+      "explanation": "Zdanie podrzędne na początku (*Kiedy wróciliśmy z wycieczki*) oddzielamy przecinkiem od nadrzędnego. *Czy* i *że* wprowadzają zdania podrzędne, więc poprzedza je przecinek. *Wahać się* to wyraz do zapamiętania, a *na pewno* – wyrażenie przyimkowe pisane rozdzielnie.",
+      "difficulty": 3,
+      "tags": [
+        "korekta",
+        "bledy-typowe"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-079",
+      "type": "find_error",
+      "subtopic": "bledy-w-wypracowaniu",
+      "prompt": "W tekście są trzy błędy – ortograficzne i fleksyjne. Zaznacz błędnie zapisane fragmenty.",
+      "text": "Wczoraj [[poszłem|poszedłem]] do biblioteki i wypożyczyłem [[tą|tę]] książkę, o której mówiła pani na lekcji. [[Spowrotem|Z powrotem]] szedłem przez park i od razu zacząłem czytać.",
+      "explanation": "Poprawna forma czasu przeszłego to *poszedłem* (*poszłem* to błąd fleksyjny). Po *wypożyczyłem* (*kogo? co?*) potrzebny jest biernik: *tę książkę*. *Z powrotem* to wyrażenie przyimkowe pisane rozdzielnie.",
+      "difficulty": 2,
+      "tags": [
+        "blad-fleksyjny",
+        "te-ta",
+        "wyrazenia-przyimkowe"
+      ]
+    },
+    {
+      "id": "ortografia-interpunkcja-080",
+      "type": "insert_punctuation",
+      "subtopic": "bledy-w-wypracowaniu",
+      "prompt": "W poniższym tekście brakuje czterech przecinków. Uzupełnij zapis tak, aby był zgodny z zasadami interpunkcji.",
+      "text": "Pewnego dnia spotkałam w parku starszego pana{,} który karmił gołębie. Zapytałam go{,} dlaczego robi to codziennie{,} a on odpowiedział{,} że ptaki są jego jedynymi przyjaciółmi.",
+      "explanation": "Przecinek stawiamy przed *który*, *dlaczego* i *że*, bo wprowadzają zdania podrzędne, oraz przed *a* łączącym zdania współrzędne. Pułapka: po *Pewnego dnia* na początku zdania przecinka nie ma – to jeden z najczęstszych błędów w opowiadaniach.",
+      "difficulty": 2,
+      "tags": [
+        "zdanie-podrzedne",
+        "brak-przecinka",
+        "opowiadanie"
+      ],
+      "source": "na podstawie arkusza CKE, maj 2026, zad. 7"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "kind": "module",
+  "id": "inny-modul",
+  "title": "Zepsuty moduł",
+  "description": "Celowo błędny plik do testów walidatora.",
+  "area": "jezykowe",
+  "order": 99,
+  "colour": "red",
+  "subtopics": [ { "id": "Zly_Podtemat", "title": "Zły" }, { "id": "dobry", "title": "Dobry" } ],
+  "theory": [ { "id": "zly-modul-t1", "subtopic": "nieznany", "title": "Karta", "body": "Tekst z \"prostym\" cudzysłowem - i łącznikiem." } ],
+  "exercises": [
+    { "id": "zly-modul-001", "type": "matching", "subtopic": "dobry", "prompt": "Dopasuj.", "left": [ { "id": "1", "text": "a" }, { "id": "2", "text": "b" }, { "id": "3", "text": "c" } ], "right": [ { "id": "A", "text": "x" }, { "id": "B", "text": "y" }, { "id": "C", "text": "z" } ], "answer": { "1": "A", "2": "B", "3": "C" }, "explanation": "Wyjaśnienie, które jest wystarczająco długie, aby przejść minimalną długość sześćdziesięciu znaków.", "difficulty": 2, "tags": ["test"] },
+    { "id": "zly-modul-002", "type": "ordering", "subtopic": "dobry", "prompt": "Uporządkuj.", "items": [ { "id": "a", "text": "1" }, { "id": "b", "text": "2" }, { "id": "c", "text": "3" }, { "id": "d", "text": "4" } ], "answer": ["a", "b", "c", "d"], "explanation": "Wyjaśnienie, które jest wystarczająco długie, aby przejść minimalną długość sześćdziesięciu znaków.", "difficulty": 2, "tags": ["test"] },
+    { "id": "zly-modul-003", "type": "fill_blank", "subtopic": "dobry", "prompt": "Uzupełnij.", "text": "Ala {{2}} kota {{1}}.", "blanks": [ { "id": "1", "accepted": ["ma", "Ma."] } ], "explanation": "Wyjaśnienie, które jest wystarczająco długie, aby przejść minimalną długość sześćdziesięciu znaków.", "difficulty": 2, "tags": ["test"] },
+    { "id": "zly-modul-004", "type": "single_choice", "subtopic": "dobry", "prompt": "Wybierz **jedną odpowiedź.", "options": [ { "id": "A", "text": "tak" }, { "id": "C", "text": "nie" }, { "id": "D", "text": "nie" } ], "answer": "E", "explanation": "Za krótkie.", "difficulty": 4, "tags": ["Zly Tag"], "points": 2 },
+    { "id": "zly-modul-005", "type": "insert_punctuation", "subtopic": "dobry", "prompt": "Wstaw przecinki.", "text": "Wiem{,} że {,}wiesz.", "explanation": "Wyjaśnienie, które jest wystarczająco długie, aby przejść minimalną długość sześćdziesięciu znaków.", "difficulty": 2, "tags": ["test"] },
+    { "id": "zly-modul-006", "type": "open_answer", "subtopic": "dobry", "prompt": "Odpowiedz.", "modelAnswer": "Odpowiedź.", "rubric": [ { "text": "a", "points": 2 }, { "text": "b", "points": 2 }, { "text": "c", "points": 1 } ], "points": 3, "explanation": "Wyjaśnienie, które jest wystarczająco długie, aby przejść minimalną długość sześćdziesięciu znaków.", "difficulty": 2, "tags": ["test"] },
+    { "id": "zly-modul-007", "type": "flashcard", "subtopic": "dobry", "prompt": "Pojęcie", "back": "Definicja", "explanation": "Fiszka nie może mieć wyjaśnienia – to pole jest zabronione w tym typie ćwiczenia.", "difficulty": 1, "tags": ["test"] },
+    { "id": "zly-modul-007", "type": "essay", "subtopic": "dobry", "prompt": "?", "explanation": "x", "difficulty": 1, "tags": ["test"] }
+  ]
+}

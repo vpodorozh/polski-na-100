@@ -1,0 +1,39 @@
+M1 (content contract) is ready. Validator: src/content/validate.ts, types: src/content/schema.ts,
+PLAN quotas used for warnings: src/content/specs.ts.
+
+USAGE (run from the project root):
+
+  # validate ONE file (recommended while writing):
+  npm run validate:content -- src/content/modules/skladnia.json
+  npm run validate:content -- src/content/wypracowanie.json
+  npm run validate:content -- src/content/exams/egzamin-probny-1.json
+
+  # several files / a directory:
+  npm run validate:content -- src/content/modules/skladnia.json src/content/modules/teoria-literatury.json
+  npm run validate:content -- src/content/exams
+
+  # everything in src/content (also checks id uniqueness across files):
+  npm run validate:content
+
+  # options:
+  --errors-only   hide quota warnings, print only hard schema errors
+  --strict        warnings also fail (exit code 1) – use for the final check of a finished file
+
+  (equivalent without npm:  npx tsx scripts/validate-content.ts <file>)
+
+OUTPUT
+  Each line: BŁĄD|UWAGA  [item id]  field.path: message
+    BŁĄD  = hard schema error (structure, unknown/missing field, enum, id format, answer logic, text rules
+            such as ASCII " , " - ", unbalanced * / ** / __, markers). Must be fixed. Exit code 1.
+    UWAGA = quota / count / length / mix target from PLAN.md §5 and schema §8.5 (number of exercises,
+            difficulty mix, type mix, required types, missing mandatory subtopics, words per theory card…).
+            Normal while a file is partial; should be 0 (or justified) when the file is finished.
+  Exit code 0 when there are no errors.
+
+NOTES
+  - The file name stem must equal "id"; kind is inferred from the directory (modules/ → module, exams/ → exam,
+    wypracowanie.json → essay).
+  - Reading passages: 150–450 words (poezja: 8–40 lines) – hard error.
+  - Exam blueprint (Σ points = 25 etc.) is reported as warnings; per-task rules (rubric sum = points,
+    proportional scoring allowed types, subtopic prefixes) are errors.
+  - Valid examples of every exercise type: tests/fixtures/content/modules/fixture-modul.json
